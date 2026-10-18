@@ -1,0 +1,165 @@
+{
+  "source": "PotA",
+  "items": [
+    {
+      "id": "item_PotA_5bb114576a10420425d3",
+      "name": "Balloon Pack",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_031d84c42a8ceaae2c27",
+      "name": "Bottled Breath",
+      "type": "Potion",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_1639430b1c23024c7f02",
+      "name": "Claws of the Umber Hulk",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_ba3577ecfd4fbb6f3f8c",
+      "name": "Devastation Orb of Air",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_fcbc686e4ba320ae5121",
+      "name": "Devastation Orb of Earth",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_69dd083bfca5f5db8138",
+      "name": "Devastation Orb of Fire",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_377381683ef136217ab4",
+      "name": "Devastation Orb of Water",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_2ccc9c1f599ff02e7ccf",
+      "name": "Dragon Sensing Longsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_db8980d083b12d80d152",
+      "name": "Drown",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_060c124abc1cf0b474d5",
+      "name": "Ironfang",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_a3b3afaf8c90afbe1861",
+      "name": "Lost Crown of Besilmer",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_ef9b3b8d87cd67960fc4",
+      "name": "Orcsplitter",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_1d2ba5f26e40f293651b",
+      "name": "Pathfinder's Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_59ea0d968ce811f57027",
+      "name": "Reszur",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_7f4b7e704cf96948d7a4",
+      "name": "Seeker Dart",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_7b076e9390ba4a6f2d73",
+      "name": "Storm Boomerang",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_1d7607ed7b0d84014861",
+      "name": "Tinderstrike",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_d6459e79fa699c4f97ff",
+      "name": "Weird Tank",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_3a687f39e23e58b720af",
+      "name": "Windvane",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PotA_4899a1a3f9b9c9ef8fcb",
+      "name": "Wingwear",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

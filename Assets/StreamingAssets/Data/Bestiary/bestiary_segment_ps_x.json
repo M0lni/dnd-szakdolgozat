@@ -1,0 +1,3776 @@
+{
+  "monsters": [
+    {
+      "id": "aegisaur-ps-x",
+      "name": "Aegisaur",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Aegisaur.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Aegisaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 28,
+      "otherSources": []
+    },
+    {
+      "id": "aerosaur-large-ps-x",
+      "name": "Aerosaur (Large)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Aerosaurs include several varieties of large reptiles with leathery wings, including pterodons and sunwings. Though they are generally clumsy fliers, better at gliding from high perches or riding coastal updrafts than at lifting themselves from the ground, aerosaurs are sometimes used as mounts by knights of the Sun Empire. Smaller aerosaurs can be represented by the pteranodon in the Monster Manual, while larger ones are more like the quetzalcoatlus in Volo's Guide to Monsters.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Aerosaur (Large).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Aerosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 29,
+      "otherSources": []
+    },
+    {
+      "id": "aerosaur-small-ps-x",
+      "name": "Aerosaur (Small)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Aerosaurs include several varieties of large reptiles with leathery wings, including pterodons and sunwings. Though they are generally clumsy fliers, better at gliding from high perches or riding coastal updrafts than at lifting themselves from the ground, aerosaurs are sometimes used as mounts by knights of the Sun Empire. Smaller aerosaurs can be represented by the pteranodon in the Monster Manual, while larger ones are more like the quetzalcoatlus in Volo's Guide to Monsters.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Aerosaur (Small).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Aerosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 29,
+      "otherSources": []
+    },
+    {
+      "id": "air-totem-elemental-ps-x",
+      "name": "Air Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Air Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Air Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "altisaur-ps-x",
+      "name": "Altisaur",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Altisaur.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Altisaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 27,
+      "otherSources": []
+    },
+    {
+      "id": "armasaur-ps-x",
+      "name": "Armasaur",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Armasaur.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Armasaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 28,
+      "otherSources": []
+    },
+    {
+      "id": "awakened-shrub-totem-elemental-ps-x",
+      "name": "Awakened Shrub Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Awakened Shrub Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Awakened Shrub Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "blight-totem-elemental-ps-x",
+      "name": "Blight Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Blight Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Blight Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "brontodon-ps-x",
+      "name": "Brontodon",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Brontodon.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Brontodon.webp",
+      "environment": [],
+      "group": [],
+      "page": 27,
+      "otherSources": []
+    },
+    {
+      "id": "ceratops-ps-x",
+      "name": "Ceratops",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Ceratops.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Ceratops.webp",
+      "environment": [],
+      "group": [],
+      "page": 28,
+      "otherSources": []
+    },
+    {
+      "id": "chupacabra-ps-x",
+      "name": "Chupacabra",
+      "source": "ps-x",
+      "hp": {
+        "average": 45,
+        "formula": "6d8 + 18",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft."
+      },
+      "abilityScores": {
+        "str": 15,
+        "dex": 14,
+        "con": 16,
+        "int": 6,
+        "wis": 13,
+        "cha": 9
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "N, E",
+      "type": "monstrosity",
+      "cr": "3",
+      "passive": 13,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [
+        {
+          "resist": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical weapons",
+          "cond": true
+        }
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Sunlight Sensitivity",
+          "entries": [
+            "While in sunlight, the chupacabra has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit to hit, reach 5 ft., one target. 7 (2d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+          ]
+        },
+        {
+          "name": "Drain Blood",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit to hit, reach 5 ft., one creature that is prone, incapacitated, or restrained. 5 (1d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken, and the chupacabra regains hit points equal to that amount. The reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Pin",
+          "entries": [
+            "If a creature within 5 feet of the chupacabra stands up, the chupacabra can use its reaction to make a bite attack."
+          ]
+        }
+      ],
+      "legendary": [],
+      "skill": {
+        "perception": "+3",
+        "stealth": "+4"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Night Terrors</b>\nThe legends of the Sun Empire are populated with the enemies of the sun—terrible monsters that threaten to devour its light and undo its work. Unfortunately for the people of Ixalan, these are not just creatures of legend but real monsters with supernatural power, lurking in the darkness of night and the shadows of ancient ruins and crypts.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Chupacabra.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Chupacabra.webp",
+      "environment": [],
+      "group": [
+        "Dinosaurs"
+      ],
+      "page": 9,
+      "otherSources": []
+    },
+    {
+      "id": "coatl-ps-x",
+      "name": "Coatl",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The River Heralds believe that the waters of the world are divided into two spheres: the river and the sea are the lower half, with the jungle and the sky above. They believe that the sea possesses an unfathomable wisdom, the deep musings of the unspeakably ancient world. But the wisdom of the sky and the rivers is embodied in the coatls—winged serpents that twist through the air to reflect the course of rivers along the ground.\n\nCoatls are immortal guardians of the sky, dwelling always among the clouds. The River Heralds say that they can be enticed to the ground by the earnest supplication of the wisest of merfolk shamans. Coatls are said to be wise beyond mortal measure and incapable of speaking a falsehood, so their advice is often sought in times of desperate need. The sight of a coatl is thought to foretell favorable winds—a belief that has begun to spread from the River Herald shamans to the pirates of the Brazen Coalition. Use the couatl statistics in the Monster Manual for Ixalan's coatls.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Coatl.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Coatl.webp",
+      "environment": [],
+      "group": [],
+      "page": 35,
+      "otherSources": []
+    },
+    {
+      "id": "demon-ps-x",
+      "name": "Demon",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Night Terrors</b>\nThe legends of the Sun Empire are populated with the enemies of the sun—terrible monsters that threaten to devour its light and undo its work. Unfortunately for the people of Ixalan, these are not just creatures of legend but real monsters with supernatural power, lurking in the darkness of night and the shadows of ancient ruins and crypts.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Demon.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Demon.webp",
+      "environment": [],
+      "group": [],
+      "page": 36,
+      "otherSources": []
+    },
+    {
+      "id": "dryad-ps-x",
+      "name": "Dryad",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "It is said that the only force on Ixalan not interested in finding the golden city is Ixalan itself. Dryads, as incarnations of the land and its will, prove the saying true. Their only concern is the health of the forest: when the trees and ferns are healthy, the dryads flourish. But when the vampires' dusk fog or a demon's unwholesome influence cause the jungle to wither, the dryads suffer. As a result, they are generally friendly with the River Heralds, who live in harmony with nature, and hostile to the Legion of Dusk.\n\nThe dryads otherwise have no stake in the conflict between the people of Ixalan and the invaders, but as creatures of life and growth, they hate to see any living being suffer. Thus, they have been known to tend to wounded people left in the jungle to die, sharing their own abundant life energy with those in their care.\n\nIxalan's dryads are identical to the dryad in the Monster Manual.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Dryad.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Dryad.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "earth-totem-elemental-ps-x",
+      "name": "Earth Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Earth Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Earth Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-ps-x",
+      "name": "Elder Dinosaur",
+      "source": "ps-x",
+      "hp": {
+        "average": 676,
+        "formula": "33d20 + 330",
+        "special": null
+      },
+      "ac": {
+        "value": 25,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 40,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 40 ft."
+      },
+      "abilityScores": {
+        "str": 30,
+        "dex": 11,
+        "con": 30,
+        "int": 3,
+        "wis": 11,
+        "cha": 11
+      },
+      "size": [
+        "G"
+      ],
+      "alignment": "U",
+      "type": "monstrosity (titan)",
+      "cr": "30",
+      "passive": 10,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 120 ft."
+        ]
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [
+        "fire",
+        "poison",
+        {
+          "immune": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks",
+          "cond": true
+        }
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed",
+        "frightened",
+        "paralyzed",
+        "poisoned"
+      ],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Legendary Resistance (3/Day)",
+          "entries": [
+            "If the elder dinosaur fails a saving throw, it can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The elder dinosaur has advantage on saving throws against spells and other magical effects."
+          ]
+        },
+        {
+          "name": "Siege Monster",
+          "entries": [
+            "The elder dinosaur deals double damage to objects and structures."
+          ]
+        },
+        {
+          "name": "Uniqueness",
+          "entries": [
+            "These statistics are shared by all six elder dinosaurs: elder dinosaur (etali, primal storm), elder dinosaur (ghalta, primal hunger), elder dinosaur (nezahal, primal tide), elder dinosaur (tetzimoc, primal death), elder dinosaur (zacama, primal calamity), elder dinosaur (zetalpa, primal dawn)"
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Frightful Presence",
+          "entries": [
+            "Each creature of the elder dinosaur's choice within 120 feet of it and aware of it must succeed on a DC 17 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, with disadvantage if the elder dinosaur is within line of sight, ending the effect on itself ona success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the elder dinosaur's Frightful Presence for the next 24 hours."
+          ]
+        },
+        {
+          "name": "Swallow",
+          "entries": [
+            "The elder dinosaur makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, that creature takes the bite's damage, the target is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has Cover against attacks and other effects outside the elder dinosaur, and it takes 56 (16d6) acid damage at the start of each of the elder dinosaur's turns. If the elder dinosaur takes 60 damage or more on a single turn from a creature inside it, it must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of it. If the elder dinosaur dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 20 feet of movement, exiting prone."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [
+        {
+          "name": "Attack",
+          "entries": [
+            "The elder dinosaur makes one claw attack, tail attack, wing attack, or flipper attack."
+          ]
+        },
+        {
+          "name": "Move",
+          "entries": [
+            "The elder dinosaur moves up to half its speed."
+          ]
+        },
+        {
+          "name": "Chomp (Costs 2 Actions)",
+          "entries": [
+            "The elder dinosaur makes one bite attack or uses its Swallow."
+          ]
+        }
+      ],
+      "skill": {},
+      "save": {
+        "int": "+5",
+        "wis": "+9",
+        "cha": "+9"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [
+        "Dinosaurs"
+      ],
+      "page": 33,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-etali-primal-storm-ps-x",
+      "name": "Elder Dinosaur (Etali, Primal Storm)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur (Etali, Primal Storm).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 34,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-ghalta-primal-hunger-ps-x",
+      "name": "Elder Dinosaur (Ghalta, Primal Hunger)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur (Ghalta, Primal Hunger).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 34,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-nezahal-primal-tide-ps-x",
+      "name": "Elder Dinosaur (Nezahal, Primal Tide)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 20,
+        "fly": null,
+        "swim": 60,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 20 ft., swim 60 ft."
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur (Nezahal, Primal Tide).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 34,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-tetzimoc-primal-death-ps-x",
+      "name": "Elder Dinosaur (Tetzimoc, Primal Death)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur (Tetzimoc, Primal Death).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 34,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-zacama-primal-calamity-ps-x",
+      "name": "Elder Dinosaur (Zacama, Primal Calamity)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur (Zacama, Primal Calamity).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 34,
+      "otherSources": []
+    },
+    {
+      "id": "elder-dinosaur-zetalpa-primal-dawn-ps-x",
+      "name": "Elder Dinosaur (Zetalpa, Primal Dawn)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 20,
+        "fly": 60,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 20 ft., fly 60 ft."
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [
+        "radiant"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Elder Dinosaur (Zetalpa, Primal Dawn).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 34,
+      "otherSources": []
+    },
+    {
+      "id": "ferocidon-ps-x",
+      "name": "Ferocidon",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Ferocidon.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Ferocidon.webp",
+      "environment": [],
+      "group": [],
+      "page": 30,
+      "otherSources": []
+    },
+    {
+      "id": "fire-guardian-ps-x",
+      "name": "Fire Guardian",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Fire Guardian.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Fire Guardian.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "frilled-deathspitter-ps-x",
+      "name": "Frilled Deathspitter",
+      "source": "ps-x",
+      "hp": {
+        "average": 18,
+        "formula": "4d6 + 4",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 40,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 40 ft."
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 16,
+        "con": 13,
+        "int": 4,
+        "wis": 12,
+        "cha": 6
+      },
+      "size": [
+        "S"
+      ],
+      "alignment": "U",
+      "type": "beast",
+      "cr": "1/2",
+      "passive": 13,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The deathspitter makes three attacks: one with its bite and two with its claws."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit to hit, reach 5 ft., one target. 6 (1d6 + 3) piercing damage."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit to hit, reach 5 ft., one target. 6 (1d6 + 3) slashing damage."
+          ]
+        },
+        {
+          "name": "Spit Poison",
+          "entries": [
+            "Ranged Weapon Attack: +5 to hit to hit, range 15/30 ft., one creature. The target must make a DC 13 Constitution saving throw, taking 18 (4d8) poison damage on a failed save, or half as much damage on a successful one. In addition, a creature that fails its saving throw is blinded until the end of the deathspitter's next turn."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+3"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Frilled Deathspitter.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Frilled Deathspitter.webp",
+      "environment": [],
+      "group": [
+        "Dinosaurs"
+      ],
+      "page": 30,
+      "otherSources": []
+    },
+    {
+      "id": "gishath-suns-avatar-ps-x",
+      "name": "Gishath, Sun's Avatar",
+      "source": "ps-x",
+      "hp": {
+        "average": 203,
+        "formula": "14d20 + 56",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 40,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 40 ft."
+      },
+      "abilityScores": {
+        "str": 24,
+        "dex": 12,
+        "con": 18,
+        "int": 12,
+        "wis": 16,
+        "cha": 6
+      },
+      "size": [
+        "G"
+      ],
+      "alignment": "U",
+      "type": "beast",
+      "cr": "10",
+      "passive": 17,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Legendary Resistance (3/Day)",
+          "entries": [
+            "If Gishath fails a saving throw, it can choose to succeed instead."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Gishath makes two attacks: one with its bite and one with its stomp or tail. It can't make both attacks against the same target."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +11 to hit to hit, reach 15 ft., one target. 39 (5d12 + 7) piercing damage. If the target is a Large or smaller creature, it must succeed on a DC 19 Dexterity saving throw or it is grappled (escape DC 19). Until this grapple ends, the target is restrained, and Gishath can't bite another target."
+          ]
+        },
+        {
+          "name": "Swallow",
+          "entries": [
+            "Gishath makes one bite attack against a Large or smaller creature it is grappling. If the attack hits, that creature takes the bite's damage and is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has Cover against attacks and other effects outside Gishath, and it takes 21 (6d6) acid damage at the start of each of Gishath's turns.",
+            "If Gishath takes 30 damage or more on a single turn from a creature inside it, it must succeed on a DC 18 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of it. If Gishath dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 20 feet of movement, exiting prone."
+          ]
+        },
+        {
+          "name": "Stomp",
+          "entries": [
+            "Melee Weapon Attack: +11 to hit to hit, reach 10 ft., one target. 29 (5d8 + 7) bludgeoning damage, and the target must succeed on a DC 19 Strength saving throw or be knocked prone."
+          ]
+        },
+        {
+          "name": "Tail",
+          "entries": [
+            "Melee Weapon Attack: +11 to hit to hit, reach 15 ft., one target. 25 (4d8 + 7) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [
+        {
+          "name": "Attack",
+          "entries": [
+            "Gishath makes one stomp or tail attack."
+          ]
+        },
+        {
+          "name": "Roar (Costs 2 Actions)",
+          "entries": [
+            "Each creature that is within 120 feet of Gishath and can hear it must succeed on a DC 19 Wisdom saving throw or become frightened for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to Gishath's Roar for the next 24 hours."
+          ]
+        }
+      ],
+      "skill": {
+        "perception": "+7"
+      },
+      "save": {
+        "str": "+11",
+        "con": "+8",
+        "wis": "+7",
+        "cha": "+2"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The opening of Orazca, the golden city—which marks the turn between the Ixalan set and Rivals of Ixalan—reveals the existence of six huge and ancient elder dinosaurs, apparently preserved for centuries. Compared to their smaller cousins, they have less brightly-colored plumage and more grayish scales, but their feathers are a bright gold that matches the city around them. They are strong-willed and ferocious, and thus are hard to control. But the power of the Immortal Sun gives the Sun Empire warriors who wield it the ability to bring these elder dinosaurs under their command.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Gishath, Sun's Avatar.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Elder Dinosaur.webp",
+      "environment": [],
+      "group": [
+        "Dinosaurs"
+      ],
+      "page": 32,
+      "otherSources": []
+    },
+    {
+      "id": "griffin-ps-x",
+      "name": "Griffin",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Colorful griffins combine the heads and plumage of jungle parrots with the sleek bodies of jaguars. They are intelligent and noble, and they share the River Heralds' desire to ensure that the power of the Immortal Sun is never again unleashed on the world.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Griffin.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Griffin.webp",
+      "environment": [],
+      "group": [],
+      "page": 39,
+      "otherSources": []
+    },
+    {
+      "id": "hadrosaur-ps-x",
+      "name": "Hadrosaur",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Some herbivores rely on speed, stealth, or numbers to aid their chances of survival. The Hadrosaur is a good example of such creatures.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Hadrosaur.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Hadrosaur.webp",
+      "environment": [],
+      "group": [],
+      "page": 29,
+      "otherSources": []
+    },
+    {
+      "id": "hammerskull-ps-x",
+      "name": "Hammerskull",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Hammerskull.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Hammerskull.webp",
+      "environment": [],
+      "group": [
+        "Dinosaurs"
+      ],
+      "page": 29,
+      "otherSources": []
+    },
+    {
+      "id": "harpy-ps-x",
+      "name": "Harpy",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Night Terrors</b>\nThe legends of the Sun Empire are populated with the enemies of the sun—terrible monsters that threaten to devour its light and undo its work. Unfortunately for the people of Ixalan, these are not just creatures of legend but real monsters with supernatural power, lurking in the darkness of night and the shadows of ancient ruins and crypts.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Harpy.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Harpy.webp",
+      "environment": [],
+      "group": [],
+      "page": 36,
+      "otherSources": []
+    },
+    {
+      "id": "horned-frog-ps-x",
+      "name": "Horned Frog",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Frogs are more commonly heard than seen in Ixalan, joining their voices to the vivid soundscape of the jungle. They range from tiny poisonous tree frogs found in the branches of tall trees to huge horned frogs that lurk in marshy areas.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Horned Frog.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Horned Frog.webp",
+      "environment": [],
+      "group": [],
+      "page": 39,
+      "otherSources": []
+    },
+    {
+      "id": "macaw-ps-x",
+      "name": "Macaw",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "A wide variety of native birds are found throughout Ixalan, singing complex songs that contribute to the chorus of sounds within the jungle. Hummingbirds are sometimes poetically described as embodiments of freedom and the pursuit of pleasure. Large macaws and parrots (with statistics like those of raven) make their homes in the trees and can often be found gathering over clay licks along riverbeds and the sea coast. The wily birds enjoy toying with people from the trees, with many of them calling out in imitation of humanoid voices to lead pirates and other explorers astray.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Macaw.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Macaw.webp",
+      "environment": [],
+      "group": [],
+      "page": 39,
+      "otherSources": []
+    },
+    {
+      "id": "parrot-ps-x",
+      "name": "Parrot",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "A wide variety of native birds are found throughout Ixalan, singing complex songs that contribute to the chorus of sounds within the jungle. Hummingbirds are sometimes poetically described as embodiments of freedom and the pursuit of pleasure. Large macaws and parrots (with statistics like those of raven) make their homes in the trees and can often be found gathering over clay licks along riverbeds and the sea coast. The wily birds enjoy toying with people from the trees, with many of them calling out in imitation of humanoid voices to lead pirates and other explorers astray.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Parrot.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Parrot.webp",
+      "environment": [],
+      "group": [],
+      "page": 39,
+      "otherSources": []
+    },
+    {
+      "id": "piranha-ps-x",
+      "name": "Piranha",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "The waters of the Great River and all its tributaries are home to fish that serve as one of the most important food sources for other animals in the forest. These include large predatory fish, as well as churning swarms of small biting fish such as piranhas.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Piranha.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Piranha.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "sailback-ps-x",
+      "name": "Sailback",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Sailback.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Sailback.webp",
+      "environment": [],
+      "group": [
+        "Dinosaurs"
+      ],
+      "page": 30,
+      "otherSources": []
+    },
+    {
+      "id": "shambling-mound-totem-elemental-ps-x",
+      "name": "Shambling Mound Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Shambling Mound Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Shambling Mound Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "stone-guardian-animated-armor-ps-x",
+      "name": "Stone Guardian (Animated Armor)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Through the years in which the Sun Empire was ruled from Orazca, its priests crafted huge stone guardians to protect the empire's cities and temples. The incredible magic of the Immortal Sun gave a semblance of life to these artificial creatures, endowing them with the ability to move their stone bodies, a keen awareness of their surroundings, and a limited ability to think and reason in order to help them carry out their orders. These stone guardians were tasked with standing watch—constantly alert, vigilant to any danger, never sleeping, and unswerving in their duty.\n\nMost stone guardians are inactive now. In ancient ruins lying far from the old capital, the magic that gave them life has faded over the centuries. Even within the golden city, many of them have become inert, and those who seek to explore Orazca or other ancient ruins must be on constant guard. Any carved figure or statue might well be a stone guardian whose magic has failed. But it might also be a guardian that is simply waiting for a threat before it activates and drives that threat away.\n\nConstructs such as animated armor, helmed horror, shield guardian, and stone golem can represent these guardians.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Stone Guardian (Animated Armor).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Stone Guardian.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "stone-guardian-helmed-horror-ps-x",
+      "name": "Stone Guardian (Helmed Horror)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Through the years in which the Sun Empire was ruled from Orazca, its priests crafted huge stone guardians to protect the empire's cities and temples. The incredible magic of the Immortal Sun gave a semblance of life to these artificial creatures, endowing them with the ability to move their stone bodies, a keen awareness of their surroundings, and a limited ability to think and reason in order to help them carry out their orders. These stone guardians were tasked with standing watch—constantly alert, vigilant to any danger, never sleeping, and unswerving in their duty.\n\nMost stone guardians are inactive now. In ancient ruins lying far from the old capital, the magic that gave them life has faded over the centuries. Even within the golden city, many of them have become inert, and those who seek to explore Orazca or other ancient ruins must be on constant guard. Any carved figure or statue might well be a stone guardian whose magic has failed. But it might also be a guardian that is simply waiting for a threat before it activates and drives that threat away.\n\nConstructs such as animated armor, helmed horror, shield guardian, and stone golem can represent these guardians.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Stone Guardian (Helmed Horror).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Stone Guardian.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "stone-guardian-shield-guardian-ps-x",
+      "name": "Stone Guardian (Shield Guardian)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Through the years in which the Sun Empire was ruled from Orazca, its priests crafted huge stone guardians to protect the empire's cities and temples. The incredible magic of the Immortal Sun gave a semblance of life to these artificial creatures, endowing them with the ability to move their stone bodies, a keen awareness of their surroundings, and a limited ability to think and reason in order to help them carry out their orders. These stone guardians were tasked with standing watch—constantly alert, vigilant to any danger, never sleeping, and unswerving in their duty.\n\nMost stone guardians are inactive now. In ancient ruins lying far from the old capital, the magic that gave them life has faded over the centuries. Even within the golden city, many of them have become inert, and those who seek to explore Orazca or other ancient ruins must be on constant guard. Any carved figure or statue might well be a stone guardian whose magic has failed. But it might also be a guardian that is simply waiting for a threat before it activates and drives that threat away.\n\nConstructs such as animated armor, helmed horror, shield guardian, and stone golem can represent these guardians.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Stone Guardian (Shield Guardian).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Stone Guardian.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "stone-guardian-stone-golem-ps-x",
+      "name": "Stone Guardian (Stone Golem)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Through the years in which the Sun Empire was ruled from Orazca, its priests crafted huge stone guardians to protect the empire's cities and temples. The incredible magic of the Immortal Sun gave a semblance of life to these artificial creatures, endowing them with the ability to move their stone bodies, a keen awareness of their surroundings, and a limited ability to think and reason in order to help them carry out their orders. These stone guardians were tasked with standing watch—constantly alert, vigilant to any danger, never sleeping, and unswerving in their duty.\n\nMost stone guardians are inactive now. In ancient ruins lying far from the old capital, the magic that gave them life has faded over the centuries. Even within the golden city, many of them have become inert, and those who seek to explore Orazca or other ancient ruins must be on constant guard. Any carved figure or statue might well be a stone guardian whose magic has failed. But it might also be a guardian that is simply waiting for a threat before it activates and drives that threat away.\n\nConstructs such as animated armor, helmed horror, shield guardian, and stone golem can represent these guardians.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Stone Guardian (Stone Golem).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Stone Guardian.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "sunbird-ps-x",
+      "name": "Sunbird",
+      "source": "ps-x",
+      "hp": {
+        "average": 279,
+        "formula": "18d20 + 90",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 20,
+        "fly": 120,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 20 ft., fly 120 ft."
+      },
+      "abilityScores": {
+        "str": 28,
+        "dex": 10,
+        "con": 20,
+        "int": 13,
+        "wis": 14,
+        "cha": 15
+      },
+      "size": [
+        "G"
+      ],
+      "alignment": "U",
+      "type": "monstrosity",
+      "cr": "13",
+      "passive": 17,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Giant Owl",
+          "understands Common but can't speak it"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [
+        {
+          "resist": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks",
+          "cond": true
+        }
+      ],
+      "immune": [
+        "fire"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Death Throes",
+          "entries": [
+            "When the sunbird dies, it explodes, and each creature within 30 feet of it must make a DC 18 Dexterity saving throw, taking 42 (12d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren't being worn or carried. The sunbird's body turns to ash, but an egg is left where the sunbird was."
+          ]
+        },
+        {
+          "name": "Fire Aura",
+          "entries": [
+            "At the start of each of the sunbird's turns, each creature within 5 feet of it takes 11 (2d10) fire damage, and flammable objects in the area that aren't being worn or carried ignite. A creature that touches the sunbird or hits it with a melee attack while within 5 feet of it takes 11 (2d10) fire damage. The aura also sheds bright light in a 60-foot radius and dim light for an additional 60 feet."
+          ]
+        },
+        {
+          "name": "Flyby",
+          "entries": [
+            "The sunbird doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+          ]
+        },
+        {
+          "name": "Keen Hearing and Sight",
+          "entries": [
+            "The sunbird has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The sunbird makes two talon attacks."
+          ]
+        },
+        {
+          "name": "Talon",
+          "entries": [
+            "Melee Weapon Attack: +14 to hit to hit, reach 5 ft., one target. 16 (2d6 + 9) slashing damage plus 14 (4d6) fire damage, and the target is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the sunbird can't attack another target with that talon. A grappled creature takes 11 (2d10) fire damage at the start of each of the sunbird's turns."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+7"
+      },
+      "save": {
+        "dex": "+5",
+        "con": "+10",
+        "wis": "+7",
+        "cha": "+7"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The people of the Sun Empire revere certain dinosaurs as incarnations of the Threefold Sun. But the fiery phoenixes, also called sunbirds, are thought to be messengers of Tilonalli, embodying the destructive aspect of the sun but also the rebirth that follows. Legends hold that somewhere within the mountains sleeps Xuatl—a scaled bird formed from the sun's fire. Xuatl molts its skin and feathers during the summer months, often setting the trees and slopes ablaze.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Sunbird.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Sunbird.webp",
+      "environment": [],
+      "group": [],
+      "page": 32,
+      "otherSources": []
+    },
+    {
+      "id": "swarm-of-piranhas-ps-x",
+      "name": "Swarm of Piranhas",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "The waters of the Great River and all its tributaries are home to fish that serve as one of the most important food sources for other animals in the forest. These include large predatory fish, as well as churning swarms of small biting fish such as piranhas.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Swarm of Piranhas.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Swarm of Piranhas.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "treant-totem-elemental-ps-x",
+      "name": "Treant Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Treant Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Treant Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    },
+    {
+      "id": "trilobite-ps-x",
+      "name": "Trilobite",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "On the beaches and banks of the rivers and seas, crabs scuttle across the sand and birds wade in the shallow water. Trilobites are among the most common shore-dwellers, including predatory varieties as well as scavengers and filter-feeders consuming scraps they find in the sand.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Trilobite.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Trilobite.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "trilobite-giant-ps-x",
+      "name": "Trilobite (Giant)",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "On the beaches and banks of the rivers and seas, crabs scuttle across the sand and birds wade in the shallow water. Trilobites are among the most common shore-dwellers, including predatory varieties as well as scavengers and filter-feeders consuming scraps they find in the sand.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Trilobite (Giant).webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Trilobite.webp",
+      "environment": [],
+      "group": [],
+      "page": 40,
+      "otherSources": []
+    },
+    {
+      "id": "tyrant-ps-x",
+      "name": "Tyrant",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Dinosaurs</b>\nDinosaurs are the dominant form of animal life in Ixalan—the absolute rulers of the coastal lands held by the Sun Empire, and a force to be reckoned with in the interior jungles. A number of dinosaurs appear in the Monster Manual, with even more to be found in Volo's Guide to Monsters, making that a particularly worthwhile resource for an Ixalan campaign. (Many of the dinosaurs in Volo's Guide also appear in Tomb of Annihilation.)",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Tyrant.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Tyrant.webp",
+      "environment": [],
+      "group": [],
+      "page": 31,
+      "otherSources": []
+    },
+    {
+      "id": "water-totem-elemental-ps-x",
+      "name": "Water Totem Elemental",
+      "source": "ps-x",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Elementals are an even more primal embodiment of natural forces. They are living beings of raw natural energy, but magic can shape and bind them into physical forms composed of wind, water, fire, or the verdant growth of the forest. The River Heralds construct jade totems that hold elementals in stasis until activated by trespassers. When a totem opens, the elemental's physical form comes together, and the intruders are quickly dispatched.\n\nRiver Heralds also make use of elementals formed of air, water, or vegetation. In ancient times when folk of the River Heralds and the Sun Empire worked together, they harnessed fire elementals into guardians that still keep watch over certain forgotten ruins.\n\nAny of the various elemental and plant creatures in the Monster Manual can represent the elementals of Ixalan. The River Heralds' totem elementals are similar to the basic air elemental, earth elemental, and water elemental, or to treant, blights, shambling mound, or awakened tree and awakened shrub. Fire guardians are similar to fire elemental.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSX/Water Totem Elemental.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSX/Water Totem Elemental.webp",
+      "environment": [],
+      "group": [],
+      "page": 38,
+      "otherSources": []
+    }
+  ]
+}

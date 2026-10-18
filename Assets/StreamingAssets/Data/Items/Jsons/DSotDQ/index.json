@@ -1,0 +1,53 @@
+{
+  "source": "DSotDQ",
+  "items": [
+    {
+      "id": "item_DSotDQ_e9d12c2322abca0f57e6",
+      "name": "Fargab",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DSotDQ_7094e2949b040fd27c05",
+      "name": "Flying Citadel Helm",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DSotDQ_db60a5e2eab5070fc2a6",
+      "name": "Hoopak",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DSotDQ_9d8dd7d519bddf664c71",
+      "name": "Kagonesti Forest Shroud",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DSotDQ_7b6d4dff875be0746129",
+      "name": "Mirror of Reflected Pasts",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DSotDQ_4fdea4b300dc2089350d",
+      "name": "Narycrash",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

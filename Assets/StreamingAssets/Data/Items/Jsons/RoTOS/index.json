@@ -1,0 +1,37 @@
+{
+  "source": "RoTOS",
+  "items": [
+    {
+      "id": "item_RoTOS_ae818d6cf851c32878dc",
+      "name": "Blue Dragon Mask",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoTOS_267dd964fc4578fe3ae1",
+      "name": "Green Dragon Mask",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoTOS_52485cdc4b38a03f710d",
+      "name": "Red Dragon Mask",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoTOS_dd85c114ba959868d0dd",
+      "name": "White Dragon Mask",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

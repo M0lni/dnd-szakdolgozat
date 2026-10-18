@@ -1,0 +1,862 @@
+{
+  "monsters": [
+    {
+      "id": "caldron-magen-nf",
+      "name": "Caldron Magen",
+      "source": "nf",
+      "hp": {
+        "average": 67,
+        "formula": "9d8 + 27",
+        "special": null
+      },
+      "ac": {
+        "value": 20,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft."
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 13,
+        "con": 16,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "U",
+      "type": "construct",
+      "cr": "4",
+      "passive": 14,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "understands Common plus two other languages but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [
+        "acid",
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "blinded",
+        "charmed",
+        "deafened",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Disintegration",
+          "entries": [
+            "If the magen dies, it disintegrates into dust, leaving behind anything it was wearing or carrying."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The magen has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The magen makes two attacks, using Extended Fist or Acid Spittle in any combination."
+          ]
+        },
+        {
+          "name": "Extended Fist",
+          "entries": [
+            "m +6 to hit, reach 15 ft. 8 (1d8 + 4) Bludgeoning damage plus 5 (1d10) Acid damage. If the target is a Medium or smaller creature, it has the grappled condition (escape DC 14) from one of two fists."
+          ]
+        },
+        {
+          "name": "Acid Spittle",
+          "entries": [
+            "r +6 to hit, range 60 ft. 13 (2d8 + 4) Acid damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+4"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Caldron magen are powerful bodyguards that stretch their limbs and spit acid in defense of those they protect.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NF/Caldron Magen.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NF/Caldron Magen.webp",
+      "environment": [
+        "any"
+      ],
+      "group": [],
+      "page": null,
+      "otherSources": []
+    },
+    {
+      "id": "eldritch-eddy-nf",
+      "name": "Eldritch Eddy",
+      "source": "nf",
+      "hp": {
+        "average": 144,
+        "formula": "17d10 + 51",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 10,
+        "fly": 40,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 10 ft., fly 40 ft. (hover), canHover True ft.",
+        "canHover": 1
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 12,
+        "con": 16,
+        "int": 12,
+        "wis": 9,
+        "cha": 17
+      },
+      "size": [
+        "L"
+      ],
+      "alignment": "C, N",
+      "type": "construct",
+      "cr": "6",
+      "passive": 9,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Blindsight 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Common plus one other language but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [
+        "force"
+      ],
+      "immune": [
+        "fire",
+        "lightning"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The eddy has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The eddy makes two attacks, using Searing Swipe or Arcane Bolt in any combination."
+          ]
+        },
+        {
+          "name": "Searing Swipe",
+          "entries": [
+            "m +6 to hit, reach 10 ft. 13 (3d6 + 3) Fire or Lightning damage (eddy's choice)."
+          ]
+        },
+        {
+          "name": "Arcane Bolt",
+          "entries": [
+            "r +6 to hit, range 120 ft. 14 (2d10 + 3) Force damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Eldritch Overload",
+          "entries": [
+            " The eddy takes damage. dstr DC 14, each creature of the eddy's choice in a 5-foot Emanation [Area of Effect] originating from the eddy.  7 (2d6) Force damage, and the target has the prone condition."
+          ]
+        }
+      ],
+      "legendary": [],
+      "skill": {},
+      "save": {
+        "dex": "+4",
+        "int": "+4",
+        "cha": "+6"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "When magical energy becomes dangerously unstable, it sometimes animates into an eldritch eddy: an uncontrolled whirlwind of Evocation magic that crackles with fire and lightning. Eldritch eddies typically arise where magic use is heavy and irresponsible, such as near a fanatical mage's sanctum, a workshop that churns out magic items, or a library where undertrained scribes work with Spell Scrolls. Eldritch eddies are common in ancient Netheril near the homes and workplaces of famous mages.\n\nEldritch eddies rampage with one purpose: destroy as much in their paths as possible. Before eldritch eddies manifest, telltale signs signal their arrival. Roll on or choose a result from the Eldritch Eddy Manifestations table to inspire what happens right before an eldritch eddy arises.\n\n<i>[table]</i>",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NF/Eldritch Eddy.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NF/Eldritch Eddy.webp",
+      "environment": [
+        "urban"
+      ],
+      "group": [],
+      "page": null,
+      "otherSources": []
+    },
+    {
+      "id": "phaerimm-elder-nf",
+      "name": "Phaerimm Elder",
+      "source": "nf",
+      "hp": {
+        "average": 218,
+        "formula": "23d12 + 69",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": 60,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 60 ft. (hover), canHover True ft.",
+        "canHover": 1
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 16,
+        "con": 17,
+        "int": 17,
+        "wis": 16,
+        "cha": 18
+      },
+      "size": [
+        "H"
+      ],
+      "alignment": "N, E",
+      "type": "aberration",
+      "cr": "14",
+      "passive": 18,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Truesight 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "telepathy 120 ft. understands Common and Deep Speech but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed",
+        "frightened"
+      ],
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 17):"
+          ],
+          "will": [
+            "command (level 3 version)",
+            "detect magic",
+            "detect thoughts",
+            "mage hand"
+          ],
+          "daily": {
+            "1e": [
+              "clairvoyance",
+              "geas",
+              "major image",
+              "mirage arcane"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        },
+        {
+          "name": "Protective Magic (3/Day)",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The phaerimm casts counterspell or shield in response to the spell's trigger, using the same spellcasting ability as Spellcasting."
+          ],
+          "daily": {
+            "3": [
+              "counterspell",
+              "shield"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "reaction",
+          "hidden": [
+            "daily"
+          ]
+        }
+      ],
+      "trait": [
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The phaerimm has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The phaerimm makes three Mind Lash attacks. It can replace one attack with either (A) a Vicious Stinger attack or (B) a use of Spellcasting to cast command (level 3 version)."
+          ]
+        },
+        {
+          "name": "Mind Lash",
+          "entries": [
+            "m,r +9 to hit, reach 10 ft. or range 120 ft. 32 (6d8 + 4) Psychic damage."
+          ]
+        },
+        {
+          "name": "Vicious Stinger",
+          "entries": [
+            "m +9 to hit, reach 5 ft. 11 (2d6 + 4) Piercing damage plus 26 (4d12) Poison damage, and the target's Speed is reduced to 0 feet until the start of the phaerimm's next turn."
+          ]
+        },
+        {
+          "name": "Siphon Magic Recharge 5-6",
+          "entries": [
+            "The phaerimm focuses on a magic item it can see within 10 feet. When it does, the phaerimm drains the magic item of any charges. Regardless of whether charges are drained, the phaerimm can cast clairvoyance, geas, major image, and mirage arcane one additional time that day."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Teleport",
+          "entries": [
+            "The phaerimm teleports up to 30 feet to an unoccupied space it can see."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "arcana": "+13",
+        "insight": "+8",
+        "perception": "+8"
+      },
+      "save": {
+        "con": "+8",
+        "int": "+8",
+        "wis": "+8",
+        "cha": "+9"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Phaerimm elders are generals of phaerimm forces, directing covert and direct operations to help their kind subjugate all who stand in their way. Their ability to siphon magic from magic items makes them incredibly dangerous foes.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NF/Phaerimm Elder.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NF/Phaerimm Elder.webp",
+      "environment": [
+        "underdark",
+        "urban"
+      ],
+      "group": [],
+      "page": null,
+      "otherSources": []
+    },
+    {
+      "id": "phaerimm-scout-nf",
+      "name": "Phaerimm Scout",
+      "source": "nf",
+      "hp": {
+        "average": 44,
+        "formula": "8d8 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 10,
+        "fly": 40,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 10 ft., fly 40 ft."
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 13,
+        "con": 12,
+        "int": 15,
+        "wis": 16,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "N, E",
+      "type": "aberration",
+      "cr": "2",
+      "passive": 15,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Truesight 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "telepathy 120 ft. understands Common and Deep Speech but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed"
+      ],
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The phaerimm casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 13):"
+          ],
+          "will": [
+            "detect magic",
+            "detect thoughts",
+            "mage hand"
+          ],
+          "daily": {
+            "1": [
+              "clairvoyance"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "trait": [
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The phaerimm has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The phaerimm makes two attacks, using Stinger or Mindwarp Ray in any combination."
+          ]
+        },
+        {
+          "name": "Stinger",
+          "entries": [
+            "m +3 to hit, reach 5 ft. 4 (1d6 + 1) Piercing damage plus 9 (2d8) Poison damage."
+          ]
+        },
+        {
+          "name": "Mindwarp Ray",
+          "entries": [
+            "r +5 to hit, range 120 ft. 6 (1d6 + 3) Psychic damage, and the target has the charmed condition until the start of the phaerimm's next turn."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Uncanny Dodge",
+          "entries": [
+            " The phaerimm is hit by an attack roll.  The phaerimm halves the damage (round down) it takes from that attack."
+          ]
+        }
+      ],
+      "legendary": [],
+      "skill": {
+        "perception": "+5"
+      },
+      "save": {
+        "int": "+4",
+        "cha": "+5"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Phaerimm scouts typically operate alone and in the shadows, gathering information for upcoming phaerimm operations.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NF/Phaerimm Scout.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NF/Phaerimm Scout.webp",
+      "environment": [
+        "underdark",
+        "urban"
+      ],
+      "group": [],
+      "page": null,
+      "otherSources": []
+    },
+    {
+      "id": "terran-magen-nf",
+      "name": "Terran Magen",
+      "source": "nf",
+      "hp": {
+        "average": 121,
+        "formula": "22d8 + 22",
+        "special": null
+      },
+      "ac": {
+        "value": 21,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": 20,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 20 ft. (hover), canHover True ft.",
+        "canHover": 1
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 10,
+        "con": 12,
+        "int": 10,
+        "wis": 18,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "U",
+      "type": "construct",
+      "cr": "8",
+      "passive": 17,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "understands Common plus two other languages but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [
+        "poison",
+        "thunder"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "blinded",
+        "charmed",
+        "deafened",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The magen casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 15):"
+          ],
+          "will": [
+            "mage hand",
+            "mending",
+            "prestidigitation"
+          ],
+          "daily": {
+            "1e": [
+              "disintegrate",
+              "move earth",
+              "stone shape"
+            ]
+          },
+          "ability": "wis",
+          "displayAs": "action"
+        }
+      ],
+      "trait": [
+        {
+          "name": "Disintegration",
+          "entries": [
+            "If the magen dies, it disintegrates into dust, leaving behind anything it was wearing or carrying."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The magen has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The magen makes two attacks, using Hammer Fist or Thunderous Boom in any combination."
+          ]
+        },
+        {
+          "name": "Hammer Fist",
+          "entries": [
+            "m +6 to hit, reach 5 ft. 16 (3d8 + 3) Bludgeoning damage plus 13 (3d8) Force damage."
+          ]
+        },
+        {
+          "name": "Thunderous Boom",
+          "entries": [
+            "r +7 to hit, range 60 ft. 28 (8d6) Thunder damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+7"
+      },
+      "save": {
+        "wis": "+7"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Terran magen are equipped with magic to help them perform laborious physical tasks. These magen commonly perform household handiwork and build infrastructure.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NF/Terran Magen.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NF/Terran Magen.webp",
+      "environment": [
+        "any"
+      ],
+      "group": [],
+      "page": null,
+      "otherSources": []
+    },
+    {
+      "id": "virvos-magen-nf",
+      "name": "Virvos Magen",
+      "source": "nf",
+      "hp": {
+        "average": 110,
+        "formula": "17d8 + 34",
+        "special": null
+      },
+      "ac": {
+        "value": 21,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": 20,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 20 ft. (hover), canHover True ft.",
+        "canHover": 1
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 10,
+        "con": 14,
+        "int": 10,
+        "wis": 10,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "U",
+      "type": "construct",
+      "cr": "6",
+      "passive": 16,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "understands Common plus two other languages but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [
+        "poison",
+        "psychic"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "blinded",
+        "charmed",
+        "deafened",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The magen casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 14):"
+          ],
+          "will": [
+            "dancing lights",
+            "minor illusion"
+          ],
+          "daily": {
+            "1e": [
+              "hypnotic pattern",
+              "major image"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "trait": [
+        {
+          "name": "Disintegration",
+          "entries": [
+            "If the magen dies, it disintegrates into dust, leaving behind anything it was wearing or carrying."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The magen has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The magen makes two Psychic Blast attacks."
+          ]
+        },
+        {
+          "name": "Psychic Blast",
+          "entries": [
+            "m,r +6 to hit, reach 5 ft. or range 60 ft. 21 (6d6) Psychic damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+6"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Virvos magen are frequently employed at opulent events, where they use their magic to create enchanting atmospheres or entertain crowds with pleasing illusions.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NF/Virvos Magen.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NF/Virvos Magen.webp",
+      "environment": [
+        "any"
+      ],
+      "group": [],
+      "page": null,
+      "otherSources": []
+    }
+  ]
+}

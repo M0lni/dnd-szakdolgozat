@@ -1,0 +1,821 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "lrdt",
+  "sourceCode": "LRDT",
+  "monsterCount": 2,
+  "monsters": [
+    {
+      "id": "alax-jadescales-lrdt",
+      "name": "Alax Jadescales",
+      "source": "lrdt",
+      "sourceCode": "LRDT",
+      "schemaVersion": "2.0.0",
+      "page": 11,
+      "hp": {
+        "average": 58,
+        "formula": "9d8 + 18",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 11,
+        "dex": 10,
+        "con": 14,
+        "int": 11,
+        "wis": 16,
+        "cha": 15
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Good",
+      "alignmentOptions": [
+        "N",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (dragonborn)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "dragonborn"
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "animal handling": "+5",
+        "survival": "+5"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Alax casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 13):"
+          ],
+          "will": [
+            "Druidcraft",
+            "Resistance"
+          ],
+          "daily": {
+            "1e": [
+              "Cure Wounds",
+              "Faerie Fire",
+              "Purify Food and Drink"
+            ]
+          },
+          "ability": "wis",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nAlax casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 13):\n\nAt will: Druidcraft, Resistance\n\n1/day each: Cure Wounds, Faerie Fire, Purify Food and Drink",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LRDT/Alax Jadescales.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LRDT/Alax Jadescales.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LRDT/Alax Jadescales.webp"
+          },
+          "width": 794,
+          "height": 969
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Alax makes two Fire Strike attacks."
+          ],
+          "entryBlocks": [
+            "Alax makes two Fire Strike attacks."
+          ]
+        },
+        {
+          "name": "Fire Strike",
+          "entries": [
+            "Melee or Ranged Spell Attack: +5 to hit, reach 5 ft. or range 60 ft., one target. Hit: 10 (2d6 + 3) fire damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Spell Attack: +5 to hit, reach 5 ft. or range 60 ft., one target. Hit: 10 (2d6 + 3) fire damage."
+          ]
+        },
+        {
+          "name": "Breath Weapon (Recharges after a Short or Long Rest)",
+          "entries": [
+            "Alax exhales a 15-foot cone of fire. Each creature in that area must make a DC 12 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "Alax exhales a 15-foot cone of fire. Each creature in that area must make a DC 12 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "poison"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "poison"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Alax Jadescales",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LRDT",
+        "page": 11,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "dragonborn"
+          ]
+        },
+        "alignment": [
+          "N",
+          "G"
+        ],
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 58,
+          "formula": "9d8 + 18"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 11,
+        "dex": 10,
+        "con": 14,
+        "int": 11,
+        "wis": 16,
+        "cha": 15,
+        "skill": {
+          "animal handling": "+5",
+          "survival": "+5"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 13,
+        "resist": [
+          "poison"
+        ],
+        "languages": [
+          "Common",
+          "Draconic"
+        ],
+        "cr": "2",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Alax casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 13):"
+            ],
+            "will": [
+              "Druidcraft",
+              "Resistance"
+            ],
+            "daily": {
+              "1e": [
+                "Cure Wounds",
+                "Faerie Fire",
+                "Purify Food and Drink"
+              ]
+            },
+            "ability": "wis",
+            "displayAs": "action"
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Alax makes two Fire Strike attacks."
+            ]
+          },
+          {
+            "name": "Fire Strike",
+            "entries": [
+              "Melee or Ranged Spell Attack: +5 to hit, reach 5 ft. or range 60 ft., one target. Hit: 10 (2d6 + 3) fire damage."
+            ]
+          },
+          {
+            "name": "Breath Weapon (Recharges after a Short or Long Rest)",
+            "entries": [
+              "Alax exhales a 15-foot cone of fire. Each creature in that area must make a DC 12 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Breath Weapon",
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "DR"
+        ],
+        "damageTags": [
+          "F"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "AOE"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Alax Jadescales\n\nMedium humanoid (dragonborn), Neutral Good\n\nAC: 10\n\nHP: 58 (9d8 + 18)\n\nSpeed: walk 30 ft.\n\nSTR: 11 | DEX: 10 | CON: 14 | INT: 11 | WIS: 16 | CHA: 15\n\nSkills: animal handling +5, survival +5\n\nDamage Resistances: poison\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 13\n\nLanguages: Common, Draconic\n\nChallenge: 2\n\nSpellcasting\n\nSpellcasting\n\nAlax casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 13):\n\nAt will: Druidcraft, Resistance\n\n1/day each: Cure Wounds, Faerie Fire, Purify Food and Drink\n\nActions\n\nMultiattack\nAlax makes two Fire Strike attacks.\n\nFire Strike\nMelee or Ranged Spell Attack: +5 to hit, reach 5 ft. or range 60 ft., one target. Hit: 10 (2d6 + 3) fire damage.\n\nBreath Weapon (Recharges after a Short or Long Rest)\nAlax exhales a 15-foot cone of fire. Each creature in that area must make a DC 12 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Cure Wounds",
+          "source": "PHB",
+          "displayText": "Cure Wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Druidcraft",
+          "source": "PHB",
+          "displayText": "Druidcraft",
+          "id": "spell_PHB_7f95bf958ca0225028d9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Faerie Fire",
+          "source": "PHB",
+          "displayText": "Faerie Fire",
+          "id": "spell_PHB_b577c028ed5589f3b90e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Purify Food and Drink",
+          "source": "PHB",
+          "displayText": "Purify Food and Drink",
+          "id": "spell_PHB_0034fa9e2fc681941b37",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Resistance",
+          "source": "PHB",
+          "displayText": "Resistance",
+          "id": "spell_PHB_a4620dd3c66de2fbb6cb",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6 + 3",
+          "displayText": "2d6 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d6",
+          "displayText": "4d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "ervan-soulfallen-lrdt",
+      "name": "Ervan Soulfallen",
+      "source": "lrdt",
+      "sourceCode": "LRDT",
+      "schemaVersion": "2.0.0",
+      "page": 11,
+      "hp": {
+        "average": 84,
+        "formula": "13d8 + 26",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        },
+        {
+          "condition": "with mage armor",
+          "braces": true,
+          "value": 15,
+          "from": [],
+          "text": "15 with mage armor"
+        }
+      ],
+      "acText": "12; 15 with mage armor",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 15,
+        "con": 14,
+        "int": 11,
+        "wis": 8,
+        "cha": 17
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 9,
+      "passiveText": "9",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "3",
+        "deception": "+6"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Ervan casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):"
+          ],
+          "will": [
+            "Light",
+            "Mage Hand"
+          ],
+          "daily": {
+            "2": [
+              "Dimension Door"
+            ],
+            "1e": [
+              "Disguise Self",
+              "Levitate",
+              "Mage Armor"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nErvan casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):\n\nAt will: Light, Mage Hand\n\n2/day: Dimension Door\n\n1/day each: Disguise Self, Levitate, Mage Armor",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LRDT/Ervan Soulfallen.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LRDT/Ervan Soulfallen.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LRDT/Ervan Soulfallen.webp"
+          },
+          "width": 1256,
+          "height": 1270
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Ervan uses his staff to make three Arcane Blast attacks."
+          ],
+          "entryBlocks": [
+            "Ervan uses his staff to make three Arcane Blast attacks."
+          ]
+        },
+        {
+          "name": "Arcane Blast",
+          "entries": [
+            "Melee or Ranged Spell Attack: +6 to hit, reach 5 ft. or range 120 ft., one target. Hit: 13 (3d6 + 3) force damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Spell Attack: +6 to hit, reach 5 ft. or range 120 ft., one target. Hit: 13 (3d6 + 3) force damage."
+          ]
+        },
+        {
+          "name": "Acid Rain (Recharges after a Short or Long Rest)",
+          "entries": [
+            "Acid falls in a 10-foot-radius, 20-foot-high cylinder centered on a point Ervan can see within 120 feet of himself. Each creature in that area must make a DC 14 Dexterity saving throw, taking 22 (4d10) acid damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "Acid falls in a 10-foot-radius, 20-foot-high cylinder centered on a point Ervan can see within 120 feet of himself. Each creature in that area must make a DC 14 Dexterity saving throw, taking 22 (4d10) acid damage on a failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Ervan Soulfallen",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LRDT",
+        "page": 11,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "ac": [
+          12,
+          {
+            "ac": 15,
+            "condition": "with mage armor",
+            "braces": true
+          }
+        ],
+        "hp": {
+          "average": 84,
+          "formula": "13d8 + 26"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 15,
+        "con": 14,
+        "int": 11,
+        "wis": 8,
+        "cha": 17,
+        "skill": {
+          "arcana": "3",
+          "deception": "+6"
+        },
+        "passive": 9,
+        "languages": [
+          "Common",
+          "Draconic"
+        ],
+        "cr": "5",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Ervan casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):"
+            ],
+            "will": [
+              "Light",
+              "Mage Hand"
+            ],
+            "daily": {
+              "2": [
+                "Dimension Door"
+              ],
+              "1e": [
+                "Disguise Self",
+                "Levitate",
+                "Mage Armor"
+              ]
+            },
+            "ability": "cha",
+            "displayAs": "action"
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Ervan uses his staff to make three Arcane Blast attacks."
+            ]
+          },
+          {
+            "name": "Arcane Blast",
+            "entries": [
+              "Melee or Ranged Spell Attack: +6 to hit, reach 5 ft. or range 120 ft., one target. Hit: 13 (3d6 + 3) force damage."
+            ]
+          },
+          {
+            "name": "Acid Rain (Recharges after a Short or Long Rest)",
+            "entries": [
+              "Acid falls in a 10-foot-radius, 20-foot-high cylinder centered on a point Ervan can see within 120 feet of himself. Each creature in that area must make a DC 14 Dexterity saving throw, taking 22 (4d10) acid damage on a failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "DR"
+        ],
+        "damageTags": [
+          "A",
+          "O"
+        ],
+        "damageTagsSpell": [
+          "O"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "AOE"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution",
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Ervan Soulfallen\n\nMedium humanoid (human), Chaotic Evil\n\nAC: 12; 15 with mage armor\n\nHP: 84 (13d8 + 26)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 15 | CON: 14 | INT: 11 | WIS: 8 | CHA: 17\n\nSkills: arcana 3, deception +6\n\nPassive Perception: 9\n\nLanguages: Common, Draconic\n\nChallenge: 5\n\nSpellcasting\n\nSpellcasting\n\nErvan casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):\n\nAt will: Light, Mage Hand\n\n2/day: Dimension Door\n\n1/day each: Disguise Self, Levitate, Mage Armor\n\nActions\n\nMultiattack\nErvan uses his staff to make three Arcane Blast attacks.\n\nArcane Blast\nMelee or Ranged Spell Attack: +6 to hit, reach 5 ft. or range 120 ft., one target. Hit: 13 (3d6 + 3) force damage.\n\nAcid Rain (Recharges after a Short or Long Rest)\nAcid falls in a 10-foot-radius, 20-foot-high cylinder centered on a point Ervan can see within 120 feet of himself. Each creature in that area must make a DC 14 Dexterity saving throw, taking 22 (4d10) acid damage on a failed save, or half as much damage on a successful one.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Dimension Door",
+          "source": "PHB",
+          "displayText": "Dimension Door",
+          "id": "spell_PHB_b463f46b0bde15ff88bb",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Disguise Self",
+          "source": "PHB",
+          "displayText": "Disguise Self",
+          "id": "spell_PHB_e87476371cfd69ed455b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Levitate",
+          "source": "PHB",
+          "displayText": "Levitate",
+          "id": "spell_PHB_da5f250772ed5e7e188a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Light",
+          "source": "PHB",
+          "displayText": "Light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Mage Armor",
+          "source": "PHB",
+          "displayText": "Mage Armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Mage Hand",
+          "source": "PHB",
+          "displayText": "Mage Hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d6 + 3",
+          "displayText": "3d6 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d10",
+          "displayText": "4d10",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

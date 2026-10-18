@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "GGR",
+  "spellCount": 1,
+  "spells": [
+    {
+      "id": "spell_GGR_b5a7afc54c16858a0512",
+      "name": "Encode Thoughts",
+      "source": "GGR",
+      "page": 47,
+      "level": 0,
+      "levelText": "Cantrip",
+      "school": "Enchantment",
+      "schoolCode": "E",
+      "ritual": false,
+      "concentration": false,
+      "castingTime": {
+        "text": "1 action",
+        "options": [
+          {
+            "number": 1,
+            "unit": "action",
+            "condition": ""
+          }
+        ]
+      },
+      "range": {
+        "text": "Self",
+        "type": "point",
+        "distance": {
+          "type": "self"
+        }
+      },
+      "components": {
+        "text": "S",
+        "verbal": false,
+        "somatic": true,
+        "royalty": false,
+        "material": null
+      },
+      "duration": {
+        "text": "8 hours",
+        "options": [
+          {
+            "type": "timed",
+            "duration": {
+              "type": "hour",
+              "amount": 8
+            },
+            "text": "8 hours"
+          }
+        ]
+      },
+      "classes": [],
+      "classAccess": [],
+      "aliases": [],
+      "entries": [
+        "Putting a finger to your head, you pull a memory, an idea, or a message from your mind and transform it into a tangible string of glowing energy called a thought strand, which persists for the duration or until you cast this spell again. The thought strand appears in an unoccupied space within 5 feet of you as a Tiny, weightless, semisolid object that can be held and carried like a ribbon. It is otherwise stationary.",
+        "If you cast this spell while concentrating on a spell or an ability that allows you to read or manipulate the thoughts of others (such as detect thoughts or modify memory), you can transform the thoughts or memories you read, rather than your own, into a thought strand.",
+        "Casting this spell while holding a thought strand allows you to instantly receive whatever memory, idea, or message the thought strand contains. (Casting detect thoughts on the strand has the same effect.)"
+      ],
+      "higherLevelEntries": [],
+      "fluffEntries": [],
+      "rulesText": "Putting a finger to your head, you pull a memory, an idea, or a message from your mind and transform it into a tangible string of glowing energy called a thought strand, which persists for the duration or until you cast this spell again. The thought strand appears in an unoccupied space within 5 feet of you as a Tiny, weightless, semisolid object that can be held and carried like a ribbon. It is otherwise stationary.\n\nIf you cast this spell while concentrating on a spell or an ability that allows you to read or manipulate the thoughts of others (such as detect thoughts or modify memory), you can transform the thoughts or memories you read, rather than your own, into a thought strand.\n\nCasting this spell while holding a thought strand allows you to instantly receive whatever memory, idea, or message the thought strand contains. (Casting detect thoughts on the strand has the same effect.)",
+      "higherLevelText": "",
+      "fluffText": "",
+      "mechanics": {},
+      "relatedSpells": [
+        {
+          "id": "spell_PHB_6a90cc59097864245518",
+          "name": "Detect Thoughts",
+          "source": "PHB",
+          "isDirect": true,
+          "description": "Detect Thoughts\nLevel 2 Divination\nSource: PHB, p. 231\nCasting Time: 1 action\nRange: Self\nComponents: V, S, M (a copper piece)\nDuration: Concentration, up to 1 minute\nClasses: Bard, Sorcerer, Wizard\n\nFor the duration, you can read the thoughts of certain creatures. When you cast the spell and as your action on each turn until the spell ends, you can focus your mind on any one creature that you can see within 30 feet of you. If the creature you choose has an Intelligence of 3 or lower or doesn't speak any language, the creature is unaffected.\n\nYou initially learn the surface thoughts of the creature—what is most on its mind in that moment. As an action, you can either shift your attention to another creature's thoughts or attempt to probe deeper into the same creature's mind. If you probe deeper, the target must make a Wisdom saving throw. If it fails, you gain insight into its reasoning (if any), its emotional state, and something that looms large in its mind (such as something it worries over, loves, or hates). If it succeeds, the spell ends. Either way, the target knows that you are probing into its mind, and unless you shift your attention to another creature's thoughts, the creature can use its action on its turn to make an Intelligence check contested by your Intelligence check; if it succeeds, the spell ends.\n\nQuestions verbally directed at the target creature naturally shape the course of its thoughts, so this spell is particularly effective as part of an interrogation.\n\nYou can also use this spell to detect the presence of thinking creatures you can't see. When you cast the spell or as your action during the duration, you can search for thoughts within 30 feet of you. The spell can penetrate barriers, but 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead blocks you. You can't detect a creature with an Intelligence of 3 or lower or one that doesn't speak any language.\n\nOnce you detect the presence of a creature in this way, you can read its thoughts for the rest of the duration as described above, even if you can't see it, but it must still be within range."
+        },
+        {
+          "id": "spell_PHB_f77f660b9f98842e40db",
+          "name": "Greater Restoration",
+          "source": "PHB",
+          "isDirect": false,
+          "description": "Greater Restoration\nLevel 5 Abjuration\nSource: PHB, p. 246\nCasting Time: 1 action\nRange: Touch\nComponents: V, S, M (diamond dust worth at least 100 gp, which the spell consumes)\nDuration: Instantaneous\nClasses: Artificer, Bard, Cleric, Druid, Ranger (variant list; TCE)\n\nYou imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target's exhaustion level by one, or end one of the following effects on the target:\n\n- One effect that charmed or petrified the target\n- One curse, including the target's attunement to a cursed magic item\n- Any reduction to one of the target's ability scores\n- One effect reducing the target's hit point maximum"
+        },
+        {
+          "id": "spell_PHB_ceee3e0c580923dc5beb",
+          "name": "Modify Memory",
+          "source": "PHB",
+          "isDirect": true,
+          "description": "Modify Memory\nLevel 5 Enchantment\nSource: PHB, p. 261\nCasting Time: 1 action\nRange: 30 feet\nComponents: V, S\nDuration: Concentration, up to 1 minute\nClasses: Bard, Wizard\n\nYou attempt to reshape another creature's memories. One creature that you can see must make a Wisdom saving throw. If you are fighting the creature, it has advantage on the saving throw. On a failed save, the target becomes charmed by you for the duration. The charmed target is incapacitated and unaware of its surroundings, though it can still hear you. If it takes any damage or is targeted by another spell, this spell ends, and none of the target's memories are modified.\n\nWhile this charm lasts, you can affect the target's memory of an event that it experienced within the last 24 hours and that lasted no more than 10 minutes. You can permanently eliminate all memory of the event, allow the target to recall the event with perfect clarity and exacting detail, change its memory of the details of the event, or create a memory of some other event.\n\nYou must speak to the target to describe how its memories are affected, and it must be able to understand your language for the modified memories to take root. Its mind fills in any gaps in the details of your description. If the spell ends before you have finished describing the modified memories, the creature's memory isn't altered. Otherwise, the modified memories take hold when the spell ends.\n\nA modified memory doesn't necessarily affect how a creature behaves, particularly if the memory contradicts the creature's natural inclinations, alignment, or beliefs. An illogical modified memory, such as implanting a memory of how much the creature enjoyed dousing itself in acid, is dismissed, perhaps as a bad dream. The DM might deem a modified memory too nonsensical to affect a creature in a significant manner.\n\nA remove curse or greater restoration spell cast on the target restores the creature's true memory.\n\nAt Higher Levels\nIf you cast this spell using a spell slot of 6th level or higher, you can alter the target's memories of an event that took place up to 7 days ago (6th level), 30 days ago (7th level), 1 year ago (8th level), or any time in the creature's past (9th level)."
+        },
+        {
+          "id": "spell_PHB_5b71827208250571e8c4",
+          "name": "Remove Curse",
+          "source": "PHB",
+          "isDirect": false,
+          "description": "Remove Curse\nLevel 3 Abjuration\nSource: PHB, p. 271\nCasting Time: 1 action\nRange: Touch\nComponents: V, S\nDuration: Instantaneous\nClasses: Cleric, Paladin, Warlock, Wizard\n\nAt your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's attunement to the object so it can be removed or discarded."
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": "PHB"
+        }
+      ],
+      "markupResolved": true,
+      "diceExpressions": [],
+      "description": "Encode Thoughts\nCantrip Enchantment\nSource: GGR, p. 47\nCasting Time: 1 action\nRange: Self\nComponents: S\nDuration: 8 hours\n\nPutting a finger to your head, you pull a memory, an idea, or a message from your mind and transform it into a tangible string of glowing energy called a thought strand, which persists for the duration or until you cast this spell again. The thought strand appears in an unoccupied space within 5 feet of you as a Tiny, weightless, semisolid object that can be held and carried like a ribbon. It is otherwise stationary.\n\nIf you cast this spell while concentrating on a spell or an ability that allows you to read or manipulate the thoughts of others (such as detect thoughts or modify memory), you can transform the thoughts or memories you read, rather than your own, into a thought strand.\n\nCasting this spell while holding a thought strand allows you to instantly receive whatever memory, idea, or message the thought strand contains. (Casting detect thoughts on the strand has the same effect.)\n\nReferenced spell rules\n\nDetect Thoughts\nLevel 2 Divination\nSource: PHB, p. 231\nCasting Time: 1 action\nRange: Self\nComponents: V, S, M (a copper piece)\nDuration: Concentration, up to 1 minute\nClasses: Bard, Sorcerer, Wizard\n\nFor the duration, you can read the thoughts of certain creatures. When you cast the spell and as your action on each turn until the spell ends, you can focus your mind on any one creature that you can see within 30 feet of you. If the creature you choose has an Intelligence of 3 or lower or doesn't speak any language, the creature is unaffected.\n\nYou initially learn the surface thoughts of the creature—what is most on its mind in that moment. As an action, you can either shift your attention to another creature's thoughts or attempt to probe deeper into the same creature's mind. If you probe deeper, the target must make a Wisdom saving throw. If it fails, you gain insight into its reasoning (if any), its emotional state, and something that looms large in its mind (such as something it worries over, loves, or hates). If it succeeds, the spell ends. Either way, the target knows that you are probing into its mind, and unless you shift your attention to another creature's thoughts, the creature can use its action on its turn to make an Intelligence check contested by your Intelligence check; if it succeeds, the spell ends.\n\nQuestions verbally directed at the target creature naturally shape the course of its thoughts, so this spell is particularly effective as part of an interrogation.\n\nYou can also use this spell to detect the presence of thinking creatures you can't see. When you cast the spell or as your action during the duration, you can search for thoughts within 30 feet of you. The spell can penetrate barriers, but 2 feet of rock, 2 inches of any metal other than lead, or a thin sheet of lead blocks you. You can't detect a creature with an Intelligence of 3 or lower or one that doesn't speak any language.\n\nOnce you detect the presence of a creature in this way, you can read its thoughts for the rest of the duration as described above, even if you can't see it, but it must still be within range.\n\nGreater Restoration\nLevel 5 Abjuration\nSource: PHB, p. 246\nCasting Time: 1 action\nRange: Touch\nComponents: V, S, M (diamond dust worth at least 100 gp, which the spell consumes)\nDuration: Instantaneous\nClasses: Artificer, Bard, Cleric, Druid, Ranger (variant list; TCE)\n\nYou imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target's exhaustion level by one, or end one of the following effects on the target:\n\n- One effect that charmed or petrified the target\n- One curse, including the target's attunement to a cursed magic item\n- Any reduction to one of the target's ability scores\n- One effect reducing the target's hit point maximum\n\nModify Memory\nLevel 5 Enchantment\nSource: PHB, p. 261\nCasting Time: 1 action\nRange: 30 feet\nComponents: V, S\nDuration: Concentration, up to 1 minute\nClasses: Bard, Wizard\n\nYou attempt to reshape another creature's memories. One creature that you can see must make a Wisdom saving throw. If you are fighting the creature, it has advantage on the saving throw. On a failed save, the target becomes charmed by you for the duration. The charmed target is incapacitated and unaware of its surroundings, though it can still hear you. If it takes any damage or is targeted by another spell, this spell ends, and none of the target's memories are modified.\n\nWhile this charm lasts, you can affect the target's memory of an event that it experienced within the last 24 hours and that lasted no more than 10 minutes. You can permanently eliminate all memory of the event, allow the target to recall the event with perfect clarity and exacting detail, change its memory of the details of the event, or create a memory of some other event.\n\nYou must speak to the target to describe how its memories are affected, and it must be able to understand your language for the modified memories to take root. Its mind fills in any gaps in the details of your description. If the spell ends before you have finished describing the modified memories, the creature's memory isn't altered. Otherwise, the modified memories take hold when the spell ends.\n\nA modified memory doesn't necessarily affect how a creature behaves, particularly if the memory contradicts the creature's natural inclinations, alignment, or beliefs. An illogical modified memory, such as implanting a memory of how much the creature enjoyed dousing itself in acid, is dismissed, perhaps as a bad dream. The DM might deem a modified memory too nonsensical to affect a creature in a significant manner.\n\nA remove curse or greater restoration spell cast on the target restores the creature's true memory.\n\nAt Higher Levels\nIf you cast this spell using a spell slot of 6th level or higher, you can alter the target's memories of an event that took place up to 7 days ago (6th level), 30 days ago (7th level), 1 year ago (8th level), or any time in the creature's past (9th level).\n\nRemove Curse\nLevel 3 Abjuration\nSource: PHB, p. 271\nCasting Time: 1 action\nRange: Touch\nComponents: V, S\nDuration: Instantaneous\nClasses: Cleric, Paladin, Warlock, Wizard\n\nAt your touch, all curses affecting one creature or object end. If the object is a cursed magic item, its curse remains, but the spell breaks its owner's attunement to the object so it can be removed or discarded."
+    }
+  ]
+}

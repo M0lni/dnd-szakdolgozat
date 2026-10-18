@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "CRCotN",
+  "groups": [
+    {
+      "id": "group_CRCotN_cfcbee0d691379b2556f",
+      "name": "Jewel of Three Prayers",
+      "source": "CRCotN",
+      "page": 213,
+      "recordKind": "group",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Vestige of Divergence",
+          "source": "EGW",
+          "description": "Vestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.",
+          "code": "Vst",
+          "displayName": "Vestige"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "invisibility"
+            ]
+          }
+        }
+      },
+      "rulesText": "The Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/CRCotN/Jewel of Three Prayers.webp",
+          "kind": "internal",
+          "width": 1750,
+          "height": 1110,
+          "credit": "CoupleOfKooks"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Vestiges of Divergence",
+          "source": "EGW",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Jewel of Three Prayers\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.\n\nGroup members\n\nJewel of Three Prayers (Dormant)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\nCharges: 3\nRecharge: 3 (dawn)\nAC bonus: +1\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nDormant State\nIn this state, the Jewel of Three Prayers is a glittering golden disk attached to a fine golden chain. The chain magically resizes to function as a necklace for the creature that wears it.\n\nIn its Dormant State, the jewel has the following properties:\n\n- You gain a +1 bonus to AC while wearing the jewel.\n- While wearing or holding the jewel, you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).\n- The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the invisibility spell.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.\n\nJewel of Three Prayers (Awakened)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\nCharges: 5\nRecharge: 3 (dawn)\nAC bonus: +2\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nDormant State\nIn this state, the Jewel of Three Prayers is a glittering golden disk attached to a fine golden chain. The chain magically resizes to function as a necklace for the creature that wears it.\n\nIn its Dormant State, the jewel has the following properties:\n\n- You gain a +1 bonus to AC while wearing the jewel.\n- While wearing or holding the jewel, you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).\n- The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the invisibility spell.\n\nAwakened State\nIn this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewel's center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.\n\n- The following benefits of the jewel improve:\n- The bonus that the jewel confers to your AC increases to +2.\n- Its number of charges increases to 5.\n\nThe jewel gains the following additional properties, which you can use while wearing or holding it:\n\n- You can expend 1 of the jewel's charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.\n- When another creature you can see within 60 feet of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.\n\nJewel of Three Prayers (Exalted)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\nCharges: 7\nRecharge: 3 (dawn)\nAC bonus: +3\nSpeed modification: equal: {'swim': 'walk'}\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nDormant State\nIn this state, the Jewel of Three Prayers is a glittering golden disk attached to a fine golden chain. The chain magically resizes to function as a necklace for the creature that wears it.\n\nIn its Dormant State, the jewel has the following properties:\n\n- You gain a +1 bonus to AC while wearing the jewel.\n- While wearing or holding the jewel, you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).\n- The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the invisibility spell.\n\nAwakened State\nIn this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewel's center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.\n\n- The following benefits of the jewel improve:\n- The bonus that the jewel confers to your AC increases to +2.\n- Its number of charges increases to 5.\n\nThe jewel gains the following additional properties, which you can use while wearing or holding it:\n\n- You can expend 1 of the jewel's charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.\n- When another creature you can see within 60 feet of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.\n\nExalted State\nIn this state, the jewel has received the blessing of Corellon the Arch Heart. A gleaming emerald surrounded by a halo of gold appears on the jewel.\n\nThe following benefits of the jewel improve:\n\n- The bonus that the jewel confers to your AC increases to +3.\n- Its number of charges increases to 7.\n\nThe jewel gains the following additional properties, which you can use while wearing or holding it:\n\n- You gain the ability to breathe water, and you gain a swimming speed equal to your walking speed.\n- Each of your allies within 30 feet of you gains the ability to breathe water and gains a swimming speed equal to its walking speed.\n- As a bonus action, you can expend 1 of the jewel's charges to target yourself or one willing creature you can see within 15 feet of yourself. The target teleports to an unoccupied space of your choice within 15 feet of yourself, along with any equipment the target is wearing or carrying. The target appears in a flash of golden radiance, and each creature of your choice within 5 feet of the target's new location must make a DC 18 Constitution saving throw. On a failed save, the creature takes 4d10 radiant damage and is blinded until the start of your next turn. On a successful save, the creature takes half as much damage and isn't blinded.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.",
+      "textFullyResolved": true,
+      "members": [
+        {
+          "id": "item_CRCotN_484270ff588d86978d44",
+          "name": "Jewel of Three Prayers (Dormant)",
+          "source": "CRCotN",
+          "recordKind": "item",
+          "description": "Jewel of Three Prayers (Dormant)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\nCharges: 3\nRecharge: 3 (dawn)\nAC bonus: +1\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nDormant State\nIn this state, the Jewel of Three Prayers is a glittering golden disk attached to a fine golden chain. The chain magically resizes to function as a necklace for the creature that wears it.\n\nIn its Dormant State, the jewel has the following properties:\n\n- You gain a +1 bonus to AC while wearing the jewel.\n- While wearing or holding the jewel, you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).\n- The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the invisibility spell.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_CRCotN_257b419dfd43e300dcf5",
+          "name": "Jewel of Three Prayers (Awakened)",
+          "source": "CRCotN",
+          "recordKind": "item",
+          "description": "Jewel of Three Prayers (Awakened)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\nCharges: 5\nRecharge: 3 (dawn)\nAC bonus: +2\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nDormant State\nIn this state, the Jewel of Three Prayers is a glittering golden disk attached to a fine golden chain. The chain magically resizes to function as a necklace for the creature that wears it.\n\nIn its Dormant State, the jewel has the following properties:\n\n- You gain a +1 bonus to AC while wearing the jewel.\n- While wearing or holding the jewel, you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).\n- The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the invisibility spell.\n\nAwakened State\nIn this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewel's center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.\n\n- The following benefits of the jewel improve:\n- The bonus that the jewel confers to your AC increases to +2.\n- Its number of charges increases to 5.\n\nThe jewel gains the following additional properties, which you can use while wearing or holding it:\n\n- You can expend 1 of the jewel's charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.\n- When another creature you can see within 60 feet of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_CRCotN_33208a108e5371193978",
+          "name": "Jewel of Three Prayers (Exalted)",
+          "source": "CRCotN",
+          "recordKind": "item",
+          "description": "Jewel of Three Prayers (Exalted)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nProperties: Vestige\nCharges: 7\nRecharge: 3 (dawn)\nAC bonus: +3\nSpeed modification: equal: {'swim': 'walk'}\n\nThe Jewel of Three Prayers is a Vestige of Divergence (see the \"Vestiges of Divergence\" sidebar). In ancient times, Alyxian the Apotheon bore this amulet as a symbol of his covenant with three Prime Deities: Sehanine the Moon Weaver, Avandra the Change Bringer, and Corellon the Arch Heart. When the jewel is found, only Sehanine's power thrums within its dormant heart. The power of the other two deities waits to be reawakened by a hero—or heroes—who can follow in Alyxian's footsteps.\n\nDormant State\nIn this state, the Jewel of Three Prayers is a glittering golden disk attached to a fine golden chain. The chain magically resizes to function as a necklace for the creature that wears it.\n\nIn its Dormant State, the jewel has the following properties:\n\n- You gain a +1 bonus to AC while wearing the jewel.\n- While wearing or holding the jewel, you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).\n- The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the invisibility spell.\n\nAwakened State\nIn this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewel's center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.\n\n- The following benefits of the jewel improve:\n- The bonus that the jewel confers to your AC increases to +2.\n- Its number of charges increases to 5.\n\nThe jewel gains the following additional properties, which you can use while wearing or holding it:\n\n- You can expend 1 of the jewel's charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.\n- When another creature you can see within 60 feet of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.\n\nExalted State\nIn this state, the jewel has received the blessing of Corellon the Arch Heart. A gleaming emerald surrounded by a halo of gold appears on the jewel.\n\nThe following benefits of the jewel improve:\n\n- The bonus that the jewel confers to your AC increases to +3.\n- Its number of charges increases to 7.\n\nThe jewel gains the following additional properties, which you can use while wearing or holding it:\n\n- You gain the ability to breathe water, and you gain a swimming speed equal to your walking speed.\n- Each of your allies within 30 feet of you gains the ability to breathe water and gains a swimming speed equal to its walking speed.\n- As a bonus action, you can expend 1 of the jewel's charges to target yourself or one willing creature you can see within 15 feet of yourself. The target teleports to an unoccupied space of your choice within 15 feet of yourself, along with any equipment the target is wearing or carrying. The target appears in a flash of golden radiance, and each creature of your choice within 5 feet of the target's new location must make a DC 18 Constitution saving throw. On a failed save, the creature takes 4d10 radiant damage and is blinded until the start of your next turn. On a successful save, the creature takes half as much damage and isn't blinded.\n\nVestige of Divergence\nThis item is a Vestige of Divergence, see Vestiges of Divergence for more information.",
+          "textFullyResolved": true
+        }
+      ]
+    }
+  ]
+}

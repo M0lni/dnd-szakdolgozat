@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "SatO",
+  "items": [
+    {
+      "id": "item_SatO_1eb1ababf07a14ea3477",
+      "name": "Gate Warden Trinket",
+      "source": "SatO",
+      "page": 7,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "light": [
+          {
+            "dim": 5
+          }
+        ],
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "d6 | Trinket\n1 | A tiny vial pendant filled with a drop of honey that glows faintly\n2 | A small lead ingot that has a strange thumbprint pressed into it and whispers when held tightly\n3 | Two lodestone spheres that chime when they attract each other\n4 | A smoldering pebble of coal that, while always hot, doesn't burn skin, fur, scales, or clothing\n5 | A feather that sheds dim light in a 5-foot radius\n6 | A ring made from a chain link that, once donned, won't come off without pulling painfully hard",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gate Warden Trinket\nType: Adventuring Gear\nRarity: none\n\nd6 | Trinket\n1 | A tiny vial pendant filled with a drop of honey that glows faintly\n2 | A small lead ingot that has a strange thumbprint pressed into it and whispers when held tightly\n3 | Two lodestone spheres that chime when they attract each other\n4 | A smoldering pebble of coal that, while always hot, doesn't burn skin, fur, scales, or clothing\n5 | A feather that sheds dim light in a 5-foot radius\n6 | A ring made from a chain link that, once donned, won't come off without pulling painfully hard",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_e97b6ab0b2e3a9d2812d",
+      "name": "Mimir",
+      "source": "SatO",
+      "page": 13,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 5,
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "legend lore"
+            ]
+          }
+        }
+      },
+      "rulesText": "This skull-shaped device is filled with knowledge. The device weighs 5 pounds and is covered with subtle etchings of planar sigils.\n\nAs a bonus action, you can toss the device into the air, whereupon it floats at a distance of 1d3 feet from you and you can access its properties. While the mimir is floating, a creature other than you can use an action to grasp or net the device, either by making a successful unarmed strike against AC 22 or a successful DC 22 Dexterity (Acrobatics) check. You can use a bonus action to seize and stow the device.\n\nThe device has AC 22, 25 hit points, immunity to poison and psychic damage, and resistance to all other damage. It is considered to be an object that is being worn while it is floating near you.\n\nEsoteric Knowledge\nWhile the device is floating, you can use an action to cast legend lore from the device. The device speaks the revealed lore aloud. Once this property has been used, it can't be used again until the next dawn.\n\nPlanar Knowledge\nThe device knows basic, useful information about the planes of existence. While the device is floating, it verbally answers questions you or anyone you designate poses to it about that topic. It knows the information about the planes in the Dungeon Master's Guide, as well as basic information about the gate-towns of the Outlands (presented in chapter 3 of Sigil and the Outlands).",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/SatO/Mimir.webp",
+          "kind": "internal",
+          "width": 772,
+          "height": 1000,
+          "credit": "CoupleOfKooks"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Acrobatics",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "legend lore",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Mimir\nType: Wondrous Item\nRarity: rare\nRequires attunement\nWeight: 5 lb.\n\nThis skull-shaped device is filled with knowledge. The device weighs 5 pounds and is covered with subtle etchings of planar sigils.\n\nAs a bonus action, you can toss the device into the air, whereupon it floats at a distance of 1d3 feet from you and you can access its properties. While the mimir is floating, a creature other than you can use an action to grasp or net the device, either by making a successful unarmed strike against AC 22 or a successful DC 22 Dexterity (Acrobatics) check. You can use a bonus action to seize and stow the device.\n\nThe device has AC 22, 25 hit points, immunity to poison and psychic damage, and resistance to all other damage. It is considered to be an object that is being worn while it is floating near you.\n\nEsoteric Knowledge\nWhile the device is floating, you can use an action to cast legend lore from the device. The device speaks the revealed lore aloud. Once this property has been used, it can't be used again until the next dawn.\n\nPlanar Knowledge\nThe device knows basic, useful information about the planes of existence. While the device is floating, it verbally answers questions you or anyone you designate poses to it about that topic. It knows the information about the planes in the Dungeon Master's Guide, as well as basic information about the gate-towns of the Outlands (presented in chapter 3 of Sigil and the Outlands).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_68f1262350f96f064b0b",
+      "name": "Planar Philosopher Trinket",
+      "source": "SatO",
+      "page": 8,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "d6 | Trinket\n1 | Locket with a picture of my mentor and an inscription I can't read\n2 | Bleached cranium rat skull with colored glass beads in its eye sockets\n3 | Torn parchment with half a rebus painted on it\n4 | Bracelet of twisted razorvine stems\n5 | Fragment of a bronze blade covered in verdigris\n6 | Broken holy symbol of a forgotten god",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Planar Philosopher Trinket\nType: Adventuring Gear\nRarity: none\n\nd6 | Trinket\n1 | Locket with a picture of my mentor and an inscription I can't read\n2 | Bleached cranium rat skull with colored glass beads in its eye sockets\n3 | Torn parchment with half a rebus painted on it\n4 | Bracelet of twisted razorvine stems\n5 | Fragment of a bronze blade covered in verdigris\n6 | Broken holy symbol of a forgotten god",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_31fd592ccb872e0f5471",
+      "name": "Portal Compass",
+      "source": "SatO",
+      "page": 13,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This portable arcane instrument points in the direction of the last portal it passed through while it and the portal are on the same plane of existence. If that portal no longer exists, the needle becomes static until the compass passes through a new portal.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/SatO/Portal Compass.webp",
+          "kind": "internal",
+          "width": 782,
+          "height": 1000,
+          "credit": "CoupleOfKooks"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Portal Compass\nType: Wondrous Item\nRarity: uncommon\n\nThis portable arcane instrument points in the direction of the last portal it passed through while it and the portal are on the same plane of existence. If that portal no longer exists, the needle becomes static until the compass passes through a new portal.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_75382ee2e24e0674d0b4",
+      "name": "Sensory Stone",
+      "source": "SatO",
+      "page": 13,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This small, smooth stone contains the essence of a single experience.\n\nAs an action, you or a willing creature you designate can touch the stone and experience the sensation as if it happened to the designated creature. The illusory experience is fleeting and harmless, however real it might feel in the moment.\n\nRecord Sensation\nYou can use your reaction to record a short sensation lasting no longer than 6 seconds experienced by a creature of your choice within 30 feet of yourself, infusing the essence of that experience into the stone. This replaces any sensation already stored within the stone.\n\nSiphon Sensation\nAs a bonus action, you can draw on the stone's magic to end the charmed or frightened condition on yourself, destroying the stone in the process.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Sensory Stone\nType: Wondrous Item\nRarity: uncommon\n\nThis small, smooth stone contains the essence of a single experience.\n\nAs an action, you or a willing creature you designate can touch the stone and experience the sensation as if it happened to the designated creature. The illusory experience is fleeting and harmless, however real it might feel in the moment.\n\nRecord Sensation\nYou can use your reaction to record a short sensation lasting no longer than 6 seconds experienced by a creature of your choice within 30 feet of yourself, infusing the essence of that experience into the stone. This replaces any sensation already stored within the stone.\n\nSiphon Sensation\nAs a bonus action, you can draw on the stone's magic to end the charmed or frightened condition on yourself, destroying the stone in the process.",
+      "textFullyResolved": true
+    }
+  ]
+}

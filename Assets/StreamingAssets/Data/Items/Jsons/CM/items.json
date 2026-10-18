@@ -1,0 +1,579 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "CM",
+  "items": [
+    {
+      "id": "item_CM_216f840e15ae13da2d77",
+      "name": "Alchemy Jug (Blue)",
+      "source": "CM",
+      "page": 144,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 12,
+        "miscTags": [
+          "CF/W"
+        ]
+      },
+      "rulesText": "This ceramic jug appears to be able to hold a gallon of liquid and weighs 12 pounds whether full or empty. Sloshing sounds can be heard from within the jug when it is shaken, even if the jug is empty.\n\nYou can use an action and name one liquid from the table below to cause the jug to produce the chosen liquid. Afterward, you can uncork the jug as an action and pour that liquid out, up to 2 gallons per minute. The maximum amount of liquid the jug can produce depends on the liquid you named.\n\nOnce the jug starts producing a liquid, it can't produce a different one, or more of one that has reached its maximum, until the next dawn.\n\nLiquid | Max Amount\nBeer | 4 gallons\nBoiling Hot Tea | 1 quart\nHoney | 1 gallon\nMayonnaise | 2 gallons\nOil | quart\nVinegar | 2 gallons\nWater, fresh | 8 gallons\nWater, salt | 12 gallons\nWine | 1 gallon",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Alchemy Jug (Blue)\nType: Wondrous Item\nRarity: uncommon\nWeight: 12 lb.\n\nThis ceramic jug appears to be able to hold a gallon of liquid and weighs 12 pounds whether full or empty. Sloshing sounds can be heard from within the jug when it is shaken, even if the jug is empty.\n\nYou can use an action and name one liquid from the table below to cause the jug to produce the chosen liquid. Afterward, you can uncork the jug as an action and pour that liquid out, up to 2 gallons per minute. The maximum amount of liquid the jug can produce depends on the liquid you named.\n\nOnce the jug starts producing a liquid, it can't produce a different one, or more of one that has reached its maximum, until the next dawn.\n\nLiquid | Max Amount\nBeer | 4 gallons\nBoiling Hot Tea | 1 quart\nHoney | 1 gallon\nMayonnaise | 2 gallons\nOil | quart\nVinegar | 2 gallons\nWater, fresh | 8 gallons\nWater, salt | 12 gallons\nWine | 1 gallon",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_a1c252bbea45bddc8a8e",
+      "name": "Alchemy Jug (Orange)",
+      "source": "CM",
+      "page": 144,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 12,
+        "miscTags": [
+          "CF/W"
+        ]
+      },
+      "rulesText": "This ceramic jug appears to be able to hold a gallon of liquid and weighs 12 pounds whether full or empty. Sloshing sounds can be heard from within the jug when it is shaken, even if the jug is empty.\n\nYou can use an action and name one liquid from the table below to cause the jug to produce the chosen liquid. Afterward, you can uncork the jug as an action and pour that liquid out, up to 2 gallons per minute. The maximum amount of liquid the jug can produce depends on the liquid you named.\n\nOnce the jug starts producing a liquid, it can't produce a different one, or more of one that has reached its maximum, until the next dawn.\n\nLiquid | Max Amount\nBeer | 4 gallons\nHoney | 1 gallon\nMayonnaise | 2 gallons\nOil | quart\nSoy Sauce | 1 gallon\nVinegar | 2 gallons\nWater, fresh | 8 gallons\nWater, salt | 12 gallons\nWine | 1 gallon",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Alchemy Jug (Orange)\nType: Wondrous Item\nRarity: uncommon\nWeight: 12 lb.\n\nThis ceramic jug appears to be able to hold a gallon of liquid and weighs 12 pounds whether full or empty. Sloshing sounds can be heard from within the jug when it is shaken, even if the jug is empty.\n\nYou can use an action and name one liquid from the table below to cause the jug to produce the chosen liquid. Afterward, you can uncork the jug as an action and pour that liquid out, up to 2 gallons per minute. The maximum amount of liquid the jug can produce depends on the liquid you named.\n\nOnce the jug starts producing a liquid, it can't produce a different one, or more of one that has reached its maximum, until the next dawn.\n\nLiquid | Max Amount\nBeer | 4 gallons\nHoney | 1 gallon\nMayonnaise | 2 gallons\nOil | quart\nSoy Sauce | 1 gallon\nVinegar | 2 gallons\nWater, fresh | 8 gallons\nWater, salt | 12 gallons\nWine | 1 gallon",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_302c3c86cdc1610ee6b2",
+      "name": "Cracked Driftglobe",
+      "source": "CM",
+      "page": 110,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 1,
+        "attachedSpells": [
+          "light"
+        ]
+      },
+      "rulesText": "This small sphere of thick glass weighs 1 pound. If you are within 60 feet of it, you can speak its command word and cause it to emanate the light spell.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Cracked Driftglobe\nType: Wondrous Item\nRarity: uncommon\nWeight: 1 lb.\n\nThis small sphere of thick glass weighs 1 pound. If you are within 60 feet of it, you can speak its command word and cause it to emanate the light spell.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_361de1862393efc6960a",
+      "name": "Gloves of Soul Catching",
+      "source": "CM",
+      "page": 169,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "ability": {
+          "static": {
+            "con": 20
+          }
+        }
+      },
+      "rulesText": "Your Constitution score is 20 while you wear these gloves. This property of the gloves has no effect on you if your Constitution is already 20 or higher.\n\nAfter making a successful unarmed strike while wearing these gloves, you can use the gloves to deal an extra 2d10 force damage to the target, and you regain a number of hit points equal to the force damage dealt. Alternatively, instead of regaining hit points in this way, you can choose to gain advantage on one attack roll, ability check, or saving throw you make before the end of your next turn.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gloves of Soul Catching\nType: Wondrous Item\nRarity: legendary\nRequires attunement\n\nYour Constitution score is 20 while you wear these gloves. This property of the gloves has no effect on you if your Constitution is already 20 or higher.\n\nAfter making a successful unarmed strike while wearing these gloves, you can use the gloves to deal an extra 2d10 force damage to the target, and you regain a number of hit points equal to the force damage dealt. Alternatively, instead of regaining hit points in this way, you can choose to gain advantage on one attack roll, ability check, or saving throw you make before the end of your next turn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_2873efdfa4966dbf30e7",
+      "name": "Nether Scroll of Azumar",
+      "source": "CM",
+      "page": 210,
+      "recordKind": "item",
+      "type": {
+        "name": "Scroll",
+        "source": "DMG",
+        "description": "",
+        "code": "SC"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {},
+      "rulesText": "Unlike most scrolls, a Nether Scroll of Azumar is not a consumable magic item. It takes 30 days of concentrated study—at least 8 hours per day—to attempt to understand this scroll. After completing this study, you must make a DC 25 Intelligence (Arcana) check. If this check fails, you take 16d10 psychic damage, and you can attempt the check again after another 30 days of concentrated study.\n\nWhen you succeed on the check, you gain the following benefits:\n\n- Your Intelligence score increases by 2, to a maximum of 22. Once you gain this benefit, you can't use this scroll to increase your Intelligence again.\n- You gain advantage on saving throws against spells and other magical effects.\n\nWhen you gain the scroll's benefits, a stone golem magically appears in an unoccupied space within 60 feet of you and acts as your ally. If you die, the golem turns to dust.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "stone golem",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Arcana",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Nether Scroll of Azumar\nType: Scroll\nRarity: legendary\n\nUnlike most scrolls, a Nether Scroll of Azumar is not a consumable magic item. It takes 30 days of concentrated study—at least 8 hours per day—to attempt to understand this scroll. After completing this study, you must make a DC 25 Intelligence (Arcana) check. If this check fails, you take 16d10 psychic damage, and you can attempt the check again after another 30 days of concentrated study.\n\nWhen you succeed on the check, you gain the following benefits:\n\n- Your Intelligence score increases by 2, to a maximum of 22. Once you gain this benefit, you can't use this scroll to increase your Intelligence again.\n- You gain advantage on saving throws against spells and other magical effects.\n\nWhen you gain the scroll's benefits, a stone golem magically appears in an unoccupied space within 60 feet of you and acts as your ally. If you die, the golem turns to dust.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_3a79354fdba18fa5bb74",
+      "name": "Orcus Figurine",
+      "source": "CM",
+      "page": 44,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "Carved from an ogre's petrified heart, the gray figurine depicts the Demon Prince of Undeath in ghastly detail, clutching his skull-topped wand in one hand and three severed heads by the hair in the other. The figurine smells like decaying flesh, and this scent is detectable out to a range of 5 feet.\n\nThe figurine is a Tiny object with AC 17, 3 hit points, and immunity to all types of damage except radiant damage. A detect evil and good spell or similar magic reveals that the figurine has been desecrated. As long as it has at least 1 hit point, the figurine has the following magical properties:\n\n- Undead within 30 feet of the figurine can't be turned.\n- Dead creatures within 30 feet of the figurine can't be brought back to life.\n- A creature that holds the figurine while praying to Orcus for at least 1 hour has a 10% chance of summoning a smoky avatar of the demon lord. Once this avatar is summoned, it can't be summoned again for 30 days. Orcus's avatar has the statistics of a wraith except that it's chaotic evil. It attacks all non-undead creatures it encounters, and it disappears after 1 hour or when reduced to 0 hit points.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/CM/Orcus Figurine.webp",
+          "kind": "internal",
+          "width": 850,
+          "height": 1544,
+          "credit": "Christopher Burdett"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "wraith",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect evil and good",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Orcus Figurine\nType: Wondrous Item\nRarity: unknown (magic)\n\nCarved from an ogre's petrified heart, the gray figurine depicts the Demon Prince of Undeath in ghastly detail, clutching his skull-topped wand in one hand and three severed heads by the hair in the other. The figurine smells like decaying flesh, and this scent is detectable out to a range of 5 feet.\n\nThe figurine is a Tiny object with AC 17, 3 hit points, and immunity to all types of damage except radiant damage. A detect evil and good spell or similar magic reveals that the figurine has been desecrated. As long as it has at least 1 hit point, the figurine has the following magical properties:\n\n- Undead within 30 feet of the figurine can't be turned.\n- Dead creatures within 30 feet of the figurine can't be brought back to life.\n- A creature that holds the figurine while praying to Orcus for at least 1 hour has a 10% chance of summoning a smoky avatar of the demon lord. Once this avatar is summoned, it can't be summoned again for 30 days. Orcus's avatar has the statistics of a wraith except that it's chaotic evil. It attacks all non-undead creatures it encounters, and it disappears after 1 hour or when reduced to 0 hit points.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_40f12f0b4dd334044f9e",
+      "name": "Radiance",
+      "source": "CM",
+      "page": 87,
+      "recordKind": "item",
+      "type": {
+        "name": "Wand",
+        "source": "DMG",
+        "description": "",
+        "code": "WD"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "bonusSpellAttack": "+1",
+        "light": [
+          {
+            "dim": 5
+          }
+        ],
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "enhance ability"
+            ]
+          }
+        }
+      },
+      "rulesText": "While holding this wand, you gain a +1 bonus to spell attack rolls. In addition, you ignore half cover when making a spell attack. Radiance is in the form of an exquisite golden hand mirror.\n\nWhile surrounded by darkness, it sheds dim light in a 5-foot radius. A creature that is attuned to Radiance can use a bonus action while holding the mirror to cast the enhance ability spell, choosing itself and no other creature as the spell's target. Once this property of the wand is used, it can't be used again until the next dawn.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "enhance ability",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Radiance\nType: Wand\nRarity: unknown (magic)\nRequires attunement by a spellcaster\nSpell attack bonus: +1\n\nWhile holding this wand, you gain a +1 bonus to spell attack rolls. In addition, you ignore half cover when making a spell attack. Radiance is in the form of an exquisite golden hand mirror.\n\nWhile surrounded by darkness, it sheds dim light in a 5-foot radius. A creature that is attuned to Radiance can use a bonus action while holding the mirror to cast the enhance ability spell, choosing itself and no other creature as the spell's target. Once this property of the wand is used, it can't be used again until the next dawn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_961bbc904b261d09df0e",
+      "name": "Serpent Scale Armor",
+      "source": "CM",
+      "page": 98,
+      "recordKind": "item",
+      "type": {
+        "name": "Medium Armor",
+        "source": "PHB",
+        "description": "",
+        "code": "MA"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_c867f502849772d42ea5",
+        "name": "Scale Mail",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 45,
+        "ac": 14,
+        "dexterityMax": null,
+        "armor": true,
+        "stealth": true
+      },
+      "rulesText": "This suit of magic armor is made from shimmering scales. While wearing it, you can apply your full Dexterity modifier (instead of a maximum of +2) when determining your Armor Class. In addition, this armor does not impose disadvantage on your Dexterity (Stealth) checks.\n\nBase item rules\nThis armor consists of a coat and leggings (and perhaps a separate skirt) of leather covered with overlapping pieces of metal, much like the scales of a fish. The suit includes gauntlets.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Serpent Scale Armor\nType: Medium Armor\nRarity: uncommon\nWeight: 45 lb.\nAC: 14 + Dexterity modifier (maximum None)\nDisadvantage on Dexterity (Stealth) checks\n\nThis suit of magic armor is made from shimmering scales. While wearing it, you can apply your full Dexterity modifier (instead of a maximum of +2) when determining your Armor Class. In addition, this armor does not impose disadvantage on your Dexterity (Stealth) checks.\n\nBase item rules\nThis armor consists of a coat and leggings (and perhaps a separate skirt) of leather covered with overlapping pieces of metal, much like the scales of a fish. The suit includes gauntlets.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_997948ef3781f55de79d",
+      "name": "Serpent's Fang",
+      "source": "CM",
+      "page": 98,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d10)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_6e2f5d2f9e4cc0d64b65",
+        "name": "Longsword",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 3,
+        "weaponCategory": "martial",
+        "dmg1": "1d8",
+        "dmgType": "slashing",
+        "dmg2": "1d10",
+        "weapon": true
+      },
+      "rulesText": "This single-edged magic sword is made from the scrimshawed fang of a giant serpent. Its hilt changes shape to adjust to the grasp of any creature that picks it up. The weapon deals an extra 1d10 poison damage to any target it hits.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Serpent's Fang\nType: Melee Weapon\nRarity: rare\nWeight: 3 lb.\nDamage: 1d8 slashing\nWeapon category: martial\nProperties: versatile (1d10)\n\nThis single-edged magic sword is made from the scrimshawed fang of a giant serpent. Its hilt changes shape to adjust to the grasp of any creature that picks it up. The weapon deals an extra 1d10 poison damage to any target it hits.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_07efa9716ef16ac24553",
+      "name": "Staff of Fate",
+      "source": "CM",
+      "page": 183,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_8f5506960f37df17649d",
+        "name": "Quarterstaff",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "bonusWeapon": "+3",
+        "recharge": "special",
+        "charges": 6,
+        "staff": true,
+        "weapon": true
+      },
+      "rulesText": "This transparent crystal staff can be wielded as a magic quarterstaff that grants a +3 bonus to attack and damage rolls made with it.\n\nAltered Outcome\nThe staff has 6 charges. As a bonus action, you can expend 1 of the staff's charges to give yourself or one other creature that you can see a d4. The recipient can roll this d4 and add the number rolled to one ability check, attack roll, damage roll, or saving throw it makes before the start of your next turn. If this extra die is not used before then, it is lost.\n\nIf you expend the staff's last charge, roll a d20. On a roll of 9 or lower, the staff becomes a nonmagical quarterstaff that breaks the first time it scores a hit and deals damage. On a roll of 10 or higher, the staff regains 1d6 of its expended charges.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Staff of Fate\nType: Melee Weapon\nRarity: very rare\nRequires attunement\nWeight: 4 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 6\nWeapon attack and damage bonus: +3\n\nThis transparent crystal staff can be wielded as a magic quarterstaff that grants a +3 bonus to attack and damage rolls made with it.\n\nAltered Outcome\nThe staff has 6 charges. As a bonus action, you can expend 1 of the staff's charges to give yourself or one other creature that you can see a d4. The recipient can roll this d4 and add the number rolled to one ability check, attack roll, damage roll, or saving throw it makes before the start of your next turn. If this extra die is not used before then, it is lost.\n\nIf you expend the staff's last charge, roll a d20. On a roll of 9 or lower, the staff becomes a nonmagical quarterstaff that breaks the first time it scores a hit and deals damage. On a roll of 10 or higher, the staff regains 1d6 of its expended charges.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_e87dd2f5f9b968c77462",
+      "name": "Stonky's ring",
+      "source": "CM",
+      "page": 132,
+      "recordKind": "item",
+      "type": {
+        "name": "Ring",
+        "source": "DMG",
+        "description": "",
+        "code": "RG"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "attachedSpells": {
+          "will": [
+            "telekinesis"
+          ]
+        }
+      },
+      "rulesText": "While wearing this ring, you can cast the telekinesis spell at will, but you can target only objects that aren't being worn or carried.\n\nAny character who attunes to the ring gains control of Stonky's creations, though the skitterwidgets ignore commands spoken more than 30 feet away from them.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "skitterwidget",
+          "source": "cm",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "telekinesis",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Stonky's ring\nType: Ring\nRarity: unknown (magic)\nRequires attunement\n\nWhile wearing this ring, you can cast the telekinesis spell at will, but you can target only objects that aren't being worn or carried.\n\nAny character who attunes to the ring gains control of Stonky's creations, though the skitterwidgets ignore commands spoken more than 30 feet away from them.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CM_a8e90025b65d186cadc3",
+      "name": "Watchful Helm",
+      "source": "CM",
+      "page": 183,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "bonusAc": "+1",
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "see invisibility"
+            ]
+          }
+        }
+      },
+      "rulesText": "While you wear this helm, you gain a +1 bonus to AC and remain aware of your surroundings even while you're asleep, and you have advantage on Wisdom (Perception) checks that rely on sight.\n\nAs a bonus action, you can cast the see invisibility spell from the helm. Once this property of the helm is used, it can't be used again until the next dawn.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "see invisibility",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Watchful Helm\nType: Wondrous Item\nRarity: very rare\nRequires attunement\nAC bonus: +1\n\nWhile you wear this helm, you gain a +1 bonus to AC and remain aware of your surroundings even while you're asleep, and you have advantage on Wisdom (Perception) checks that rely on sight.\n\nAs a bonus action, you can cast the see invisibility spell from the helm. Once this property of the helm is used, it can't be used again until the next dawn.",
+      "textFullyResolved": true
+    }
+  ]
+}

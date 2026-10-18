@@ -1,0 +1,61 @@
+{
+  "source": "DitLCoT",
+  "items": [
+    {
+      "id": "item_DitLCoT_b0a1d1a6ba15fe900d31",
+      "name": "Demon Skin Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DitLCoT_c4015bee50e7ad13992a",
+      "name": "Demon Skin Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DitLCoT_c6553aaccc5eb9216aea",
+      "name": "Demon Skin Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DitLCoT_6accf55951e171de59d7",
+      "name": "Demon Skin Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DitLCoT_2408733178e7f649ec2d",
+      "name": "Iggwilv's Horn",
+      "type": "Instrument",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DitLCoT_0bb9430756e9482dc614",
+      "name": "Potion of Polychromy",
+      "type": "Potion",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DitLCoT_bcac2f9128e87a7c248d",
+      "name": "Tasha's Creeping Keelboat",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

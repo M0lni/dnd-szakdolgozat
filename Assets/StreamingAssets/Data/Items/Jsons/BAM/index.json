@@ -1,0 +1,13 @@
+{
+  "source": "BAM",
+  "items": [
+    {
+      "id": "item_BAM_2cffdbbfde2a34c2f3bc",
+      "name": "Talarith",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

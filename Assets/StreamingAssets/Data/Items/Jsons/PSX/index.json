@@ -1,0 +1,405 @@
+{
+  "source": "PSX",
+  "items": [
+    {
+      "id": "item_PSX_40d240db565835111365",
+      "name": "Amulet of dinosaur feathers (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_2ea1b4c5dc4ff76cfc12",
+      "name": "Bejeweled ivory drinking horn with gold inlay (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_388c5a7f11f85682b632",
+      "name": "Bronze spyglass (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_df1adf73dadfbb21f004",
+      "name": "Carved jade statuette (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_bbb7d19f63206bbc1516",
+      "name": "Ceremonial silver dagger with gold pommel and black pearl (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_1c7195e1e5e8cde00ee3",
+      "name": "Cloth-of-gold vestments (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_be0c9ada043fc4cf11f9",
+      "name": "Copper stein with silver filigree (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_a869abe5ae514f90b1b1",
+      "name": "Eye patch with a mock eye set in blue sapphire and moonstone (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5aa2706451e1fafe1faf",
+      "name": "Feathered mantle with emerald clasp (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_3b7d6ae9d59acb9ddd7d",
+      "name": "Fine gold chain with fire opals (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_db6837cd2624572868d2",
+      "name": "Fine robe with dinosaur feathers and silver embroidery (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_738c990d809fef7e41d2",
+      "name": "Fine steel rapier with gold filigree hilt (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_937ffe2e473b8932857f",
+      "name": "Finely articulated jade glove (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_0920d65aae0daf4143b0",
+      "name": "Gold basin with rubies (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b74a9c8c3087b5bf541d",
+      "name": "Gold chalice (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_6bdf537061987b8d072d",
+      "name": "Gold chalice set with emeralds (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_fbef39d6d13b644cb446",
+      "name": "Gold jewelry box with platinum filigree (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_402b1cfb04367bd8847b",
+      "name": "Gold locket with a painted portrait inside (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5086ec34c7f7e72b8fac",
+      "name": "Gold music box (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_ccd3aa0e7aaaec68b89c",
+      "name": "Gold pendant with black onyx (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_28b506f36e656319af4d",
+      "name": "Gold ring with turquoise (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_4fc3ecad91b613e1dbd7",
+      "name": "Gold-plated ceremonial helmet and pauldrons (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_1c37bfa01e588dceca85",
+      "name": "Gold-plated sextant with topaz (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5a199ed617a0528c3bd1",
+      "name": "Jade bowl (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_c91abd86ebd948d46ad6",
+      "name": "Jade breastplate (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_d1902c3b002fa3ddd3ea",
+      "name": "Jade headpiece (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_ede0abcdf5576dab1007",
+      "name": "Jade sword with amber (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_16ea3e5f91b49e67124d",
+      "name": "Jade totem with diamond eyes (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_9dce5fef6e698d187396",
+      "name": "Jeweled anklet (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_4995b5ab98236d21fedd",
+      "name": "Large gold bracelet (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_44a75a2988015aac0b1a",
+      "name": "Large jade totem (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_ba355bcc8701ed4fe53f",
+      "name": "Large well-made tapestry (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_e778ec960ccce2e8f3f1",
+      "name": "Lute crafted of exotic wood with mother-of-pearl inlay and zircon gems (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_400e92ab52dcd326fbc8",
+      "name": "Marble font with gold inlay (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b42d2e6fa008f9d6fe2d",
+      "name": "Masterpiece painting in mahogany frame with gold inlay (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_21a04029dda368bb021f",
+      "name": "Necklace of electrum medallions with red and blue tourmalines (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_bc47336ebac0a77accd7",
+      "name": "Necklace of jade and pink pearls (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_4bfa6faf6597d6d3a534",
+      "name": "Pair of engraved bone dice (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_24dd0110a966452d4fcd",
+      "name": "Pewter mug with green spinels (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5acfb0b1370927f82818",
+      "name": "Platinum headdress with topaz sun symbol (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b50e80ce8f30af2cb93d",
+      "name": "Platinum ring with yellow sapphire (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b9a22054615ea7ebf02d",
+      "name": "Platinum staff topped with amber (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_7ad3b305982e09643afe",
+      "name": "Silver headdress with amber and red-coral feathers (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_1824c6b11ace93afa8a1",
+      "name": "Silver medallion (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_d486883f0e2571208a91",
+      "name": "Silver necklace with an amber pendant (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_9dbf4e8972ccccc7e587",
+      "name": "Silver shoulder piece with amber and garnet (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_fbc16586c4ce99890d70",
+      "name": "Sun amulet on a beaded chain (Sun Empire)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_868c5f278ef04495d969",
+      "name": "Tiny jade figurine (River Heralds)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_489b77289ee9325cda43",
+      "name": "Treasure chest crafted of exotic wood with gold fittings and opals (Brazen Coalition)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_786913ded4c63a77e04e",
+      "name": "Velvet doublet with gold buttons (Legion of Dusk)",
+      "type": "Treasure (Art Object)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "rules": "2014",
+  "actions": [
+    {
+      "id": "dmg:activate-an-item",
+      "name": "Activate an Item",
+      "source": "DMG",
+      "page": 141,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Activating some magic items requires a user to do something in particular, such as holding the item and uttering a command word, reading the item if it is a scroll, or drinking it if it is a potion. The description of each item category or individual item details how an item is activated. Certain items use one or more of the following rules related to their activation.\n\nIf an item requires an action to activate, that action isn't a function of the Use an Object action, so a feature such as the rogue's Fast Hands can't be used to activate the item."
+        },
+        {
+          "title": "Command Word",
+          "body": "A command word is a word or phrase that must be spoken audibly for the item to operate. A magic item that requires the user to speak a command word can't be activated in the area of any effect that prevents sound, such as the area created by the silence spell."
+        },
+        {
+          "title": "Consumables",
+          "body": "Some items are used up when they are activated. A potion or elixir must be swallowed, or an oil applied to the body. The writing vanishes from a scroll when it is read. Once used, a consumable item loses its magic and no longer functions."
+        },
+        {
+          "title": "Spells",
+          "body": "Some magic items allow the user to cast a spell from the item, often by expending charges from it. The spell is cast at the lowest possible spell and caster level, doesn't expend any of the user's spell slots, and requires no components unless the item's description says otherwise. The spell uses its normal casting time, range, and duration, and the user of the item must concentrate if the spell requires concentration. Certain items make exceptions to these rules, changing the casting time, duration, or other parts of a spell.\n\nMany items, such as potions, bypass the casting of the spell and confer the spell's effects. Such an item still uses the spell's duration unless the item's description says otherwise.\n\nA magic item, such as certain staffs, may require you to use your own spellcasting ability when you cast a spell from the item. If you have more than one spellcasting ability, you choose which one to use with the item. If you don't have a spellcasting ability—perhaps you're a rogue with the Use Magic Device feature—your spellcasting ability modifier is +0 for the item, and your proficiency bonus does apply."
+        },
+        {
+          "title": "Charges",
+          "body": "Some magic items have charges that you expend to activate its properties. The number of charges an item has remaining is revealed when an identify spell is cast on the item, or when a creature attunes to the item. Additionally, when an item regains charges, the creature attuned to that item learns how many charges it regained."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:attack",
+      "name": "Attack",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "The most common action to take in combat is the Attack action, whether you are swinging a sword, firing an arrow from a bow, or brawling with your fists.\n\nWith this action, you make one melee or ranged attack. See the \"Making an Attack\" section for the rules that govern attacks.\n\nCertain features, such as the Extra Attack feature of the fighter, allow you to make more than one attack with this action."
+        }
+      ],
+      "related": [
+        {
+          "name": "Disarm",
+          "source": "DMG",
+          "id": "dmg:disarm"
+        },
+        {
+          "name": "Grapple",
+          "source": "PHB",
+          "id": "phb:grapple"
+        },
+        {
+          "name": "Mark",
+          "source": "DMG",
+          "id": "dmg:mark"
+        },
+        {
+          "name": "Shove",
+          "source": "PHB",
+          "id": "phb:shove"
+        },
+        {
+          "name": "Shove Aside",
+          "source": "DMG",
+          "id": "dmg:shove-aside"
+        },
+        {
+          "name": "Two-Weapon Fighting",
+          "source": "PHB",
+          "id": "phb:two-weapon-fighting"
+        }
+      ]
+    },
+    {
+      "id": "phb:cast-a-spell",
+      "name": "Cast a Spell",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "Varies",
+      "timeKinds": [
+        "varies"
+      ],
+      "originalTime": [
+        "Varies"
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Spellcasters such as wizards and clerics, as well as many monsters, have access to spells and can use them to great effect in combat. Each spell has a casting time, which specifies whether the caster must use an action, a reaction, minutes, or even hours to cast the spell. Casting a spell is, therefore, not necessarily an action. Most spells do have a casting time of 1 action, so a spellcaster often uses his or her action in combat to cast such a spell. See chapter 10 for the rules on spellcasting."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "dmg:climb-onto-a-bigger-creature",
+      "name": "Climb onto a Bigger Creature",
+      "source": "DMG",
+      "page": 271,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": true,
+      "variant": "Action Options",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "If one creature wants to jump onto another creature, it can do so by grappling. A small or Medium creature has little chance of making a successful grapple against a Huge or Gargantuan creature, however, unless magic has granted the grappler supernatural might.\n\nAs an alternative, a suitably large opponent can be treated as terrain for the purpose of jumping onto its back or clinging to a limb. After making any ability checks necessary to get into position and onto the larger creature, the smaller creature uses its action to make a Strength (Athletics) or Dexterity (Acrobatics) check contested by the target's Dexterity (Acrobatics) check. If it wins the contest, the smaller creature successfully moves into the target creature's space, the smaller creature moves with the target and has advantage on attack rolls against it.\n\nThe smaller creature can move around within the larger creature's space, treating the space as difficult terrain. The larger creature's ability to attack the smaller creature depends on the smaller creature's location, and is left to your discretion. The larger creature can dislodge the smaller creature as an action—knocking it off, scraping it against a wall, or grabbing and throwing it—by making a Strength (Athletics) check contested by the smaller creature's Strength (Athletics) or Dexterity (Acrobatics) check. The smaller creature chooses which ability to use."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:dash",
+      "name": "Dash",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When you take the Dash action, you gain extra movement for the current turn. The increase equals your speed, after applying any modifiers. With a speed of 30 feet, for example, you can move up to 60 feet on your turn if you dash.\n\nAny increase or decrease to your speed changes this additional movement by the same amount. If your speed of 30 feet is reduced to 15 feet, for instance, you can move up to 30 feet this turn if you dash."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "dmg:disarm",
+      "name": "Disarm",
+      "source": "DMG",
+      "page": 271,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": true,
+      "variant": "Action Options",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "A creature can use a weapon attack to knock a weapon or another item from a target's grasp. The attacker makes an attack roll contested by the target's Strength (Athletics) check or Dexterity (Acrobatics) check. If the attacker wins the contest, the attack causes no damage or other ill effect, but the defender drops the item.\n\nThe attacker has disadvantage on its attack roll if the target is holding the item with two or more hands. The target has advantage on its ability check if it is larger than the attacking creature, or disadvantage if it is smaller."
+        }
+      ],
+      "related": [
+        {
+          "name": "Attack",
+          "source": "PHB",
+          "id": "phb:attack"
+        }
+      ]
+    },
+    {
+      "id": "phb:disengage",
+      "name": "Disengage",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "If you take the Disengage action, your movement doesn't provoke opportunity attacks for the rest of the turn."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:dodge",
+      "name": "Dodge",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When you take the Dodge action, you focus entirely on avoiding attacks. Until the start of your next turn, any attack roll made against you has disadvantage if you can see the attacker, and you make Dexterity saving throws with advantage. You lose this benefit if you are incapacitated (as explained in the appendix) or if your speed drops to 0."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:don-or-doff-a-shield",
+      "name": "Don or Doff a Shield",
+      "source": "PHB",
+      "page": 146,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "The time it takes to don or doff armor depends on the armor's category. A shield can be donned or doffed as an action."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:end-concentration",
+      "name": "End Concentration",
+      "source": "PHB",
+      "page": 203,
+      "timeText": "Free",
+      "timeKinds": [
+        "free"
+      ],
+      "originalTime": [
+        "Free"
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "If a spell must be maintained with concentration, that fact appears in its Duration entry, and the spell specifies how long you can concentrate on it. You can end concentration at any time (no action required)."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:escape-a-grapple",
+      "name": "Escape a Grapple",
+      "source": "PHB",
+      "page": 195,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "A grappled creature can use its action to escape. To do so, it must succeed on a Strength (Athletics) or Dexterity (Acrobatics) check contested by your Strength (Athletics) check."
+        }
+      ],
+      "related": [
+        {
+          "name": "Grapple",
+          "source": "PHB",
+          "id": "phb:grapple"
+        }
+      ]
+    },
+    {
+      "id": "phb:grapple",
+      "name": "Grapple",
+      "source": "PHB",
+      "page": 195,
+      "timeText": "Replaces one attack (Attack action)",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When you want to grab a creature or wrestle with it, you can use the Attack action to make a special melee attack, a grapple. If you're able to make multiple attacks with the Attack action, this attack replaces one of them. The target of your grapple must be no more than one size larger than you, and it must be within your reach.\n\nUsing at least one free hand, you try to seize the target by making a grapple check, a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). You succeed automatically if the target is incapacitated. If you succeed, you subject the target to the grappled condition (see the appendix). The condition specifies the things that end it, and you can release the target whenever you like (no action required)."
+        },
+        {
+          "title": "Moving a Grappled Target",
+          "body": "When you move, you can drag or carry the grappled creature with you, but your speed is halved, unless the creature is two or more sizes smaller than you."
+        }
+      ],
+      "related": [
+        {
+          "name": "Escape a Grapple",
+          "source": "PHB",
+          "id": "phb:escape-a-grapple"
+        }
+      ]
+    },
+    {
+      "id": "dmg:healing-surge",
+      "name": "Healing Surge",
+      "source": "DMG",
+      "page": 266,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": true,
+      "variant": "Healing",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "As an action, a character can use a healing surge and spend up to half his or her Hit Dice. For each Hit Die spent in this way, the player rolls the die and adds the character's Constitution modifier. The character regains hit points equal to the total. The player can decide to spend an additional Hit Die after each roll.\n\nA character who uses a healing surge can't do so again until he or she finishes a short or long rest. Under this optional rule, a character regains all spent Hit Dice at the end of a long rest. With a short rest, a character regains Hit Dice equal to his or her level divided by four (minimum of one dice)."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:help",
+      "name": "Help",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "You can lend your aid to another creature in the completion of a task. When you take the Help action, the creature you aid gains advantage on the next ability check it makes to perform the task you are helping with, provided that it makes the check before the start of your next turn.\n\nAlternatively, you can aid a friendly creature in attacking a creature within 5 feet of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:hide",
+      "name": "Hide",
+      "source": "PHB",
+      "page": 192,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When you take the Hide action, you make a Dexterity (Stealth) check in an attempt to hide, following the rules in chapter 7 for hiding. If you succeed, you gain certain benefits, as described in the \"Unseen Attackers and Targets\" section in the Player's Handbook."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "xge:identify-a-spell",
+      "name": "Identify a Spell",
+      "source": "XGE",
+      "page": 85,
+      "timeText": "1 reaction or 1 action",
+      "timeKinds": [
+        "reaction",
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "reaction"
+        },
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": true,
+      "variant": "Spellcasting",
+      "variantSource": "XGE",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Sometimes a character wants to identify a spell that someone else is casting or that was already cast. To do so, a character can use their reaction to identify a spell as it's being cast, or they can use an action on their turn to identify a spell by its effect after it is cast.\n\nIf the character perceived the casting, the spell's effect, or both, the character can make an Intelligence (Arcana) check with the reaction or action. The DC equals 15 + the spell's level. If the spell is cast as a class spell and the character is a member of that class, the check is made with advantage. For example, if the spellcaster casts a spell as a cleric, another cleric has advantage on the check to identify the spell. Some spells aren't associated with any class when they're cast, such as when a monster uses its Innate Spellcasting trait.\n\nThis Intelligence (Arcana) check represents the fact that identifying a spell requires a quick mind and familiarity with the theory and practice of casting. This is true even for a character whose spellcasting ability is Wisdom or Charisma. Being able to cast spells doesn't by itself make you adept at deducing exactly what others are doing when they cast their spells."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:improvising-an-action",
+      "name": "Improvising an Action",
+      "source": "PHB",
+      "page": 193,
+      "timeText": "Varies",
+      "timeKinds": [
+        "varies"
+      ],
+      "originalTime": [
+        "Varies"
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Your character can do things not covered by the actions in this chapter, such as breaking down doors, intimidating enemies, sensing weaknesses in magical defenses, or calling for a parley with a foe. The only limits to the actions you can attempt are your imagination and your character's ability scores. See the descriptions of the ability scores in chapter 7 for inspiration as you improvise.\n\nWhen you describe an action not detailed elsewhere in the rules, the DM tells you whether that action is possible and what kind of roll you need to make, if any, to determine success or failure."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "dmg:mark",
+      "name": "Mark",
+      "source": "DMG",
+      "page": 271,
+      "timeText": "See description",
+      "timeKinds": [
+        "description"
+      ],
+      "originalTime": [],
+      "optional": true,
+      "variant": "Action Options",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "This option makes it easier for melee combatants to harry each other with opportunity attacks.\n\nWhen a creature makes a melee attack, it can also mark its target. Until the end of the attacker's next turn, any opportunity attack it makes against the marked target has advantage. The opportunity attack doesn't expend the attacker's reaction, but the attacker can't make the attack if anything, such as the incapacitated condition or the shocking grasp spell, is preventing it from taking reactions. The attacker is limited to one opportunity attack per turn."
+        }
+      ],
+      "related": [
+        {
+          "name": "Attack",
+          "source": "PHB",
+          "id": "phb:attack"
+        }
+      ]
+    },
+    {
+      "id": "phb:opportunity-attack",
+      "name": "Opportunity Attack",
+      "source": "PHB",
+      "page": 195,
+      "timeText": "1 reaction",
+      "timeKinds": [
+        "reaction"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "reaction"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "In a fight, everyone is constantly watching for enemies to drop their guard. You can rarely move heedlessly past your foes without putting yourself in danger; doing so provokes an opportunity attack.\n\nYou can make an opportunity attack when a hostile creature that you can see moves out of your reach. To make the opportunity attack, you use your reaction to make one melee attack against the provoking creature. The attack interrupts the provoking creature's movement, occurring right before the creature leaves your reach.\n\nYou can avoid provoking an opportunity attack by taking the Disengage action. You also don't provoke an opportunity attack when you teleport or when someone or something moves you without using your movement, action, or reaction. For example, you don't provoke an opportunity attack if an explosion hurls you out of a foe's reach or if gravity causes you to fall past an enemy."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:other-activity",
+      "name": "Other Activity",
+      "source": "PHB",
+      "page": 190,
+      "timeText": "Varies",
+      "timeKinds": [
+        "varies"
+      ],
+      "originalTime": [
+        "Varies"
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Your turn can include a variety of flourishes that require neither your action nor your move.\n\nYou can communicate however you are able, through brief utterances and gestures, as you take your turn.\n\nYou can also interact with one object or feature of the environment for free, during either your move or your action. For example, you could open a door during your move as you stride toward a foe, or you could draw your weapon as part of the same action you use to attack.\n\nIf you want to interact with a second object, you need to use your action. Some magic items and other special objects always require an action to use, as stated in their descriptions.\n\nThe DM might require you to use an action for any of these activities when it needs special care or when it presents an unusual obstacle. For instance, the DM could reasonably expect you to use an action to open a stuck door or turn a crank to lower a drawbridge."
+        },
+        {
+          "title": "Interacting with Objects Around You",
+          "body": "Here are a few examples of the sorts of thing you can do in tandem with your movement and action:\n\n• draw or sheathe a sword\n• open or close a door\n• withdraw a potion from your backpack\n• pick up a dropped axe\n• take a bauble from a table\n• remove a ring from your finger\n• stuff some food into your mouth\n• plant a banner in the ground\n• fish a few coins from your belt pouch\n• drink all the ale in a flagon\n• throw a lever or a switch\n• pull a torch from a sconce\n• take a book from a shelf you can reach\n• extinguish a small flame\n• don a mask\n• pull the hood of your cloak up and over your head\n• put your ear to a door\n• kick a small stone\n• turn a key in a lock\n• tap the floor with a 10-foot pole\n• hand an item to another character"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "dmg:overrun",
+      "name": "Overrun",
+      "source": "DMG",
+      "page": 272,
+      "timeText": "1 action or 1 bonus action",
+      "timeKinds": [
+        "action",
+        "bonus"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        },
+        {
+          "number": 1,
+          "unit": "bonus"
+        }
+      ],
+      "optional": true,
+      "variant": "Action Options",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When a creature tries to move through a hostile creature's space, the mover can try to force its way through by overrunning the hostile creature. As an action or a bonus action, the mover makes a Strength (Athletics) check contested by the hostile creature's Strength (Athletics) check. The creature attempting the overrun has advantage on this check if it is larger than the hostile creature, or disadvantage if it is smaller. If the mover wins the contest, it can move through the hostile creature's space once this turn."
+        }
+      ],
+      "related": [
+        {
+          "name": "Tumble",
+          "source": "DMG",
+          "id": "dmg:tumble"
+        }
+      ]
+    },
+    {
+      "id": "phb:ready",
+      "name": "Ready",
+      "source": "PHB",
+      "page": 193,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Sometimes you want to get the jump on a foe or wait for a particular circumstance before you act. To do so, you can take the Ready action on your turn, which lets you act using your reaction before the start of your next turn.\n\nFirst, you decide what perceivable circumstance will trigger your reaction. Then, you choose the action you will take in response to that trigger, or you choose to move up to your speed in response to it. Examples include \"If the cultist steps on the trapdoor, I'll pull the lever that opens it,\" and \"If the goblin steps next to me, I move away.\"\n\nWhen the trigger occurs, you can either take your reaction right after the trigger finishes or ignore the trigger. Remember that you can take only one reaction per round.\n\nWhen you ready a spell, you cast it as normal but hold its energy, which you release with your reaction when the trigger occurs. To be readied, a spell must have a casting time of 1 action, and holding onto the spell's magic requires concentration (explained in chapter 10). If your concentration is broken, the spell dissipates without taking effect. For example, if you are concentrating on the web spell and ready magic missile, your web spell ends, and if you take damage before you release magic missile with your reaction, your concentration might be broken.\n\nYou have until the start of your next turn to use a readied action."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:search",
+      "name": "Search",
+      "source": "PHB",
+      "page": 193,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When you take the Search action, you devote your attention to finding something. Depending on the nature of your search, the DM might have you make a Wisdom (Perception) check or an Intelligence (Investigation) check."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:shove",
+      "name": "Shove",
+      "source": "PHB",
+      "page": 195,
+      "timeText": "Replaces one attack (Attack action)",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "Using the Attack action, you can make a special melee attack to shove a creature, either to knock it prone or push it away from you. If you're able to make multiple attacks with the Attack action, this attack replaces one of them.\n\nThe target of your shove must be no more than one size larger than you, and it must be within your reach. You make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). You succeed automatically if the target is incapacitated. If you succeed, you either knock the target prone or push it 5 feet away from you."
+        }
+      ],
+      "related": [
+        {
+          "name": "Attack",
+          "source": "PHB",
+          "id": "phb:attack"
+        },
+        {
+          "name": "Shove Aside",
+          "source": "DMG",
+          "id": "dmg:shove-aside"
+        }
+      ]
+    },
+    {
+      "id": "dmg:shove-aside",
+      "name": "Shove Aside",
+      "source": "DMG",
+      "page": 272,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": true,
+      "variant": "Action Options",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "With this option, a creature uses the special shove attack from the Player's Handbook to force a target to the side, rather than away. The attacker has disadvantage on its Strength (Athletics) check when it does so. If that check is successful, the attacker moves the target 5 feet to a different space within its reach."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "phb:stabilize-a-creature",
+      "name": "Stabilize a Creature",
+      "source": "PHB",
+      "page": 197,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "You can use your action to administer first aid to an unconscious creature and attempt to stabilize it, which requires a successful DC 10 Wisdom (Medicine) check.\n\nA stable creature doesn't make death saving throws, even though it has 0 hit points, but it does remain unconscious. The creature stops being stable, and must start making death saving throws again, if it takes any damage. A stable creature that isn't healed regains 1 hit point after 1d4 hours."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "dmg:tumble",
+      "name": "Tumble",
+      "source": "DMG",
+      "page": 272,
+      "timeText": "1 action or 1 bonus action",
+      "timeKinds": [
+        "action",
+        "bonus"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        },
+        {
+          "number": 1,
+          "unit": "bonus"
+        }
+      ],
+      "optional": true,
+      "variant": "Action Options",
+      "variantSource": "DMG",
+      "blocks": [
+        {
+          "title": "",
+          "body": "A creature can try to tumble through a hostile creature's space, ducking and weaving past the opponent. As an action or a bonus action, the tumbler makes a Dexterity (Acrobatics) check contested by the hostile creature's Dexterity (Acrobatics) check. If the tumbler wins the contest, it can move through the hostile creature's space once this turn."
+        }
+      ],
+      "related": [
+        {
+          "name": "Overrun",
+          "source": "DMG",
+          "id": "dmg:overrun"
+        }
+      ]
+    },
+    {
+      "id": "phb:two-weapon-fighting",
+      "name": "Two-Weapon Fighting",
+      "source": "PHB",
+      "page": 195,
+      "timeText": "1 bonus action",
+      "timeKinds": [
+        "bonus"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "bonus"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "When you take the Attack action and attack with a light melee weapon that you're holding in one hand, you can use a bonus action to attack with a different light melee weapon that you're holding in the other hand. You don't add your ability modifier to the damage of the bonus attack, unless that modifier is negative.\n\nIf either weapon has the thrown property, you can throw the weapon, instead of making a melee attack with it."
+        }
+      ],
+      "related": [
+        {
+          "name": "Attack",
+          "source": "PHB",
+          "id": "phb:attack"
+        }
+      ]
+    },
+    {
+      "id": "phb:use-an-object",
+      "name": "Use an Object",
+      "source": "PHB",
+      "page": 193,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "You normally interact with an object while doing something else, such as when you draw a sword as part of an attack. When an object requires your action for its use, you take the Use an Object action. This action is also useful when you want to interact with more than one object on your turn."
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "xge:waking-someone",
+      "name": "Waking Someone",
+      "source": "XGE",
+      "page": 77,
+      "timeText": "1 action",
+      "timeKinds": [
+        "action"
+      ],
+      "originalTime": [
+        {
+          "number": 1,
+          "unit": "action"
+        }
+      ],
+      "optional": false,
+      "variant": "",
+      "variantSource": "",
+      "blocks": [
+        {
+          "title": "",
+          "body": "A creature that is naturally sleeping, as opposed to being in a magically or chemically induced sleep, wakes up if it takes any damage or if someone else uses an action to shake or slap the creature awake. A sudden loud noise—such as yelling, thunder, or a ringing bell—also awakens someone that is sleeping naturally.\n\nWhispers don't disturb sleep, unless a sleeper's passive Wisdom (Perception) score is 20 or higher and the whispers are within 10 feet of the sleeper. Speech at a normal volume awakens a sleeper if the environment is otherwise silent (no wind, birdsong, crickets, street sounds, or the like) and the sleeper has a passive Wisdom (Perception) score of 15 or higher."
+        }
+      ],
+      "related": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "VRGR",
+  "items": [
+    {
+      "id": "item_VRGR_9d7562cb6a49fe7ad246",
+      "name": "Harkon's Bite",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VRGR_aa0adbf6c7d98bd04eee",
+      "name": "Horror Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VRGR_d658d48707bcbfc3a679",
+      "name": "Ivana's Whisper",
+      "type": "Adventuring Gear",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VRGR_33a19b4836751cc2962e",
+      "name": "Monster Hunter's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VRGR_b6c7e3fe3bea61799135",
+      "name": "Nepenthe",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "source": "CRCotN",
+  "items": [
+    {
+      "id": "item_CRCotN_37ec54a5cd5e665b1335",
+      "name": "Earring of Message",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_257b419dfd43e300dcf5",
+      "name": "Jewel of Three Prayers (Awakened)",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_484270ff588d86978d44",
+      "name": "Jewel of Three Prayers (Dormant)",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_33208a108e5371193978",
+      "name": "Jewel of Three Prayers (Exalted)",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_0bfae63d1cfe6bb93c12",
+      "name": "Medal of Muscle",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_88c39227c14c8dde9eec",
+      "name": "Medal of the Conch",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_a8d042303784e3cdbb62",
+      "name": "Medal of the Horizonback",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_4d1f14f7d562de64f93f",
+      "name": "Medal of the Maze",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_afb0e1c9d43f6ec0514d",
+      "name": "Medal of the Meat Pie",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_d6b9ab87aae953ac0d61",
+      "name": "Medal of the Wetlands",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_330d68508405a94055e8",
+      "name": "Medal of Wit",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_ea652715773793aa871c",
+      "name": "Ring of Red Fury",
+      "type": "Ring",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_b4e6cb2ad748d8a51d2e",
+      "name": "Ruidium Antimatter Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_fc17b8d50f3ea81a2785",
+      "name": "Ruidium Automatic Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_2527a2e5574633532e06",
+      "name": "Ruidium Automatic Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_47d88e00b2264cdc38f6",
+      "name": "Ruidium Battleaxe",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_e60d38df557bb7c7d505",
+      "name": "Ruidium Blowgun",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_603e6fe4e93425366aee",
+      "name": "Ruidium Breastplate",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_6a868ea2a59ed1491446",
+      "name": "Ruidium Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_48a01b6678e910ce5a02",
+      "name": "Ruidium Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_34a8ad1e901cf64db7cb",
+      "name": "Ruidium Club",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_9d6d50dcdd494a9b5ded",
+      "name": "Ruidium Dagger",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_2a2eec9dc63cebad8d5c",
+      "name": "Ruidium Dart",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_324ba17315521731b553",
+      "name": "Ruidium Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_bf9c1ca55e3c9ca04a81",
+      "name": "Ruidium Flail",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_a147cca64825623cf295",
+      "name": "Ruidium Glaive",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_040ef4256b89f22f228e",
+      "name": "Ruidium Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_088cbaab0a012847f49e",
+      "name": "Ruidium Greatclub",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_4e8f33c270c2a35f9594",
+      "name": "Ruidium Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_56450ab9fda3ac7eeb48",
+      "name": "Ruidium Halberd",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_101d52303cd5efc9475d",
+      "name": "Ruidium Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_d733b7c19367ad7ee17e",
+      "name": "Ruidium Hand Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_1f95d9f834520f695f27",
+      "name": "Ruidium Handaxe",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_f0e7161433a974f9ae68",
+      "name": "Ruidium Heavy Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_da44a097665097dcdafc",
+      "name": "Ruidium Hooked Shortspear",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_39a4ad850975034caf8f",
+      "name": "Ruidium Hoopak",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_1cfd9b1c504dd9d74ce6",
+      "name": "Ruidium Hunting Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_3e8e4925b7ed44dde680",
+      "name": "Ruidium Javelin",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_ea62cd5a0e062898d7f1",
+      "name": "Ruidium Lance",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_05cb8f126b7f71afb0b9",
+      "name": "Ruidium Laser Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_0256389ec4c8d76db1f4",
+      "name": "Ruidium Laser Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_ae6580064792513d9851",
+      "name": "Ruidium Light Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_0ac44d7e407688cf0e53",
+      "name": "Ruidium Light Hammer",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_a599bf7738a806cb114f",
+      "name": "Ruidium Light Repeating Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_b4bd1c4eb1956d142ab2",
+      "name": "Ruidium Longbow",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_5ed3ab73ec923be5ad81",
+      "name": "Ruidium Longsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_9a1d4aefa603fef22d8d",
+      "name": "Ruidium Mace",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_851712583290e278bc9f",
+      "name": "Ruidium Maul",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_1c67a75fe01bc29ba8e2",
+      "name": "Ruidium Morningstar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_bade0678b30a4068768b",
+      "name": "Ruidium Musket",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_53e03a5ce8716347e6b3",
+      "name": "Ruidium Net",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_cee2fa6ac109e78c4351",
+      "name": "Ruidium Pike",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_dc011936982d662ac431",
+      "name": "Ruidium Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_19fec1fa37376d58ebb2",
+      "name": "Ruidium Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_f803edb35b277a2210f1",
+      "name": "Ruidium Quarterstaff",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_94e3cc15dbc354c4bea8",
+      "name": "Ruidium Rapier",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_560bcd294f0c8fe22a45",
+      "name": "Ruidium Revolver",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_da322447dbbb57b2c6db",
+      "name": "Ruidium Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_a026d7d7a29045409ec2",
+      "name": "Ruidium Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_1cf522fbab92c21f6564",
+      "name": "Ruidium Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_36564a9a6043b0ca8d34",
+      "name": "Ruidium Shield",
+      "type": "Shield",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_504e243be3d75cdcb9ac",
+      "name": "Ruidium Shortbow",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_ab446c2b74bf686a6d63",
+      "name": "Ruidium Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_db096899949395508f58",
+      "name": "Ruidium Shotgun",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_8e703b88e2b4d38d5b7c",
+      "name": "Ruidium Sickle",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_4eab0cabb4ca2b2641c8",
+      "name": "Ruidium Sling",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_040aeb9abb32938e3da1",
+      "name": "Ruidium Spear",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_d10fb65c5ff9e737ac16",
+      "name": "Ruidium Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_c52059808f7426fc07b5",
+      "name": "Ruidium Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_422170890b2a919f5492",
+      "name": "Ruidium Trident",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_d8d1a7e6bc3e3d82e299",
+      "name": "Ruidium War Pick",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_b7d89f00253394a5b03f",
+      "name": "Ruidium Warhammer",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_db7dfcc91bf165702a77",
+      "name": "Ruidium Whip",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_8a33b4eae8bbcb6eda35",
+      "name": "Ruidium Yklwa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CRCotN_0a5b53743f8d971360cd",
+      "name": "Teleportation Tablet",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

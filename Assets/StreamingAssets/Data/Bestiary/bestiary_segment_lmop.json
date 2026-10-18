@@ -1,0 +1,3227 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "lmop",
+  "sourceCode": "LMoP",
+  "monsterCount": 9,
+  "monsters": [
+    {
+      "id": "ash-zombie-lmop",
+      "name": "Ash Zombie",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 31,
+      "hp": {
+        "average": 22,
+        "formula": "3d8 + 9",
+        "special": null
+      },
+      "ac": {
+        "value": 8,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 8,
+          "from": [],
+          "condition": null,
+          "text": "8"
+        }
+      ],
+      "acText": "8",
+      "speed": {
+        "walk": 20,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 20 ft.",
+        "options": {
+          "walk": 20
+        }
+      },
+      "abilityScores": {
+        "str": 13,
+        "dex": 6,
+        "con": 16,
+        "int": 3,
+        "wis": 6,
+        "cha": 5
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 8,
+      "passiveText": "8",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands all languages it spoke in life but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "wis": "+0"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "From somewhere in the darkness, a gurgling moan is heard. A form lurches into view, dragging one foot as it raises bloated arms and broken hands. The zombie advances, driven to kill anyone too slow to escape its grasp.\n\nAsh Zombies\nThese zombies were created by the magical devastation when Mount Hotenow erupted thirty years ago. They use the zombie stat block, with the following additional trait.\n\nAsh Puff\nThe first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    "From somewhere in the darkness, a gurgling moan is heard. A form lurches into view, dragging one foot as it raises bloated arms and broken hands. The zombie advances, driven to kill anyone too slow to escape its grasp."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Ash Zombies",
+                  "entries": [
+                    "These zombies were created by the magical devastation when Mount Hotenow erupted thirty years ago. They use the zombie stat block, with the following additional trait.",
+                    {
+                      "name": "Ash Puff",
+                      "type": "entries",
+                      "entries": [
+                        "The first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Ash Zombie.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Undead Fortitude",
+          "entries": [
+            "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+          ],
+          "entryBlocks": [
+            "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+          ]
+        },
+        {
+          "name": "Ash Puff",
+          "entries": [
+            "The first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save."
+          ],
+          "entryBlocks": [
+            "The first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Ash Zombie",
+        "source": "LMoP",
+        "page": 31,
+        "reprintedAs": [
+          "Ash Zombie|PaBTSO"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "undead",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          8
+        ],
+        "hp": {
+          "average": 22,
+          "formula": "3d8 + 9"
+        },
+        "speed": {
+          "walk": 20
+        },
+        "str": 13,
+        "dex": 6,
+        "con": 16,
+        "int": 3,
+        "wis": 6,
+        "cha": 5,
+        "save": {
+          "wis": "+0"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 8,
+        "immune": [
+          "poison"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "languages": [
+          "understands all languages it spoke in life but can't speak"
+        ],
+        "cr": "1/4",
+        "trait": [
+          {
+            "name": "Undead Fortitude",
+            "entries": [
+              "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+            ]
+          },
+          {
+            "name": "Ash Puff",
+            "entries": [
+              "The first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Undead Fortitude"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "CS",
+          "LF"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Ash Zombie\n\nMedium undead, Neutral Evil\n\nAC: 8\n\nHP: 22 (3d8 + 9)\n\nSpeed: walk 20 ft.\n\nSTR: 13 | DEX: 6 | CON: 16 | INT: 3 | WIS: 6 | CHA: 5\n\nSaving Throws: wis +0\n\nDamage Immunities: poison\n\nCondition Immunities: poisoned\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 8\n\nLanguages: understands all languages it spoke in life but can't speak\n\nChallenge: 1/4\n\nTraits\n\nUndead Fortitude\nIf damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5+the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.\n\nAsh Puff\nThe first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save.\n\nActions\n\nSlam\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage.\n\nBackground\n\nFrom somewhere in the darkness, a gurgling moan is heard. A form lurches into view, dragging one foot as it raises bloated arms and broken hands. The zombie advances, driven to kill anyone too slow to escape its grasp.\n\nAsh Zombies\nThese zombies were created by the magical devastation when Mount Hotenow erupted thirty years ago. They use the zombie stat block, with the following additional trait.\n\nAsh Puff\nThe first time the zombie takes damage, any living creature within 5 feet of the zombie must succeed on a DC 10 Constitution saving throw or gain disadvantage on attack rolls, saving throws, and ability checks for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on it early with a successful save.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 1",
+          "displayText": "1d6 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "evil-mage-lmop",
+      "name": "Evil Mage",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 57,
+      "hp": {
+        "average": 22,
+        "formula": "5d8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 9,
+        "dex": 14,
+        "con": 11,
+        "int": 17,
+        "wis": 12,
+        "cha": 11
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic",
+          "Dwarvish",
+          "Elvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+5",
+        "history": "+5"
+      },
+      "skillOptions": [],
+      "save": {
+        "int": "+5",
+        "wis": "+3"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). The mage knows the following spells from the wizard's spell list:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "light",
+                "mage hand",
+                "shocking grasp"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "charm person",
+                "magic missile"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "hold person",
+                "misty step"
+              ]
+            }
+          },
+          "ability": "int"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nThe mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). The mage knows the following spells from the wizard's spell list:\n\nCantrips (at will): light, mage hand, shocking grasp\n\nLevel 1 (4 slots): charm person, magic missile\n\nLevel 2 (3 slots): hold person, misty step",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Evil mages (such as Iarno Albrek and Hamun Kost) hunger for arcane power and dwell in isolated places, where they can perform terrible magical experiments without interference.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Evil mages (such as Iarno Albrek and Hamun Kost) hunger for arcane power and dwell in isolated places, where they can perform terrible magical experiments without interference."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Evil Mage.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Quarterstaff",
+          "entries": [
+            "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 3 (1d8 - 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 3 (1d8 - 1) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Evil Mage",
+        "source": "LMoP",
+        "page": 57,
+        "referenceSources": [
+          "RMBRE"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 22,
+          "formula": "5d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 9,
+        "dex": 14,
+        "con": 11,
+        "int": 17,
+        "wis": 12,
+        "cha": 11,
+        "save": {
+          "int": "+5",
+          "wis": "+3"
+        },
+        "skill": {
+          "arcana": "+5",
+          "history": "+5"
+        },
+        "passive": 11,
+        "languages": [
+          "Common",
+          "Draconic",
+          "Dwarvish",
+          "Elvish"
+        ],
+        "cr": "1",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). The mage knows the following spells from the wizard's spell list:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "light",
+                  "mage hand",
+                  "shocking grasp"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "charm person",
+                  "magic missile"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "hold person",
+                  "misty step"
+                ]
+              }
+            },
+            "ability": "int"
+          }
+        ],
+        "action": [
+          {
+            "name": "Quarterstaff",
+            "entries": [
+              "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 3 (1d8 - 1) bludgeoning damage."
+            ]
+          }
+        ],
+        "altArt": [
+          {
+            "name": "Evil Mage",
+            "source": "RMBRE"
+          }
+        ],
+        "attachedItems": [
+          "quarterstaff|phb"
+        ],
+        "languageTags": [
+          "C",
+          "D",
+          "DR",
+          "E"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "damageTagsSpell": [
+          "L",
+          "O"
+        ],
+        "spellcastingTags": [
+          "CW"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Evil Mage\n\nMedium humanoid (human), Lawful Evil\n\nAC: 12\n\nHP: 22 (5d8)\n\nSpeed: walk 30 ft.\n\nSTR: 9 | DEX: 14 | CON: 11 | INT: 17 | WIS: 12 | CHA: 11\n\nSaving Throws: int +5, wis +3\n\nSkills: arcana +5, history +5\n\nPassive Perception: 11\n\nLanguages: Common, Draconic, Dwarvish, Elvish\n\nChallenge: 1\n\nSpellcasting\n\nSpellcasting\n\nThe mage is a 4th-level spellcaster that uses Intelligence as its spellcasting ability (spell save DC 13; +5 to hit with spell attacks). The mage knows the following spells from the wizard's spell list:\n\nCantrips (at will): light, mage hand, shocking grasp\n\nLevel 1 (4 slots): charm person, magic missile\n\nLevel 2 (3 slots): hold person, misty step\n\nActions\n\nQuarterstaff\nMelee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 3 (1d8 - 1) bludgeoning damage.\n\nBackground\n\nEvil mages (such as Iarno Albrek and Hamun Kost) hunger for arcane power and dwell in isolated places, where they can perform terrible magical experiments without interference.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "charm person",
+          "source": "PHB",
+          "displayText": "charm person",
+          "id": "spell_PHB_8572ec6051ab60a2d040",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "hold person",
+          "source": "PHB",
+          "displayText": "hold person",
+          "id": "spell_PHB_867db572aeff804d8b76",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "displayText": "magic missile",
+          "id": "spell_PHB_04206bc38986a56ded49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "misty step",
+          "source": "PHB",
+          "displayText": "misty step",
+          "id": "spell_PHB_fdc77db007a65362a8a5",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shocking grasp",
+          "source": "PHB",
+          "displayText": "shocking grasp",
+          "id": "spell_PHB_848ab0ab4cfbce06fcb1",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 - 1",
+          "displayText": "1d8 - 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "gundren-rockseeker-lmop",
+      "name": "Gundren Rockseeker",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 41,
+      "hp": {
+        "average": 4,
+        "formula": "1d8",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft.",
+        "options": {
+          "walk": 25
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Any alignment",
+      "alignmentOptions": [
+        "A"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (Mountain dwarf)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          {
+            "tag": "dwarf",
+            "prefix": "Mountain",
+            "prefixHidden": true
+          }
+        ]
+      },
+      "cr": "0",
+      "crDetails": "0",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "any one language (usually Common)",
+          "Dwarvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Gundren Rockseeker.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Dwarven Resilience",
+          "entries": [
+            "Gundren has advantage on saving throws against poison, and has resistance against poison damage."
+          ],
+          "entryBlocks": [
+            "Gundren has advantage on saving throws against poison, and has resistance against poison damage."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Club",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "poison"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "poison"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Gundren Rockseeker",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LMoP",
+        "page": 41,
+        "reprintedAs": [
+          "Gundren Rockseeker|PaBTSO"
+        ],
+        "hasToken": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            {
+              "tag": "dwarf",
+              "prefix": "Mountain",
+              "prefixHidden": true
+            }
+          ]
+        },
+        "alignment": [
+          "A"
+        ],
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 4,
+          "formula": "1d8"
+        },
+        "speed": {
+          "walk": 25
+        },
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10,
+        "passive": 10,
+        "languages": [
+          "any one language (usually Common)",
+          "Dwarvish"
+        ],
+        "cr": "0",
+        "action": [
+          {
+            "name": "Club",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "club|phb"
+        ],
+        "languageTags": [
+          "C",
+          "X"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "resist": [
+          "poison"
+        ],
+        "trait": [
+          {
+            "name": "Dwarven Resilience",
+            "entries": [
+              "Gundren has advantage on saving throws against poison, and has resistance against poison damage."
+            ]
+          }
+        ],
+        "senses": [
+          "darkvision 60 ft."
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Gundren Rockseeker\n\nMedium humanoid (Mountain dwarf), Any alignment\n\nAC: 10\n\nHP: 4 (1d8)\n\nSpeed: walk 25 ft.\n\nSTR: 10 | DEX: 10 | CON: 10 | INT: 10 | WIS: 10 | CHA: 10\n\nDamage Resistances: poison\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: any one language (usually Common), Dwarvish\n\nChallenge: 0\n\nTraits\n\nDwarven Resilience\nGundren has advantage on saving throws against poison, and has resistance against poison damage.\n\nActions\n\nClub\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "mormesk-the-wraith-lmop",
+      "name": "Mormesk the Wraith",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 59,
+      "hp": {
+        "average": 45,
+        "formula": "6d8 + 18",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 0,
+        "burrow": null,
+        "climb": null,
+        "fly": 60,
+        "swim": null,
+        "hover": false,
+        "text": "walk 0 ft., fly 60 ft.",
+        "options": {
+          "walk": 0,
+          "fly": 60
+        }
+      },
+      "abilityScores": {
+        "str": 6,
+        "dex": 16,
+        "con": 16,
+        "int": 12,
+        "wis": 14,
+        "cha": 15
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "3",
+      "crDetails": "3",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Infernal"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "A wraith is the incorporeal remnant of a particularly hateful being. Most wraiths can transform those they have slain into spectral undead servitors. Mormesk chooses not to, preferring to let the dead stay dead.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    "A wraith is the incorporeal remnant of a particularly hateful being. Most wraiths can transform those they have slain into spectral undead servitors. Mormesk chooses not to, preferring to let the dead stay dead."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Mormesk the Wraith.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LMoP/Mormesk the Wraith.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LMoP/Mormesk the Wraith.webp"
+          },
+          "width": 651,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Incorporeal Movement",
+          "entries": [
+            "The wraith can move through an object or another creature, but can't stop there."
+          ],
+          "entryBlocks": [
+            "The wraith can move through an object or another creature, but can't stop there."
+          ]
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "entries": [
+            "While in sunlight, the wraith has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+          ],
+          "entryBlocks": [
+            "While in sunlight, the wraith has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Life Drain",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 16 (3d8 + 3) necrotic damage, and the target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. If this attack reduces the target's hit point maximum to 0, the target dies. This reduction to the target's hit point maximum lasts until the target finishes a long rest."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 16 (3d8 + 3) necrotic damage, and the target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. If this attack reduces the target's hit point maximum to 0, the target dies. This reduction to the target's hit point maximum lasts until the target finishes a long rest."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "acid",
+          "cold",
+          "fire",
+          "lightning",
+          "thunder",
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks that aren't silvered",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "necrotic",
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "grappled",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "prone",
+          "restrained"
+        ]
+      },
+      "resist": [
+        "acid; cold; fire; lightning; thunder; bludgeoning; piercing; slashing from nonmagical attacks that aren't silvered"
+      ],
+      "immune": [
+        "necrotic; poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; grappled; paralyzed; petrified; poisoned; prone; restrained"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Mormesk the Wraith",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LMoP",
+        "page": 59,
+        "reprintedAs": [
+          "Mormesk the Wraith|PaBTSO"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "undead",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "average": 45,
+          "formula": "6d8 + 18"
+        },
+        "speed": {
+          "walk": 0,
+          "fly": 60
+        },
+        "str": 6,
+        "dex": 16,
+        "con": 16,
+        "int": 12,
+        "wis": 14,
+        "cha": 15,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 12,
+        "resist": [
+          "acid",
+          "cold",
+          "fire",
+          "lightning",
+          "thunder",
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks that aren't silvered",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "necrotic",
+          "poison"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "grappled",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "prone",
+          "restrained"
+        ],
+        "languages": [
+          "Common",
+          "Infernal"
+        ],
+        "cr": "3",
+        "trait": [
+          {
+            "name": "Incorporeal Movement",
+            "entries": [
+              "The wraith can move through an object or another creature, but can't stop there."
+            ]
+          },
+          {
+            "name": "Sunlight Sensitivity",
+            "entries": [
+              "While in sunlight, the wraith has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Life Drain",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 16 (3d8 + 3) necrotic damage, and the target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. If this attack reduces the target's hit point maximum to 0, the target dies. This reduction to the target's hit point maximum lasts until the target finishes a long rest."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Incorporeal Movement",
+          "Sunlight Sensitivity"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "I"
+        ],
+        "damageTags": [
+          "N"
+        ],
+        "miscTags": [
+          "HPR",
+          "MW"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Mormesk the Wraith\n\nMedium undead, Neutral Evil\n\nAC: 13\n\nHP: 45 (6d8 + 18)\n\nSpeed: walk 0 ft., fly 60 ft.\n\nSTR: 6 | DEX: 16 | CON: 16 | INT: 12 | WIS: 14 | CHA: 15\n\nDamage Resistances: acid; cold; fire; lightning; thunder; bludgeoning; piercing; slashing from nonmagical attacks that aren't silvered\n\nDamage Immunities: necrotic; poison\n\nCondition Immunities: charmed; grappled; paralyzed; petrified; poisoned; prone; restrained\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 12\n\nLanguages: Common, Infernal\n\nChallenge: 3\n\nTraits\n\nIncorporeal Movement\nThe wraith can move through an object or another creature, but can't stop there.\n\nSunlight Sensitivity\nWhile in sunlight, the wraith has disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight.\n\nActions\n\nLife Drain\nMelee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 16 (3d8 + 3) necrotic damage, and the target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. If this attack reduces the target's hit point maximum to 0, the target dies. This reduction to the target's hit point maximum lasts until the target finishes a long rest.\n\nBackground\n\nA wraith is the incorporeal remnant of a particularly hateful being. Most wraiths can transform those they have slain into spectral undead servitors. Mormesk chooses not to, preferring to let the dead stay dead.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d8 + 3",
+          "displayText": "3d8 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "nezznar-the-black-spider-lmop",
+      "name": "Nezznar the Black Spider",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 59,
+      "hp": {
+        "average": 27,
+        "formula": "6d8",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 11,
+          "from": [],
+          "condition": null,
+          "text": "11"
+        },
+        {
+          "condition": "with mage armor",
+          "braces": true,
+          "value": 14,
+          "from": [],
+          "text": "14 with mage armor"
+        }
+      ],
+      "acText": "11; 14 with mage armor",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 9,
+        "dex": 13,
+        "con": 10,
+        "int": 16,
+        "wis": 14,
+        "cha": 13
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (elf)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "elf"
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 14,
+      "passiveText": "14",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Elvish",
+          "Undercommon"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+5",
+        "perception": "+4",
+        "stealth": "+3"
+      },
+      "skillOptions": [],
+      "save": {
+        "int": "+5",
+        "wis": "+4"
+      },
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Nezznar can innately cast the following spells, requiring no material components:"
+          ],
+          "will": [
+            "dancing lights"
+          ],
+          "daily": {
+            "1e": [
+              "darkness",
+              "faerie fire (save DC 12)"
+            ]
+          }
+        },
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Nezznar is a 4th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13; +5 to hit with spell attacks). Nezznar has the following spells prepared from the wizard's spell list:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "mage hand",
+                "ray of frost",
+                "shocking grasp"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "mage armor",
+                "magic missile",
+                "shield"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "invisibility",
+                "suggestion"
+              ]
+            }
+          },
+          "ability": "int"
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nNezznar can innately cast the following spells, requiring no material components:\n\nAt will: dancing lights\n\n1/day each: darkness, faerie fire (save DC 12)\n\nSpellcasting\n\nNezznar is a 4th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13; +5 to hit with spell attacks). Nezznar has the following spells prepared from the wizard's spell list:\n\nCantrips (at will): mage hand, ray of frost, shocking grasp\n\nLevel 1 (4 slots): mage armor, magic missile, shield\n\nLevel 2 (3 slots): invisibility, suggestion",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Drow (dark elves) are a devious, scheming subterranean race that worships Lolth, the Demon Queen of Spiders.\n\nDrow society is strictly matriarchal. Male drow are relegated to servitor roles, and while most train as warriors, a few, such as Nezznar, become skilled wizards.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Drow (dark elves) are a devious, scheming subterranean race that worships Lolth, the Demon Queen of Spiders.",
+                "Drow society is strictly matriarchal. Male drow are relegated to servitor roles, and while most train as warriors, a few, such as Nezznar, become skilled wizards."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Nezznar the Black Spider.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LMoP/Nezznar the Black Spider.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LMoP/Nezznar the Black Spider.webp"
+          },
+          "width": 635,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Special Equipment",
+          "entries": [
+            "Nezznar has a spider staff."
+          ],
+          "entryBlocks": [
+            "Nezznar has a spider staff."
+          ]
+        },
+        {
+          "name": "Fey Ancestry",
+          "entries": [
+            "Nezznar has advantage on saving throws against being charmed, and magic can't put him to sleep."
+          ],
+          "entryBlocks": [
+            "Nezznar has advantage on saving throws against being charmed, and magic can't put him to sleep."
+          ]
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "entries": [
+            "Nezznar has disadvantage on attack rolls when he or his target is in sunlight."
+          ],
+          "entryBlocks": [
+            "Nezznar has disadvantage on attack rolls when he or his target is in sunlight."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Spider Staff",
+          "entries": [
+            "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Nezznar the Black Spider",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LMoP",
+        "page": 59,
+        "reprintedAs": [
+          "Nezznar the Spider|PaBTSO"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "elf"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          11,
+          {
+            "ac": 14,
+            "condition": "with mage armor",
+            "braces": true
+          }
+        ],
+        "hp": {
+          "average": 27,
+          "formula": "6d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 9,
+        "dex": 13,
+        "con": 10,
+        "int": 16,
+        "wis": 14,
+        "cha": 13,
+        "save": {
+          "int": "+5",
+          "wis": "+4"
+        },
+        "skill": {
+          "arcana": "+5",
+          "perception": "+4",
+          "stealth": "+3"
+        },
+        "senses": [
+          "darkvision 120 ft."
+        ],
+        "passive": 14,
+        "languages": [
+          "Elvish",
+          "Undercommon"
+        ],
+        "cr": "2",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Nezznar can innately cast the following spells, requiring no material components:"
+            ],
+            "will": [
+              "dancing lights"
+            ],
+            "daily": {
+              "1e": [
+                "darkness",
+                "faerie fire (save DC 12)"
+              ]
+            }
+          },
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Nezznar is a 4th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13; +5 to hit with spell attacks). Nezznar has the following spells prepared from the wizard's spell list:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "mage hand",
+                  "ray of frost",
+                  "shocking grasp"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "mage armor",
+                  "magic missile",
+                  "shield"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "invisibility",
+                  "suggestion"
+                ]
+              }
+            },
+            "ability": "int"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Special Equipment",
+            "entries": [
+              "Nezznar has a spider staff."
+            ]
+          },
+          {
+            "name": "Fey Ancestry",
+            "entries": [
+              "Nezznar has advantage on saving throws against being charmed, and magic can't put him to sleep."
+            ]
+          },
+          {
+            "name": "Sunlight Sensitivity",
+            "entries": [
+              "Nezznar has disadvantage on attack rolls when he or his target is in sunlight."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Spider Staff",
+            "entries": [
+              "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Fey Ancestry",
+          "Sunlight Sensitivity"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "languageTags": [
+          "E",
+          "U"
+        ],
+        "damageTags": [
+          "B",
+          "I"
+        ],
+        "damageTagsSpell": [
+          "C",
+          "L",
+          "O"
+        ],
+        "spellcastingTags": [
+          "CW",
+          "I"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "conditionInflictSpell": [
+          "invisible"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Nezznar the Black Spider\n\nMedium humanoid (elf), Neutral Evil\n\nAC: 11; 14 with mage armor\n\nHP: 27 (6d8)\n\nSpeed: walk 30 ft.\n\nSTR: 9 | DEX: 13 | CON: 10 | INT: 16 | WIS: 14 | CHA: 13\n\nSaving Throws: int +5, wis +4\n\nSkills: arcana +5, perception +4, stealth +3\n\nSenses: darkvision 120 ft.\n\nPassive Perception: 14\n\nLanguages: Elvish, Undercommon\n\nChallenge: 2\n\nSpellcasting\n\nInnate Spellcasting\n\nNezznar can innately cast the following spells, requiring no material components:\n\nAt will: dancing lights\n\n1/day each: darkness, faerie fire (save DC 12)\n\nSpellcasting\n\nNezznar is a 4th-level spellcaster that uses Intelligence as his spellcasting ability (spell save DC 13; +5 to hit with spell attacks). Nezznar has the following spells prepared from the wizard's spell list:\n\nCantrips (at will): mage hand, ray of frost, shocking grasp\n\nLevel 1 (4 slots): mage armor, magic missile, shield\n\nLevel 2 (3 slots): invisibility, suggestion\n\nTraits\n\nSpecial Equipment\nNezznar has a spider staff.\n\nFey Ancestry\nNezznar has advantage on saving throws against being charmed, and magic can't put him to sleep.\n\nSunlight Sensitivity\nNezznar has disadvantage on attack rolls when he or his target is in sunlight.\n\nActions\n\nSpider Staff\nMelee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage plus 3 (1d6) poison damage.\n\nBackground\n\nDrow (dark elves) are a devious, scheming subterranean race that worships Lolth, the Demon Queen of Spiders.\n\nDrow society is strictly matriarchal. Male drow are relegated to servitor roles, and while most train as warriors, a few, such as Nezznar, become skilled wizards.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "dancing lights",
+          "source": "PHB",
+          "displayText": "dancing lights",
+          "id": "spell_PHB_cdf04862621a481f9a4a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "darkness",
+          "source": "PHB",
+          "displayText": "darkness",
+          "id": "spell_PHB_b71ac77979343410cbdc",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "faerie fire",
+          "source": "PHB",
+          "displayText": "faerie fire",
+          "id": "spell_PHB_b577c028ed5589f3b90e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "displayText": "invisibility",
+          "id": "spell_PHB_a3c9e78efa98aa243e08",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "displayText": "magic missile",
+          "id": "spell_PHB_04206bc38986a56ded49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "ray of frost",
+          "source": "PHB",
+          "displayText": "ray of frost",
+          "id": "spell_PHB_cc556f4121a528fbb1ee",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "displayText": "shield",
+          "id": "spell_PHB_efd55160101b73db0f5f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shocking grasp",
+          "source": "PHB",
+          "displayText": "shocking grasp",
+          "id": "spell_PHB_848ab0ab4cfbce06fcb1",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "suggestion",
+          "source": "PHB",
+          "displayText": "suggestion",
+          "id": "spell_PHB_e4bb0b808ba2b22fc311",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "charmed",
+          "source": null,
+          "displayText": "charmed"
+        },
+        {
+          "kind": "item",
+          "name": "spider staff",
+          "source": "LMoP",
+          "displayText": "spider staff"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 - 1",
+          "displayText": "1d6 - 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "nundro-rockseeker-lmop",
+      "name": "Nundro Rockseeker",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 50,
+      "hp": {
+        "average": 4,
+        "formula": "1d8",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft.",
+        "options": {
+          "walk": 25
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Any alignment",
+      "alignmentOptions": [
+        "A"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (Mountain dwarf)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          {
+            "tag": "dwarf",
+            "prefix": "Mountain",
+            "prefixHidden": true
+          }
+        ]
+      },
+      "cr": "0",
+      "crDetails": "0",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "any one language (usually Common)",
+          "Dwarvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Nundro Rockseeker.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Dwarven Resilience",
+          "entries": [
+            "Nundro has advantage on saving throws against poison, and has resistance against poison damage."
+          ],
+          "entryBlocks": [
+            "Nundro has advantage on saving throws against poison, and has resistance against poison damage."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Club",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "poison"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "poison"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Nundro Rockseeker",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LMoP",
+        "page": 50,
+        "reprintedAs": [
+          "Nundro Rockseeker|PaBTSO"
+        ],
+        "hasToken": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            {
+              "tag": "dwarf",
+              "prefix": "Mountain",
+              "prefixHidden": true
+            }
+          ]
+        },
+        "alignment": [
+          "A"
+        ],
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 4,
+          "formula": "1d8"
+        },
+        "speed": {
+          "walk": 25
+        },
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10,
+        "passive": 10,
+        "languages": [
+          "any one language (usually Common)",
+          "Dwarvish"
+        ],
+        "cr": "0",
+        "action": [
+          {
+            "name": "Club",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "club|phb"
+        ],
+        "languageTags": [
+          "C",
+          "X"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "resist": [
+          "poison"
+        ],
+        "trait": [
+          {
+            "name": "Dwarven Resilience",
+            "entries": [
+              "Nundro has advantage on saving throws against poison, and has resistance against poison damage."
+            ]
+          }
+        ],
+        "senses": [
+          "darkvision 60 ft."
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Nundro Rockseeker\n\nMedium humanoid (Mountain dwarf), Any alignment\n\nAC: 10\n\nHP: 4 (1d8)\n\nSpeed: walk 25 ft.\n\nSTR: 10 | DEX: 10 | CON: 10 | INT: 10 | WIS: 10 | CHA: 10\n\nDamage Resistances: poison\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: any one language (usually Common), Dwarvish\n\nChallenge: 0\n\nTraits\n\nDwarven Resilience\nNundro has advantage on saving throws against poison, and has resistance against poison damage.\n\nActions\n\nClub\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "redbrand-ruffian-lmop",
+      "name": "Redbrand Ruffian",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 61,
+      "hp": {
+        "average": 16,
+        "formula": "3d8 + 3",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "studded leather"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "studded leather"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (studded leather)"
+        }
+      ],
+      "acText": "14 (studded leather)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 11,
+        "dex": 14,
+        "con": 12,
+        "int": 9,
+        "wis": 9,
+        "cha": 11
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "1/2",
+      "crDetails": "1/2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 9,
+      "passiveText": "9",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "intimidation": "+2"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Redbrand ruffians are petty thugs and ruthless enforcers skilled at intimidation and violence. They work for money and have no scruples.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Redbrand ruffians are petty thugs and ruthless enforcers skilled at intimidation and violence. They work for money and have no scruples."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Redbrand Ruffian.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The ruffian makes two melee attacks."
+          ],
+          "entryBlocks": [
+            "The ruffian makes two melee attacks."
+          ]
+        },
+        {
+          "name": "Shortsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Redbrand Ruffian",
+        "source": "LMoP",
+        "page": 61,
+        "reprintedAs": [
+          "Redbrand Ruffian|PaBTSO"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "studded leather"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 16,
+          "formula": "3d8 + 3"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 11,
+        "dex": 14,
+        "con": 12,
+        "int": 9,
+        "wis": 9,
+        "cha": 11,
+        "skill": {
+          "intimidation": "+2"
+        },
+        "passive": 9,
+        "languages": [
+          "Common"
+        ],
+        "cr": "1/2",
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The ruffian makes two melee attacks."
+            ]
+          },
+          {
+            "name": "Shortsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "shortsword|phb"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Redbrand Ruffian\n\nMedium humanoid (human), Neutral Evil\n\nAC: 14 (studded leather)\n\nHP: 16 (3d8 + 3)\n\nSpeed: walk 30 ft.\n\nSTR: 11 | DEX: 14 | CON: 12 | INT: 9 | WIS: 9 | CHA: 11\n\nSkills: intimidation +2\n\nPassive Perception: 9\n\nLanguages: Common\n\nChallenge: 1/2\n\nActions\n\nMultiattack\nThe ruffian makes two melee attacks.\n\nShortsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nBackground\n\nRedbrand ruffians are petty thugs and ruthless enforcers skilled at intimidation and violence. They work for money and have no scruples.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "studded leather armor",
+          "source": "phb",
+          "displayText": "studded leather"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "sildar-hallwinter-lmop",
+      "name": "Sildar Hallwinter",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 61,
+      "hp": {
+        "average": 27,
+        "formula": "5d8 + 5",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "chain mail"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "chain mail"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (chain mail)"
+        }
+      ],
+      "acText": "16 (chain mail)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 13,
+        "dex": 10,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Good",
+      "alignmentOptions": [
+        "N",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+2"
+      },
+      "skillOptions": [],
+      "save": {
+        "str": "+3",
+        "con": "+3"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Sildar Hallwinter is a retired soldier and sellsword who hails from the city of Neverwinter. He is a loyal member of the Lords' Alliance, a political organization that unites the various free cities and towns of the North.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Sildar Hallwinter is a retired soldier and sellsword who hails from the city of Neverwinter. He is a loyal member of the Lords' Alliance, a political organization that unites the various free cities and towns of the North."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Sildar Hallwinter.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Sildar makes two melee attacks."
+          ],
+          "entryBlocks": [
+            "Sildar makes two melee attacks."
+          ]
+        },
+        {
+          "name": "Longsword",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+          ]
+        },
+        {
+          "name": "Heavy Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Parry",
+          "entries": [
+            "When an attacker hits Sildar with a melee attack and Sildar can see the attacker, he can roll 1d6 and add the number rolled to his AC against the triggering attack, provided that he's wielding a melee weapon."
+          ],
+          "entryBlocks": [
+            "When an attacker hits Sildar with a melee attack and Sildar can see the attacker, he can roll 1d6 and add the number rolled to his AC against the triggering attack, provided that he's wielding a melee weapon."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Sildar Hallwinter",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LMoP",
+        "page": 61,
+        "reprintedAs": [
+          "Sildar Hallwinter|PaBTSO"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "N",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "chain mail"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 27,
+          "formula": "5d8 + 5"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 13,
+        "dex": 10,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10,
+        "save": {
+          "str": "+3",
+          "con": "+3"
+        },
+        "skill": {
+          "perception": "+2"
+        },
+        "passive": 12,
+        "languages": [
+          "Common"
+        ],
+        "cr": "1",
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Sildar makes two melee attacks."
+            ]
+          },
+          {
+            "name": "Longsword",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+            ]
+          },
+          {
+            "name": "Heavy Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Parry",
+            "entries": [
+              "When an attacker hits Sildar with a melee attack and Sildar can see the attacker, he can roll 1d6 and add the number rolled to his AC against the triggering attack, provided that he's wielding a melee weapon."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "heavy crossbow|phb",
+          "longsword|phb"
+        ],
+        "actionTags": [
+          "Multiattack",
+          "Parry"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Sildar Hallwinter\n\nMedium humanoid (human), Neutral Good\n\nAC: 16 (chain mail)\n\nHP: 27 (5d8 + 5)\n\nSpeed: walk 30 ft.\n\nSTR: 13 | DEX: 10 | CON: 12 | INT: 10 | WIS: 11 | CHA: 10\n\nSaving Throws: str +3, con +3\n\nSkills: perception +2\n\nPassive Perception: 12\n\nLanguages: Common\n\nChallenge: 1\n\nActions\n\nMultiattack\nSildar makes two melee attacks.\n\nLongsword\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage.\n\nHeavy Crossbow\nRanged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage.\n\nReactions\n\nParry\nWhen an attacker hits Sildar with a melee attack and Sildar can see the attacker, he can roll 1d6 and add the number rolled to his AC against the triggering attack, provided that he's wielding a melee weapon.\n\nBackground\n\nSildar Hallwinter is a retired soldier and sellsword who hails from the city of Neverwinter. He is a loyal member of the Lords' Alliance, a political organization that unites the various free cities and towns of the North.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "chain mail",
+          "source": "phb",
+          "displayText": "chain mail"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 1",
+          "displayText": "1d8 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10",
+          "displayText": "1d10",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "venomfang-lmop",
+      "name": "Venomfang",
+      "source": "lmop",
+      "sourceCode": "LMoP",
+      "schemaVersion": "2.0.0",
+      "page": 63,
+      "hp": {
+        "average": 136,
+        "formula": "16d10 + 48",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (natural armor)"
+        }
+      ],
+      "acText": "18 (natural armor)",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": 80,
+        "swim": 40,
+        "hover": false,
+        "text": "walk 40 ft., fly 80 ft., swim 40 ft.",
+        "options": {
+          "walk": 40,
+          "fly": 80,
+          "swim": 40
+        }
+      },
+      "abilityScores": {
+        "str": 19,
+        "dex": 12,
+        "con": 17,
+        "int": 16,
+        "wis": 13,
+        "cha": 15
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "dragon",
+      "typeText": "dragon",
+      "typeDetails": "dragon",
+      "cr": "8",
+      "crDetails": "8",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 17,
+      "passiveText": "17",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft.",
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "deception": "+5",
+        "perception": "+7",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+4",
+        "con": "+6",
+        "wis": "+4",
+        "cha": "+5"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LMoP/Venomfang.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LMoP/Venomfang.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LMoP/Venomfang.webp"
+          },
+          "width": 1300,
+          "height": 1330
+        }
+      ],
+      "environment": [],
+      "group": [
+        "Chromatic Dragon"
+      ],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "Venomfang can breathe air and water."
+          ],
+          "entryBlocks": [
+            "Venomfang can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Venomfang makes three attacks: one with its bite and two with its claws."
+          ],
+          "entryBlocks": [
+            "Venomfang makes three attacks: one with its bite and two with its claws."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+          ]
+        },
+        {
+          "name": "Poison Breath (Recharge 5–6)",
+          "entries": [
+            "Venomfang exhales poisonous gas in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "Venomfang exhales poisonous gas in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Venomfang",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LMoP",
+        "page": 63,
+        "hasToken": true,
+        "hasFluffImages": true,
+        "group": [
+          "Chromatic Dragon"
+        ],
+        "size": [
+          "L"
+        ],
+        "type": "dragon",
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 136,
+          "formula": "16d10 + 48"
+        },
+        "speed": {
+          "walk": 40,
+          "fly": 80,
+          "swim": 40
+        },
+        "str": 19,
+        "dex": 12,
+        "con": 17,
+        "int": 16,
+        "wis": 13,
+        "cha": 15,
+        "save": {
+          "dex": "+4",
+          "con": "+6",
+          "wis": "+4",
+          "cha": "+5"
+        },
+        "skill": {
+          "deception": "+5",
+          "perception": "+7",
+          "stealth": "+4"
+        },
+        "senses": [
+          "blindsight 30 ft.",
+          "darkvision 120 ft."
+        ],
+        "passive": 17,
+        "immune": [
+          "poison"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "languages": [
+          "Common",
+          "Draconic"
+        ],
+        "cr": "8",
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "Venomfang can breathe air and water."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Venomfang makes three attacks: one with its bite and two with its claws."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage."
+            ]
+          },
+          {
+            "name": "Claw",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+            ]
+          },
+          {
+            "name": "Poison Breath (Recharge 5–6)",
+            "entries": [
+              "Venomfang exhales poisonous gas in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "dragonAge": "young",
+        "traitTags": [
+          "Amphibious"
+        ],
+        "senseTags": [
+          "B",
+          "SD"
+        ],
+        "actionTags": [
+          "Breath Weapon",
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "DR"
+        ],
+        "damageTags": [
+          "I",
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "AOE",
+          "MW",
+          "RCH"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Venomfang\n\nLarge dragon, Lawful Evil\n\nAC: 18 (natural armor)\n\nHP: 136 (16d10 + 48)\n\nSpeed: walk 40 ft., fly 80 ft., swim 40 ft.\n\nSTR: 19 | DEX: 12 | CON: 17 | INT: 16 | WIS: 13 | CHA: 15\n\nSaving Throws: dex +4, con +6, wis +4, cha +5\n\nSkills: deception +5, perception +7, stealth +4\n\nDamage Immunities: poison\n\nCondition Immunities: poisoned\n\nSenses: blindsight 30 ft., darkvision 120 ft.\n\nPassive Perception: 17\n\nLanguages: Common, Draconic\n\nChallenge: 8\n\nTraits\n\nAmphibious\nVenomfang can breathe air and water.\n\nActions\n\nMultiattack\nVenomfang makes three attacks: one with its bite and two with its claws.\n\nBite\nMelee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 7 (2d6) poison damage.\n\nClaw\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.\n\nPoison Breath (Recharge 5–6)\nVenomfang exhales poisonous gas in a 30-foot cone. Each creature in that area must make a DC 14 Constitution saving throw, taking 42 (12d6) poison damage on a failed save, or half as much damage on a successful one.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d10 + 4",
+          "displayText": "2d10 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6 + 4",
+          "displayText": "2d6 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "12d6",
+          "displayText": "12d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

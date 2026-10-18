@@ -1,0 +1,2637 @@
+{
+  "source": "PHB",
+  "items": [
+    {
+      "id": "item_PHB_091d3af25f01689f35e5",
+      "name": "Abacus",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bf64f88522fa63ca8e3b",
+      "name": "Acid (vial)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f2de77a20bc4a762dca9",
+      "name": "Alchemist's Fire (flask)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1e46db2a5d98859cbe1e",
+      "name": "Alchemist's Supplies",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_50a201d6683883cc57e2",
+      "name": "Ale (gallon)",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3840b3f20a4c857f296b",
+      "name": "Ale (mug)",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d6caf21b9627ab16ddd2",
+      "name": "Amulet",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_db88469ef986259dad4a",
+      "name": "Antitoxin (vial)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2188c295f292e94698a7",
+      "name": "Arrow",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3097ad60d775d7647925",
+      "name": "Arrows (20)",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a80b6a060f8b734d70b5",
+      "name": "Backpack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1054f2376af9e780b534",
+      "name": "Bagpipes",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0fb2f665d8f90c30d409",
+      "name": "Ball Bearing",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_67094b63b13a693cd0b1",
+      "name": "Ball Bearings (bag of 1,000)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2260065220e29a3f6844",
+      "name": "Barrel",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_fe615de310117e6f5016",
+      "name": "Basic Poison (vial)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f8433d484f5b3d047353",
+      "name": "Basket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c6fa406b0fadbaa0f463",
+      "name": "Battleaxe",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b21104d433e418504e42",
+      "name": "Bedroll",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_24a07b8ed2cd11ef2c33",
+      "name": "Bell",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_87eb9a4921f2b41f5a92",
+      "name": "Bit and bridle",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_33996bcab6f4c926d3bd",
+      "name": "Blanket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2cc48c8f20936283aab3",
+      "name": "Block and Tackle",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b0a79437a27edcaa87cb",
+      "name": "Blowgun",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bbbeb0da2a468c18ddb3",
+      "name": "Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_544102e000f983481879",
+      "name": "Blowgun Needles (50)",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_35c8981d149ec55c7e7f",
+      "name": "Book",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c34362e17f5c6f74bf13",
+      "name": "Breastplate",
+      "type": "Medium Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d4b0a28b230663333fcb",
+      "name": "Breastplate Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_08dcd41bff133a449c48",
+      "name": "Brewer's Supplies",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b0a99e16500bbc84e648",
+      "name": "Bucket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_49257fb814534aa2995b",
+      "name": "Bullseye Lantern",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_08dad164490f12c98291",
+      "name": "Burglar's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_21bbc16957f0287f26de",
+      "name": "Calligrapher's Supplies",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_264dc29b2d2550200991",
+      "name": "Caltrop",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f5823d9b4ef3ea22969a",
+      "name": "Caltrops (bag of 20)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ff2a0334cec790d13a41",
+      "name": "Camel",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c5501c10bc57222d6a0a",
+      "name": "Candle",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_47ca413a3e237f6a91ea",
+      "name": "Canvas (1 sq. yd.)",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_59c5c7fa85891f9ea2d8",
+      "name": "Carpenter's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_49cfa17098e727f33471",
+      "name": "Carriage",
+      "type": "Vehicle (Land)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_027b1ab22a85153c2aae",
+      "name": "Cart",
+      "type": "Vehicle (Land)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_153eed6164b65f2eba90",
+      "name": "Cartographer's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f42aae18335c3dfbb42a",
+      "name": "Chain (10 feet)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c0866fd786954926c4e1",
+      "name": "Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_08ef20dc0dc8024e2dff",
+      "name": "Chain Mail Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_17d2ab1ec68306d62524",
+      "name": "Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b1ce18c9182d11010ad9",
+      "name": "Chain Shirt Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f94ac335df942b2a0af9",
+      "name": "Chalk (1 piece)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6a97139853f9fc6b6b5e",
+      "name": "Chariot",
+      "type": "Vehicle (Land)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_63bffc576178cff23708",
+      "name": "Chest",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5853f8e9f6deaaf76291",
+      "name": "Chicken",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6705c4945723f400f29b",
+      "name": "Chunk of Meat",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ec48ed39e4850011ff90",
+      "name": "Cinnamon",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e787e5539edffe99abed",
+      "name": "Climber's Kit",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cbbfb3b6a190ab0ea9c5",
+      "name": "Cloves",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_351cdd34200e23066e50",
+      "name": "Club",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8d073c8aa0db0b2d5351",
+      "name": "Cobbler's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d55e02210177ecfa1298",
+      "name": "Common Clothes",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ef9fec17089d5b93dcab",
+      "name": "Common Wine (pitcher)",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c16af3c12e6a753f5e6a",
+      "name": "Component Pouch",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ee0a889209639babcc24",
+      "name": "Cook's Utensils",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_42daa8387af720253def",
+      "name": "Copper",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8ca1eaec0f4206403082",
+      "name": "Copper (cp)",
+      "type": "Treasure (Coinage)",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9e445d207a33975811f6",
+      "name": "Costume Clothes",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_206cfb87fbfe752f82d0",
+      "name": "Cotton Cloth (1 sq. yd.)",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3dbcd4d32fa2c06aa361",
+      "name": "Cow",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_36807f455d211d129983",
+      "name": "Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3b5f615d34aa4c5b2669",
+      "name": "Crossbow Bolt Case",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5853dea94c5f78921fa9",
+      "name": "Crossbow Bolts (20)",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2296553850a6c10b78a6",
+      "name": "Crowbar",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6dd4db43d37b7392546e",
+      "name": "Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b6a065aca42fea93ba27",
+      "name": "Dagger",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c8e8c8b17fab03f8e193",
+      "name": "Dart",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bde0fde7e1104962e0e9",
+      "name": "Dice Set",
+      "type": "Gaming Set",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_433271b23aaa6f23be57",
+      "name": "Diplomat's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8650644c3140a7957ded",
+      "name": "Disguise Kit",
+      "type": "Tool",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_facedf69d6c5702907ef",
+      "name": "Donkey",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5d2eb83bc956473283a0",
+      "name": "Draft Horse",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c78e66104a67bee5d034",
+      "name": "Dragonchess Set",
+      "type": "Gaming Set",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ad364eef783bf7f260e9",
+      "name": "Drum",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c9b3de020e44549cff08",
+      "name": "Dulcimer",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b912c18957342d7de52a",
+      "name": "Dungeoneer's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d23f4548f25412f82857",
+      "name": "Electrum (ep)",
+      "type": "Treasure (Coinage)",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8e9e0c9141c90bd30a3d",
+      "name": "Elephant",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_95d14332946ecb5bc906",
+      "name": "Emblem",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_67d0ea83bf04d5ceedec",
+      "name": "Entertainer's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_702f8b30e80d89febecd",
+      "name": "Exotic Saddle",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ad2a6b2193b07e080f22",
+      "name": "Explorer's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b5f6967be9ba403b49ab",
+      "name": "Feed (per day)",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_80f7ca8700f140745b81",
+      "name": "Fine Clothes",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e76bd4fcf2cf10a116f6",
+      "name": "Fine Wine (bottle)",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b081e69114585e69e186",
+      "name": "Fishing Tackle",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4cf01386a5d2ff351bfa",
+      "name": "Flail",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4a983b2e0dbf9fbcb6da",
+      "name": "Flask",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0a143f31e9512c252d90",
+      "name": "Flour",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e5f043d7799ad5131b13",
+      "name": "Flute",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_df301896781a25a2bdf8",
+      "name": "Forgery Kit",
+      "type": "Tool",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_340a5e670c7ba3c1f837",
+      "name": "Ginger",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_12ceebeb5b3adbef1b13",
+      "name": "Glaive",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2f7ff317fe2e4b2c0526",
+      "name": "Glass Bottle",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8a7c6c8e08a125e46ec0",
+      "name": "Glassblower's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_992932a74a89131afc93",
+      "name": "Goat",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b149ce7e6311990a118f",
+      "name": "Gold",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f1cabaa5ad6cfb1dfcda",
+      "name": "Gold (gp)",
+      "type": "Treasure (Coinage)",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a5ca6f96306804ee7618",
+      "name": "Grappling Hook",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4a2dcb8d2442112b2080",
+      "name": "Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2b6b465ad0897c889a8d",
+      "name": "Greatclub",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4fae080d525c39b56a15",
+      "name": "Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_95061246a8665cac6807",
+      "name": "Halberd",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b3925b75de0267aaaeb1",
+      "name": "Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2c471e9f3b3e01ab6c95",
+      "name": "Half Plate Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f85c08278f59a25b8d59",
+      "name": "Hammer",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2d40ee3273b3a2517ae8",
+      "name": "Hand Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5c41a529d378114dd0f5",
+      "name": "Handaxe",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_06cf240f04e5c593b837",
+      "name": "Healer's Kit",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f500eeeb849ee70f4d23",
+      "name": "Heavy Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_21f820388e0f90c57977",
+      "name": "Hempen Rope (50 feet)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cd029287f1211c14fe84",
+      "name": "Herbalism Kit",
+      "type": "Tool",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_01c499c4226f1fd004e6",
+      "name": "Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9e84bb3ed72afb80db94",
+      "name": "Hide Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5a78f901f1571a816941",
+      "name": "Holy Water (flask)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_808f3c094215e700f8f6",
+      "name": "Hooded Lantern",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b8920fe0978831be5de6",
+      "name": "Horn",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b268d7c609f3a3e8ab2f",
+      "name": "Hourglass",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c2c2619f53133989ddf6",
+      "name": "Hunk of Cheese",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d5d7ef5d9c72f23a534f",
+      "name": "Hunting Trap",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f75a796942d6e740cfa2",
+      "name": "Ink (1-ounce bottle)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_56459ba0dee0e161cc23",
+      "name": "Ink Pen",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_61939d8abb287d024d57",
+      "name": "Iron",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8fe7be9370ffce6b80ee",
+      "name": "Iron Pot",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b140beea8dac3d38fcc7",
+      "name": "Iron Spike",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_65461dd361ce8f4512b0",
+      "name": "Iron Spikes (10)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c2aabb357245911f20b7",
+      "name": "Javelin",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9eeb1f62d066b5def074",
+      "name": "Jeweler's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5b43ccd40a848a56eee0",
+      "name": "Jug",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_257d72268c6d570ce835",
+      "name": "Ladder (10-foot)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5dc621d9d2324b4d763f",
+      "name": "Lamp",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_7f188b23b1bd88de6acd",
+      "name": "Lance",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_be7d9e5330ba0deecd57",
+      "name": "Leather Armor",
+      "type": "Light Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_acf731c8202ac705d726",
+      "name": "Leather Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8ed8ef23ee6d26c3bb79",
+      "name": "Leatherworker's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e4ad286c95f6949fb9c0",
+      "name": "Light Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f685fd1fc48ceaa76bc9",
+      "name": "Light Hammer",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_106dfe20589fc292cd2e",
+      "name": "Linen (1 sq. yd.)",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b9b51edb9de9e3c2b7ea",
+      "name": "Loaf of Bread",
+      "type": "Food and Drink",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b01b7530f1c92ee9edf1",
+      "name": "Lock",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f22270d342f3ee77d4b4",
+      "name": "Longbow",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6e2f5d2f9e4cc0d64b65",
+      "name": "Longsword",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8b5387df142585a5e51f",
+      "name": "Lute",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_7a2d427a5ff9a38d0ce2",
+      "name": "Lyre",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_57e17bc362e16cf8e48e",
+      "name": "Mace",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_228ccb921d5d2e3cc5bb",
+      "name": "Magnifying Glass",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_65266bc828eba70c05c6",
+      "name": "Manacles",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6defe30f06247814c48c",
+      "name": "Map or Scroll Case",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a42d8324146868d36851",
+      "name": "Mason's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8055b7f2db46b1e83f1b",
+      "name": "Mastiff",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ebea944bec2dc6408a24",
+      "name": "Maul",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4967454ae82bb4609440",
+      "name": "Merchant's Scale",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5eb4197ed33892bdd2fa",
+      "name": "Mess Kit",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b99ec8808f8b261e845c",
+      "name": "Military Saddle",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0f14d5c492165cf542b2",
+      "name": "Miner's Pick",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cb70c0029c74c1986a93",
+      "name": "Morningstar",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a47ef37373bb80475a15",
+      "name": "Mule",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_594de27e5a93aff066a3",
+      "name": "Navigator's Tools",
+      "type": "Tool",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bc45f08d81ed74ce9958",
+      "name": "Net",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d92ca69575c11eab927a",
+      "name": "Oil (flask)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_35c296ffaf00c6a13140",
+      "name": "Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4b18f96fb51ff11a8edd",
+      "name": "Ox",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_42d377a5c201ffd395d5",
+      "name": "Pack Saddle",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d25919d63222e5b83b1e",
+      "name": "Padded Armor",
+      "type": "Light Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_57262922adce852b540b",
+      "name": "Padded Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d618b0db61523cdb657d",
+      "name": "Painter's Supplies",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ab5e07e5cbe46b64fe32",
+      "name": "Pan Flute",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4ec7b2b92ff73dd412a1",
+      "name": "Paper (one sheet)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ab8d916b710c9eea88b0",
+      "name": "Parchment (one sheet)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_02e86fd62ec769010720",
+      "name": "Pepper",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3ea6721eb5664315f903",
+      "name": "Perfume (vial)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_fb2f78d884a0ea9ed1c3",
+      "name": "Pig",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ae8b293990edc9c94f7a",
+      "name": "Pike",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c5021ef6c6b26395d5ba",
+      "name": "Pitcher",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_80f93ac60cffb597fc2c",
+      "name": "Piton",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6387f7827b7602dffb44",
+      "name": "Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_830669cd4a93741bb3da",
+      "name": "Plate Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3679dac5a53a3664abdd",
+      "name": "Platinum",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_18cc20be3dd640da79ee",
+      "name": "Platinum (pp)",
+      "type": "Treasure (Coinage)",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f46aedba842feacc2c23",
+      "name": "Playing Card Set",
+      "type": "Gaming Set",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f083a20fc43878645e07",
+      "name": "Poisoner's Kit",
+      "type": "Tool",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0868933e51c14d37045f",
+      "name": "Pole (10-foot)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d629f320f66ee607358f",
+      "name": "Pony",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b5fdd9615c17e2d5b29b",
+      "name": "Portable Ram",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_27ee6a50bd2d9d80c207",
+      "name": "Potter's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3804bc8e65910448d67b",
+      "name": "Pouch",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3d3702e3daf32cfd1af2",
+      "name": "Priest's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8f5506960f37df17649d",
+      "name": "Quarterstaff",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_821cd14c509d87377552",
+      "name": "Quiver",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4e9174a8cbfb820916c9",
+      "name": "Rapier",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_09a2b9a02b7335860ead",
+      "name": "Rations (1 day)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ebbd75a9ab73f352aab4",
+      "name": "Reliquary",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3a62627957963a35de8a",
+      "name": "Riding Horse",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_7efcd529c9e838842e57",
+      "name": "Riding Saddle",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9ba5968663d8f5f8d757",
+      "name": "Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_69ad43ef766163f61634",
+      "name": "Ring Mail Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9da9f4d74b4d460ddce7",
+      "name": "Robes",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2ddf9cd53e4e7e13157f",
+      "name": "Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d73cce978deb6c6e9b6a",
+      "name": "Sack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ba14a1756a053e29269b",
+      "name": "Saddlebags",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_fe9021be9404eeeeeac6",
+      "name": "Saffron",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_77d7de4fb6f73409c4f1",
+      "name": "Salt",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c867f502849772d42ea5",
+      "name": "Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f65d794ba7434843ce88",
+      "name": "Scale Mail Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_721765fb07dfd584969c",
+      "name": "Scholar's Pack",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3604eaed3faa1eb4c554",
+      "name": "Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c8588f8f5153e59e3dfd",
+      "name": "Sealing Wax",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2b724e678e0bf3a381ea",
+      "name": "Shawm",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e4420f7deabc3a9ad0b6",
+      "name": "Sheep",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_24dc288ff6dc1c3f188c",
+      "name": "Shield",
+      "type": "Shield",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_be8430b06b37950a5966",
+      "name": "Shortbow",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_dd61e177773073944db4",
+      "name": "Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_fc47a57ed524b525a626",
+      "name": "Shovel",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_45531cbc7bbb6859f89a",
+      "name": "Sickle",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d21db141d660b376330b",
+      "name": "Signal Whistle",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2b0e46b680a4f36ff307",
+      "name": "Signet Ring",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_907c8485b343d73096b9",
+      "name": "Silk (1 sq. yd.)",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_86ef54c4d0a26c1b6659",
+      "name": "Silk Rope (50 feet)",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_b7a6089cd9664f7f70fa",
+      "name": "Silver",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1a0927cbfa6ec3ffbe81",
+      "name": "Silver (sp)",
+      "type": "Treasure (Coinage)",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9d9505b7e8dc059e6ec6",
+      "name": "Silvered Antimatter Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4fe19a2d381443fcf50d",
+      "name": "Silvered Arrow",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_010e58ec16081f831996",
+      "name": "Silvered Automatic Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1825235c7cb98f1386bc",
+      "name": "Silvered Automatic Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_5aa00ce8655f66cac1de",
+      "name": "Silvered Battleaxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f00117d69a5c9597eaa9",
+      "name": "Silvered Blowgun",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_23bf2e3982ce09e32c51",
+      "name": "Silvered Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1d1d8e4c43cc32b0e2bc",
+      "name": "Silvered Club",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1e50148a7a2f9858f2e6",
+      "name": "Silvered Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6b9d722ff98ed154690a",
+      "name": "Silvered Dagger",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8d3afa40f7810c0ee213",
+      "name": "Silvered Dart",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0fe49e3412f5ab066fa1",
+      "name": "Silvered Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_66c06130a4e9081a3417",
+      "name": "Silvered Flail",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9e7b4bf2ef18da7ee2a4",
+      "name": "Silvered Glaive",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_220094e678562e13de7d",
+      "name": "Silvered Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_777e3810bbabbadc6c66",
+      "name": "Silvered Greatclub",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3c1ab2f6c47ef3ef8ba1",
+      "name": "Silvered Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_24a4d37ca5b4116e50e4",
+      "name": "Silvered Halberd",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4aef6cd7f8a2aa2a194e",
+      "name": "Silvered Hand Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_07d505fef27267ad48ea",
+      "name": "Silvered Handaxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a9cfcb71900c1ea32bcc",
+      "name": "Silvered Heavy Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cc00036d006de71634f3",
+      "name": "Silvered Hooked Shortspear",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a1a66e26279ec92fac21",
+      "name": "Silvered Hoopak",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_80b217bcc04eea4ac357",
+      "name": "Silvered Hunting Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_999ed36e8db2ebc244dd",
+      "name": "Silvered Javelin",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3a9e90d455a46ca05410",
+      "name": "Silvered Lance",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_67f4d4ed248008201a13",
+      "name": "Silvered Laser Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1a8e0b0b9c45d2539d37",
+      "name": "Silvered Laser Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_09126dc4799d0413f5ba",
+      "name": "Silvered Light Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d56fdc1cf4623d8cbe5e",
+      "name": "Silvered Light Hammer",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c76def84b33c35242c04",
+      "name": "Silvered Light Repeating Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_55c85b47bd7518f17e1a",
+      "name": "Silvered Longbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_684716b70714d04d710a",
+      "name": "Silvered Longsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3804ecc531fc4064b0d0",
+      "name": "Silvered Mace",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2e18d4666d15d0c1acd5",
+      "name": "Silvered Maul",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6c815bd253f81e0fbcf8",
+      "name": "Silvered Modern Bullet",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6aa6a9a7532747849d8f",
+      "name": "Silvered Morningstar",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cbac3800e0fdeab10130",
+      "name": "Silvered Musket",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c6b9427f69990a98ecbb",
+      "name": "Silvered Pike",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0442ae0e9bb9a544758e",
+      "name": "Silvered Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e123536b800554cc977e",
+      "name": "Silvered Quarterstaff",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_7d5225ee29720e24ae9a",
+      "name": "Silvered Rapier",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c43d60abb41bf73c262c",
+      "name": "Silvered Renaissance Bullet",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3c08c5b60da72218b563",
+      "name": "Silvered Revolver",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_79314ab862108c76f99e",
+      "name": "Silvered Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0d76bae25fe350e7c44f",
+      "name": "Silvered Shortbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_67cf591a8d2db1128a9a",
+      "name": "Silvered Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_727eb8ab7e511d88781b",
+      "name": "Silvered Shotgun",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_38df6789ddcc9ef2221d",
+      "name": "Silvered Sickle",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_38a9403307a4d4adea59",
+      "name": "Silvered Sling",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_8d083f314564e4e5cd3b",
+      "name": "Silvered Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_94c8ec342eeb6ac918fb",
+      "name": "Silvered Spear",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_237bd4314700358edb68",
+      "name": "Silvered Trident",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_efeb4076f54fd4cc79ca",
+      "name": "Silvered War Pick",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_77511941700fe75b6fda",
+      "name": "Silvered Warhammer",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e79ad6ead74d047fe6dc",
+      "name": "Silvered Whip",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_0c4c30ad03c874a7cb69",
+      "name": "Silvered Yklwa",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_905d9ff153a88c771e7c",
+      "name": "Sled",
+      "type": "Vehicle (Land)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e8817d377c6079d94c99",
+      "name": "Sledgehammer",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_e5554a4e4b9fd7eacfcd",
+      "name": "Sling",
+      "type": "Ranged Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bd6749fa7a20504bf089",
+      "name": "Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_9ffb58647fc6d2b75ae3",
+      "name": "Sling Bullets (20)",
+      "type": "Ammunition",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bca347fb9aa43eef613d",
+      "name": "Smith's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cc45e78d9d7a0372f473",
+      "name": "Soap",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_2539b5872fcb5a98f8a4",
+      "name": "Spear",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ecaacf93c4be8dac13dd",
+      "name": "Spellbook",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_dbaf1f80fdaad7444d4c",
+      "name": "Spiked Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_fa96db43123049ec2b33",
+      "name": "Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_ba52f220a917969031f9",
+      "name": "Splint Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_cd0c688bfb35688a4ef4",
+      "name": "Sprig of Mistletoe",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_d8ef5aa25832fe153c52",
+      "name": "Spyglass",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_da1a394150812662ba0a",
+      "name": "Stabling (per day)",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_65eb4575995e7c8a6e9d",
+      "name": "Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1abfede73069e9647e72",
+      "name": "Steel Mirror",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_745fcf079308b893ff15",
+      "name": "Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a20c93a966f6f5769235",
+      "name": "Studded Leather Barding",
+      "type": "Tack and Harness",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6ea64e3e4477e3eca25a",
+      "name": "Tankard",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_fdefc6f61c793a067536",
+      "name": "Thieves' Tools",
+      "type": "Tool",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_db5fc940b841cbb748d2",
+      "name": "Three-Dragon Ante Set",
+      "type": "Gaming Set",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a8d121845f2371eb04b3",
+      "name": "Tinderbox",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_4742a925727dd9c55c81",
+      "name": "Tinker's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_814e1e46992a475ec48e",
+      "name": "Torch",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_3dd58b85a5482dca3b8b",
+      "name": "Totem",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_7e651f2704d60b1fac2c",
+      "name": "Traveler's Clothes",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_57df487cf396af9c87ec",
+      "name": "Trident",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_28881201e9e195a6bc0b",
+      "name": "Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f325f4d04306640ad865",
+      "name": "Two-Person Tent",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_19ab3635043ff8d9a91a",
+      "name": "Vial",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_369a1e410c18d6b821b2",
+      "name": "Viol",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_dbc3432684973c72a5ce",
+      "name": "Wagon",
+      "type": "Vehicle (Land)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_592455d01ec1d06e4776",
+      "name": "Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_944a6606bef89bab7fbb",
+      "name": "War Pick",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_6ae5759b76d1a5d44d5a",
+      "name": "Warhammer",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_523ec8f974aa3ac476c2",
+      "name": "Warhorse",
+      "type": "Mount",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1c028bd7974aa1ffcc9b",
+      "name": "Waterskin",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_bc41de86afd277930fdb",
+      "name": "Weaver's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_f5646fb1a46410e36695",
+      "name": "Wheat",
+      "type": "Trade Good",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_84966b640c8f9d495b1b",
+      "name": "Whetstone",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_16d36770ad0f60b151d0",
+      "name": "Whip",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_c27c2714526d9998cc0a",
+      "name": "Woodcarver's Tools",
+      "type": "Artisan's Tools",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_a0dfcf83abc990bb5725",
+      "name": "Wooden Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PHB_1185ede20ecee1353de0",
+      "name": "Yew Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

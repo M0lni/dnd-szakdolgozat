@@ -1,0 +1,370 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "ERLW",
+  "groups": [
+    {
+      "id": "group_ERLW_67f7c9ef5d52703d11d3",
+      "name": "Glamerweave",
+      "source": "ERLW",
+      "page": 277,
+      "recordKind": "group",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "varies",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Glamerweave\nType: Wondrous Item\nRarity: varies\n\nGroup members\n\nCommon Glamerweave\nType: Wondrous Item\nRarity: common\n\nGlamerweave is clothing imbued with harmless illusory magic. While wearing the common version of these clothes, you can use a bonus action to create a moving illusory pattern within the cloth.\n\nUncommon Glamerweave\nType: Wondrous Item\nRarity: uncommon\n\nGlamerweave is clothing imbued with harmless illusory magic. While wearing these clothes, you can use a bonus action to create a moving illusory pattern within the cloth. Alternatively, you can have the pattern rise from the cloth. For example, a glamerweave gown might be wreathed in harmless, illusory flames, while a glamerweave hat might have illusory butterflies fluttering around it.\n\nWhen you make a Charisma (Performance) or Charisma (Persuasion) check while wearing the glamerweave, you can roll a d4 and add the number rolled to the check. Once you use this property, it can't be used again until the next dawn.",
+      "textFullyResolved": true,
+      "members": [
+        {
+          "id": "item_ERLW_e2ef85d9b5a79cc44b12",
+          "name": "Common Glamerweave",
+          "source": "ERLW",
+          "recordKind": "item",
+          "description": "Common Glamerweave\nType: Wondrous Item\nRarity: common\n\nGlamerweave is clothing imbued with harmless illusory magic. While wearing the common version of these clothes, you can use a bonus action to create a moving illusory pattern within the cloth.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_ERLW_da6d1258bab5e3a882f9",
+          "name": "Uncommon Glamerweave",
+          "source": "ERLW",
+          "recordKind": "item",
+          "description": "Uncommon Glamerweave\nType: Wondrous Item\nRarity: uncommon\n\nGlamerweave is clothing imbued with harmless illusory magic. While wearing these clothes, you can use a bonus action to create a moving illusory pattern within the cloth. Alternatively, you can have the pattern rise from the cloth. For example, a glamerweave gown might be wreathed in harmless, illusory flames, while a glamerweave hat might have illusory butterflies fluttering around it.\n\nWhen you make a Charisma (Performance) or Charisma (Persuasion) check while wearing the glamerweave, you can roll a d4 and add the number rolled to the check. Once you use this property, it can't be used again until the next dawn.",
+          "textFullyResolved": true
+        }
+      ]
+    },
+    {
+      "id": "group_ERLW_95f78fe4725f5311499d",
+      "name": "Imbued Wood Focus",
+      "source": "ERLW",
+      "page": 277,
+      "recordKind": "group",
+      "type": {
+        "name": "Spellcasting Focus",
+        "source": "PHB",
+        "description": "",
+        "code": "SCF"
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "scfType": "arcane",
+        "wondrous": true
+      },
+      "rulesText": "An imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one damage roll of the spell, provided the damage is of the type associated with the item's wood. The types of wood and their associated damage types are listed in the Imbued Wood Focus table.\n\nImbued Wood Focus\nWood | Damage Type\nFernian Ash | Fire\nIrian Rosewood | Radiant\nKythrian Manchineel | Acid or poison\nLamannian Oak | Lightning or thunder\nMabaran Ebony | Necrotic\nRisian Pine | Cold\nShavarran Birch | Force\nXorian Wenge | Psychic",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "variant_ERLW_4b3e000d31939032e28b",
+          "name": "Imbued Wood (Fernian Ash)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Fernian Ash)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one fire damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_b911c639ac1d6c1e12f2",
+          "name": "Imbued Wood (Irian Rosewood)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Irian Rosewood)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one radiant damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_f8b307531a1dfaa1cd8a",
+          "name": "Imbued Wood (Kythrian Manchineel)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Kythrian Manchineel)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one acid or poison damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_b2f5ef1c6a52216d1fe3",
+          "name": "Imbued Wood (Lamannian Oak)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Lamannian Oak)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one lightning or thunder damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_a904f7545f1c16d7773f",
+          "name": "Imbued Wood (Mabaran Ebony)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Mabaran Ebony)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one necrotic damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_fdea1700b8820878c5b7",
+          "name": "Imbued Wood (Risian Pine)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Risian Pine)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one cold damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_e1f65d96d34cf838afd0",
+          "name": "Imbued Wood (Shavarran Birch)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Shavarran Birch)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one force damage roll of the spell."
+        },
+        {
+          "id": "variant_ERLW_181bbceb880e1d259f7a",
+          "name": "Imbued Wood (Xorian Wenge)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Xorian Wenge)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one psychic damage roll of the spell."
+        }
+      ],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Imbued Wood Focus\nType: Spellcasting Focus\nRarity: common\nRequires attunement\nSpellcasting focus type: arcane\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one damage roll of the spell, provided the damage is of the type associated with the item's wood. The types of wood and their associated damage types are listed in the Imbued Wood Focus table.\n\nImbued Wood Focus\nWood | Damage Type\nFernian Ash | Fire\nIrian Rosewood | Radiant\nKythrian Manchineel | Acid or poison\nLamannian Oak | Lightning or thunder\nMabaran Ebony | Necrotic\nRisian Pine | Cold\nShavarran Birch | Force\nXorian Wenge | Psychic\n\nReferenced item rules\n\nImbued Wood (Fernian Ash)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one fire damage roll of the spell.\n\nImbued Wood (Irian Rosewood)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one radiant damage roll of the spell.\n\nImbued Wood (Kythrian Manchineel)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one acid or poison damage roll of the spell.\n\nImbued Wood (Lamannian Oak)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one lightning or thunder damage roll of the spell.\n\nImbued Wood (Mabaran Ebony)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one necrotic damage roll of the spell.\n\nImbued Wood (Risian Pine)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one cold damage roll of the spell.\n\nImbued Wood (Shavarran Birch)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one force damage roll of the spell.\n\nImbued Wood (Xorian Wenge)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one psychic damage roll of the spell.\n\nGroup members\n\nImbued Wood (Fernian Ash)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one fire damage roll of the spell.\n\nImbued Wood (Irian Rosewood)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one radiant damage roll of the spell.\n\nImbued Wood (Kythrian Manchineel)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one acid or poison damage roll of the spell.\n\nImbued Wood (Lamannian Oak)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one lightning or thunder damage roll of the spell.\n\nImbued Wood (Mabaran Ebony)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one necrotic damage roll of the spell.\n\nImbued Wood (Risian Pine)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one cold damage roll of the spell.\n\nImbued Wood (Shavarran Birch)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one force damage roll of the spell.\n\nImbued Wood (Xorian Wenge)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one psychic damage roll of the spell.",
+      "textFullyResolved": true,
+      "members": [
+        {
+          "id": "variant_ERLW_4b3e000d31939032e28b",
+          "name": "Imbued Wood (Fernian Ash)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Fernian Ash)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one fire damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_b911c639ac1d6c1e12f2",
+          "name": "Imbued Wood (Irian Rosewood)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Irian Rosewood)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one radiant damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_f8b307531a1dfaa1cd8a",
+          "name": "Imbued Wood (Kythrian Manchineel)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Kythrian Manchineel)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one acid or poison damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_b2f5ef1c6a52216d1fe3",
+          "name": "Imbued Wood (Lamannian Oak)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Lamannian Oak)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one lightning or thunder damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_a904f7545f1c16d7773f",
+          "name": "Imbued Wood (Mabaran Ebony)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Mabaran Ebony)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one necrotic damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_fdea1700b8820878c5b7",
+          "name": "Imbued Wood (Risian Pine)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Risian Pine)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one cold damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_e1f65d96d34cf838afd0",
+          "name": "Imbued Wood (Shavarran Birch)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Shavarran Birch)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one force damage roll of the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_181bbceb880e1d259f7a",
+          "name": "Imbued Wood (Xorian Wenge)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Imbued Wood (Xorian Wenge)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn imbued wood focus is a rod, staff, or wand cut from a tree infused with extraplanar energy. If you're a spellcaster, you can use this item as a spellcasting focus.\n\nWhen you cast a damage-dealing spell using this item as your spellcasting focus, you gain a +1 bonus to one psychic damage roll of the spell.",
+          "textFullyResolved": true
+        }
+      ]
+    },
+    {
+      "id": "group_ERLW_291aff5ae66b89e9c337",
+      "name": "Orb of Shielding",
+      "source": "ERLW",
+      "page": 278,
+      "recordKind": "group",
+      "type": {
+        "name": "Spellcasting Focus",
+        "source": "PHB",
+        "description": "",
+        "code": "SCF"
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "scfType": "arcane",
+        "wondrous": true,
+        "weight": 3
+      },
+      "rulesText": "An orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take damage of the type associated with the orb's material, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0). The materials and their associated damage types are listed in the Orb of Shielding table.\n\nOrb of Shielding\nPlanar Material | Damage Type\nFernian basalt | Fire\nIrian quartz | Radiant\nKythrian Skarn | Acid and poison\nLamannian flint | Lightning and thunder\nMabaran obsidian | Necrotic\nRisian shale | Cold\nShavarran chert | Force\nXorian marble | Psychic",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "variant_ERLW_9afdee403df5ea7ce98c",
+          "name": "Orb of Shielding (Fernian Basalt)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Fernian Basalt)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take fire damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_3b88583d0acfdd07a4fc",
+          "name": "Orb of Shielding (Irian Quartz)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Irian Quartz)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take radiant damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_293d9de79c0143a71661",
+          "name": "Orb of Shielding (Kythrian Skarn)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Kythrian Skarn)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take acid or poison damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_c3b3ee5f44fbda1a3809",
+          "name": "Orb of Shielding (Lamannian Flint)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Lamannian Flint)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take lightning or thunder damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_4a1f47da1ed723349b28",
+          "name": "Orb of Shielding (Mabaran Obsidian)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Mabaran Obsidian)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take necrotic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_8d413cb008b8b49347ab",
+          "name": "Orb of Shielding (Risian Shale)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Risian Shale)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take cold damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_8920a84a6db93255e45e",
+          "name": "Orb of Shielding (Shavarran Chert)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Shavarran Chert)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take force damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        },
+        {
+          "id": "variant_ERLW_ccceaddd7018247bdbf0",
+          "name": "Orb of Shielding (Xorian Marble)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Xorian Marble)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take psychic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0)."
+        }
+      ],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Orb of Shielding\nType: Spellcasting Focus\nRarity: common\nRequires attunement\nWeight: 3 lb.\nSpellcasting focus type: arcane\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take damage of the type associated with the orb's material, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0). The materials and their associated damage types are listed in the Orb of Shielding table.\n\nOrb of Shielding\nPlanar Material | Damage Type\nFernian basalt | Fire\nIrian quartz | Radiant\nKythrian Skarn | Acid and poison\nLamannian flint | Lightning and thunder\nMabaran obsidian | Necrotic\nRisian shale | Cold\nShavarran chert | Force\nXorian marble | Psychic\n\nReferenced item rules\n\nOrb of Shielding (Fernian Basalt)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take fire damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Irian Quartz)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take radiant damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Kythrian Skarn)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take acid or poison damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Lamannian Flint)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take lightning or thunder damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Mabaran Obsidian)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take necrotic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Risian Shale)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take cold damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Shavarran Chert)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take force damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Xorian Marble)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take psychic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nGroup members\n\nOrb of Shielding (Fernian Basalt)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take fire damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Irian Quartz)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take radiant damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Kythrian Skarn)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take acid or poison damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Lamannian Flint)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take lightning or thunder damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Mabaran Obsidian)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take necrotic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Risian Shale)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take cold damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Shavarran Chert)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take force damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).\n\nOrb of Shielding (Xorian Marble)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take psychic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+      "textFullyResolved": true,
+      "members": [
+        {
+          "id": "variant_ERLW_9afdee403df5ea7ce98c",
+          "name": "Orb of Shielding (Fernian Basalt)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Fernian Basalt)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take fire damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_3b88583d0acfdd07a4fc",
+          "name": "Orb of Shielding (Irian Quartz)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Irian Quartz)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take radiant damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_293d9de79c0143a71661",
+          "name": "Orb of Shielding (Kythrian Skarn)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Kythrian Skarn)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take acid or poison damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_c3b3ee5f44fbda1a3809",
+          "name": "Orb of Shielding (Lamannian Flint)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Lamannian Flint)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take lightning or thunder damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_4a1f47da1ed723349b28",
+          "name": "Orb of Shielding (Mabaran Obsidian)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Mabaran Obsidian)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take necrotic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_8d413cb008b8b49347ab",
+          "name": "Orb of Shielding (Risian Shale)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Risian Shale)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take cold damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_8920a84a6db93255e45e",
+          "name": "Orb of Shielding (Shavarran Chert)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Shavarran Chert)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take force damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        },
+        {
+          "id": "variant_ERLW_ccceaddd7018247bdbf0",
+          "name": "Orb of Shielding (Xorian Marble)",
+          "source": "ERLW",
+          "recordKind": "variantTemplate",
+          "description": "Orb of Shielding (Xorian Marble)\nType: Generic Variant\nRarity: common\nRequires attunement\n\nAn orb of shielding is a polished, spherical chunk of crystal or stone aligned to one of the planes of existence. If you're a spellcaster, you can use this orb as a spellcasting focus.\n\nIf you're holding the orb when you take psychic damage, you can use your reaction to reduce the damage by 1d4 (to a minimum of 0).",
+          "textFullyResolved": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "kkw",
+  "sourceCode": "KKW",
+  "monsterCount": 3,
+  "monsters": [
+    {
+      "id": "goblin-gang-member-kkw",
+      "name": "Goblin Gang Member",
+      "source": "kkw",
+      "sourceCode": "KKW",
+      "schemaVersion": "2.0.0",
+      "page": 167,
+      "hp": {
+        "average": 10,
+        "formula": "3d6",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "leather armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "leather armor"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (leather armor)"
+        }
+      ],
+      "acText": "14 (leather armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 8,
+        "dex": 16,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 8
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (goblinoid)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "goblinoid"
+        ]
+      },
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Goblin"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "stealth": "+5"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/KKW/Goblin Gang Member.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Nimble Escape",
+          "entries": [
+            "The goblin can take the Disengage or Hide action as a bonus action on each of its turns."
+          ],
+          "entryBlocks": [
+            "The goblin can take the Disengage or Hide action as a bonus action on each of its turns."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+          ]
+        },
+        {
+          "name": "Light Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Goblin Gang Member",
+        "source": "KKW",
+        "page": 167,
+        "size": [
+          "S"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "goblinoid"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "leather armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 10,
+          "formula": "3d6"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 8,
+        "dex": 16,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 8,
+        "skill": {
+          "stealth": "+5"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 10,
+        "languages": [
+          "Common",
+          "Goblin"
+        ],
+        "cr": "1/4",
+        "trait": [
+          {
+            "name": "Nimble Escape",
+            "entries": [
+              "The goblin can take the Disengage or Hide action as a bonus action on each of its turns."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+            ]
+          },
+          {
+            "name": "Light Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 7 (1d8 + 3) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb",
+          "light crossbow|phb"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "GO"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Goblin Gang Member\n\nSmall humanoid (goblinoid), Neutral Evil\n\nAC: 14 (leather armor)\n\nHP: 10 (3d6)\n\nSpeed: walk 30 ft.\n\nSTR: 8 | DEX: 16 | CON: 10 | INT: 10 | WIS: 10 | CHA: 8\n\nSkills: stealth +5\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Common, Goblin\n\nChallenge: 1/4\n\nTraits\n\nNimble Escape\nThe goblin can take the Disengage or Hide action as a bonus action on each of its turns.\n\nActions\n\nDagger\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.\n\nLight Crossbow\nRanged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 7 (1d8 + 3) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": null,
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": null,
+          "displayText": "Hide"
+        },
+        {
+          "kind": "item",
+          "name": "leather armor",
+          "source": "phb",
+          "displayText": "leather armor"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 3",
+          "displayText": "1d4 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 3",
+          "displayText": "1d8 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "krenko-kkw",
+      "name": "Krenko",
+      "source": "kkw",
+      "sourceCode": "KKW",
+      "schemaVersion": "2.0.0",
+      "page": 168,
+      "hp": {
+        "average": 21,
+        "formula": "6d6",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "chain shirt",
+          "shield"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "chain shirt",
+            "shield"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (chain shirt, shield)"
+        }
+      ],
+      "acText": "17 (chain shirt, shield)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 14,
+        "con": 10,
+        "int": 10,
+        "wis": 8,
+        "cha": 14
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (goblinoid)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "goblinoid"
+        ]
+      },
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 9,
+      "passiveText": "9",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Goblin"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "stealth": "+6",
+        "deception": "+4",
+        "persuasion": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/KKW/Krenko.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/KKW/109-429.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/KKW/109-429.webp"
+          },
+          "width": 1001,
+          "height": 668
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Nimble Escape",
+          "entries": [
+            "Krenko can take the Disengage or Hide action as a bonus action on each of his turns."
+          ],
+          "entryBlocks": [
+            "Krenko can take the Disengage or Hide action as a bonus action on each of his turns."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Krenko makes two attacks with his scimitar."
+          ],
+          "entryBlocks": [
+            "Krenko makes two attacks with his scimitar."
+          ]
+        },
+        {
+          "name": "Scimitar",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage plus 2 (1d4) poison damage.."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage plus 2 (1d4) poison damage.."
+          ]
+        },
+        {
+          "name": "Light Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Redirect Attack",
+          "entries": [
+            "When a creature Krenko can see targets him with an attack, Krenko chooses another goblin within 5 feet of him. The two goblins swap places, and the chosen goblin becomes the target instead."
+          ],
+          "entryBlocks": [
+            "When a creature Krenko can see targets him with an attack, Krenko chooses another goblin within 5 feet of him. The two goblins swap places, and the chosen goblin becomes the target instead."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Krenko",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "KKW",
+        "page": 168,
+        "size": [
+          "S"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "goblinoid"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "chain shirt",
+              "shield"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 21,
+          "formula": "6d6"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 14,
+        "con": 10,
+        "int": 10,
+        "wis": 8,
+        "cha": 14,
+        "skill": {
+          "stealth": "+6",
+          "deception": "+4",
+          "persuasion": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 9,
+        "languages": [
+          "Common",
+          "Goblin"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Nimble Escape",
+            "entries": [
+              "Krenko can take the Disengage or Hide action as a bonus action on each of his turns."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Krenko makes two attacks with his scimitar."
+            ]
+          },
+          {
+            "name": "Scimitar",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage plus 2 (1d4) poison damage.."
+            ]
+          },
+          {
+            "name": "Light Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 6 (1d8 + 2) piercing damage."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Redirect Attack",
+            "entries": [
+              "When a creature Krenko can see targets him with an attack, Krenko chooses another goblin within 5 feet of him. The two goblins swap places, and the chosen goblin becomes the target instead."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "light crossbow|phb",
+          "scimitar|phb"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "GO"
+        ],
+        "damageTags": [
+          "I",
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Krenko\n\nSmall humanoid (goblinoid), Neutral Evil\n\nAC: 17 (chain shirt, shield)\n\nHP: 21 (6d6)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 14 | CON: 10 | INT: 10 | WIS: 8 | CHA: 14\n\nSkills: stealth +6, deception +4, persuasion +4\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 9\n\nLanguages: Common, Goblin\n\nChallenge: 1\n\nTraits\n\nNimble Escape\nKrenko can take the Disengage or Hide action as a bonus action on each of his turns.\n\nActions\n\nMultiattack\nKrenko makes two attacks with his scimitar.\n\nScimitar\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage plus 2 (1d4) poison damage..\n\nLight Crossbow\nRanged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 6 (1d8 + 2) piercing damage.\n\nReactions\n\nRedirect Attack\nWhen a creature Krenko can see targets him with an attack, Krenko chooses another goblin within 5 feet of him. The two goblins swap places, and the chosen goblin becomes the target instead.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": null,
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": null,
+          "displayText": "Hide"
+        },
+        {
+          "kind": "item",
+          "name": "chain shirt",
+          "source": "phb",
+          "displayText": "chain shirt"
+        },
+        {
+          "kind": "item",
+          "name": "shield",
+          "source": "phb",
+          "displayText": "shield"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "loading-rig-kkw",
+      "name": "Loading Rig",
+      "source": "kkw",
+      "sourceCode": "KKW",
+      "schemaVersion": "2.0.0",
+      "page": 170,
+      "hp": {
+        "average": 39,
+        "formula": "6d10 + 6",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (natural armor)"
+        }
+      ],
+      "acText": "18 (natural armor)",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft.",
+        "options": {
+          "walk": 25
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 11,
+        "con": 13,
+        "int": 1,
+        "wis": 3,
+        "cha": 1
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": {
+        "type": "construct"
+      },
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 6,
+      "passiveText": "6",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 60 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/KKW/Loading Rig.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/KKW/Loading Rig.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/KKW/Loading Rig.webp"
+          },
+          "width": 1000,
+          "height": 668
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Antimagic Susceptibility",
+          "entries": [
+            "The rig is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rig must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+          ],
+          "entryBlocks": [
+            "The rig is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rig must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+          ]
+        },
+        {
+          "name": "Unstable",
+          "entries": [
+            "If the rig takes damage, it must succeed on a DC 10 Constitution saving throw or be incapacitated with a speed of 0 until a creature activates it with a successful DC 10 Intelligence (Arcana) check made as an action."
+          ],
+          "entryBlocks": [
+            "If the rig takes damage, it must succeed on a DC 10 Constitution saving throw or be incapacitated with a speed of 0 until a creature activates it with a successful DC 10 Intelligence (Arcana) check made as an action."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The armor makes two melee attacks."
+          ],
+          "entryBlocks": [
+            "The armor makes two melee attacks."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison; psychic"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "blinded; charmed; deafened; exhaustion; frightened; paralyzed; petrified; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Loading Rig",
+        "isNpc": true,
+        "source": "KKW",
+        "page": 170,
+        "size": [
+          "L"
+        ],
+        "type": {
+          "type": "construct"
+        },
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 39,
+          "formula": "6d10 + 6"
+        },
+        "speed": {
+          "walk": 25
+        },
+        "str": 18,
+        "dex": 11,
+        "con": 13,
+        "int": 1,
+        "wis": 3,
+        "cha": 1,
+        "senses": [
+          "blindsight 60 ft. (blind beyond this radius)"
+        ],
+        "passive": 6,
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "conditionImmune": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Antimagic Susceptibility",
+            "entries": [
+              "The rig is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rig must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute."
+            ]
+          },
+          {
+            "name": "Unstable",
+            "entries": [
+              "If the rig takes damage, it must succeed on a DC 10 Constitution saving throw or be incapacitated with a speed of 0 until a creature activates it with a successful DC 10 Intelligence (Arcana) check made as an action."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The armor makes two melee attacks."
+            ]
+          },
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Antimagic Susceptibility"
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Loading Rig\n\nLarge construct, Unaligned\n\nAC: 18 (natural armor)\n\nHP: 39 (6d10 + 6)\n\nSpeed: walk 25 ft.\n\nSTR: 18 | DEX: 11 | CON: 13 | INT: 1 | WIS: 3 | CHA: 1\n\nDamage Immunities: poison; psychic\n\nCondition Immunities: blinded; charmed; deafened; exhaustion; frightened; paralyzed; petrified; poisoned\n\nSenses: blindsight 60 ft. (blind beyond this radius)\n\nPassive Perception: 6\n\nChallenge: 1\n\nTraits\n\nAntimagic Susceptibility\nThe rig is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the rig must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute.\n\nUnstable\nIf the rig takes damage, it must succeed on a DC 10 Constitution saving throw or be incapacitated with a speed of 0 until a creature activates it with a successful DC 10 Intelligence (Arcana) check made as an action.\n\nActions\n\nMultiattack\nThe armor makes two melee attacks.\n\nSlam\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "antimagic field",
+          "source": "PHB",
+          "displayText": "antimagic field",
+          "id": "spell_PHB_e2d975ca8f5a5dd73606",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dispel magic",
+          "source": "PHB",
+          "displayText": "dispel magic",
+          "id": "spell_PHB_be7c2066c6857ac47c67",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Arcana",
+          "source": null,
+          "displayText": "Arcana"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        },
+        {
+          "kind": "condition",
+          "name": "unconscious",
+          "source": null,
+          "displayText": "unconscious"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 4",
+          "displayText": "1d6 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

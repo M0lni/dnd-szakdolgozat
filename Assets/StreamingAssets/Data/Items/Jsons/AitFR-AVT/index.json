@@ -1,0 +1,29 @@
+{
+  "source": "AitFR-AVT",
+  "items": [
+    {
+      "id": "item_AitFR-AVT_b1c3490dc8e3069d8e87",
+      "name": "Chip of Creation",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AitFR-AVT_da1723c6866f78ed0271",
+      "name": "Keystone of Creation",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AitFR-AVT_720a6f94f58517a31818",
+      "name": "Stone of Creation",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

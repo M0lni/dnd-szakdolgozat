@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "source": "BMT",
+  "traitCount": 1,
+  "traits": [
+    {
+      "id": "trait_feat_f88dbee67a599d149862accf",
+      "name": "Cartomancer",
+      "source": "BMT",
+      "kind": "feat",
+      "category": "Feat",
+      "level": 4,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "",
+      "raceSource": "",
+      "subraceName": "",
+      "parentId": "",
+      "parentName": "",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "Level 4 or higher; Spellcasting feature",
+      "featureTypes": [],
+      "page": 49,
+      "entries": [
+        "You have learned to channel your magic through a deck of cards. You can use a card deck as your spellcasting focus, and you gain the following benefits:",
+        {
+          "type": "list",
+          "items": [
+            {
+              "type": "item",
+              "name": "Card Tricks",
+              "entries": [
+                "You learn the Prestidigitation cantrip and can use it to create illusions that duplicate the effects of stage magic. When you use Prestidigitation in this way, you can conceal the verbal and somatic components of the spell as ordinary conversation and card handling."
+              ]
+            },
+            {
+              "type": "item",
+              "name": "Hidden Ace",
+              "entries": [
+                "When you finish a long rest, you can choose one spell from your class's spell list and imbue that spell into a card. The chosen spell must have a casting time of 1 action, and it must be a level for which you have spell slots. The card remains imbued with this spell for 8 hours. While the card is imbued with the spell, you can use a bonus action to flourish the card and cast the spell within. The card then immediately loses its magic."
+              ]
+            }
+          ]
+        }
+      ],
+      "rulesText": "You have learned to channel your magic through a deck of cards. You can use a card deck as your spellcasting focus, and you gain the following benefits:\n\n- Card Tricks\n  You learn the Prestidigitation cantrip and can use it to create illusions that duplicate the effects of stage magic. When you use Prestidigitation in this way, you can conceal the verbal and somatic components of the spell as ordinary conversation and card handling.\n- Hidden Ace\n  When you finish a long rest, you can choose one spell from your class's spell list and imbue that spell into a card. The chosen spell must have a casting time of 1 action, and it must be a level for which you have spell slots. The card remains imbued with this spell for 8 hours. While the card is imbued with the spell, you can use a bonus action to flourish the card and cast the spell within. The card then immediately loses its magic.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [
+        {
+          "level": 4,
+          "spellcastingFeature": true
+        }
+      ],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "additionalSpells": [
+          {
+            "known": {
+              "_": [
+                "prestidigitation#c"
+              ]
+            }
+          }
+        ]
+      },
+      "relatedTraits": [],
+      "relatedSpells": [
+        {
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "name": "Prestidigitation",
+          "source": "PHB",
+          "level": 0,
+          "school": "Transmutation",
+          "description": "Prestidigitation\nCantrip Transmutation\nCasting time: 1 action\nRange: 10 feet\nComponents: V, S\nDuration: Up to 1 hour\n\nThis spell is a minor magical trick that novice spellcasters use for practice. You create one of the following magical effects within range:\n\n- You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n- You instantaneously light or snuff out a candle, a torch, or a small campfire.\n- You instantaneously clean or soil an object no larger than 1 cubic foot.\n- You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n- You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n- You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.\n\nIf you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action."
+        }
+      ],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Cartomancer\nLevel: 4\nPrerequisite: Level 4 or higher; Spellcasting feature\n\nYou have learned to channel your magic through a deck of cards. You can use a card deck as your spellcasting focus, and you gain the following benefits:\n\n- Card Tricks\n  You learn the Prestidigitation cantrip and can use it to create illusions that duplicate the effects of stage magic. When you use Prestidigitation in this way, you can conceal the verbal and somatic components of the spell as ordinary conversation and card handling.\n- Hidden Ace\n  When you finish a long rest, you can choose one spell from your class's spell list and imbue that spell into a card. The chosen spell must have a casting time of 1 action, and it must be a level for which you have spell slots. The card remains imbued with this spell for 8 hours. While the card is imbued with the spell, you can use a bonus action to flourish the card and cast the spell within. The card then immediately loses its magic.\n\nReferenced Spell\nPrestidigitation\nCantrip Transmutation\nCasting time: 1 action\nRange: 10 feet\nComponents: V, S\nDuration: Up to 1 hour\n\nThis spell is a minor magical trick that novice spellcasters use for practice. You create one of the following magical effects within range:\n\n- You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n- You instantaneously light or snuff out a candle, a torch, or a small campfire.\n- You instantaneously clean or soil an object no larger than 1 cubic foot.\n- You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n- You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n- You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.\n\nIf you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action."
+    }
+  ]
+}

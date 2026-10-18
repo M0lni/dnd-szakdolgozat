@@ -1,0 +1,604 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "xge",
+  "sourceCode": "XGE",
+  "monsterCount": 2,
+  "monsters": [
+    {
+      "id": "hound-of-ill-omen-xge",
+      "name": "Hound of Ill Omen",
+      "source": "xge",
+      "sourceCode": "XGE",
+      "schemaVersion": "2.0.0",
+      "page": 50,
+      "hp": {
+        "average": 37,
+        "formula": "5d10 + 10",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (natural armor)"
+        }
+      ],
+      "acText": "14 (natural armor)",
+      "speed": {
+        "walk": 50,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 50 ft.",
+        "options": {
+          "walk": 50
+        }
+      },
+      "abilityScores": {
+        "str": 17,
+        "dex": 15,
+        "con": 15,
+        "int": 3,
+        "wis": 12,
+        "cha": 7
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "monstrosity",
+      "typeText": "monstrosity",
+      "typeDetails": "monstrosity",
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+3",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/XGE/Hound of Ill Omen.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Keen Hearing and Smell",
+          "entries": [
+            "The hound has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+          ],
+          "entryBlocks": [
+            "The hound has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+          ]
+        },
+        {
+          "name": "Pack Tactics",
+          "entries": [
+            "The hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally isn't incapacitated."
+          ],
+          "entryBlocks": [
+            "The hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally isn't incapacitated."
+          ]
+        },
+        {
+          "name": "Cloak of Shadows",
+          "entries": [
+            "The hound appears with a number of temporary hit points equal to half your sorcerer level."
+          ],
+          "entryBlocks": [
+            "The hound appears with a number of temporary hit points equal to half your sorcerer level."
+          ]
+        },
+        {
+          "name": "Incorporeal Movement",
+          "entries": [
+            "The hound can move through other creatures and objects as if they were difficult terrain. The hound takes 5 force damage if it ends its turn inside an object."
+          ],
+          "entryBlocks": [
+            "The hound can move through other creatures and objects as if they were difficult terrain. The hound takes 5 force damage if it ends its turn inside an object."
+          ]
+        },
+        {
+          "name": "Omen Sight",
+          "entries": [
+            "At the start of its turn, the hound automatically knows its target's location. If the target was hidden, it is no longer hidden from the hound."
+          ],
+          "entryBlocks": [
+            "At the start of its turn, the hound automatically knows its target's location. If the target was hidden, it is no longer hidden from the hound."
+          ]
+        },
+        {
+          "name": "Ever at Your Heels",
+          "entries": [
+            "On its turn, it can move only toward its target by the most direct route, and it can use its action only to attack its target. The hound can make opportunity attacks, but only against its target. Additionally, while the hound is within 5 feet of the target, the target has disadvantage on saving throws against any spell you cast. The hound disappears if it is reduced to 0 hit points, if its target is reduced to 0 hit points, or after 5 minutes."
+          ],
+          "entryBlocks": [
+            "On its turn, it can move only toward its target by the most direct route, and it can use its action only to attack its target. The hound can make opportunity attacks, but only against its target. Additionally, while the hound is within 5 feet of the target, the target has disadvantage on saving throws against any spell you cast. The hound disappears if it is reduced to 0 hit points, if its target is reduced to 0 hit points, or after 5 minutes."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Hound of Ill Omen",
+        "source": "XGE",
+        "page": 50,
+        "summonedByClass": "Sorcerer|PHB",
+        "size": [
+          "M"
+        ],
+        "type": "monstrosity",
+        "traitTags": [
+          "Incorporeal Movement",
+          "Keen Senses",
+          "Pack Tactics"
+        ],
+        "hasToken": true,
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 37,
+          "formula": "5d10 + 10"
+        },
+        "speed": {
+          "walk": 50
+        },
+        "str": 17,
+        "dex": 15,
+        "con": 15,
+        "int": 3,
+        "wis": 12,
+        "cha": 7,
+        "skill": {
+          "perception": "+3",
+          "stealth": "+4"
+        },
+        "passive": 13,
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Keen Hearing and Smell",
+            "entries": [
+              "The hound has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+            ]
+          },
+          {
+            "name": "Pack Tactics",
+            "entries": [
+              "The hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally isn't incapacitated."
+            ]
+          },
+          {
+            "name": "Cloak of Shadows",
+            "entries": [
+              "The hound appears with a number of temporary hit points equal to half your sorcerer level."
+            ]
+          },
+          {
+            "name": "Incorporeal Movement",
+            "entries": [
+              "The hound can move through other creatures and objects as if they were difficult terrain. The hound takes 5 force damage if it ends its turn inside an object."
+            ]
+          },
+          {
+            "name": "Omen Sight",
+            "entries": [
+              "At the start of its turn, the hound automatically knows its target's location. If the target was hidden, it is no longer hidden from the hound."
+            ]
+          },
+          {
+            "name": "Ever at Your Heels",
+            "entries": [
+              "On its turn, it can move only toward its target by the most direct route, and it can use its action only to attack its target. The hound can make opportunity attacks, but only against its target. Additionally, while the hound is within 5 feet of the target, the target has disadvantage on saving throws against any spell you cast. The hound disappears if it is reduced to 0 hit points, if its target is reduced to 0 hit points, or after 5 minutes."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+            ]
+          }
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "conditionInflict": [
+          "prone"
+        ],
+        "savingThrowForced": [
+          "strength"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Hound of Ill Omen\n\nMedium monstrosity, Unaligned\n\nAC: 14 (natural armor)\n\nHP: 37 (5d10 + 10)\n\nSpeed: walk 50 ft.\n\nSTR: 17 | DEX: 15 | CON: 15 | INT: 3 | WIS: 12 | CHA: 7\n\nSkills: perception +3, stealth +4\n\nPassive Perception: 13\n\nChallenge: 1\n\nTraits\n\nKeen Hearing and Smell\nThe hound has advantage on Wisdom (Perception) checks that rely on hearing or smell.\n\nPack Tactics\nThe hound has advantage on an attack roll against a creature if at least one of the hound's allies is within 5 feet of the creature and the ally isn't incapacitated.\n\nCloak of Shadows\nThe hound appears with a number of temporary hit points equal to half your sorcerer level.\n\nIncorporeal Movement\nThe hound can move through other creatures and objects as if they were difficult terrain. The hound takes 5 force damage if it ends its turn inside an object.\n\nOmen Sight\nAt the start of its turn, the hound automatically knows its target's location. If the target was hidden, it is no longer hidden from the hound.\n\nEver at Your Heels\nOn its turn, it can move only toward its target by the most direct route, and it can use its action only to attack its target. The hound can make opportunity attacks, but only against its target. Additionally, while the hound is within 5 feet of the target, the target has disadvantage on saving throws against any spell you cast. The hound disappears if it is reduced to 0 hit points, if its target is reduced to 0 hit points, or after 5 minutes.\n\nActions\n\nBite\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        },
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": null,
+          "displayText": "prone"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6 + 3",
+          "displayText": "2d6 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "tiny-servant-xge",
+      "name": "Tiny Servant",
+      "source": "xge",
+      "sourceCode": "XGE",
+      "schemaVersion": "2.0.0",
+      "page": 169,
+      "hp": {
+        "average": 10,
+        "formula": "4d4",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (natural armor)"
+        }
+      ],
+      "acText": "15 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": 30,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft., climb 30 ft.",
+        "options": {
+          "walk": 30,
+          "climb": 30
+        }
+      },
+      "abilityScores": {
+        "str": 4,
+        "dex": 16,
+        "con": 10,
+        "int": 2,
+        "wis": 10,
+        "cha": 1
+      },
+      "size": [
+        "T"
+      ],
+      "sizeText": "Tiny",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 60 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/XGE/Tiny Servant.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison; psychic"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "blinded; charmed; deafened; exhaustion; frightened; paralyzed; petrified; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Tiny Servant",
+        "source": "XGE",
+        "page": 169,
+        "size": [
+          "T"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 10,
+          "formula": "4d4"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "str": 4,
+        "dex": 16,
+        "con": 10,
+        "int": 2,
+        "wis": 10,
+        "cha": 1,
+        "senses": [
+          "blindsight 60 ft. (blind beyond this radius)"
+        ],
+        "passive": 10,
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "conditionImmune": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage."
+            ]
+          }
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Tiny Servant\n\nTiny construct, Unaligned\n\nAC: 15 (natural armor)\n\nHP: 10 (4d4)\n\nSpeed: walk 30 ft., climb 30 ft.\n\nSTR: 4 | DEX: 16 | CON: 10 | INT: 2 | WIS: 10 | CHA: 1\n\nDamage Immunities: poison; psychic\n\nCondition Immunities: blinded; charmed; deafened; exhaustion; frightened; paralyzed; petrified; poisoned\n\nSenses: blindsight 60 ft. (blind beyond this radius)\n\nPassive Perception: 10\n\nActions\n\nSlam\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 3",
+          "displayText": "1d4 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

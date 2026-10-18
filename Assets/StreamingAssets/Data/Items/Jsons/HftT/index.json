@@ -1,0 +1,13 @@
+{
+  "source": "HftT",
+  "items": [
+    {
+      "id": "item_HftT_8a78b4fe911d46d650fb",
+      "name": "Winter's Dark Bite",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

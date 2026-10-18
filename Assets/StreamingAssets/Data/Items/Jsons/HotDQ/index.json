@@ -1,0 +1,53 @@
+{
+  "source": "HotDQ",
+  "items": [
+    {
+      "id": "item_HotDQ_5a3fd916da9681297388",
+      "name": "Black Dragon Mask",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HotDQ_ebbe92b023fa884ed01e",
+      "name": "Dragongleam",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HotDQ_61adb8e66470352adacd",
+      "name": "Hazirawn",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HotDQ_a125974b39cee198f8b7",
+      "name": "Insignia of Claws",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HotDQ_87e0c39fecbedbe50cec",
+      "name": "Tankard of Plenty",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HotDQ_184d1d3b84cd73da77b8",
+      "name": "Wand of Winter",
+      "type": "Wand",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

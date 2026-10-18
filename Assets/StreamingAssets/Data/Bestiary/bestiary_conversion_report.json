@@ -1,0 +1,1759 @@
+{
+  "schemaVersion": "2.0.0",
+  "generator": "dnd-bestiary-offline-converter",
+  "excludedSources": [
+    "EFA",
+    "FRAiF",
+    "FRHoF",
+    "HotB",
+    "NF",
+    "RHW",
+    "UtHftLH",
+    "WttHC",
+    "XDMG",
+    "XMM",
+    "XMtS",
+    "XPHB"
+  ],
+  "inputMonsterCount": 4528,
+  "excludedSourceCounts": {
+    "EFA": 27,
+    "FRAiF": 42,
+    "HotB": 11,
+    "NF": 6,
+    "RHW": 70,
+    "WttHC": 31,
+    "XDMG": 2,
+    "XMM": 503,
+    "XPHB": 15
+  },
+  "issues": [],
+  "missingStats": [
+    {
+      "id": "elzerina-cassalanter-wdh",
+      "name": "Elzerina Cassalanter",
+      "fields": [
+        "HP",
+        "AC",
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ]
+    },
+    {
+      "id": "jenks-wdh",
+      "name": "Jenks",
+      "fields": [
+        "HP",
+        "AC",
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ]
+    },
+    {
+      "id": "nat-wdh",
+      "name": "Nat",
+      "fields": [
+        "HP",
+        "AC",
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ]
+    },
+    {
+      "id": "squiddly-wdh",
+      "name": "Squiddly",
+      "fields": [
+        "HP",
+        "AC",
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ]
+    },
+    {
+      "id": "terenzio-cassalanter-wdh",
+      "name": "Terenzio Cassalanter",
+      "fields": [
+        "HP",
+        "AC",
+        "STR",
+        "DEX",
+        "CON",
+        "INT",
+        "WIS",
+        "CHA"
+      ]
+    }
+  ],
+  "specialHp": [
+    {
+      "id": "aberrant-spirit-tce",
+      "name": "Aberrant Spirit",
+      "text": "40 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "animated-object-huge-phb",
+      "name": "Animated Object (Huge)",
+      "text": "80"
+    },
+    {
+      "id": "animated-object-large-phb",
+      "name": "Animated Object (Large)",
+      "text": "50"
+    },
+    {
+      "id": "animated-object-medium-phb",
+      "name": "Animated Object (Medium)",
+      "text": "40"
+    },
+    {
+      "id": "animated-object-small-phb",
+      "name": "Animated Object (Small)",
+      "text": "25"
+    },
+    {
+      "id": "animated-object-tiny-phb",
+      "name": "Animated Object (Tiny)",
+      "text": "20"
+    },
+    {
+      "id": "animated-staff-wdmm",
+      "name": "Animated Staff",
+      "text": "40"
+    },
+    {
+      "id": "animated-wand-wdmm",
+      "name": "Animated Wand",
+      "text": "20"
+    },
+    {
+      "id": "avatar-of-death-dmg",
+      "name": "Avatar of Death",
+      "text": "half the hit point maximum of its summoner"
+    },
+    {
+      "id": "beast-of-the-land-tce",
+      "name": "Beast of the Land",
+      "text": "5 + five times your ranger level (the beast has a number of Hit Dice [d8s] equal to your ranger level)"
+    },
+    {
+      "id": "beast-of-the-sea-tce",
+      "name": "Beast of the Sea",
+      "text": "5 + five times your ranger level (the beast has a number of Hit Dice [d8s] equal to your ranger level)"
+    },
+    {
+      "id": "beast-of-the-sky-tce",
+      "name": "Beast of the Sky",
+      "text": "4 + four times your ranger level (the beast has a number of Hit Dice [d6s] equal to your ranger level)"
+    },
+    {
+      "id": "bestial-spirit-tce",
+      "name": "Bestial Spirit",
+      "text": "20 (Air only) or 30 (Land and Water only) + 5 for each spell level above 2nd"
+    },
+    {
+      "id": "big-water-slurpent-awm",
+      "name": "Big Water Slurpent",
+      "text": "58"
+    },
+    {
+      "id": "birdsquirrel-awm",
+      "name": "Birdsquirrel",
+      "text": "10"
+    },
+    {
+      "id": "boontu-monkey-awm",
+      "name": "Boontu Monkey",
+      "text": "3"
+    },
+    {
+      "id": "celestial-spirit-tce",
+      "name": "Celestial Spirit",
+      "text": "40 + 10 for each spell level above 5th"
+    },
+    {
+      "id": "construct-spirit-tce",
+      "name": "Construct Spirit",
+      "text": "40 + 15 for each spell level above 4th"
+    },
+    {
+      "id": "crystal-cave-merfolk-awm",
+      "name": "Crystal Cave Merfolk",
+      "text": "11"
+    },
+    {
+      "id": "dancing-item-tce",
+      "name": "Dancing Item",
+      "text": "10 + five times your bard level"
+    },
+    {
+      "id": "dankwood-hag-awm",
+      "name": "Dankwood Hag",
+      "text": "82"
+    },
+    {
+      "id": "deck-defender-bmt",
+      "name": "Deck Defender",
+      "text": "5 + five times your level (the deck defender has a number of Hit Dice [d8s] equal to your level)"
+    },
+    {
+      "id": "draconic-spirit-ftd",
+      "name": "Draconic Spirit",
+      "text": "50 + 10 for each spell level above 5th (the dragon has a number of Hit Dice [d10s] equal to the level of the spell)"
+    },
+    {
+      "id": "drake-companion-ftd",
+      "name": "Drake Companion",
+      "text": "5 + five times your ranger level (the drake has a number of Hit Dice [d10s] equal to your ranger level)"
+    },
+    {
+      "id": "dum-dum-goblin-awm",
+      "name": "Dum-Dum Goblin",
+      "text": "7"
+    },
+    {
+      "id": "dwarf-awm",
+      "name": "Dwarf",
+      "text": "30"
+    },
+    {
+      "id": "elemental-spirit-tce",
+      "name": "Elemental Spirit",
+      "text": "50 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "fey-spirit-tce",
+      "name": "Fey Spirit",
+      "text": "30 + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "fiendish-spirit-tce",
+      "name": "Fiendish Spirit",
+      "text": "50 (Demon only) or 40 (Devil only) or 60 (Yugoloth only) + 15 for each spell level above 6th"
+    },
+    {
+      "id": "great-kroom-purple-worm-awm",
+      "name": "Great Kroom, Purple Worm",
+      "text": "247"
+    },
+    {
+      "id": "halaster-puppet-wdmm",
+      "name": "Halaster Puppet",
+      "text": "8"
+    },
+    {
+      "id": "hangry-otyugh-awm",
+      "name": "Hangry Otyugh",
+      "text": "114"
+    },
+    {
+      "id": "hill-giant-blorbo-awm",
+      "name": "Hill Giant, Blorbo",
+      "text": "105"
+    },
+    {
+      "id": "homunculus-servant-tce",
+      "name": "Homunculus Servant",
+      "text": "1 + your Intelligence modifier + your artificer level (the homunculus has a number of Hit Dice [d4s] equal to your artificer level)"
+    },
+    {
+      "id": "iron-spider-wdmm",
+      "name": "Iron Spider",
+      "text": "80"
+    },
+    {
+      "id": "mechanical-bird-wdh",
+      "name": "Mechanical Bird",
+      "text": "1"
+    },
+    {
+      "id": "meeseeks-rmbre",
+      "name": "Meeseeks",
+      "text": "—(immune to damage)"
+    },
+    {
+      "id": "ras-nsi-toa",
+      "name": "Ras Nsi",
+      "text": "127 (17d8 + 51) reduced to 107; subtract 1 for each day that passes during the adventure"
+    },
+    {
+      "id": "reaper-spirit-bmt",
+      "name": "Reaper Spirit",
+      "text": "40 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "saleeth-the-couatl-awm",
+      "name": "Saleeth the Couatl",
+      "text": "97"
+    },
+    {
+      "id": "shadow-spirit-tce",
+      "name": "Shadow Spirit",
+      "text": "35 + 15 for each spell level above 3rd"
+    },
+    {
+      "id": "steel-defender-tce",
+      "name": "Steel Defender",
+      "text": "2 + your Intelligence modifier + five times your artificer level (the defender has a number of Hit Dice [d8s] equal to your artificer level)"
+    },
+    {
+      "id": "undead-spirit-tce",
+      "name": "Undead Spirit",
+      "text": "30 (Ghostly and Putrid only) or 20 (Skeletal only) + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "wildfire-spirit-tce",
+      "name": "Wildfire Spirit",
+      "text": "5 + five times your druid level"
+    },
+    {
+      "id": "monster_version_a2ecc2c1b242b0b43b211dcb",
+      "name": "Aberrant Spirit (Beholderkin)",
+      "text": "40 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_fe26ac5bf571d58f1cc7ab25",
+      "name": "Aberrant Spirit (Slaad)",
+      "text": "40 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_88bb19d05514d54153308e18",
+      "name": "Aberrant Spirit (Star Spawn)",
+      "text": "40 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_096ef4bc676c2b0826315e01",
+      "name": "Bestial Spirit (Air)",
+      "text": "20 + 5 for each spell level above 2nd"
+    },
+    {
+      "id": "monster_version_cd9c9e75bdf978045d2948dd",
+      "name": "Bestial Spirit (Land)",
+      "text": "30 + 5 for each spell level above 2nd"
+    },
+    {
+      "id": "monster_version_cc4259cfec3da6193ea7a2b3",
+      "name": "Bestial Spirit (Water)",
+      "text": "30 + 5 for each spell level above 2nd"
+    },
+    {
+      "id": "monster_version_346eeb11ffe41e9e21b42438",
+      "name": "Celestial Spirit (Avenger)",
+      "text": "40 + 10 for each spell level above 5th"
+    },
+    {
+      "id": "monster_version_2105c67a3cee168bcdda8d98",
+      "name": "Celestial Spirit (Defender)",
+      "text": "40 + 10 for each spell level above 5th"
+    },
+    {
+      "id": "monster_version_737f6a9b06b05c3c59598bee",
+      "name": "Construct Spirit (Clay)",
+      "text": "40 + 15 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_44a4bf605b300cb0ffc11a9c",
+      "name": "Construct Spirit (Metal)",
+      "text": "40 + 15 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_12f372ce9afbcbb06f6191a5",
+      "name": "Construct Spirit (Stone)",
+      "text": "40 + 15 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_756f92f821487b09e795cb1b",
+      "name": "Draconic Spirit (Chromatic)",
+      "text": "50 + 10 for each spell level above 5th (the dragon has a number of Hit Dice [d10s] equal to the level of the spell)"
+    },
+    {
+      "id": "monster_version_f8c0636c38c8fbe25b418835",
+      "name": "Draconic Spirit (Gem)",
+      "text": "50 + 10 for each spell level above 5th (the dragon has a number of Hit Dice [d10s] equal to the level of the spell)"
+    },
+    {
+      "id": "monster_version_87e7ba0b66b3a8537c00269d",
+      "name": "Draconic Spirit (Metallic)",
+      "text": "50 + 10 for each spell level above 5th (the dragon has a number of Hit Dice [d10s] equal to the level of the spell)"
+    },
+    {
+      "id": "monster_version_b78173351527dd45cd91d696",
+      "name": "Elemental Spirit (Air)",
+      "text": "50 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_35fd1d5bf63039596b07c2dc",
+      "name": "Elemental Spirit (Earth)",
+      "text": "50 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_6148467604e6920230e6ac06",
+      "name": "Elemental Spirit (Fire)",
+      "text": "50 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_d79af25b22b5d1084acf91a3",
+      "name": "Elemental Spirit (Water)",
+      "text": "50 + 10 for each spell level above 4th"
+    },
+    {
+      "id": "monster_version_cd3e1290083b336c4e58b376",
+      "name": "Fey Spirit (Fuming)",
+      "text": "30 + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_d69c4201225cab69b3c43700",
+      "name": "Fey Spirit (Mirthful)",
+      "text": "30 + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_1c4534912ce82bbca6cf541d",
+      "name": "Fey Spirit (Tricksy)",
+      "text": "30 + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_4e72e4fbfb3fe5263ffc1370",
+      "name": "Fiendish Spirit (Demon)",
+      "text": "50 + 15 for each spell level above 6th"
+    },
+    {
+      "id": "monster_version_e348f5d12d1be58047ed9857",
+      "name": "Fiendish Spirit (Devil)",
+      "text": "40 + 15 for each spell level above 6th"
+    },
+    {
+      "id": "monster_version_1c3ac62de0de19a2297dd27f",
+      "name": "Fiendish Spirit (Yugoloth)",
+      "text": "60 + 15 for each spell level above 6th"
+    },
+    {
+      "id": "monster_version_62c4a9d8ad09d86cc8da0db2",
+      "name": "Shadow Spirit (Despair)",
+      "text": "35 + 15 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_4bf65b3cdac66530d95e2273",
+      "name": "Shadow Spirit (Fear)",
+      "text": "35 + 15 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_91701e9eedbf9be06c907779",
+      "name": "Shadow Spirit (Fury)",
+      "text": "35 + 15 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_eb99360334ae5815ca9596c5",
+      "name": "Troll (Loathsome Limb; Severed Arm)",
+      "text": "10"
+    },
+    {
+      "id": "monster_version_a375da5ecb409b07f10e3546",
+      "name": "Troll (Loathsome Limb; Severed Head)",
+      "text": "10"
+    },
+    {
+      "id": "monster_version_2742de3b91f7d0b5771ddd8b",
+      "name": "Troll (Loathsome Limb; Severed Leg)",
+      "text": "10"
+    },
+    {
+      "id": "monster_version_5a65ebe9596ed3e263098a0a",
+      "name": "Undead Spirit (Ghostly)",
+      "text": "30 + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_022dce438d85f4839f64ff6a",
+      "name": "Undead Spirit (Putrid)",
+      "text": "30 + 10 for each spell level above 3rd"
+    },
+    {
+      "id": "monster_version_2e62755535960d0bd4716faf",
+      "name": "Undead Spirit (Skeletal)",
+      "text": "20 + 10 for each spell level above 3rd"
+    }
+  ],
+  "preservedLegacyIds": 3821,
+  "changedIndexStats": {
+    "type": 2122,
+    "hp": 1046,
+    "ac": 991,
+    "cr": 1060
+  },
+  "correctedPortraitPaths": 1318,
+  "portraitLegacyFallbacks": [],
+  "unresolvedSpellReferences": [
+    {
+      "monsterId": "incarnation-of-vibrance-lfl",
+      "kind": "spell",
+      "name": "Blindness/Deafness",
+      "source": "XPHB",
+      "displayText": "Blindness/Deafness",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "incarnation-of-vibrance-lfl",
+      "kind": "spell",
+      "name": "Daylight",
+      "source": "XPHB",
+      "displayText": "Daylight",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "incarnation-of-vibrance-lfl",
+      "kind": "spell",
+      "name": "Druidcraft",
+      "source": "XPHB",
+      "displayText": "Druidcraft",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "incarnation-of-vibrance-lfl",
+      "kind": "spell",
+      "name": "Plant Growth",
+      "source": "XPHB",
+      "displayText": "Plant Growth",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "merrow-doublespeaker-lfl",
+      "kind": "spell",
+      "name": "Command",
+      "source": "XPHB",
+      "displayText": "Command",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "merrow-doublespeaker-lfl",
+      "kind": "spell",
+      "name": "Mage Hand",
+      "source": "XPHB",
+      "displayText": "Mage Hand",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "merrow-doublespeaker-lfl",
+      "kind": "spell",
+      "name": "Minor Illusion",
+      "source": "XPHB",
+      "displayText": "Minor Illusion",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "speaker-devil-abh",
+      "kind": "spell",
+      "name": "Detect Magic",
+      "source": "XPHB",
+      "displayText": "Detect Magic",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "speaker-devil-abh",
+      "kind": "spell",
+      "name": "Detect Thoughts",
+      "source": "XPHB",
+      "displayText": "Detect Thoughts",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "speaker-devil-abh",
+      "kind": "spell",
+      "name": "Dimension Door",
+      "source": "XPHB",
+      "displayText": "Dimension Door",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "speaker-devil-abh",
+      "kind": "spell",
+      "name": "Modify Memory",
+      "source": "XPHB",
+      "displayText": "Modify Memory",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Detect Magic",
+      "source": "XPHB",
+      "displayText": "Detect Magic",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Detect Thoughts",
+      "source": "XPHB",
+      "displayText": "Detect Thoughts",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Dispel Magic",
+      "source": "XPHB",
+      "displayText": "Dispel Magic",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Fireball",
+      "source": "XPHB",
+      "displayText": "Fireball",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Mage Hand",
+      "source": "XPHB",
+      "displayText": "Mage Hand",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Prestidigitation",
+      "source": "XPHB",
+      "displayText": "Prestidigitation",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Scrying",
+      "source": "XPHB",
+      "displayText": "Scrying",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-infernalist-abh",
+      "kind": "spell",
+      "name": "Wall of Fire",
+      "source": "XPHB",
+      "displayText": "Wall of Fire",
+      "id": null,
+      "resolved": false
+    },
+    {
+      "monsterId": "vampire-warden-abh",
+      "kind": "spell",
+      "name": "Compulsion",
+      "source": "XPHB",
+      "displayText": "Compulsion",
+      "id": null,
+      "resolved": false
+    }
+  ],
+  "unknownInlineTags": [],
+  "unknownEntryTypes": [],
+  "imageFilesProvided": false,
+  "imageExistenceVerified": false,
+  "versionsAreInMainIndex": false,
+  "monsterCount": 3821,
+  "versionCount": 315,
+  "sourceCount": 97,
+  "countsBySource": {
+    "AATM": 3,
+    "ABH": 5,
+    "AI": 22,
+    "AWM": 11,
+    "AitFR-DN": 4,
+    "AitFR-FCD": 2,
+    "AitFR-ISF": 2,
+    "AitFR-THP": 3,
+    "BAM": 72,
+    "BGDIA": 53,
+    "BGG": 72,
+    "BMT": 41,
+    "CM": 42,
+    "CRCotN": 67,
+    "CoA": 61,
+    "CoS": 97,
+    "DC": 5,
+    "DIP": 6,
+    "DMG": 3,
+    "DSotDQ": 58,
+    "DitLCoT": 1,
+    "DoD": 1,
+    "DoSI": 10,
+    "EGW": 48,
+    "ERLW": 41,
+    "ESK": 3,
+    "FTD": 85,
+    "GGR": 79,
+    "GoS": 57,
+    "GotSF": 1,
+    "HAT-TG": 7,
+    "HftT": 3,
+    "HoL": 4,
+    "HotDQ": 23,
+    "IDRotF": 82,
+    "IMR": 26,
+    "JttRC": 71,
+    "KKW": 3,
+    "KftGV": 57,
+    "LFL": 8,
+    "LLK": 13,
+    "LMoP": 9,
+    "LR": 6,
+    "LRDT": 2,
+    "LoX": 15,
+    "MCV1SC": 10,
+    "MCV2DC": 11,
+    "MCV3MC": 5,
+    "MCV4EC": 25,
+    "MFF": 18,
+    "MGELFT": 6,
+    "MM": 450,
+    "MOT": 51,
+    "MPMM": 261,
+    "MPP": 54,
+    "MTF": 140,
+    "MaBJoV": 56,
+    "MisMV1": 6,
+    "NRH-ASS": 1,
+    "NRH-AT": 3,
+    "NRH-AVitW": 2,
+    "NRH-AWoL": 1,
+    "NRH-CoI": 3,
+    "NRH-TCMC": 2,
+    "OoW": 17,
+    "OotA": 103,
+    "PHB": 5,
+    "PSA": 24,
+    "PSD": 7,
+    "PSI": 20,
+    "PSK": 27,
+    "PSX": 47,
+    "PSZ": 43,
+    "PaBTSO": 56,
+    "PotA": 59,
+    "QftIS": 49,
+    "RMBRE": 9,
+    "RoT": 25,
+    "RtG": 2,
+    "SADS": 1,
+    "SCC": 47,
+    "SDW": 6,
+    "SKT": 105,
+    "SLW": 7,
+    "TCE": 20,
+    "TTP": 5,
+    "TftYP": 133,
+    "ToA": 89,
+    "ToFW": 19,
+    "VD": 1,
+    "VEoR": 69,
+    "VGM": 143,
+    "VRGR": 35,
+    "WBtW": 52,
+    "WDH": 95,
+    "WDMM": 110,
+    "XGE": 2
+  },
+  "copyRecordsResolved": {
+    "legendaryGroup": 16,
+    "monsterFluff": 1088,
+    "monster": 1124,
+    "monsterTemplate": 3
+  },
+  "templateApplications": 208,
+  "modificationsApplied": {
+    "appendArr": 530,
+    "prependArr": 1077,
+    "replaceTxt": 10490,
+    "replaceArr": 255,
+    "appendIfNotExistsArr": 231,
+    "removeArr": 84,
+    "addSenses": 113,
+    "addSkills": 44,
+    "replaceSpells": 14,
+    "setProp": 5,
+    "addSpells": 31,
+    "removeSpells": 1,
+    "insertArr": 1,
+    "scalarMultProp": 26,
+    "prefixSuffixStringProp": 26,
+    "scalarAddProp": 52,
+    "scalarAddHit": 156,
+    "scalarAddDc": 156,
+    "maxSize": 26,
+    "scalarMultXp": 26,
+    "renameArr": 33
+  },
+  "inlineTagsProcessed": {
+    "skill": 4011,
+    "condition": 21065,
+    "atk": 19529,
+    "hit": 21973,
+    "h": 19622,
+    "damage": 33433,
+    "dc": 19903,
+    "recharge": 2676,
+    "spell": 54483,
+    "i": 281,
+    "creature": 3241,
+    "status": 1069,
+    "hitYourSpellAttack": 150,
+    "item": 3550,
+    "quickref": 850,
+    "style": 62,
+    "dice": 4076,
+    "action": 1381,
+    "sense": 1480,
+    "b": 360,
+    "book": 417,
+    "note": 234,
+    "chance": 727,
+    "adventure": 128,
+    "background": 24,
+    "filter": 81,
+    "variantrule": 246,
+    "link": 14,
+    "hazard": 25,
+    "table": 63,
+    "hom": 51,
+    "cult": 122,
+    "feat": 5,
+    "reward": 22,
+    "deity": 62,
+    "disease": 15,
+    "footnote": 3,
+    "deck": 2,
+    "atkr": 57,
+    "actSave": 36,
+    "actSaveFail": 36,
+    "language": 2,
+    "actSaveSuccess": 18,
+    "object": 2,
+    "race": 2,
+    "actSaveSuccessOrFail": 3,
+    "actTrigger": 3,
+    "actResponse": 3,
+    "skillCheck": 36
+  },
+  "entryTypesProcessed": {
+    "entries": 10522,
+    "inset": 306,
+    "section": 866,
+    "insetReadaloud": 198,
+    "quote": 568,
+    "list": 829,
+    "item": 1414,
+    "table": 359,
+    "itemSub": 211,
+    "spellcasting": 12,
+    "variantInner": 3,
+    "variantSub": 6,
+    "image": 1
+  },
+  "referencedSpellRuleCount": 377,
+  "sourceFiles": [
+    {
+      "path": "bestiary/bestiary-aatm.json",
+      "sha256": "3aab6b6d2c4b622a06bedab71e7753b4ee226de389d3fbbfaa3cf60d187fe349"
+    },
+    {
+      "path": "bestiary/bestiary-abh.json",
+      "sha256": "a5974e7da78c4b7bcf0a6b2e556b37390a0d87f48d95faf49b417be9770cc7d4"
+    },
+    {
+      "path": "bestiary/bestiary-ai.json",
+      "sha256": "af4594893c0f4c1e70292ee3242021df8a0a9fd2720064d45c22086b3d8843de"
+    },
+    {
+      "path": "bestiary/bestiary-aitfr-dn.json",
+      "sha256": "f98f3c7945957dbdd2b128893f950c0131d6d33caeddfe92722b0db83b6a9041"
+    },
+    {
+      "path": "bestiary/bestiary-aitfr-fcd.json",
+      "sha256": "ff00f2f5557b84344681db7e31e5934ed9d7102943382a2288316bdc8c217217"
+    },
+    {
+      "path": "bestiary/bestiary-aitfr-isf.json",
+      "sha256": "0e09174022b530e966151082155699ad11ff50c86b23611f48b20b5b298aabbc"
+    },
+    {
+      "path": "bestiary/bestiary-aitfr-thp.json",
+      "sha256": "1be4e6a35851ccb13934db1ec6a5a8a27ed1619655f43a29f3d5711890c400b0"
+    },
+    {
+      "path": "bestiary/bestiary-awm.json",
+      "sha256": "f2716922a6f806b7804c094421ae7cf326c031fd84ea120c96a632077e6a08eb"
+    },
+    {
+      "path": "bestiary/bestiary-bam.json",
+      "sha256": "c759e4e6ebfd3076aa743320b17a893df172cd7a73a5571a099d15eb8cfe9015"
+    },
+    {
+      "path": "bestiary/bestiary-bgdia.json",
+      "sha256": "4f9f0b0bb8663c887a676e2a7082d6be1afcbe302ac6698fc43735deb56ed261"
+    },
+    {
+      "path": "bestiary/bestiary-bgg.json",
+      "sha256": "f17a63bbc820ba4ccf5d8f5ccd0f4d3bdc8dfb2483c48305881272b649e52f25"
+    },
+    {
+      "path": "bestiary/bestiary-bmt.json",
+      "sha256": "4456fc28bb8678fa2d6bfa59e363bdde8c5892e0f5c8d6eaa12461a052801b58"
+    },
+    {
+      "path": "bestiary/bestiary-cm.json",
+      "sha256": "44691ec9607f2ef149979e38b51649c3d936eac963b87179f3ba8bb49e4986a1"
+    },
+    {
+      "path": "bestiary/bestiary-coa.json",
+      "sha256": "b7c5022009e5c369ef2cd471d66390aa0d4aa92412256e3cc2b43f20c49d2ffc"
+    },
+    {
+      "path": "bestiary/bestiary-cos.json",
+      "sha256": "2e22fdb86ca79cedf3636ad4b626b3d5d1419baed06c414c7f2211c149412f40"
+    },
+    {
+      "path": "bestiary/bestiary-crcotn.json",
+      "sha256": "8f5ea0f5a49d8ee76b6ea928466f6eea0488b969e902972e16b7975f83175ef1"
+    },
+    {
+      "path": "bestiary/bestiary-dc.json",
+      "sha256": "bd8c172ee55d7c4026c1c17909da49f61362a92a11d0637d14ee84715e39095f"
+    },
+    {
+      "path": "bestiary/bestiary-dip.json",
+      "sha256": "3f4c8d6520c98f4e4b64ac19b01eb23cb95c918b406655e5427ef7a47b7f00b4"
+    },
+    {
+      "path": "bestiary/bestiary-ditlcot.json",
+      "sha256": "a7438685c8aba37467f72bdcd1ea0a6ad954c695e18c9567f957e5518b7a1ed8"
+    },
+    {
+      "path": "bestiary/bestiary-dmg.json",
+      "sha256": "a9123613f5f214cbd36f215bef11d0eeb7b5620ee65409830c68a8b9897c85ac"
+    },
+    {
+      "path": "bestiary/bestiary-dod.json",
+      "sha256": "e1b0cd07f45f1df56ba4fdd98723136ee57c860246e4a30e3382db7ee13382b8"
+    },
+    {
+      "path": "bestiary/bestiary-dosi.json",
+      "sha256": "bcd21180bf0a6d4beaa3bc74fcb2a992d79b4da28301cf649c4a1222a35049f0"
+    },
+    {
+      "path": "bestiary/bestiary-dsotdq.json",
+      "sha256": "ebf90d43145593967a96eb0a5870cf9baf63f0df75036d8bc626468eee353f6d"
+    },
+    {
+      "path": "bestiary/bestiary-efa.json",
+      "sha256": "2a599b4a5c92c5361029bbda30924fadbb75e0c6375c48f6c1c8eb6c506c8c21"
+    },
+    {
+      "path": "bestiary/bestiary-egw.json",
+      "sha256": "427828ae77bc4fd924b2c2747e3c11d843d36653d98c089d27c59fc40293314e"
+    },
+    {
+      "path": "bestiary/bestiary-erlw.json",
+      "sha256": "246edf1e77ea5d476f9c44602dd5de96ba32c15fe7db35b68ec3aa37b2494d1f"
+    },
+    {
+      "path": "bestiary/bestiary-esk.json",
+      "sha256": "55b97bf34f8957e019a363093a75edb0c91da665d4add473e61a8f25bdff1cdf"
+    },
+    {
+      "path": "bestiary/bestiary-fraif.json",
+      "sha256": "42a61170f9b8abbc04a0cac2cab1dc8b953a67a365917d97102bd74c33aa75f9"
+    },
+    {
+      "path": "bestiary/bestiary-ftd.json",
+      "sha256": "abec3eb182fb5e2c2d5fbe9b6c73d165c51775f016a2bbc61688ab4edad57823"
+    },
+    {
+      "path": "bestiary/bestiary-ggr.json",
+      "sha256": "ab02e617600f811306364a2bd53302ee525ec08320689a175aa52b4986e03a06"
+    },
+    {
+      "path": "bestiary/bestiary-gos.json",
+      "sha256": "5d2c662d4fa4050b4e7eca18f000a4e4f5b65345ba04c097072dbd592123b57c"
+    },
+    {
+      "path": "bestiary/bestiary-gotsf.json",
+      "sha256": "e3f43afa6f8f3d47987590f9955ce79980a564ad9b2c188c6bccaf84d08fbb4a"
+    },
+    {
+      "path": "bestiary/bestiary-hat-tg.json",
+      "sha256": "a2fcb79425f0f60b852cdad8c0f04409974fad98834f05b931165af121c0a477"
+    },
+    {
+      "path": "bestiary/bestiary-hftt.json",
+      "sha256": "b78204626e8389985bd925b7e8d33011927563e034f237ed5048d47ff9753329"
+    },
+    {
+      "path": "bestiary/bestiary-hol.json",
+      "sha256": "bd15c65e3bb9c6a3ba4ff0de372a491a89f57dcee73df924a278a2a91748a489"
+    },
+    {
+      "path": "bestiary/bestiary-hotb.json",
+      "sha256": "069be0fe6d153f6655f98c3d7128b6bb0b0ce2b0aa75daf74056e56db67473b2"
+    },
+    {
+      "path": "bestiary/bestiary-hotdq.json",
+      "sha256": "7416bc79e78819d732876bded3453df49f88c48c414617d3f4986ee806149cf3"
+    },
+    {
+      "path": "bestiary/bestiary-idrotf.json",
+      "sha256": "e91b0df3fc83223f1c8e4f3deef6fbd501a346ea3d8de8bd518d10671066ca9a"
+    },
+    {
+      "path": "bestiary/bestiary-imr.json",
+      "sha256": "ff126c356ebfa9c73f0bcb61be0e09618a989f2e4b0c9a9dac65790955ce1e14"
+    },
+    {
+      "path": "bestiary/bestiary-jttrc.json",
+      "sha256": "f766971419cdf9d3f8b89fef83a8737aa2237433ef4367a18a167ea88dc626d3"
+    },
+    {
+      "path": "bestiary/bestiary-kftgv.json",
+      "sha256": "773e3819cdc2e285bf21fe291bc052cca0ab1f577921d1cd1c7e971f9263ba4b"
+    },
+    {
+      "path": "bestiary/bestiary-kkw.json",
+      "sha256": "fd74d52ef6f1d79f474cf006be8c62edd7d97ebc5977a8cc7db43fe63c564f6d"
+    },
+    {
+      "path": "bestiary/bestiary-lfl.json",
+      "sha256": "55b94d3db16f66a1dc153c9db9af4c77b0e1d370ac2597ee7bc7cbdc676f0796"
+    },
+    {
+      "path": "bestiary/bestiary-llk.json",
+      "sha256": "fbef27a18c2c0b8de8b6616c760869b12a19d6bf03a69428cae2d614932979a3"
+    },
+    {
+      "path": "bestiary/bestiary-lmop.json",
+      "sha256": "ec471da3ea05e8c1d525b6df2424419a26532dd72d5672bda8eebf977252efe1"
+    },
+    {
+      "path": "bestiary/bestiary-lox.json",
+      "sha256": "61cd9029ed6132dde160f4d49cd043aab663d05d0ba059208b6249121b473a99"
+    },
+    {
+      "path": "bestiary/bestiary-lr.json",
+      "sha256": "b5df2e40ed1e1c7419fa9ef865c9134414e28df00aac7abb2f43ddad0d4933a0"
+    },
+    {
+      "path": "bestiary/bestiary-lrdt.json",
+      "sha256": "d6b04cd260fd967e3bdb136fbed7221e777efb9e4b21bd4f6ad0dc3d96c924ac"
+    },
+    {
+      "path": "bestiary/bestiary-mabjov.json",
+      "sha256": "4a70a670a67dbfae051486358406d2f81748a089129d06055237c0a0d0966a47"
+    },
+    {
+      "path": "bestiary/bestiary-mcv1sc.json",
+      "sha256": "0b9a031e3687f41133d196686b3f81630e6f798b48d756260e582c74aedc58e3"
+    },
+    {
+      "path": "bestiary/bestiary-mcv2dc.json",
+      "sha256": "0c6f1ad1c75cd1fb9f6d1b29e9b8dab9baabeb1c1eecd48bbc24b2071fe53858"
+    },
+    {
+      "path": "bestiary/bestiary-mcv3mc.json",
+      "sha256": "b58b667b8e877cb5314caba5ce43271a9e938e84592dcc25cfaa792a09ead02e"
+    },
+    {
+      "path": "bestiary/bestiary-mcv4ec.json",
+      "sha256": "c0ce6c466d165bb4d3d5f0010229209f4cad25ebd1263cf40b5802ccd0f0a916"
+    },
+    {
+      "path": "bestiary/bestiary-mff.json",
+      "sha256": "8bd66883e41fd859386d88662a42627507fd559d99d76e374f4a229c7bcc88aa"
+    },
+    {
+      "path": "bestiary/bestiary-mgelft.json",
+      "sha256": "4457231a0a147dcd83d656c6dcb92627fa55b92d89851c0fceb9a63c845a7a03"
+    },
+    {
+      "path": "bestiary/bestiary-mismv1.json",
+      "sha256": "1c9149d470bc77371872441dd8c01404edcbe80871380f913fb35d043123f170"
+    },
+    {
+      "path": "bestiary/bestiary-mm.json",
+      "sha256": "5c264a4bb5e017da16a5095cc693831263ed4a81bfa8d8162e8699d0d8931187"
+    },
+    {
+      "path": "bestiary/bestiary-mot.json",
+      "sha256": "bd53d4c2510eec95de90f945e6378c96027a29868f7e525ae54a9c27ba4e16fc"
+    },
+    {
+      "path": "bestiary/bestiary-mpmm.json",
+      "sha256": "35b1db3db2b23641432edd4b6050e935c1dec5367dc1d52ba164eb067d5e5433"
+    },
+    {
+      "path": "bestiary/bestiary-mpp.json",
+      "sha256": "02deed7453b129b2461fad442037da98ae2163c662faaa29e9b9d0f1862cabe0"
+    },
+    {
+      "path": "bestiary/bestiary-mtf.json",
+      "sha256": "f7a05ae9b4a851539f270359dc70b97e8ab85e20c90880958f89cadd51f56d66"
+    },
+    {
+      "path": "bestiary/bestiary-nf.json",
+      "sha256": "78dc28d4c56d6c130af351b33565b4e269dd8fa7a72b3f8bad3505d07ce5c0ec"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-ass.json",
+      "sha256": "cf974eb2ed5af9d585b475678a53a5de0c6552de41df85027c53c691d7130572"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-at.json",
+      "sha256": "37e16a131d4497acdefa2e5eb7ed46d1322e170829ecbabc0fac1f6ee3846b42"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-avitw.json",
+      "sha256": "3f413bf82f6a6efe0a90e3986283df3ea3092f52590e29cd55bc9853a0b2a4d0"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-awol.json",
+      "sha256": "db08d191c38569e32e4757961bac4e4f88b543af60adf3b36239354378f070a0"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-coi.json",
+      "sha256": "fdeae9107b8de28bc7440d6fb9aaf9e071ce7251cffcdf184eb6f0cbcd03ec36"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-tcmc.json",
+      "sha256": "c03465781f9b5b86eff05dca10e3e6f0275212d258a9a141c1080b8fbdc94cd5"
+    },
+    {
+      "path": "bestiary/bestiary-nrh-tlt.json",
+      "sha256": "0187ca6832d90ef37d5ac4b6e1e00b9e6d72d23d0167d0cc05974c0af27e04f9"
+    },
+    {
+      "path": "bestiary/bestiary-oota.json",
+      "sha256": "82d156c61c605482bfc78264ce05f655f639c21207f118c8cdeb3d397695b00c"
+    },
+    {
+      "path": "bestiary/bestiary-oow.json",
+      "sha256": "7464f020def86167e65c4a9734604c742b87257b0d91ab81483c379c31bda456"
+    },
+    {
+      "path": "bestiary/bestiary-pabtso.json",
+      "sha256": "9948c796ce59b51f4a9fde21395be45a2c297cb5ce771b089f12a9b91674ff7f"
+    },
+    {
+      "path": "bestiary/bestiary-phb.json",
+      "sha256": "00608adf2424c8787f5ef6fdd071e2759312280e64734a13da888422c9d28c2a"
+    },
+    {
+      "path": "bestiary/bestiary-pota.json",
+      "sha256": "f714a877c1f9ad98933c370fb40820fef0bd22c10aaea8b651f50d23d5ffdb63"
+    },
+    {
+      "path": "bestiary/bestiary-ps-a.json",
+      "sha256": "29193531caeb2007cda75c0b790093c7e2d6cba269887e29777479763e22dc68"
+    },
+    {
+      "path": "bestiary/bestiary-ps-d.json",
+      "sha256": "5ec92f49ba6be2c6e5e7c85a8ff5133d9ad868d1ba5386ad1fb4fbce6e541d4e"
+    },
+    {
+      "path": "bestiary/bestiary-ps-i.json",
+      "sha256": "771a54d46094d8baf192eb3e5dc8da027387730bba287607b2e77595bf7bc1e3"
+    },
+    {
+      "path": "bestiary/bestiary-ps-k.json",
+      "sha256": "a4022278c9d42ab0f5dc51616bc7f9c962e51eb4202131e7c8505347bcf3545d"
+    },
+    {
+      "path": "bestiary/bestiary-ps-x.json",
+      "sha256": "33d76db511bdd7da41528a17ce0a6ea17c86f5716b28bfcd683052e64a98ead1"
+    },
+    {
+      "path": "bestiary/bestiary-ps-z.json",
+      "sha256": "37712dfc64824d7fd85ff2119719a61d75da91ebb9852b04c2f61813c9ee7272"
+    },
+    {
+      "path": "bestiary/bestiary-qftis.json",
+      "sha256": "f6cd5ad50f3bf63dde5eca64f8d1095bd5abbed471f9d374cd27a17fe5913bee"
+    },
+    {
+      "path": "bestiary/bestiary-rhw.json",
+      "sha256": "c4543032bb7b8567e268ed2954b13a7437751e60f58e5756f2cead6a460d1c78"
+    },
+    {
+      "path": "bestiary/bestiary-rmbre.json",
+      "sha256": "9e5340c41e4e27e113e95cfe2bbd723613e57a8c8f99dd6888e6199bec635c56"
+    },
+    {
+      "path": "bestiary/bestiary-rot.json",
+      "sha256": "70e0a01940c56651b0babc11a63c5b2f96f6f0afd9c3abdb4c7a03c46b64225b"
+    },
+    {
+      "path": "bestiary/bestiary-rtg.json",
+      "sha256": "ccefab0ae3330a549a2e2c124bb1344d26ea804af28e5fe1a85fabf802a58d6c"
+    },
+    {
+      "path": "bestiary/bestiary-sads.json",
+      "sha256": "b9e82ae8ad182d448209e7d1d10128b968f0baff4cb35efff7c319dbfc7bcdf3"
+    },
+    {
+      "path": "bestiary/bestiary-scc.json",
+      "sha256": "f0b9ac98bd68551390b8f5991e5ceb1286d6ac5f2c4542afb1f4377606db1b3c"
+    },
+    {
+      "path": "bestiary/bestiary-sdw.json",
+      "sha256": "d13d2848476bc43158e11716289e700dc7b4bb54dadb21f2e3a2708fa1b844c7"
+    },
+    {
+      "path": "bestiary/bestiary-skt.json",
+      "sha256": "e65037f644ef967b1f5303c6daa51453678c4de6bf3940f1832f71eebdc9700c"
+    },
+    {
+      "path": "bestiary/bestiary-slw.json",
+      "sha256": "e2aba1b411bf27f5c75b76ee28e5f61ab8315a8d571259c2ec3dda578758ca3b"
+    },
+    {
+      "path": "bestiary/bestiary-tce.json",
+      "sha256": "dd45117046b7fa0653ee13d4bb9a22c9b3b65fc052425589091f7b2eb6649326"
+    },
+    {
+      "path": "bestiary/bestiary-tftyp.json",
+      "sha256": "8330dfe9ffca0f7789397648e87a99fdc33923a70f6978008fa4339b92e9337f"
+    },
+    {
+      "path": "bestiary/bestiary-toa.json",
+      "sha256": "af868f17fc4deab2d7b4aa38de083531ce9d51d48f23b84d21e3c811123414d7"
+    },
+    {
+      "path": "bestiary/bestiary-tofw.json",
+      "sha256": "58f583bfd4bc36db747e71871a3efecfe41fcf27d7134477a8686c6f95892400"
+    },
+    {
+      "path": "bestiary/bestiary-ttp.json",
+      "sha256": "d0b03b6d686ca859d309d0dddbc171f76360846d633e2c91de0afd1611a0380b"
+    },
+    {
+      "path": "bestiary/bestiary-vd.json",
+      "sha256": "4fa48515891ada4929b3422971da4d6edcd99a663d511ac705dfc5ecb154fafd"
+    },
+    {
+      "path": "bestiary/bestiary-veor.json",
+      "sha256": "9c8a82266d704104876f6776a62f1c484a84a8c8293536b7e9bbc091882d4e99"
+    },
+    {
+      "path": "bestiary/bestiary-vgm.json",
+      "sha256": "063069c9beadb2cd0833f0fed01665fcd0bb6471f09b8ba4d229e0b74b738ccb"
+    },
+    {
+      "path": "bestiary/bestiary-vrgr.json",
+      "sha256": "e8ab09ef126c90cdee9d6b56d5908adcac3b954455be94895eedd19708231e96"
+    },
+    {
+      "path": "bestiary/bestiary-wbtw.json",
+      "sha256": "08a31a8ef77c775cf2d6743a0f48f3c01f3580fdb347d9ec5052b3e0526293b1"
+    },
+    {
+      "path": "bestiary/bestiary-wdh.json",
+      "sha256": "844ca784ee70d3505d7e3d30a1dcd7aa927009c89951acc0af9b0f4070fd930f"
+    },
+    {
+      "path": "bestiary/bestiary-wdmm.json",
+      "sha256": "d711fda9c1ef2209781dad63f8eec9e3c8efdbede0a77892ac7f57767620c6a9"
+    },
+    {
+      "path": "bestiary/bestiary-wtthc.json",
+      "sha256": "dca35a601f8240f91932007cd9c9ce57d1b1b85011b831a723f7f898fe0f7ce2"
+    },
+    {
+      "path": "bestiary/bestiary-xdmg.json",
+      "sha256": "c5845a10246ffbfd46b17412b96e5ccda512c5faf18e29382c7875ff319466fe"
+    },
+    {
+      "path": "bestiary/bestiary-xge.json",
+      "sha256": "953b8c12b160076ac7776d06e3503ef18b9d7fd9b745c058678093689bafa74c"
+    },
+    {
+      "path": "bestiary/bestiary-xmm.json",
+      "sha256": "773ac2633bb757beb78a0f5a302bc4fbd5e8f6bd65765847de3f2d8e9de4e4f8"
+    },
+    {
+      "path": "bestiary/bestiary-xphb.json",
+      "sha256": "c6dbf9faf163e1ec2599b08b1af0f31b4977117ed5f88b4b8a3566714125191a"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-aatm.json",
+      "sha256": "d02fc11eb1fca7178364a020d269786e8b06ed9ba0cff3b811e77fa687dd8e13"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-abh.json",
+      "sha256": "671a97fa9430efeb037998cf35da12ca0469a047d7dbc2e2b90630734eea249f"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ai.json",
+      "sha256": "da2447d6a82fd2c4ea49c5a2d03ec9847eb950c8906df7e0b018c4d69b9ea8ca"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-aitfr-dn.json",
+      "sha256": "63c2dd7bf352c284b42deff47a2aa27c61c8c28af40841872c52ffcbfc61cf32"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-aitfr-fcd.json",
+      "sha256": "506f04999a0af7479d7002a21089585efe8f899abd96d137571ad5eb3087f33a"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-aitfr-isf.json",
+      "sha256": "9872d18389bc9a86f8241a26398896509423547d6d05bdaf851f4b5e68e3c1d5"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-aitfr-thp.json",
+      "sha256": "3fcd98b9177a303f347ad2d0c1495b0d0ab14c702b201dc7af19b4a8fe459262"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-awm.json",
+      "sha256": "a67df123d28d5e5ed97ee9b1f2726e221e6c0fe79b3df81a1937522d967a191b"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-bam.json",
+      "sha256": "fe448e88145f56f351bf0317a2433abe8f7eb7f4de81519eddc403b4ab1fa4e1"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-bgdia.json",
+      "sha256": "59711cd4240f41ea76761d4939daf4e767b4e0c73ca53768be199bfde306f8fb"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-bgg.json",
+      "sha256": "b13b87d671e646890dc4416fad15a28e13e0e408d70d6f77d8e20b538c3a3ed2"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-bmt.json",
+      "sha256": "4943dafef5a0894922e77b4c09f96f1d02624fdb813f1b3eac536b8e73438ed9"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-cm.json",
+      "sha256": "18d6adb0faa99928013925048063b66234e49828f8e6bf345009aabf77818218"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-coa.json",
+      "sha256": "be7a8b159db10c5a05e4c18c8e246b55487db91b32c6b485d5d40971bb92d6ba"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-cos.json",
+      "sha256": "f5e3a727f82e273e07f7d6a6187561a880136cd4c8a7e792766305974c7a70dc"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-crcotn.json",
+      "sha256": "bc9f9cf86e35efb03b2918c9f73709a7344a5d029761c7ecb336d54b363c8a39"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-dc.json",
+      "sha256": "9b21ca8cdd683c1050ac342cbee9217ab02e5cb06aeb7eeb315aac359ce05926"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-dip.json",
+      "sha256": "9c8a45cf8a397461fff0ce5e857b4942a67eb49b9a56d9a42be8e57028bf0f54"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ditlcot.json",
+      "sha256": "244335048c289b61b945c03c616d460c1456bddb414abbb012c04c28e8618df8"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-dmg.json",
+      "sha256": "c3133073434258091e58f19f45e42c29392787456f33f9e841adb040fb996484"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-dod.json",
+      "sha256": "3078f905809c99529ec1d26dbd1bbd82f4bf75c605e962d321a2eb8c8f8432ff"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-dosi.json",
+      "sha256": "f01393acca4203acf9810e26293799c4828ecb9ec01e22de82ef776e7bb20034"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-dsotdq.json",
+      "sha256": "3f807e8d53a7d7b32b0ce4b0c0dfc1ad6b5fa5025dd239a0b50d725ddfbfdb1c"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-efa.json",
+      "sha256": "6c6236d4854b4ca6b699365151d1bf13d7715e5ce7ac57b5bbeab14d480e9470"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-egw.json",
+      "sha256": "0b0397fa86b75e32b7933478d56d289cbc3cca7c0ea9a507367ed648d71d2625"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-erlw.json",
+      "sha256": "c56e462d3481f0dc7109be829b1baeb67c945ff858b8fce865663409d33950ea"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-fraif.json",
+      "sha256": "0b6d6ea025c6fe30502738e43a96b3911acaf92fd91d2c8090b404932d2045e4"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ftd.json",
+      "sha256": "af790f2580bc5bdc0671ccfe925119144cd11e8e797fc88681014556a3fb4e40"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ggr.json",
+      "sha256": "cc695d68a3637ed3a4402376e773745abe998a0b88981f276bde2a85b9a6085f"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-gos.json",
+      "sha256": "a604044cfe54c328b88fc790cd590df4feb80be752edcb8d3abd052fe6212908"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-hat-tg.json",
+      "sha256": "7f82c7ea44931364a2ec57c122f47329d482a45b996ca9ed49bd901dc02d38fc"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-hftt.json",
+      "sha256": "9100260e686642c188dccac7bbc0ae59288112e9f8a9b084f8ec6faa75ef5ba5"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-hotb.json",
+      "sha256": "db974dd46fc7be187aaa5e1fc13372872b72cce8bc7a07fb06a43b79e77dedda"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-hotdq.json",
+      "sha256": "273ab5dbae367732d7727f8d334f4e1f89545bc7648217115026252a605e9b3f"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-idrotf.json",
+      "sha256": "b788bddc24411ca60991e6abe121b0328e1e863412f7dc0ca9cbf41aefa6e23a"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-imr.json",
+      "sha256": "c29b283b0457c5a14accb330876ea68229754d17c693435d3f76dccabc79eb69"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-jttrc.json",
+      "sha256": "42fb4af394b65c5d7c3e4e8564a06238bf955da5b95ca3de06f27398ff02068a"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-kftgv.json",
+      "sha256": "9651e9b437a9c4f9d41eb70c0b18205d9172e699622c66c91ac9735159109eda"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-kkw.json",
+      "sha256": "4390196f3504658fea85ca1f37b273173f797db7b9d30c531a27084a1ef88990"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-lfl.json",
+      "sha256": "68d4606fd190b0742c06b8566264c474ed05a57fe391fc510efd802628ca5503"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-llk.json",
+      "sha256": "0c2e5c8075d3ddcda4c5ff8e6cfb3176d6a178d4b2cb6a063749719bfc656a9e"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-lmop.json",
+      "sha256": "044d3c359a01358069049fadc12dd70b6e8f5c6195402a8050a53b3d365523d3"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-lox.json",
+      "sha256": "68c30c59d8c94b62e3579063b91d8c135d080bbf467e1eae15045ce3db1b2261"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-lr.json",
+      "sha256": "6df6d79c0a52bed8e85d6a16bbfc077001dcacf0b38d2ffd8b76f603030a0e07"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-lrdt.json",
+      "sha256": "fb29a410f6099c8c1c2f523a3fda7b92e6c0c4ad68cef6c6afaa207cd5bf71b6"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mabjov.json",
+      "sha256": "48cfb72e168a518b0399c89c589e4bb3c10a014313853a0ccd43600235267fe2"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mcv1sc.json",
+      "sha256": "eb1466510a220eb4da135e8473a0ea9d698bd984c5393d619ed84a1754c38979"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mcv2dc.json",
+      "sha256": "17e7076b0c09f29e26350e9a85269c9fc5a6ce50a6d6bfe08851299da73537fd"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mcv3mc.json",
+      "sha256": "3a8763f363149b48b29522a74e4417c18a0615c4789d952158a9f9b691a51793"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mcv4ec.json",
+      "sha256": "4323bbfde40ab639cefddebb847d47b5911d877162d962feda4d7102b2d108b4"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mff.json",
+      "sha256": "a58c1810d7fbd1536dbc0088b18b75639a1bfdbfd3f779f4aa3dac5cb896e06e"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mgelft.json",
+      "sha256": "16ef897738737501de4913494f15755e36a3c56c9ca811c3d6562ebab48f35f4"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mismv1.json",
+      "sha256": "f8ac31c7a56d58bbd6eae9b9f5193c5f5392eb9a69263fd5b465817a91ecb4a3"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mm.json",
+      "sha256": "5a17fe714deae9466762054a9ee5cf96d21ad8fab66ff0e7444108002ecbaf80"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mot.json",
+      "sha256": "55d7fbb11d53243204eba5f85550ba7db681fb82b889cd433ccb479fafc06681"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mpmm.json",
+      "sha256": "5fed49d2d93c2f9118dc4ce90bc26d3bbdf32a30197622d74fbc95edd03d854f"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mpp.json",
+      "sha256": "bf91a4b11012763aed72187e633966abf09b0c62430e4664fcb45d4e659da891"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-mtf.json",
+      "sha256": "7f9f915182d3e6d190fa4658c6bd21d376365311bc958e54f69a581d85ff2966"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-nf.json",
+      "sha256": "8d39468f6fe7e5fefd88b322e4a9e0066f8bdde69a576fe968249206d2351e75"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-oota.json",
+      "sha256": "b972a1ca464ce2e69d6282aea5d79582b52ee57746117ca985498c39ad23d07a"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-oow.json",
+      "sha256": "cc77fba1d2c6de9408a90216b510e6fa9e5faa4e741f32239e7526f0715c04c1"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-pabtso.json",
+      "sha256": "1b8cb2d81392cbc707edc31b4b4620ed9e29697738fbd86f3cf40a7223713be0"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-pota.json",
+      "sha256": "a094a1f1b71d4b982eb6a20cd64ada81285bb70e989fcc6e038558ee5b1f6bfa"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ps-a.json",
+      "sha256": "5c33f1f42ed4a310fb2d04d3f8d610ada49a7e02dfcd92cc2a57c8aa1b01e8b5"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ps-d.json",
+      "sha256": "da93003b12c22df1ede9217c9d89ab70354e436985cbb7107c56bd4170b2a472"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ps-i.json",
+      "sha256": "a76bf547748ec54f52463a43bc603c22b3e153b0791c8f3757364d6af0d71a37"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ps-k.json",
+      "sha256": "9234145e2e2b438824c61268a63b69a4a92f8fd1f28b9e5b868a6cb06fcb48eb"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ps-x.json",
+      "sha256": "4326aba8bd52d5be19c81288da4bcb5ba164df05a583fb7f99154e22a6315975"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ps-z.json",
+      "sha256": "0e902cfb334fbcc18195875147ef9bb7339100099787bd9c70ae94bb48993dca"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-qftis.json",
+      "sha256": "241c7c92b851bdca3c8c793a9653725f4031c00c91e5e7cb430c68bd3adc29b8"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-rhw.json",
+      "sha256": "493d5b961d9d3ff66e0c30f79b11ac086b98b157ce68fa5596b211399db24506"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-rmbre.json",
+      "sha256": "2eb6001d96f5927acde2a5488df203dcc702ae00bc34ec609ef9c6ea781d199a"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-rot.json",
+      "sha256": "020c436450aeefe6dcee5078da12599363ee457a5bb1dffd4d332eec73a24cd0"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-sads.json",
+      "sha256": "7fbff7b768a3b417f1cd88ec42f202a78b59264a014ee80e5a0f5556d48c69a7"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-scc.json",
+      "sha256": "4bb53ac0f6b210b5e6831e9c047f189ea65833ea2e6f116749616a5bd13225e9"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-sdw.json",
+      "sha256": "012d9f05a560f6335e6dbba84878d5bc855e19a668f5dd47387feae37c50214c"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-skt.json",
+      "sha256": "04fe7dfa9789bd0a0c204ac64ca043f7205fc82a461aa5adf6564bc97e894186"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-tce.json",
+      "sha256": "a865ae27b56deb75979e29fe529bd172a7b8acad4fe3bb795daf82c402cd02af"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-tftyp.json",
+      "sha256": "9580d11b08641e47054d5d8149ceb5ba0695d483bc0d547e5f7202ec877cf5a7"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-toa.json",
+      "sha256": "8d207a87de05cc3607a837caaa4d8a83dad1a6324e43f8311cd18ba4fbde2993"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-tofw.json",
+      "sha256": "e21a32fd5a276305e6273afd26d14eeec2e10d17da7c7b6215945a4f7986a48e"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-ttp.json",
+      "sha256": "48d9199440685571d9f24babf8e3088b9d5fbc6602f3a0f57dbf4033aadef4e3"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-vd.json",
+      "sha256": "32ad8033a2bc257b1ec64f66623162fd3bf6c141f887a7d93e39caa22bcd879b"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-veor.json",
+      "sha256": "6db9dd9266be8309268f0863e65f781ea5a5270739e23fbc7e6f5fd92a40bf11"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-vgm.json",
+      "sha256": "d19b343bbe003d19945521856b0eeeab4a9d29194cf958d46a7de4ca20f3d613"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-vrgr.json",
+      "sha256": "0f1c6452b59ce200f9bf142aa967b9ae7c83cbf25a775de6d8722f0b6c269e3b"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-wbtw.json",
+      "sha256": "9185f6c550fcaac99b33ca72c9836f401082ed00baf0b25c511454f0cdbfc46d"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-wdh.json",
+      "sha256": "835f8238ff8e5276fa2b9c9df7b88b7356037d5c0ae16f51ddb42a975923dac8"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-wdmm.json",
+      "sha256": "ba6e60e5b37d4abaf047c9d3c39813ac344c31a6d940400f9dee56e23a68659e"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-wtthc.json",
+      "sha256": "683ae3695b3e63c74393d480cd09067b9a87cfbfa8eaa582f74568515a9bdc60"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-xmm.json",
+      "sha256": "4a57c72feee13741397d9ce3efebfab7c64cb9f55955acb0d0bc6cfc068293bf"
+    },
+    {
+      "path": "bestiary/fluff-bestiary-xphb.json",
+      "sha256": "31d6125d10aaebb56872e6d877d6b4ccac7a7ed6d93897e3d0cc48b4d9aef938"
+    },
+    {
+      "path": "bestiary/fluff-index.json",
+      "sha256": "8bf4aa056cbd5b78f2025737c6bc6b0bb962b0ad1cd87ce0c2badb7bca5a2e22"
+    },
+    {
+      "path": "bestiary/index.json",
+      "sha256": "97f1c071c73b9d208835c4269283c5528ef7d754c5b5da5752ae7b3f432af04c"
+    },
+    {
+      "path": "bestiary/legendarygroups.json",
+      "sha256": "e6e07e3fa6fd4813e9310285ca5f415da783ef777d3adde447beb5e48fc661c1"
+    },
+    {
+      "path": "bestiary/template.json",
+      "sha256": "2fc7efe509e9bbcfdfd3218e147c2d46ead08e6bfa2970bafe2fd2d391f11d7e"
+    },
+    {
+      "path": "legacy/bestiary_index.json",
+      "sha256": "96415a426082bc0823726891803310e3a0a959465c8cc7d0ff028d4e229cdb3a"
+    },
+    {
+      "path": "spells/AAG/spells.json",
+      "sha256": "bb5c3594fb9502f92ce46bf6006ea3e93ef7b9fa73236dd7b903644816955467"
+    },
+    {
+      "path": "spells/AI/spells.json",
+      "sha256": "95189ebe9b1c9881597ba3e6baa6f9fbcf94e1d57e997ae48b216ce11773953e"
+    },
+    {
+      "path": "spells/AitFR-AVT/spells.json",
+      "sha256": "fe1ff99db50c852c5a99aab2c4baf96515cfbb596c79174a288ebf5fff306ae6"
+    },
+    {
+      "path": "spells/BMT/spells.json",
+      "sha256": "45c0887e846b0f08fb04b089847de62d0e5934c7cf8065a3b7c93d4f78b25eef"
+    },
+    {
+      "path": "spells/EGW/spells.json",
+      "sha256": "148bc2cc567000e16c9b416e827fa9ddbfe18ecf1469f3548ed379032d415a42"
+    },
+    {
+      "path": "spells/FTD/spells.json",
+      "sha256": "485fc1fe00b98293ff0d6207f78050fbb4004875fcccb4b965393c622ecc3cc4"
+    },
+    {
+      "path": "spells/GGR/spells.json",
+      "sha256": "bd9bec4c52403a6982d89aa6f31da8c4796bb19e5bae241efb4eb084d0c22e19"
+    },
+    {
+      "path": "spells/IDRotF/spells.json",
+      "sha256": "dc6a6bfde0a79c3e1635515bfead26c8bd24139ee8db1079c3889ef7739c8875"
+    },
+    {
+      "path": "spells/LLK/spells.json",
+      "sha256": "d78ba1f6e85e91c0076d5b948c92bbed49d23be52e437dbb0434588ca59e5b27"
+    },
+    {
+      "path": "spells/PHB/spells.json",
+      "sha256": "c9fe11055d8af980e28236edecd577ef2f1e442302fb546d0cc0d4c9c29a1d04"
+    },
+    {
+      "path": "spells/SCC/spells.json",
+      "sha256": "7e539b984e185f482803842526d4cee01e474c979a3137a1d2ca4123a0e299c7"
+    },
+    {
+      "path": "spells/SatO/spells.json",
+      "sha256": "2884afb68d627c7c77c0542af4bcaf628691088511cd956462bedbf043e7bf4a"
+    },
+    {
+      "path": "spells/TCE/spells.json",
+      "sha256": "6b6e7562fdcf863fa5cffe24809c295a449b15db21969fc98bc742a8f1a28be9"
+    },
+    {
+      "path": "spells/XGE/spells.json",
+      "sha256": "85c9acc0c4384f804bfbe85e435a1f473cd7fa7be65a946ce3d3900016016e22"
+    }
+  ]
+}

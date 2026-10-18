@@ -1,0 +1,190 @@
+{
+  "monsters": [
+    {
+      "id": "avatar-of-death-xdmg",
+      "name": "Avatar of Death",
+      "source": "xdmg",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": "Half the HP maximum of its summoner"
+      },
+      "ac": {
+        "value": 20,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 60,
+        "fly": 60,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 60 ft., fly 60 ft. (hover), canHover True ft.",
+        "canHover": 1
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 16,
+        "con": 16,
+        "int": 16,
+        "wis": 16,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "N, E",
+      "type": "undead",
+      "cr": null,
+      "passive": 13,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Truesight 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "all languages known to its summoner"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [
+        "necrotic",
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned",
+        "unconscious"
+      ],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Incorporeal Movement",
+          "entries": [
+            "The avatar can move through other creatures and objects as if they were Difficult Terrain. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The avatar makes a number of Reaping Scythe attacks equal to half the summoner's Proficiency Bonus (rounded up)."
+          ]
+        },
+        {
+          "name": "Reaping Scythe",
+          "entries": [
+            "m Automatic hit, reach 5 ft. 7 (1d8 + 3) Slashing damage plus 4 (1d8) Necrotic damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/XDMG/Avatar of Death.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/XDMG/Avatar of Death.webp",
+      "environment": [],
+      "group": [],
+      "page": 252,
+      "otherSources": []
+    },
+    {
+      "id": "giant-fly-xdmg",
+      "name": "Giant Fly",
+      "source": "xdmg",
+      "hp": {
+        "average": 19,
+        "formula": "3d10 + 3",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": 60,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 60 ft."
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 13,
+        "con": 13,
+        "int": 2,
+        "wis": 10,
+        "cha": 3
+      },
+      "size": [
+        "L"
+      ],
+      "alignment": "U",
+      "type": "beast",
+      "cr": "0",
+      "passive": 10,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/XDMG/Giant Fly.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/XDMG/Giant Fly.webp",
+      "environment": [],
+      "group": [],
+      "page": 261,
+      "otherSources": []
+    }
+  ]
+}

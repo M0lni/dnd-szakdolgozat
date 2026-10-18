@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "rtg",
+  "sourceCode": "RtG",
+  "monsterCount": 2,
+  "monsters": [
+    {
+      "id": "dirt-under-nails-rtg",
+      "name": "Dirt-Under-Nails",
+      "source": "rtg",
+      "sourceCode": "RtG",
+      "schemaVersion": "2.0.0",
+      "page": 32,
+      "hp": {
+        "average": 78,
+        "formula": "12d8 + 24",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "int": 12,
+        "wis": 12,
+        "cha": 18
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "plant",
+      "typeText": "plant",
+      "typeDetails": "plant",
+      "cr": "7",
+      "crDetails": "7",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "telepathy 60 ft."
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+4",
+        "deception": "+7",
+        "persuasion": "+7",
+        "religion": "+4"
+      },
+      "skillOptions": [],
+      "save": {
+        "wis": "+4",
+        "cha": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:"
+          ],
+          "will": [
+            "alter self",
+            "false life",
+            "levitate (self only)",
+            "mage armor (self only)",
+            "silent image"
+          ],
+          "daily": {
+            "1e": [
+              "feeblemind",
+              "finger of death",
+              "plane shift"
+            ]
+          },
+          "ability": "cha"
+        },
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Dirt-Under-Nails is a 17th level spellcaster. His spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). He regains his expended spell slots when he finishes a short or long rest. He knows the following warlock spells:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "chill touch",
+                "eldritch blast",
+                "friends",
+                "mage hand",
+                "minor illusion",
+                "prestidigitation",
+                "shocking grasp"
+              ]
+            },
+            "5": {
+              "lower": 1,
+              "slots": 4,
+              "spells": [
+                "armor of Agathys",
+                "banishment",
+                "burning hands",
+                "cloudkill",
+                "flame strike",
+                "magic circle",
+                "scorching ray",
+                "scrying",
+                "stinking cloud",
+                "suggestion"
+              ]
+            }
+          },
+          "ability": "cha"
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nThe warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:\n\nAt will: alter self, false life, levitate (self only), mage armor (self only), silent image\n\n1/day each: feeblemind, finger of death, plane shift\n\nSpellcasting\n\nDirt-Under-Nails is a 17th level spellcaster. His spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). He regains his expended spell slots when he finishes a short or long rest. He knows the following warlock spells:\n\nCantrips (at will): chill touch, eldritch blast, friends, mage hand, minor illusion, prestidigitation, shocking grasp\n\nLevel 5 (4 slots) [lowest spell level: 1]: armor of Agathys, banishment, burning hands, cloudkill, flame strike, magic circle, scorching ray, scrying, stinking cloud, suggestion",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/RtG/Dirt-Under-Nails.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Dark One's Own Luck (Recharges after a Short or Long Rest)",
+          "entries": [
+            "When the warlock makes an ability check or saving throw, it can add a d10 to the roll. It can do this after the roll is made but before any of the roll's effects occur."
+          ],
+          "entryBlocks": [
+            "When the warlock makes an ability check or saving throw, it can add a d10 to the roll. It can do this after the roll is made but before any of the roll's effects occur."
+          ]
+        },
+        {
+          "name": "Regeneration",
+          "entries": [
+            "Dirt-Under-Nails regains 10 hit points at the start of his turn if he is in contact with the ground. If Dirt-Under-Nails takes fire damage, this trait doesn't function at the start of his next turn. Dirt-Under-Nails dies only if he starts his turn with 0 hit points and doesn't regenerate."
+          ],
+          "entryBlocks": [
+            "Dirt-Under-Nails regains 10 hit points at the start of his turn if he is in contact with the ground. If Dirt-Under-Nails takes fire damage, this trait doesn't function at the start of his next turn. Dirt-Under-Nails dies only if he starts his turn with 0 hit points and doesn't regenerate."
+          ]
+        },
+        {
+          "name": "Shared Senses",
+          "entries": [
+            "Dirt-Under-Nails can see and hear what any plant within 120 ft can see and hear. In addition, Dirt-Under- Nails can communicate telepathically with any plant within this range."
+          ],
+          "entryBlocks": [
+            "Dirt-Under-Nails can see and hear what any plant within 120 ft can see and hear. In addition, Dirt-Under- Nails can communicate telepathically with any plant within this range."
+          ]
+        },
+        {
+          "name": "Special Equipment (+2 Rod of the Pact Keeper)",
+          "entries": [
+            "While holding this rod, Dirt-Under-Nails gains a +2 bonus to spell attack rolls and to the saving throw DCs of his warlock spells (included in modifications, below). In addition, he can regain 1 warlock spell slot as an action while holding the rod. He can't use this property again until he finishes a long rest."
+          ],
+          "entryBlocks": [
+            "While holding this rod, Dirt-Under-Nails gains a +2 bonus to spell attack rolls and to the saving throw DCs of his warlock spells (included in modifications, below). In addition, he can regain 1 warlock spell slot as an action while holding the rod. He can't use this property again until he finishes a long rest."
+          ]
+        },
+        {
+          "name": "Tree Stride",
+          "entries": [
+            "Once on each of its turns, Dirt-Under-Nails can use 10 feet of his movement to step magically into one copse of mushrooms within 5 feet of him and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. Dirt-Under-Nails doesn't need to be able to see the second copse to use this ability."
+          ],
+          "entryBlocks": [
+            "Once on each of its turns, Dirt-Under-Nails can use 10 feet of his movement to step magically into one copse of mushrooms within 5 feet of him and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. Dirt-Under-Nails doesn't need to be able to see the second copse to use this ability."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Mace",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage plus 10 (3d6) fire damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage plus 10 (3d6) fire damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks that aren't silvered",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [
+          "fire"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [
+        "bludgeoning; piercing; slashing from nonmagical attacks that aren't silvered"
+      ],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [
+        "fire"
+      ],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Dirt-Under-Nails",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "RtG",
+        "page": 32,
+        "size": [
+          "M"
+        ],
+        "type": "plant",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 78,
+          "formula": "12d8 + 24"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "int": 12,
+        "wis": 12,
+        "cha": 18,
+        "save": {
+          "wis": "+4",
+          "cha": "+7"
+        },
+        "skill": {
+          "arcana": "+4",
+          "deception": "+7",
+          "persuasion": "+7",
+          "religion": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 11,
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks that aren't silvered",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [
+          "fire"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "languages": [
+          "telepathy 60 ft."
+        ],
+        "cr": "7",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:"
+            ],
+            "will": [
+              "alter self",
+              "false life",
+              "levitate (self only)",
+              "mage armor (self only)",
+              "silent image"
+            ],
+            "daily": {
+              "1e": [
+                "feeblemind",
+                "finger of death",
+                "plane shift"
+              ]
+            },
+            "ability": "cha"
+          },
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Dirt-Under-Nails is a 17th level spellcaster. His spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). He regains his expended spell slots when he finishes a short or long rest. He knows the following warlock spells:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "chill touch",
+                  "eldritch blast",
+                  "friends",
+                  "mage hand",
+                  "minor illusion",
+                  "prestidigitation",
+                  "shocking grasp"
+                ]
+              },
+              "5": {
+                "lower": 1,
+                "slots": 4,
+                "spells": [
+                  "armor of Agathys",
+                  "banishment",
+                  "burning hands",
+                  "cloudkill",
+                  "flame strike",
+                  "magic circle",
+                  "scorching ray",
+                  "scrying",
+                  "stinking cloud",
+                  "suggestion"
+                ]
+              }
+            },
+            "ability": "cha"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Dark One's Own Luck (Recharges after a Short or Long Rest)",
+            "entries": [
+              "When the warlock makes an ability check or saving throw, it can add a d10 to the roll. It can do this after the roll is made but before any of the roll's effects occur."
+            ]
+          },
+          {
+            "name": "Regeneration",
+            "entries": [
+              "Dirt-Under-Nails regains 10 hit points at the start of his turn if he is in contact with the ground. If Dirt-Under-Nails takes fire damage, this trait doesn't function at the start of his next turn. Dirt-Under-Nails dies only if he starts his turn with 0 hit points and doesn't regenerate."
+            ]
+          },
+          {
+            "name": "Shared Senses",
+            "entries": [
+              "Dirt-Under-Nails can see and hear what any plant within 120 ft can see and hear. In addition, Dirt-Under- Nails can communicate telepathically with any plant within this range."
+            ]
+          },
+          {
+            "name": "Special Equipment (+2 Rod of the Pact Keeper)",
+            "entries": [
+              "While holding this rod, Dirt-Under-Nails gains a +2 bonus to spell attack rolls and to the saving throw DCs of his warlock spells (included in modifications, below). In addition, he can regain 1 warlock spell slot as an action while holding the rod. He can't use this property again until he finishes a long rest."
+            ]
+          },
+          {
+            "name": "Tree Stride",
+            "entries": [
+              "Once on each of its turns, Dirt-Under-Nails can use 10 feet of his movement to step magically into one copse of mushrooms within 5 feet of him and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. Dirt-Under-Nails doesn't need to be able to see the second copse to use this ability."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Mace",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage plus 10 (3d6) fire damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "mace|phb"
+        ],
+        "traitTags": [
+          "Regeneration",
+          "Tree Stride"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "TP"
+        ],
+        "damageTags": [
+          "B",
+          "F"
+        ],
+        "damageTagsSpell": [
+          "B",
+          "C",
+          "F",
+          "I",
+          "L",
+          "N",
+          "O",
+          "P",
+          "R",
+          "S",
+          "Y"
+        ],
+        "spellcastingTags": [
+          "CL",
+          "I"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "conditionInflictSpell": [
+          "incapacitated"
+        ],
+        "savingThrowForcedSpell": [
+          "charisma",
+          "constitution",
+          "dexterity",
+          "intelligence",
+          "wisdom"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Dirt-Under-Nails\n\nMedium plant, Neutral Evil\n\nAC: 12\n\nHP: 78 (12d8 + 24)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 14 | CON: 15 | INT: 12 | WIS: 12 | CHA: 18\n\nSaving Throws: wis +4, cha +7\n\nSkills: arcana +4, deception +7, persuasion +7, religion +4\n\nDamage Resistances: bludgeoning; piercing; slashing from nonmagical attacks that aren't silvered\n\nDamage Immunities: poison\n\nDamage Vulnerabilities: fire\n\nCondition Immunities: poisoned\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 11\n\nLanguages: telepathy 60 ft.\n\nChallenge: 7\n\nSpellcasting\n\nInnate Spellcasting\n\nThe warlock's innate spellcasting ability is Charisma. It can innately cast the following spells (spell save DC 15), requiring no material components:\n\nAt will: alter self, false life, levitate (self only), mage armor (self only), silent image\n\n1/day each: feeblemind, finger of death, plane shift\n\nSpellcasting\n\nDirt-Under-Nails is a 17th level spellcaster. His spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). He regains his expended spell slots when he finishes a short or long rest. He knows the following warlock spells:\n\nCantrips (at will): chill touch, eldritch blast, friends, mage hand, minor illusion, prestidigitation, shocking grasp\n\nLevel 5 (4 slots) [lowest spell level: 1]: armor of Agathys, banishment, burning hands, cloudkill, flame strike, magic circle, scorching ray, scrying, stinking cloud, suggestion\n\nTraits\n\nDark One's Own Luck (Recharges after a Short or Long Rest)\nWhen the warlock makes an ability check or saving throw, it can add a d10 to the roll. It can do this after the roll is made but before any of the roll's effects occur.\n\nRegeneration\nDirt-Under-Nails regains 10 hit points at the start of his turn if he is in contact with the ground. If Dirt-Under-Nails takes fire damage, this trait doesn't function at the start of his next turn. Dirt-Under-Nails dies only if he starts his turn with 0 hit points and doesn't regenerate.\n\nShared Senses\nDirt-Under-Nails can see and hear what any plant within 120 ft can see and hear. In addition, Dirt-Under- Nails can communicate telepathically with any plant within this range.\n\nSpecial Equipment (+2 Rod of the Pact Keeper)\nWhile holding this rod, Dirt-Under-Nails gains a +2 bonus to spell attack rolls and to the saving throw DCs of his warlock spells (included in modifications, below). In addition, he can regain 1 warlock spell slot as an action while holding the rod. He can't use this property again until he finishes a long rest.\n\nTree Stride\nOnce on each of its turns, Dirt-Under-Nails can use 10 feet of his movement to step magically into one copse of mushrooms within 5 feet of him and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. Dirt-Under-Nails doesn't need to be able to see the second copse to use this ability.\n\nActions\n\nMace\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage plus 10 (3d6) fire damage.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "alter self",
+          "source": "PHB",
+          "displayText": "alter self",
+          "id": "spell_PHB_2024a6db2cab682ab09c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "armor of Agathys",
+          "source": "PHB",
+          "displayText": "armor of Agathys",
+          "id": "spell_PHB_3a5c938ac6a87abb20ff",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "displayText": "banishment",
+          "id": "spell_PHB_3a815d4c5d2fc9284275",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "burning hands",
+          "source": "PHB",
+          "displayText": "burning hands",
+          "id": "spell_PHB_a9ad1f785377a4bdd00b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "chill touch",
+          "source": "PHB",
+          "displayText": "chill touch",
+          "id": "spell_PHB_95499542b9f2ea6f3f88",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cloudkill",
+          "source": "PHB",
+          "displayText": "cloudkill",
+          "id": "spell_PHB_c6477f0c2760cd72189e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "eldritch blast",
+          "source": "PHB",
+          "displayText": "eldritch blast",
+          "id": "spell_PHB_0f06b9a6205ded2d3409",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "false life",
+          "source": "PHB",
+          "displayText": "false life",
+          "id": "spell_PHB_fc5a7a1a0a88423dd8d1",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "feeblemind",
+          "source": "PHB",
+          "displayText": "feeblemind",
+          "id": "spell_PHB_1bc04feccf076df136a0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "finger of death",
+          "source": "PHB",
+          "displayText": "finger of death",
+          "id": "spell_PHB_b42d32404a717e13fe5a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "flame strike",
+          "source": "PHB",
+          "displayText": "flame strike",
+          "id": "spell_PHB_c53f48d56166b2a00533",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "friends",
+          "source": "PHB",
+          "displayText": "friends",
+          "id": "spell_PHB_4a700254d2a4fd41c5dd",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "levitate",
+          "source": "PHB",
+          "displayText": "levitate",
+          "id": "spell_PHB_da5f250772ed5e7e188a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic circle",
+          "source": "PHB",
+          "displayText": "magic circle",
+          "id": "spell_PHB_08e50ead937a5fc7095c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "minor illusion",
+          "source": "PHB",
+          "displayText": "minor illusion",
+          "id": "spell_PHB_197eed434c01178e0c48",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "plane shift",
+          "source": "PHB",
+          "displayText": "plane shift",
+          "id": "spell_PHB_c1d467cca86409ffee97",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "displayText": "prestidigitation",
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "scorching ray",
+          "source": "PHB",
+          "displayText": "scorching ray",
+          "id": "spell_PHB_4ae2dcf85760f2bdbe11",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "scrying",
+          "source": "PHB",
+          "displayText": "scrying",
+          "id": "spell_PHB_c07b5a925014237ede55",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shocking grasp",
+          "source": "PHB",
+          "displayText": "shocking grasp",
+          "id": "spell_PHB_848ab0ab4cfbce06fcb1",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "silent image",
+          "source": "PHB",
+          "displayText": "silent image",
+          "id": "spell_PHB_aa5c8216d779d1f31cd4",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "stinking cloud",
+          "source": "PHB",
+          "displayText": "stinking cloud",
+          "id": "spell_PHB_834c3a7bef8a57726807",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "suggestion",
+          "source": "PHB",
+          "displayText": "suggestion",
+          "id": "spell_PHB_e4bb0b808ba2b22fc311",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "+2 Rod of the Pact Keeper",
+          "source": "DMG",
+          "displayText": "rod"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "dice",
+          "expression": "d10",
+          "displayText": "d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d6",
+          "displayText": "3d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "rotter-rtg",
+      "name": "Rotter",
+      "source": "rtg",
+      "sourceCode": "RtG",
+      "schemaVersion": "2.0.0",
+      "page": 34,
+      "hp": {
+        "average": 75,
+        "formula": "10d8 + 30",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "natural armor",
+          "shield"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor",
+            "shield"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (natural armor, shield)"
+        }
+      ],
+      "acText": "18 (natural armor, shield)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": 30,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft., climb 30 ft.",
+        "options": {
+          "walk": 30,
+          "climb": 30
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 12,
+        "con": 16,
+        "int": 10,
+        "wis": 13,
+        "cha": 8
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 14,
+      "passiveText": "14",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "telepathy 60 ft."
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+7",
+        "perception": "+4",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/RtG/Rotter.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Magic Club",
+          "entries": [
+            "In the rotter's hand, its club is magical and deals 7 (3d4) extra damage (included in its attacks)."
+          ],
+          "entryBlocks": [
+            "In the rotter's hand, its club is magical and deals 7 (3d4) extra damage (included in its attacks)."
+          ]
+        },
+        {
+          "name": "Plant Camouflage",
+          "entries": [
+            "The rotter has advantage on Dexterity (Stealth) checks it makes in terrain with ample obscuring plant life."
+          ],
+          "entryBlocks": [
+            "The rotter has advantage on Dexterity (Stealth) checks it makes in terrain with ample obscuring plant life."
+          ]
+        },
+        {
+          "name": "Regeneration",
+          "entries": [
+            "The rotter regains 10 hit points at the start of its turn if it is in contact with the ground. If the rotter takes fire damage, this trait doesn't function at the start of the rotter's next turn. The rotter dies only if it starts its turn with 0 hit points and doesn't regenerate."
+          ],
+          "entryBlocks": [
+            "The rotter regains 10 hit points at the start of its turn if it is in contact with the ground. If the rotter takes fire damage, this trait doesn't function at the start of the rotter's next turn. The rotter dies only if it starts its turn with 0 hit points and doesn't regenerate."
+          ]
+        },
+        {
+          "name": "Shared Senses",
+          "entries": [
+            "The rotter can see and hear what any plant within 120 ft can see and hear. In addition, the rotter can communicate telepathically with any plant within this range."
+          ],
+          "entryBlocks": [
+            "The rotter can see and hear what any plant within 120 ft can see and hear. In addition, the rotter can communicate telepathically with any plant within this range."
+          ]
+        },
+        {
+          "name": "Tree Stride",
+          "entries": [
+            "Once on each of its turns, the rotter can use 10 feet of its movement to step magically into one copse of mushrooms within 5 feet of it and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. The rotter doesn't need to be able to see the second copse to use this ability."
+          ],
+          "entryBlocks": [
+            "Once on each of its turns, the rotter can use 10 feet of its movement to step magically into one copse of mushrooms within 5 feet of it and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. The rotter doesn't need to be able to see the second copse to use this ability."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The rotter makes two attacks with its club."
+          ],
+          "entryBlocks": [
+            "The rotter makes two attacks with its club."
+          ]
+        },
+        {
+          "name": "Club",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (4d4 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (4d4 + 4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "bludgeoning",
+          "piercing"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [
+          "fire"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "frightened",
+          "poisoned"
+        ]
+      },
+      "resist": [
+        "bludgeoning; piercing"
+      ],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [
+        "fire"
+      ],
+      "conditionImmune": [
+        "charmed; frightened; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Rotter",
+        "source": "RtG",
+        "page": 34,
+        "size": [
+          "M"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "natural armor",
+              "shield"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 75,
+          "formula": "10d8 + 30"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "str": 18,
+        "dex": 12,
+        "con": 16,
+        "int": 10,
+        "wis": 13,
+        "cha": 8,
+        "skill": {
+          "athletics": "+7",
+          "perception": "+4",
+          "stealth": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 14,
+        "resist": [
+          "bludgeoning",
+          "piercing"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [
+          "fire"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "frightened",
+          "poisoned"
+        ],
+        "languages": [
+          "telepathy 60 ft."
+        ],
+        "cr": "5",
+        "trait": [
+          {
+            "name": "Magic Club",
+            "entries": [
+              "In the rotter's hand, its club is magical and deals 7 (3d4) extra damage (included in its attacks)."
+            ]
+          },
+          {
+            "name": "Plant Camouflage",
+            "entries": [
+              "The rotter has advantage on Dexterity (Stealth) checks it makes in terrain with ample obscuring plant life."
+            ]
+          },
+          {
+            "name": "Regeneration",
+            "entries": [
+              "The rotter regains 10 hit points at the start of its turn if it is in contact with the ground. If the rotter takes fire damage, this trait doesn't function at the start of the rotter's next turn. The rotter dies only if it starts its turn with 0 hit points and doesn't regenerate."
+            ]
+          },
+          {
+            "name": "Shared Senses",
+            "entries": [
+              "The rotter can see and hear what any plant within 120 ft can see and hear. In addition, the rotter can communicate telepathically with any plant within this range."
+            ]
+          },
+          {
+            "name": "Tree Stride",
+            "entries": [
+              "Once on each of its turns, the rotter can use 10 feet of its movement to step magically into one copse of mushrooms within 5 feet of it and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. The rotter doesn't need to be able to see the second copse to use this ability."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The rotter makes two attacks with its club."
+            ]
+          },
+          {
+            "name": "Club",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (4d4 + 4) bludgeoning damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "club|phb"
+        ],
+        "traitTags": [
+          "Camouflage",
+          "Regeneration",
+          "Tree Stride"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "TP"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Rotter\n\nMedium construct, Unaligned\n\nAC: 18 (natural armor, shield)\n\nHP: 75 (10d8 + 30)\n\nSpeed: walk 30 ft., climb 30 ft.\n\nSTR: 18 | DEX: 12 | CON: 16 | INT: 10 | WIS: 13 | CHA: 8\n\nSkills: athletics +7, perception +4, stealth +4\n\nDamage Resistances: bludgeoning; piercing\n\nDamage Immunities: poison\n\nDamage Vulnerabilities: fire\n\nCondition Immunities: charmed; frightened; poisoned\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 14\n\nLanguages: telepathy 60 ft.\n\nChallenge: 5\n\nTraits\n\nMagic Club\nIn the rotter's hand, its club is magical and deals 7 (3d4) extra damage (included in its attacks).\n\nPlant Camouflage\nThe rotter has advantage on Dexterity (Stealth) checks it makes in terrain with ample obscuring plant life.\n\nRegeneration\nThe rotter regains 10 hit points at the start of its turn if it is in contact with the ground. If the rotter takes fire damage, this trait doesn't function at the start of the rotter's next turn. The rotter dies only if it starts its turn with 0 hit points and doesn't regenerate.\n\nShared Senses\nThe rotter can see and hear what any plant within 120 ft can see and hear. In addition, the rotter can communicate telepathically with any plant within this range.\n\nTree Stride\nOnce on each of its turns, the rotter can use 10 feet of its movement to step magically into one copse of mushrooms within 5 feet of it and emerge from a second copse of mushrooms within 60 feet of it, appearing in an unoccupied space within 5 feet of the second copse. Both copses of mushrooms must be Large or bigger. The rotter doesn't need to be able to see the second copse to use this ability.\n\nActions\n\nMultiattack\nThe rotter makes two attacks with its club.\n\nClub\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (4d4 + 4) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": null,
+          "displayText": "Stealth"
+        },
+        {
+          "kind": "item",
+          "name": "shield",
+          "source": "PHB",
+          "displayText": "shield"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d4",
+          "displayText": "3d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d4 + 4",
+          "displayText": "4d4 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

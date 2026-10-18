@@ -1,0 +1,21 @@
+{
+  "source": "NRH-AT",
+  "items": [
+    {
+      "id": "item_NRH-AT_5e2bf5e41ed5da4fb443",
+      "name": "Amulet of Harmony",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_NRH-AT_04dea1bf9b70030b4600",
+      "name": "Prismatic Well",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

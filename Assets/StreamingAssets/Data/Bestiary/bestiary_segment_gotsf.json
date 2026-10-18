@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "gotsf",
+  "sourceCode": "GotSF",
+  "monsterCount": 1,
+  "monsters": [
+    {
+      "id": "acidic-mist-apparition-gotsf",
+      "name": "Acidic Mist Apparition",
+      "source": "gotsf",
+      "sourceCode": "GotSF",
+      "schemaVersion": "2.0.0",
+      "page": 6,
+      "hp": {
+        "average": 90,
+        "formula": "12d10 + 24",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 15,
+          "from": [],
+          "condition": null,
+          "text": "15"
+        }
+      ],
+      "acText": "15",
+      "speed": {
+        "walk": 0,
+        "burrow": null,
+        "climb": null,
+        "fly": 90,
+        "swim": null,
+        "hover": true,
+        "text": "fly 90 ft. (hover)",
+        "options": {
+          "fly": {
+            "number": 90,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 20,
+        "con": 14,
+        "int": 6,
+        "wis": 10,
+        "cha": 6
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Neutral",
+      "alignmentOptions": [
+        "N"
+      ],
+      "type": "elemental",
+      "typeText": "elemental",
+      "typeDetails": "elemental",
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Auran"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/GotSF/Acidic Mist Apparition.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Air Form",
+          "entries": [
+            "The apparition can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+          ],
+          "entryBlocks": [
+            "The apparition can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The apparition makes two slam attacks."
+          ],
+          "entryBlocks": [
+            "The apparition makes two slam attacks."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) acid damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) acid damage."
+          ]
+        },
+        {
+          "name": "Whirlwind (Recharge 4–6)",
+          "entries": [
+            "Each creature in the apparition's space must make a DC 13 Strength saving throw. On a failure, a target takes 15 (3d8 + 2) bludgeoning damage and is flung up 20 feet away from the apparition in a random direction and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone.\n\nIf the saving throw is successful, the target takes half the bludgeoning damage and isn't flung away or knocked prone."
+          ],
+          "entryBlocks": [
+            "Each creature in the apparition's space must make a DC 13 Strength saving throw. On a failure, a target takes 15 (3d8 + 2) bludgeoning damage and is flung up 20 feet away from the apparition in a random direction and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone.",
+            "If the saving throw is successful, the target takes half the bludgeoning damage and isn't flung away or knocked prone."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "lightning",
+          "thunder",
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "acid",
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "exhaustion",
+          "grappled",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "prone",
+          "restrained",
+          "unconscious"
+        ]
+      },
+      "resist": [
+        "lightning; thunder; bludgeoning; piercing; slashing from nonmagical attacks"
+      ],
+      "immune": [
+        "acid; poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "exhaustion; grappled; paralyzed; petrified; poisoned; prone; restrained; unconscious"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Acidic Mist Apparition",
+        "source": "GotSF",
+        "page": 6,
+        "immune": [
+          "acid",
+          "poison"
+        ],
+        "tokenCustom": true,
+        "hasToken": true,
+        "size": [
+          "L"
+        ],
+        "type": "elemental",
+        "alignment": [
+          "N"
+        ],
+        "ac": [
+          15
+        ],
+        "hp": {
+          "average": 90,
+          "formula": "12d10 + 24"
+        },
+        "speed": {
+          "fly": {
+            "number": 90,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        },
+        "str": 14,
+        "dex": 20,
+        "con": 14,
+        "int": 6,
+        "wis": 10,
+        "cha": 6,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 10,
+        "resist": [
+          "lightning",
+          "thunder",
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "conditionImmune": [
+          "exhaustion",
+          "grappled",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "prone",
+          "restrained",
+          "unconscious"
+        ],
+        "languages": [
+          "Auran"
+        ],
+        "cr": "5",
+        "trait": [
+          {
+            "name": "Air Form",
+            "entries": [
+              "The apparition can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The apparition makes two slam attacks."
+            ]
+          },
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) acid damage."
+            ]
+          },
+          {
+            "name": "Whirlwind (Recharge 4–6)",
+            "entries": [
+              "Each creature in the apparition's space must make a DC 13 Strength saving throw. On a failure, a target takes 15 (3d8 + 2) bludgeoning damage and is flung up 20 feet away from the apparition in a random direction and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone.",
+              "If the saving throw is successful, the target takes half the bludgeoning damage and isn't flung away or knocked prone."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "AU"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "conditionInflict": [
+          "prone"
+        ],
+        "savingThrowForced": [
+          "strength"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Acidic Mist Apparition\n\nLarge elemental, Neutral\n\nAC: 15\n\nHP: 90 (12d10 + 24)\n\nSpeed: fly 90 ft. (hover)\n\nSTR: 14 | DEX: 20 | CON: 14 | INT: 6 | WIS: 10 | CHA: 6\n\nDamage Resistances: lightning; thunder; bludgeoning; piercing; slashing from nonmagical attacks\n\nDamage Immunities: acid; poison\n\nCondition Immunities: exhaustion; grappled; paralyzed; petrified; poisoned; prone; restrained; unconscious\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Auran\n\nChallenge: 5\n\nTraits\n\nAir Form\nThe apparition can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing.\n\nActions\n\nMultiattack\nThe apparition makes two slam attacks.\n\nSlam\nMelee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) acid damage.\n\nWhirlwind (Recharge 4–6)\nEach creature in the apparition's space must make a DC 13 Strength saving throw. On a failure, a target takes 15 (3d8 + 2) bludgeoning damage and is flung up 20 feet away from the apparition in a random direction and knocked prone. If a thrown target strikes an object, such as a wall or floor, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone.\n\nIf the saving throw is successful, the target takes half the bludgeoning damage and isn't flung away or knocked prone.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": null,
+          "displayText": "prone"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d8 + 5",
+          "displayText": "2d8 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d8 + 2",
+          "displayText": "3d8 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

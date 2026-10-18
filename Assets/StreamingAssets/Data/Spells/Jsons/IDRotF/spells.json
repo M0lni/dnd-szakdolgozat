@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "IDRotF",
+  "spellCount": 2,
+  "spells": [
+    {
+      "id": "spell_IDRotF_f257a2193ebdd3924b78",
+      "name": "Create Magen",
+      "source": "IDRotF",
+      "page": 318,
+      "level": 7,
+      "levelText": "Level 7",
+      "school": "Transmutation",
+      "schoolCode": "T",
+      "ritual": false,
+      "concentration": false,
+      "castingTime": {
+        "text": "1 hour",
+        "options": [
+          {
+            "number": 1,
+            "unit": "hour",
+            "condition": ""
+          }
+        ]
+      },
+      "range": {
+        "text": "Touch",
+        "type": "point",
+        "distance": {
+          "type": "touch"
+        }
+      },
+      "components": {
+        "text": "V, S, M (a vial of quicksilver worth 500 gp and a life-sized human doll, both of which the spell consumes, and an intricate crystal rod worth at least 1,500 gp that is not consumed)",
+        "verbal": true,
+        "somatic": true,
+        "royalty": false,
+        "material": {
+          "text": "a vial of quicksilver worth 500 gp and a life-sized human doll, both of which the spell consumes, and an intricate crystal rod worth at least 1,500 gp that is not consumed",
+          "costCp": 50000,
+          "consumption": "required"
+        }
+      },
+      "duration": {
+        "text": "Instantaneous",
+        "options": [
+          {
+            "type": "instant",
+            "text": "Instantaneous"
+          }
+        ]
+      },
+      "classes": [
+        "Wizard"
+      ],
+      "classAccess": [
+        {
+          "className": "Wizard",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": ""
+        }
+      ],
+      "aliases": [],
+      "entries": [
+        "While casting the spell, you place a vial of quicksilver in the chest of a life-sized human doll stuffed with ash or dust. You then stitch up the doll and drip your blood on it. At the end of the casting, you tap the doll with a crystal rod, transforming it into a magen clothed in whatever the doll was wearing. The type of magen is chosen by you during the casting of the spell. See appendix C for different kinds of magen and their statistics.",
+        "When the magen appears, your hit point maximum decreases by an amount equal to the magen's challenge rating (minimum reduction of 1). Only a wish spell can undo this reduction to your hit point maximum.",
+        "Any magen you create with this spell obeys your commands without question."
+      ],
+      "higherLevelEntries": [],
+      "fluffEntries": [],
+      "rulesText": "While casting the spell, you place a vial of quicksilver in the chest of a life-sized human doll stuffed with ash or dust. You then stitch up the doll and drip your blood on it. At the end of the casting, you tap the doll with a crystal rod, transforming it into a magen clothed in whatever the doll was wearing. The type of magen is chosen by you during the casting of the spell. See appendix C for different kinds of magen and their statistics.\n\nWhen the magen appears, your hit point maximum decreases by an amount equal to the magen's challenge rating (minimum reduction of 1). Only a wish spell can undo this reduction to your hit point maximum.\n\nAny magen you create with this spell obeys your commands without question.",
+      "higherLevelText": "",
+      "fluffText": "",
+      "mechanics": {
+        "areaTags": [
+          "ST"
+        ],
+        "miscTags": [
+          "PRM"
+        ]
+      },
+      "relatedSpells": [
+        {
+          "id": "spell_PHB_f77f660b9f98842e40db",
+          "name": "Greater Restoration",
+          "source": "PHB",
+          "isDirect": false,
+          "description": "Greater Restoration\nLevel 5 Abjuration\nSource: PHB, p. 246\nCasting Time: 1 action\nRange: Touch\nComponents: V, S, M (diamond dust worth at least 100 gp, which the spell consumes)\nDuration: Instantaneous\nClasses: Artificer, Bard, Cleric, Druid, Ranger (variant list; TCE)\n\nYou imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target's exhaustion level by one, or end one of the following effects on the target:\n\n- One effect that charmed or petrified the target\n- One curse, including the target's attunement to a cursed magic item\n- Any reduction to one of the target's ability scores\n- One effect reducing the target's hit point maximum"
+        },
+        {
+          "id": "spell_PHB_7b5447ef70ce170ade9f",
+          "name": "Wish",
+          "source": "PHB",
+          "isDirect": true,
+          "description": "Wish\nLevel 9 Conjuration\nSource: PHB, p. 288\nCasting Time: 1 action\nRange: Self\nComponents: V\nDuration: Instantaneous\nClasses: Sorcerer, Wizard\n\nWish is the mightiest spell a mortal creature can cast. By simply speaking aloud, you can alter the very foundations of reality in accord with your desires.\n\nThe basic use of this spell is to duplicate any other spell of 8th level or lower. You don't need to meet any requirements in that spell, including costly components. The spell simply takes effect. Alternatively, you can create one of the following effects of your choice:\n\n- You create one object of up to 25,000 gp in value that isn't a magic item. The object can be no more than 300 feet in any dimension, and it appears in an unoccupied space you can see on the ground.\n- You allow up to twenty creatures that you can see to regain all hit points, and you end all effects on them described in the greater restoration spell.\n- You grant up to ten creatures that you can see resistance to a damage type you choose.\n- You grant up to ten creatures you can see immunity to a single spell or other magical effect for 8 hours. For instance, you could make yourself and all your companions immune to a lich's life drain attack.\n- You undo a single recent event by forcing a reroll of any roll made within the last round (including your last turn). Reality reshapes itself to accommodate the new result. For example, a wish spell could undo an opponent's successful save, a foe's critical hit, or a friend's failed save. You can force the reroll to be made with advantage or disadvantage, and you can choose whether to use the reroll or the original roll.\n\nYou might be able to achieve something beyond the scope of the above examples. State your wish to the DM as precisely as possible. The DM has great latitude in ruling what occurs in such an instance; the greater the wish, the greater the likelihood that something goes wrong. This spell might simply fail, the effect you desire might only be partly achieved, or you might suffer some unforeseen consequence as a result of how you worded the wish. For example, wishing that a villain were dead might propel you forward in time to a period when that villain is no longer alive, effectively removing you from the game. Similarly, wishing for a legendary magic item or artifact might instantly transport you to the presence of the item's current owner.\n\nThe stress of casting this spell to produce any effect other than duplicating another spell weakens you. After enduring that stress, each time you cast a spell until you finish a long rest, you take 1d10 necrotic damage per level of that spell. This damage can't be reduced or prevented in any way. In addition, your Strength drops to 3, if it isn't 3 or lower already, for 2d4 days. For each of those days that you spend resting and doing nothing more than light activity, your remaining recovery time decreases by 2 days. Finally, there is a 33% chance that you are unable to cast wish ever again if you suffer this stress."
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "adventure",
+          "name": "appendix C",
+          "source": "IDRotF"
+        },
+        {
+          "kind": "catalogFilter",
+          "name": "magen",
+          "source": "",
+          "catalog": "bestiary"
+        }
+      ],
+      "markupResolved": true,
+      "diceExpressions": [],
+      "description": "Create Magen\nLevel 7 Transmutation\nSource: IDRotF, p. 318\nCasting Time: 1 hour\nRange: Touch\nComponents: V, S, M (a vial of quicksilver worth 500 gp and a life-sized human doll, both of which the spell consumes, and an intricate crystal rod worth at least 1,500 gp that is not consumed)\nDuration: Instantaneous\nClasses: Wizard\n\nWhile casting the spell, you place a vial of quicksilver in the chest of a life-sized human doll stuffed with ash or dust. You then stitch up the doll and drip your blood on it. At the end of the casting, you tap the doll with a crystal rod, transforming it into a magen clothed in whatever the doll was wearing. The type of magen is chosen by you during the casting of the spell. See appendix C for different kinds of magen and their statistics.\n\nWhen the magen appears, your hit point maximum decreases by an amount equal to the magen's challenge rating (minimum reduction of 1). Only a wish spell can undo this reduction to your hit point maximum.\n\nAny magen you create with this spell obeys your commands without question.\n\nReferenced spell rules\n\nGreater Restoration\nLevel 5 Abjuration\nSource: PHB, p. 246\nCasting Time: 1 action\nRange: Touch\nComponents: V, S, M (diamond dust worth at least 100 gp, which the spell consumes)\nDuration: Instantaneous\nClasses: Artificer, Bard, Cleric, Druid, Ranger (variant list; TCE)\n\nYou imbue a creature you touch with positive energy to undo a debilitating effect. You can reduce the target's exhaustion level by one, or end one of the following effects on the target:\n\n- One effect that charmed or petrified the target\n- One curse, including the target's attunement to a cursed magic item\n- Any reduction to one of the target's ability scores\n- One effect reducing the target's hit point maximum\n\nWish\nLevel 9 Conjuration\nSource: PHB, p. 288\nCasting Time: 1 action\nRange: Self\nComponents: V\nDuration: Instantaneous\nClasses: Sorcerer, Wizard\n\nWish is the mightiest spell a mortal creature can cast. By simply speaking aloud, you can alter the very foundations of reality in accord with your desires.\n\nThe basic use of this spell is to duplicate any other spell of 8th level or lower. You don't need to meet any requirements in that spell, including costly components. The spell simply takes effect. Alternatively, you can create one of the following effects of your choice:\n\n- You create one object of up to 25,000 gp in value that isn't a magic item. The object can be no more than 300 feet in any dimension, and it appears in an unoccupied space you can see on the ground.\n- You allow up to twenty creatures that you can see to regain all hit points, and you end all effects on them described in the greater restoration spell.\n- You grant up to ten creatures that you can see resistance to a damage type you choose.\n- You grant up to ten creatures you can see immunity to a single spell or other magical effect for 8 hours. For instance, you could make yourself and all your companions immune to a lich's life drain attack.\n- You undo a single recent event by forcing a reroll of any roll made within the last round (including your last turn). Reality reshapes itself to accommodate the new result. For example, a wish spell could undo an opponent's successful save, a foe's critical hit, or a friend's failed save. You can force the reroll to be made with advantage or disadvantage, and you can choose whether to use the reroll or the original roll.\n\nYou might be able to achieve something beyond the scope of the above examples. State your wish to the DM as precisely as possible. The DM has great latitude in ruling what occurs in such an instance; the greater the wish, the greater the likelihood that something goes wrong. This spell might simply fail, the effect you desire might only be partly achieved, or you might suffer some unforeseen consequence as a result of how you worded the wish. For example, wishing that a villain were dead might propel you forward in time to a period when that villain is no longer alive, effectively removing you from the game. Similarly, wishing for a legendary magic item or artifact might instantly transport you to the presence of the item's current owner.\n\nThe stress of casting this spell to produce any effect other than duplicating another spell weakens you. After enduring that stress, each time you cast a spell until you finish a long rest, you take 1d10 necrotic damage per level of that spell. This damage can't be reduced or prevented in any way. In addition, your Strength drops to 3, if it isn't 3 or lower already, for 2d4 days. For each of those days that you spend resting and doing nothing more than light activity, your remaining recovery time decreases by 2 days. Finally, there is a 33% chance that you are unable to cast wish ever again if you suffer this stress."
+    },
+    {
+      "id": "spell_IDRotF_aa7e4ff3dc904e838bcf",
+      "name": "Frost Fingers",
+      "source": "IDRotF",
+      "page": 318,
+      "level": 1,
+      "levelText": "Level 1",
+      "school": "Evocation",
+      "schoolCode": "V",
+      "ritual": false,
+      "concentration": false,
+      "castingTime": {
+        "text": "1 action",
+        "options": [
+          {
+            "number": 1,
+            "unit": "action",
+            "condition": ""
+          }
+        ]
+      },
+      "range": {
+        "text": "Self (15-foot cone)",
+        "type": "cone",
+        "distance": {
+          "type": "feet",
+          "amount": 15
+        }
+      },
+      "components": {
+        "text": "V, S",
+        "verbal": true,
+        "somatic": true,
+        "royalty": false,
+        "material": null
+      },
+      "duration": {
+        "text": "Instantaneous",
+        "options": [
+          {
+            "type": "instant",
+            "text": "Instantaneous"
+          }
+        ]
+      },
+      "classes": [
+        "Wizard"
+      ],
+      "classAccess": [
+        {
+          "className": "Wizard",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": ""
+        }
+      ],
+      "aliases": [],
+      "entries": [
+        "Freezing cold blasts from your fingertips in a 15-foot cone. Each creature in that area must make a Constitution saving throw, taking 2d8 cold damage on a failed save, or half as much damage on a successful one.",
+        "The cold freezes nonmagical liquids in the area that aren't being worn or carried."
+      ],
+      "higherLevelEntries": [
+        {
+          "type": "entries",
+          "name": "At Higher Levels",
+          "entries": [
+            "When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st."
+          ]
+        }
+      ],
+      "fluffEntries": [],
+      "rulesText": "Freezing cold blasts from your fingertips in a 15-foot cone. Each creature in that area must make a Constitution saving throw, taking 2d8 cold damage on a failed save, or half as much damage on a successful one.\n\nThe cold freezes nonmagical liquids in the area that aren't being worn or carried.",
+      "higherLevelText": "At Higher Levels\nWhen you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.",
+      "fluffText": "",
+      "mechanics": {
+        "areaTags": [
+          "N"
+        ],
+        "damageInflict": [
+          "cold"
+        ],
+        "savingThrow": [
+          "constitution"
+        ]
+      },
+      "relatedSpells": [],
+      "externalReferences": [],
+      "markupResolved": true,
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "roll": "1d8",
+          "displayText": "1d8"
+        },
+        {
+          "kind": "damage",
+          "roll": "2d8",
+          "displayText": "2d8"
+        }
+      ],
+      "description": "Frost Fingers\nLevel 1 Evocation\nSource: IDRotF, p. 318\nCasting Time: 1 action\nRange: Self (15-foot cone)\nComponents: V, S\nDuration: Instantaneous\nClasses: Wizard\n\nFreezing cold blasts from your fingertips in a 15-foot cone. Each creature in that area must make a Constitution saving throw, taking 2d8 cold damage on a failed save, or half as much damage on a successful one.\n\nThe cold freezes nonmagical liquids in the area that aren't being worn or carried.\n\nAt Higher Levels\nWhen you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st."
+    }
+  ]
+}

@@ -1,0 +1,1197 @@
+{
+  "source": "XGE",
+  "items": [
+    {
+      "id": "item_XGE_9861baa5f1fd26a60f5c",
+      "name": "Adamantine Antimatter Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_1f197f98645f51360f49",
+      "name": "Adamantine Arrow",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_c641bc442ac98c15af89",
+      "name": "Adamantine Automatic Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_09cc2b832af5592a0ddf",
+      "name": "Adamantine Automatic Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_f6a3fa2ed0aad3eeb2d5",
+      "name": "Adamantine Battleaxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_c0084f2386542f1d7859",
+      "name": "Adamantine Blowgun",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_a35da25fe439ce2fc4b1",
+      "name": "Adamantine Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_203551209d144b1e56c0",
+      "name": "Adamantine Club",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_941061f3e3a319e1443c",
+      "name": "Adamantine Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_084bce72946724dc974e",
+      "name": "Adamantine Dagger",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_cbf06244bfebada437bd",
+      "name": "Adamantine Dart",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_8799260cb2862f91fab8",
+      "name": "Adamantine Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_73e40ba679eb2f862bbf",
+      "name": "Adamantine Flail",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_be034b561ed55b5b5040",
+      "name": "Adamantine Glaive",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_c76762d4132bad3e891c",
+      "name": "Adamantine Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_44726df82b661c438c5a",
+      "name": "Adamantine Greatclub",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_f2e7582a25c9cda1635b",
+      "name": "Adamantine Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ad5c0e518fe0f7a126a4",
+      "name": "Adamantine Halberd",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_5d9e42d7157b8e4cc4eb",
+      "name": "Adamantine Hand Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_69326e3bf0d17ac11b55",
+      "name": "Adamantine Handaxe",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_8937e093f075ef572c68",
+      "name": "Adamantine Heavy Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d2d6f7377e49467444ee",
+      "name": "Adamantine Hooked Shortspear",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_795d9f63c96fc4ba5494",
+      "name": "Adamantine Hoopak",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d36d9d40307167537c6f",
+      "name": "Adamantine Hunting Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_4f87d396d500cf24eea1",
+      "name": "Adamantine Javelin",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_8b477238b8709b5652e9",
+      "name": "Adamantine Lance",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_1c3ad0d7370388f3811f",
+      "name": "Adamantine Laser Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_f015f4d94471edfe1137",
+      "name": "Adamantine Laser Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_af263da786898a919e04",
+      "name": "Adamantine Light Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_0b2250b326b19730ee02",
+      "name": "Adamantine Light Hammer",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_eb141fe06b20d433fa47",
+      "name": "Adamantine Light Repeating Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_fb1c178155eaa546f92a",
+      "name": "Adamantine Longbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_83ab7322140417ed604b",
+      "name": "Adamantine Longsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_3304c0abb3faa01d9fb9",
+      "name": "Adamantine Mace",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_b580c46682bc94704582",
+      "name": "Adamantine Maul",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_4e7603ff50e117b39732",
+      "name": "Adamantine Modern Bullet",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_0b31dae7868460dae3e8",
+      "name": "Adamantine Morningstar",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_9b9543439d16bfd9fc90",
+      "name": "Adamantine Musket",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_af92933f2b61a92dc077",
+      "name": "Adamantine Pike",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_27008650631d34dd76bd",
+      "name": "Adamantine Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ca878e23674ef04a8935",
+      "name": "Adamantine Quarterstaff",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_fcbdb265a1e223e40419",
+      "name": "Adamantine Rapier",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_fc64ecda50ce39221ca2",
+      "name": "Adamantine Renaissance Bullet",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_6057755063a99100920b",
+      "name": "Adamantine Revolver",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_0e7c7d456fd7c8ca2db3",
+      "name": "Adamantine Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_81b831624f0f4f0dd1e2",
+      "name": "Adamantine Shortbow",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_25ed18af353f81974afc",
+      "name": "Adamantine Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_b5b05729a1ea29b9d1e3",
+      "name": "Adamantine Shotgun",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_6e8216a50026dd6a9a1e",
+      "name": "Adamantine Sickle",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_dadf4d935586be7b94cb",
+      "name": "Adamantine Sling",
+      "type": "Ranged Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_176c2a777d94442b75dc",
+      "name": "Adamantine Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_76f9a382296e5aaec9f8",
+      "name": "Adamantine Spear",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_3c736e29e14f176b781a",
+      "name": "Adamantine Trident",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_85958693c0ec73f3f443",
+      "name": "Adamantine War Pick",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_95f1be3ac8871cdf5dd6",
+      "name": "Adamantine Warhammer",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_82f376966dac31170096",
+      "name": "Adamantine Whip",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_0f61b6a82a28978c6f78",
+      "name": "Adamantine Yklwa",
+      "type": "Melee Weapon",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_263b0ca4727e5dacdcbe",
+      "name": "Bead of Nourishment",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_2c2654f8340d523aa221",
+      "name": "Bead of Refreshment",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d0de993b37f4afa578c6",
+      "name": "Boots of False Tracks",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_9bdca11349044ad58410",
+      "name": "Breastplate of Gleaming",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_7a8910108b733f9acd54",
+      "name": "Candle of the Deep",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_614c6a46d702e75df2ae",
+      "name": "Cast-Off Breastplate",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_610d99f04e30e96074b6",
+      "name": "Cast-Off Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_c80f99ea453f797b96d6",
+      "name": "Cast-Off Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_25ee1466187555e0d098",
+      "name": "Cast-Off Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_83465e0ebd59f02451c2",
+      "name": "Cast-Off Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_56e75bdcd36fe05bd676",
+      "name": "Cast-Off Leather Armor",
+      "type": "Light Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_412e704d041a307120fa",
+      "name": "Cast-Off Padded Armor",
+      "type": "Light Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_74fb66c9cf28483b1661",
+      "name": "Cast-Off Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ecf382d18a1f2ff5b38a",
+      "name": "Cast-Off Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_e939671be50d01abeb69",
+      "name": "Cast-Off Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_acf09b046de11e671654",
+      "name": "Cast-Off Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_506fade7b158c6a4e012",
+      "name": "Cast-Off Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_055eaa8ced5603ead8ea",
+      "name": "Cast-Off Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_fd84d604e8af6bd02952",
+      "name": "Chain Mail of Gleaming",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_aec1a4f18ec9bfcc5606",
+      "name": "Chain Shirt of Gleaming",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d9de34013c513c578aaa",
+      "name": "Charlatan's Die",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_8ad769fa06b003c71141",
+      "name": "Cloak of Billowing",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_8dcdda32e770b5f523cb",
+      "name": "Cloak of Many Fashions",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_8843a53761a4150ac30d",
+      "name": "Clockwork Amulet",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_7bd7dbd6a1f249ff907d",
+      "name": "Clothes of Mending",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_379ebb32af1f1a8d3e07",
+      "name": "Dark Shard Amulet",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_152070c6d89802cf79b9",
+      "name": "Dread Helm",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_cf92a28e613b724a2393",
+      "name": "Ear Horn of Hearing",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_36e8086b9c9fd5f2a5fa",
+      "name": "Enduring Spellbook",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_0c94ae19ca51e6bcd776",
+      "name": "Ersatz Eye",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_0455b7e8d0a283264fa7",
+      "name": "Half Plate Armor of Gleaming",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_f432eaba674f0bd884eb",
+      "name": "Hat of Vermin",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_701fca8c361d54b0317e",
+      "name": "Hat of Wizardry",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_22b7dcbb887f5b6486e9",
+      "name": "Heward's Handy Spice Pouch",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_4d7cb58dbc998f704618",
+      "name": "Hide Armor of Gleaming",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_a494fb17fe16d859e5d9",
+      "name": "Horn of Silent Alarm",
+      "type": "Instrument",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_e8bb458438fa26e0337a",
+      "name": "Instrument of Illusions",
+      "type": "Instrument",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_20e9b9115d9d5f90880e",
+      "name": "Instrument of Scribing",
+      "type": "Instrument",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_c0b1ef0db73fad423083",
+      "name": "Lock of Trickery",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_2bd0ed45d6afdfd00ad7",
+      "name": "Moon-Touched Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_2d9a5fc9a65e96e0323a",
+      "name": "Moon-Touched Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ca68772ad1a62b3ab68d",
+      "name": "Moon-Touched Longsword",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_067240fb546b09093b90",
+      "name": "Moon-Touched Rapier",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_a21c4179a5d5d438076b",
+      "name": "Moon-Touched Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_cbc52aaeb09ee659d3fa",
+      "name": "Moon-Touched Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_15872a98e9300235d359",
+      "name": "Mystery Key",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_06e68ce20d931ef53b99",
+      "name": "Orb of Direction",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_a1f532bd40046200b209",
+      "name": "Orb of Time",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_92648d4ccb48313eafac",
+      "name": "Perfume of Bewitching",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_43b9523794bb5bd4a1ae",
+      "name": "Pipe of Smoke Monsters",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_2b2491aa3515608832ab",
+      "name": "Plate Armor of Gleaming",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_128e35134184de0c8971",
+      "name": "Pole of Angling",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d33e5dda7a9f6a2a8a90",
+      "name": "Pole of Collapsing",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d60f73ba392d81ce458a",
+      "name": "Pot of Awakening",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_6c40dcf2d16067e2378c",
+      "name": "Ring Mail of Gleaming",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_523961954b583a9b49ac",
+      "name": "Rope of Mending",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_266b0b3a67172008598e",
+      "name": "Ruby of the War Mage",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_1c625d71efcc3576ac4f",
+      "name": "Scale Mail of Gleaming",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_e920806974eeda32baa5",
+      "name": "Shield of Expression",
+      "type": "Shield",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_1f76a2231cb20b2c2e9a",
+      "name": "Smoldering Breastplate",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_9735350f36d2f86ee842",
+      "name": "Smoldering Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_fc483acd1aa73e0e80a9",
+      "name": "Smoldering Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_2479fe755baca9117c07",
+      "name": "Smoldering Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ca4ac7677df666ba4b2c",
+      "name": "Smoldering Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_6e00e771c7ba9d2aae40",
+      "name": "Smoldering Leather Armor",
+      "type": "Light Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ab02ac37daf5c790d16a",
+      "name": "Smoldering Padded Armor",
+      "type": "Light Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_38ccd458c47137993fc2",
+      "name": "Smoldering Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_25cdea8bbfd093268e7b",
+      "name": "Smoldering Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_437a9c8e188598642a3e",
+      "name": "Smoldering Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_20315c4d144a06294a5f",
+      "name": "Smoldering Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_f047bce5b1c2738716eb",
+      "name": "Smoldering Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_fa5cb8ad8460689a111e",
+      "name": "Smoldering Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_48bbcbf34083239653cf",
+      "name": "Spiked Armor of Gleaming",
+      "type": "Medium Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_eafbfc1825285d5f244d",
+      "name": "Splint Armor of Gleaming",
+      "type": "Heavy Armor",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_f43f37c7c269a5a4175c",
+      "name": "Staff of Adornment",
+      "type": "Staff",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_b6280f9947f8b5430387",
+      "name": "Staff of Birdcalls",
+      "type": "Staff",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_370a14912a2457cc705e",
+      "name": "Staff of Flowers",
+      "type": "Staff",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_a9543d9e1cf372eba84b",
+      "name": "Talking Doll",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_c75339f730739dbd0894",
+      "name": "Tankard of Sobriety",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_08e67fa6e510f952b8ba",
+      "name": "Unbreakable Arrow",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_6c3ea9fdf6ed1bead166",
+      "name": "Veteran's Cane",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_855c3d838f89c447375f",
+      "name": "Walloping Arrow",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_29ed33acdd75a06b2b9f",
+      "name": "Walloping Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_26b11d7682bd8354e8ac",
+      "name": "Walloping Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_397f84dba5fc57f18bfd",
+      "name": "Walloping Energy Cell",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_d6fe0ce08e1a0d5be886",
+      "name": "Walloping Modern Bullet",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_526d3469f7d165d71f44",
+      "name": "Walloping Renaissance Bullet",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_da583c026960c6631d38",
+      "name": "Walloping Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_43b4eeddf87e15a7c94f",
+      "name": "Wand of Conducting",
+      "type": "Wand",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_9767ea6ec8049cafc308",
+      "name": "Wand of Pyrotechnics",
+      "type": "Wand",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_ea00c4ea457a6154341d",
+      "name": "Wand of Scowls",
+      "type": "Wand",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_XGE_245aeb0a0417f9088a02",
+      "name": "Wand of Smiles",
+      "type": "Wand",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "JttRC",
+  "items": [
+    {
+      "id": "item_JttRC_d0d01209518080c6e5d9",
+      "name": "Biza's Breath",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_JttRC_02488b88ee8285dd9b39",
+      "name": "Black Ghost Orchid Seed",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_JttRC_3e49f8e7520554a4fbb7",
+      "name": "Hammock of Worlds",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_JttRC_5ded7b0e80b8ee152024",
+      "name": "Lesser Hammock of Worlds",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_JttRC_8d6fb556bebe8a68a5c1",
+      "name": "White Ghost Orchid Seed",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

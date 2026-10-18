@@ -1,0 +1,23 @@
+Free Map Object Library — 2026-10-14
+
+All bundled artwork is from online CC0 sources. No AI-generated art is included.
+Mark Gosbell explicitly labels each source pack CC0. Kenney's archive includes its original CC0 License.txt.
+CC0 reference: https://creativecommons.org/publicdomain/zero/1.0/
+
+Mark Gosbell • Dungeon
+https://markgosbell.itch.io/70-free-flat-greyscale-dungeon-assets
+License: CC0-1.0
+
+Mark Gosbell • Nature
+https://markgosbell.itch.io/50-free-nature-assets-flat-greyscale
+License: CC0-1.0
+
+Mark Gosbell • Decorations
+https://markgosbell.itch.io/free-flat-greyscale-dungeon-assets
+License: CC0-1.0
+
+Kenney • Indoor (pixel art)
+https://opengameart.org/content/roguelike-indoor-pack
+License: CC0-1.0
+
+PNG files retain original source bytes. Kenney objects are Sprite rectangles referring to the original PNG atlas.

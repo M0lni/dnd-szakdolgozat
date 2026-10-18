@@ -1,0 +1,3467 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "hat-tg",
+  "sourceCode": "HAT-TG",
+  "monsterCount": 7,
+  "monsters": [
+    {
+      "id": "doric-hat-tg",
+      "name": "Doric",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 104,
+        "formula": "16d8 + 32",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "leather armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "leather armor"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (leather armor)"
+        }
+      ],
+      "acText": "14 (leather armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 16,
+        "con": 14,
+        "int": 16,
+        "wis": 19,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Good",
+      "alignmentOptions": [
+        "N",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (druid)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "druid"
+        ]
+      },
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 17,
+      "passiveText": "17",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Druidic",
+          "Elvish",
+          "Infernal",
+          "Sylvan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "insight": "+7",
+        "nature": "+6",
+        "perception": "+7",
+        "survival": "+7"
+      },
+      "skillOptions": [],
+      "save": {
+        "int": "+6",
+        "wis": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Doric casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 15):"
+          ],
+          "will": [
+            "animal messenger",
+            "beast sense",
+            "speak with animals"
+          ],
+          "daily": {
+            "2e": [
+              "cure wounds",
+              "entangle",
+              "faerie fire",
+              "thunderwave"
+            ]
+          },
+          "ability": "wis",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nDoric casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 15):\n\nAt will: animal messenger, beast sense, speak with animals\n\n2/day each: cure wounds, entangle, faerie fire, thunderwave",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The tiefling Doric was taken in by a wood elf enclave in Neverwinter Wood after being abandoned as a child, and she guards her adoptive community with nature's ferocity. The Circle of the Moon has taught her to heed her primal instincts, which rarely lead her astray. She can be brusque, but she will fight tooth and nail for a cause she believes in.\n\nDoric has joined the Emerald Enclave, a network of survivalists who tend to the balance between civilization and nature. When the Lord of Neverwinter targeted her woodland home for its resources, Doric rallied the resistance.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "The tiefling Doric was taken in by a wood elf enclave in Neverwinter Wood after being abandoned as a child, and she guards her adoptive community with nature's ferocity. The Circle of the Moon has taught her to heed her primal instincts, which rarely lead her astray. She can be brusque, but she will fight tooth and nail for a cause she believes in.",
+            "Doric has joined the Emerald Enclave, a network of survivalists who tend to the balance between civilization and nature. When the Lord of Neverwinter targeted her woodland home for its resources, Doric rallied the resistance."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Doric.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Doric.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Doric.webp"
+          },
+          "width": 705,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Doric makes two Shaped Claw or Sling attacks. She can replace one attack with a use of Spellcasting."
+          ],
+          "entryBlocks": [
+            "Doric makes two Shaped Claw or Sling attacks. She can replace one attack with a use of Spellcasting."
+          ]
+        },
+        {
+          "name": "Shaped Claw",
+          "entries": [
+            "Melee Spell Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Spell Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage."
+          ]
+        },
+        {
+          "name": "Sling",
+          "entries": [
+            "Ranged Weapon Attack: +6 to hit, range 30/120 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +6 to hit, range 30/120 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Change Shape (5/Day)",
+          "entries": [
+            "Doric magically transforms into a Beast with a challenge rating of 3 or less or into an owlbear (see the Monster Manual).\n\nDoric can remain in that form for up to 2 hours. She can choose whether her equipment falls to the ground, melds with her new form, or is worn by the new form. Doric reverts to her true form if she is incapacitated or dies. She can revert to her true form using a bonus action.\n\nWhile Doric is transformed, her stat block is replaced by the stat block of that form, except she keeps her current hit points, her hit point maximum, this bonus action, her alignment, and her Intelligence, Wisdom, and Charisma scores."
+          ],
+          "entryBlocks": [
+            "Doric magically transforms into a Beast with a challenge rating of 3 or less or into an owlbear (see the Monster Manual).",
+            "Doric can remain in that form for up to 2 hours. She can choose whether her equipment falls to the ground, melds with her new form, or is worn by the new form. Doric reverts to her true form if she is incapacitated or dies. She can revert to her true form using a bonus action.",
+            "While Doric is transformed, her stat block is replaced by the stat block of that form, except she keeps her current hit points, her hit point maximum, this bonus action, her alignment, and her Intelligence, Wisdom, and Charisma scores."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Fiery Rebuke (3/Day)",
+          "entries": [
+            "When Doric is damaged by a creature that she can see within 60 feet of herself, she magically engulfs the creature in flames. The creature must make a DC 15 Dexterity saving throw, taking 16 (3d10) fire damage on failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "When Doric is damaged by a creature that she can see within 60 feet of herself, she magically engulfs the creature in flames. The creature must make a DC 15 Dexterity saving throw, taking 16 (3d10) fire damage on failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "fire"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "fire"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Doric",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "druid"
+          ]
+        },
+        "alignment": [
+          "N",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "leather armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 104,
+          "formula": "16d8 + 32"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 12,
+        "dex": 16,
+        "con": 14,
+        "int": 16,
+        "wis": 19,
+        "cha": 10,
+        "save": {
+          "int": "+6",
+          "wis": "+7"
+        },
+        "skill": {
+          "insight": "+7",
+          "nature": "+6",
+          "perception": "+7",
+          "survival": "+7"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 17,
+        "resist": [
+          "fire"
+        ],
+        "languages": [
+          "Common",
+          "Druidic",
+          "Elvish",
+          "Infernal",
+          "Sylvan"
+        ],
+        "cr": "5",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Doric casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 15):"
+            ],
+            "will": [
+              "animal messenger",
+              "beast sense",
+              "speak with animals"
+            ],
+            "daily": {
+              "2e": [
+                "cure wounds",
+                "entangle",
+                "faerie fire",
+                "thunderwave"
+              ]
+            },
+            "ability": "wis",
+            "displayAs": "action"
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Doric makes two Shaped Claw or Sling attacks. She can replace one attack with a use of Spellcasting."
+            ]
+          },
+          {
+            "name": "Shaped Claw",
+            "entries": [
+              "Melee Spell Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage."
+            ]
+          },
+          {
+            "name": "Sling",
+            "entries": [
+              "Ranged Weapon Attack: +6 to hit, range 30/120 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Change Shape (5/Day)",
+            "entries": [
+              "Doric magically transforms into a Beast with a challenge rating of 3 or less or into an owlbear (see the Monster Manual).",
+              "Doric can remain in that form for up to 2 hours. She can choose whether her equipment falls to the ground, melds with her new form, or is worn by the new form. Doric reverts to her true form if she is incapacitated or dies. She can revert to her true form using a bonus action.",
+              "While Doric is transformed, her stat block is replaced by the stat block of that form, except she keeps her current hit points, her hit point maximum, this bonus action, her alignment, and her Intelligence, Wisdom, and Charisma scores."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Fiery Rebuke (3/Day)",
+            "entries": [
+              "When Doric is damaged by a creature that she can see within 60 feet of herself, she magically engulfs the creature in flames. The creature must make a DC 15 Dexterity saving throw, taking 16 (3d10) fire damage on failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "sling|phb"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack",
+          "Shapechanger"
+        ],
+        "languageTags": [
+          "C",
+          "DU",
+          "E",
+          "I",
+          "S"
+        ],
+        "damageTags": [
+          "B",
+          "F",
+          "S"
+        ],
+        "damageTagsSpell": [
+          "T"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "RNG",
+          "RW"
+        ],
+        "conditionInflictSpell": [
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution",
+          "dexterity",
+          "strength"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Doric\n\nMedium humanoid (druid), Neutral Good\n\nAC: 14 (leather armor)\n\nHP: 104 (16d8 + 32)\n\nSpeed: walk 30 ft.\n\nSTR: 12 | DEX: 16 | CON: 14 | INT: 16 | WIS: 19 | CHA: 10\n\nSaving Throws: int +6, wis +7\n\nSkills: insight +7, nature +6, perception +7, survival +7\n\nDamage Resistances: fire\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 17\n\nLanguages: Common, Druidic, Elvish, Infernal, Sylvan\n\nChallenge: 5\n\nSpellcasting\n\nSpellcasting\n\nDoric casts one of the following spells, using Wisdom as the spellcasting ability (spell save DC 15):\n\nAt will: animal messenger, beast sense, speak with animals\n\n2/day each: cure wounds, entangle, faerie fire, thunderwave\n\nActions\n\nMultiattack\nDoric makes two Shaped Claw or Sling attacks. She can replace one attack with a use of Spellcasting.\n\nShaped Claw\nMelee Spell Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage.\n\nSling\nRanged Weapon Attack: +6 to hit, range 30/120 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.\n\nBonus Actions\n\nChange Shape (5/Day)\nDoric magically transforms into a Beast with a challenge rating of 3 or less or into an owlbear (see the Monster Manual).\n\nDoric can remain in that form for up to 2 hours. She can choose whether her equipment falls to the ground, melds with her new form, or is worn by the new form. Doric reverts to her true form if she is incapacitated or dies. She can revert to her true form using a bonus action.\n\nWhile Doric is transformed, her stat block is replaced by the stat block of that form, except she keeps her current hit points, her hit point maximum, this bonus action, her alignment, and her Intelligence, Wisdom, and Charisma scores.\n\nReactions\n\nFiery Rebuke (3/Day)\nWhen Doric is damaged by a creature that she can see within 60 feet of herself, she magically engulfs the creature in flames. The creature must make a DC 15 Dexterity saving throw, taking 16 (3d10) fire damage on failed save, or half as much damage on a successful one.\n\nBackground\n\nThe tiefling Doric was taken in by a wood elf enclave in Neverwinter Wood after being abandoned as a child, and she guards her adoptive community with nature's ferocity. The Circle of the Moon has taught her to heed her primal instincts, which rarely lead her astray. She can be brusque, but she will fight tooth and nail for a cause she believes in.\n\nDoric has joined the Emerald Enclave, a network of survivalists who tend to the balance between civilization and nature. When the Lord of Neverwinter targeted her woodland home for its resources, Doric rallied the resistance.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "animal messenger",
+          "source": "PHB",
+          "displayText": "animal messenger",
+          "id": "spell_PHB_7e7656647d05851394e7",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "beast sense",
+          "source": "PHB",
+          "displayText": "beast sense",
+          "id": "spell_PHB_f977a529c7bee0d6e306",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "entangle",
+          "source": "PHB",
+          "displayText": "entangle",
+          "id": "spell_PHB_40b587aa6cc8993cb706",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "faerie fire",
+          "source": "PHB",
+          "displayText": "faerie fire",
+          "id": "spell_PHB_b577c028ed5589f3b90e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "speak with animals",
+          "source": "PHB",
+          "displayText": "speak with animals",
+          "id": "spell_PHB_0b0c926f868dbb156c76",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunderwave",
+          "source": "PHB",
+          "displayText": "thunderwave",
+          "id": "spell_PHB_89065ff1f2aa30c3f4cf",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        },
+        {
+          "kind": "item",
+          "name": "leather armor",
+          "source": "PHB",
+          "displayText": "leather armor"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 4",
+          "displayText": "1d8 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d4 + 3",
+          "displayText": "2d4 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d10",
+          "displayText": "3d10",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "edgin-darvis-hat-tg",
+      "name": "Edgin Darvis",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 110,
+        "formula": "17d8 + 34",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "leather armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "leather armor"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (leather armor)"
+        }
+      ],
+      "acText": "14 (leather armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 16,
+        "con": 14,
+        "int": 14,
+        "wis": 16,
+        "cha": 18
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Good",
+      "alignmentOptions": [
+        "C",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (bard)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "bard"
+        ]
+      },
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "deception": "+7",
+        "performance": "+10",
+        "persuasion": "+10",
+        "sleight of hand": "+6"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+6",
+        "cha": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Edgin casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 15):"
+          ],
+          "will": [
+            "friends",
+            "message"
+          ],
+          "daily": {
+            "1": [
+              "suggestion"
+            ],
+            "3e": [
+              "charm person",
+              "disguise self"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nEdgin casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 15):\n\nAt will: friends, message\n\n1/day: suggestion\n\n3/day each: charm person, disguise self",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Edgin Darvis has a talent for improvisation and strategy. He's a musician and tale-teller who relies on charisma first—rather than magic or muscle—to escape trouble. Once a member of the Harpers, a spy organization dedicated to protecting Faerûn's common folk, Edgin has forsworn his oath and turned to thievery to support his family. Edgin's strong moral compass compels him to steal only from people he believes deserve to lose both coin and face.\n\nEdgin's confidence and rakish demeanor make him a natural leader. With carefully chosen words, he inspires the members of his thieves' crew to greatness. But when his past mistakes come calling, Edgin must face the music. He now seeks to make amends to those he's wronged and to confront those who have wronged him.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Edgin Darvis has a talent for improvisation and strategy. He's a musician and tale-teller who relies on charisma first—rather than magic or muscle—to escape trouble. Once a member of the Harpers, a spy organization dedicated to protecting Faerûn's common folk, Edgin has forsworn his oath and turned to thievery to support his family. Edgin's strong moral compass compels him to steal only from people he believes deserve to lose both coin and face.",
+            "Edgin's confidence and rakish demeanor make him a natural leader. With carefully chosen words, he inspires the members of his thieves' crew to greatness. But when his past mistakes come calling, Edgin must face the music. He now seeks to make amends to those he's wronged and to confront those who have wronged him."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Edgin Darvis.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Edgin Darvis.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Edgin Darvis.webp"
+          },
+          "width": 753,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Edgin makes two Reinforced Lute or Shortsword attacks."
+          ],
+          "entryBlocks": [
+            "Edgin makes two Reinforced Lute or Shortsword attacks."
+          ]
+        },
+        {
+          "name": "Reinforced Lute",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage plus 11 (2d10) thunder damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage plus 11 (2d10) thunder damage."
+          ]
+        },
+        {
+          "name": "Shortsword",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 11 (2d10) thunder damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 11 (2d10) thunder damage."
+          ]
+        },
+        {
+          "name": "Disorienting Words",
+          "entries": [
+            "Edgin magically taunts up to three creatures he can see within 60 feet of himself. Each creature must succeed on a DC 15 Wisdom saving throw or take 10 (3d6) psychic damage and have disadvantage on the next attack roll it makes before the start of Edgin's next turn."
+          ],
+          "entryBlocks": [
+            "Edgin magically taunts up to three creatures he can see within 60 feet of himself. Each creature must succeed on a DC 15 Wisdom saving throw or take 10 (3d6) psychic damage and have disadvantage on the next attack roll it makes before the start of Edgin's next turn."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Inspiring Words (3/Day)",
+          "entries": [
+            "When a creature Edgin can see within 60 feet of himself fails an ability check, an attack roll, or a saving throw, Edgin grants the creature magical encouragement. The creature can roll a d8 and add the number rolled to the total, potentially turning the failure into a success."
+          ],
+          "entryBlocks": [
+            "When a creature Edgin can see within 60 feet of himself fails an ability check, an attack roll, or a saving throw, Edgin grants the creature magical encouragement. The creature can roll a d8 and add the number rolled to the total, potentially turning the failure into a success."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Edgin Darvis",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "bard"
+          ]
+        },
+        "alignment": [
+          "C",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "leather armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 110,
+          "formula": "17d8 + 34"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 14,
+        "dex": 16,
+        "con": 14,
+        "int": 14,
+        "wis": 16,
+        "cha": 18,
+        "save": {
+          "dex": "+6",
+          "cha": "+7"
+        },
+        "skill": {
+          "deception": "+7",
+          "performance": "+10",
+          "persuasion": "+10",
+          "sleight of hand": "+6"
+        },
+        "passive": 13,
+        "languages": [
+          "Common"
+        ],
+        "cr": "5",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Edgin casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 15):"
+            ],
+            "will": [
+              "friends",
+              "message"
+            ],
+            "daily": {
+              "1": [
+                "suggestion"
+              ],
+              "3e": [
+                "charm person",
+                "disguise self"
+              ]
+            },
+            "ability": "cha",
+            "displayAs": "action"
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Edgin makes two Reinforced Lute or Shortsword attacks."
+            ]
+          },
+          {
+            "name": "Reinforced Lute",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage plus 11 (2d10) thunder damage."
+            ]
+          },
+          {
+            "name": "Shortsword",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 11 (2d10) thunder damage."
+            ]
+          },
+          {
+            "name": "Disorienting Words",
+            "entries": [
+              "Edgin magically taunts up to three creatures he can see within 60 feet of himself. Each creature must succeed on a DC 15 Wisdom saving throw or take 10 (3d6) psychic damage and have disadvantage on the next attack roll it makes before the start of Edgin's next turn."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Inspiring Words (3/Day)",
+            "entries": [
+              "When a creature Edgin can see within 60 feet of himself fails an ability check, an attack roll, or a saving throw, Edgin grants the creature magical encouragement. The creature can roll a d8 and add the number rolled to the total, potentially turning the failure into a success."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "shortsword|phb"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "B",
+          "P",
+          "T",
+          "Y"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "conditionInflictSpell": [
+          "charmed"
+        ],
+        "savingThrowForced": [
+          "wisdom"
+        ],
+        "savingThrowForcedSpell": [
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Edgin Darvis\n\nMedium humanoid (bard), Chaotic Good\n\nAC: 14 (leather armor)\n\nHP: 110 (17d8 + 34)\n\nSpeed: walk 30 ft.\n\nSTR: 14 | DEX: 16 | CON: 14 | INT: 14 | WIS: 16 | CHA: 18\n\nSaving Throws: dex +6, cha +7\n\nSkills: deception +7, performance +10, persuasion +10, sleight of hand +6\n\nPassive Perception: 13\n\nLanguages: Common\n\nChallenge: 5\n\nSpellcasting\n\nSpellcasting\n\nEdgin casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 15):\n\nAt will: friends, message\n\n1/day: suggestion\n\n3/day each: charm person, disguise self\n\nActions\n\nMultiattack\nEdgin makes two Reinforced Lute or Shortsword attacks.\n\nReinforced Lute\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage plus 11 (2d10) thunder damage.\n\nShortsword\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage plus 11 (2d10) thunder damage.\n\nDisorienting Words\nEdgin magically taunts up to three creatures he can see within 60 feet of himself. Each creature must succeed on a DC 15 Wisdom saving throw or take 10 (3d6) psychic damage and have disadvantage on the next attack roll it makes before the start of Edgin's next turn.\n\nReactions\n\nInspiring Words (3/Day)\nWhen a creature Edgin can see within 60 feet of himself fails an ability check, an attack roll, or a saving throw, Edgin grants the creature magical encouragement. The creature can roll a d8 and add the number rolled to the total, potentially turning the failure into a success.\n\nBackground\n\nEdgin Darvis has a talent for improvisation and strategy. He's a musician and tale-teller who relies on charisma first—rather than magic or muscle—to escape trouble. Once a member of the Harpers, a spy organization dedicated to protecting Faerûn's common folk, Edgin has forsworn his oath and turned to thievery to support his family. Edgin's strong moral compass compels him to steal only from people he believes deserve to lose both coin and face.\n\nEdgin's confidence and rakish demeanor make him a natural leader. With carefully chosen words, he inspires the members of his thieves' crew to greatness. But when his past mistakes come calling, Edgin must face the music. He now seeks to make amends to those he's wronged and to confront those who have wronged him.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "charm person",
+          "source": "PHB",
+          "displayText": "charm person",
+          "id": "spell_PHB_8572ec6051ab60a2d040",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "disguise self",
+          "source": "PHB",
+          "displayText": "disguise self",
+          "id": "spell_PHB_e87476371cfd69ed455b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "friends",
+          "source": "PHB",
+          "displayText": "friends",
+          "id": "spell_PHB_4a700254d2a4fd41c5dd",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "message",
+          "source": "PHB",
+          "displayText": "message",
+          "id": "spell_PHB_d2570651f9f8d85c80ca",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "suggestion",
+          "source": "PHB",
+          "displayText": "suggestion",
+          "id": "spell_PHB_e4bb0b808ba2b22fc311",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "leather armor",
+          "source": "PHB",
+          "displayText": "leather armor"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d10",
+          "displayText": "2d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 3",
+          "displayText": "1d6 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d6",
+          "displayText": "3d6",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "d8",
+          "displayText": "d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "forge-fitzwilliam-hat-tg",
+      "name": "Forge Fitzwilliam",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 110,
+        "formula": "20d8 + 20",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "disarming charm"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "disarming charm"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (disarming charm)"
+        }
+      ],
+      "acText": "17 (disarming charm)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 11,
+        "dex": 14,
+        "con": 13,
+        "int": 15,
+        "wis": 17,
+        "cha": 20
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": "humanoid",
+      "cr": "8",
+      "crDetails": "8",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Thieves' cant"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "acrobatics": "+5",
+        "deception": "+11",
+        "investigation": "+8",
+        "persuasion": "+11",
+        "sleight of hand": "+5",
+        "stealth": "+8"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+5",
+        "int": "+5"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Forge Fitzwilliam is a con artist who manipulates others with lies and flattery. The audacious criminal has left a trail of broken promises and false identities along the Sword Coast. He conceals flexible morals and a ready dagger behind his winning smile.\n\nForge enjoys the finer things in life, particularly when they result from his own cleverness. Decades of heists and cons haven't slaked his thirst—in fact, his ambitions only grow grander with time.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Forge Fitzwilliam is a con artist who manipulates others with lies and flattery. The audacious criminal has left a trail of broken promises and false identities along the Sword Coast. He conceals flexible morals and a ready dagger behind his winning smile.",
+            "Forge enjoys the finer things in life, particularly when they result from his own cleverness. Decades of heists and cons haven't slaked his thirst—in fact, his ambitions only grow grander with time."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Forge Fitzwilliam.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Forge Fitzwilliam.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Forge Fitzwilliam.webp"
+          },
+          "width": 528,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Disarming Charm",
+          "entries": [
+            "While Forge isn't wearing armor, his AC includes his Charisma modifier."
+          ],
+          "entryBlocks": [
+            "While Forge isn't wearing armor, his AC includes his Charisma modifier."
+          ]
+        },
+        {
+          "name": "Double-Cross",
+          "entries": [
+            "If Forge hits a creature friendly to him with an attack roll, the attack is automatically a critical hit."
+          ],
+          "entryBlocks": [
+            "If Forge hits a creature friendly to him with an attack roll, the attack is automatically a critical hit."
+          ]
+        },
+        {
+          "name": "Evasion",
+          "entries": [
+            "If Forge is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he takes no damage if he succeeds on the saving throw, and only half damage if he fails, provided he isn't incapacitated."
+          ],
+          "entryBlocks": [
+            "If Forge is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he takes no damage if he succeeds on the saving throw, and only half damage if he fails, provided he isn't incapacitated."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Forge makes two Dagger attacks, two Heavy Crossbow attacks, or one of each."
+          ],
+          "entryBlocks": [
+            "Forge makes two Dagger attacks, two Heavy Crossbow attacks, or one of each."
+          ]
+        },
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 24 (7d6) poison damage, and the target is poisoned until the end of its next turn."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 24 (7d6) poison damage, and the target is poisoned until the end of its next turn."
+          ]
+        },
+        {
+          "name": "Heavy Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +5 to hit, range 100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 24 (7d6) poison damage. Hit or Miss: If the target is a creature, it has disadvantage on the next attack roll it makes before the start of Forge's next turn."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +5 to hit, range 100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 24 (7d6) poison damage. Hit or Miss: If the target is a creature, it has disadvantage on the next attack roll it makes before the start of Forge's next turn."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Cunning",
+          "entries": [
+            "Forge takes the Dash, Disengage, or Hide action, or he gives himself advantage on the next attack roll he makes before the end of this turn."
+          ],
+          "entryBlocks": [
+            "Forge takes the Dash, Disengage, or Hide action, or he gives himself advantage on the next attack roll he makes before the end of this turn."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Uncanny Dodge",
+          "entries": [
+            "Forge halves the damage he takes from an attack that hits him. He must be able to see the attacker."
+          ],
+          "entryBlocks": [
+            "Forge halves the damage he takes from an attack that hits him. He must be able to see the attacker."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Forge Fitzwilliam",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": "humanoid",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "disarming charm"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 110,
+          "formula": "20d8 + 20"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 11,
+        "dex": 14,
+        "con": 13,
+        "int": 15,
+        "wis": 17,
+        "cha": 20,
+        "save": {
+          "dex": "+5",
+          "int": "+5"
+        },
+        "skill": {
+          "acrobatics": "+5",
+          "deception": "+11",
+          "investigation": "+8",
+          "persuasion": "+11",
+          "sleight of hand": "+5",
+          "stealth": "+8"
+        },
+        "passive": 13,
+        "languages": [
+          "Common",
+          "Thieves' cant"
+        ],
+        "cr": "8",
+        "trait": [
+          {
+            "name": "Disarming Charm",
+            "entries": [
+              "While Forge isn't wearing armor, his AC includes his Charisma modifier."
+            ]
+          },
+          {
+            "name": "Double-Cross",
+            "entries": [
+              "If Forge hits a creature friendly to him with an attack roll, the attack is automatically a critical hit."
+            ]
+          },
+          {
+            "name": "Evasion",
+            "entries": [
+              "If Forge is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he takes no damage if he succeeds on the saving throw, and only half damage if he fails, provided he isn't incapacitated."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Forge makes two Dagger attacks, two Heavy Crossbow attacks, or one of each."
+            ]
+          },
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 24 (7d6) poison damage, and the target is poisoned until the end of its next turn."
+            ]
+          },
+          {
+            "name": "Heavy Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +5 to hit, range 100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 24 (7d6) poison damage. Hit or Miss: If the target is a creature, it has disadvantage on the next attack roll it makes before the start of Forge's next turn."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Cunning",
+            "entries": [
+              "Forge takes the Dash, Disengage, or Hide action, or he gives himself advantage on the next attack roll he makes before the end of this turn."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Uncanny Dodge",
+            "entries": [
+              "Forge halves the damage he takes from an attack that hits him. He must be able to see the attacker."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb",
+          "heavy crossbow|phb"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "TC"
+        ],
+        "damageTags": [
+          "I",
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW",
+          "THW"
+        ],
+        "conditionInflict": [
+          "poisoned"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Forge Fitzwilliam\n\nMedium humanoid, Neutral Evil\n\nAC: 17 (disarming charm)\n\nHP: 110 (20d8 + 20)\n\nSpeed: walk 30 ft.\n\nSTR: 11 | DEX: 14 | CON: 13 | INT: 15 | WIS: 17 | CHA: 20\n\nSaving Throws: dex +5, int +5\n\nSkills: acrobatics +5, deception +11, investigation +8, persuasion +11, sleight of hand +5, stealth +8\n\nPassive Perception: 13\n\nLanguages: Common, Thieves' cant\n\nChallenge: 8\n\nTraits\n\nDisarming Charm\nWhile Forge isn't wearing armor, his AC includes his Charisma modifier.\n\nDouble-Cross\nIf Forge hits a creature friendly to him with an attack roll, the attack is automatically a critical hit.\n\nEvasion\nIf Forge is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he takes no damage if he succeeds on the saving throw, and only half damage if he fails, provided he isn't incapacitated.\n\nActions\n\nMultiattack\nForge makes two Dagger attacks, two Heavy Crossbow attacks, or one of each.\n\nDagger\nMelee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage plus 24 (7d6) poison damage, and the target is poisoned until the end of its next turn.\n\nHeavy Crossbow\nRanged Weapon Attack: +5 to hit, range 100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 24 (7d6) poison damage. Hit or Miss: If the target is a creature, it has disadvantage on the next attack roll it makes before the start of Forge's next turn.\n\nBonus Actions\n\nCunning\nForge takes the Dash, Disengage, or Hide action, or he gives himself advantage on the next attack roll he makes before the end of this turn.\n\nReactions\n\nUncanny Dodge\nForge halves the damage he takes from an attack that hits him. He must be able to see the attacker.\n\nBackground\n\nForge Fitzwilliam is a con artist who manipulates others with lies and flattery. The audacious criminal has left a trail of broken promises and false identities along the Sword Coast. He conceals flexible morals and a ready dagger behind his winning smile.\n\nForge enjoys the finer things in life, particularly when they result from his own cleverness. Decades of heists and cons haven't slaked his thirst—in fact, his ambitions only grow grander with time.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Dash",
+          "source": null,
+          "displayText": "Dash"
+        },
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": null,
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": null,
+          "displayText": "Hide"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        },
+        {
+          "kind": "condition",
+          "name": "poisoned",
+          "source": null,
+          "displayText": "poisoned"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 2",
+          "displayText": "1d4 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "7d6",
+          "displayText": "7d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 2",
+          "displayText": "1d10 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "holga-kilgore-hat-tg",
+      "name": "Holga Kilgore",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 120,
+        "formula": "16d8 + 48",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "Unarmored Defense"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "Unarmored Defense"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (Unarmored Defense)"
+        }
+      ],
+      "acText": "15 (Unarmored Defense)",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft.",
+        "options": {
+          "walk": 40
+        }
+      },
+      "abilityScores": {
+        "str": 19,
+        "dex": 14,
+        "con": 16,
+        "int": 11,
+        "wis": 16,
+        "cha": 13
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Good",
+      "alignmentOptions": [
+        "C",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": "humanoid",
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Halfling"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+7",
+        "intimidation": "+4",
+        "nature": "+3",
+        "survival": "+6"
+      },
+      "skillOptions": [],
+      "save": {
+        "str": "+7",
+        "con": "+6"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Holga Kilgore is a member of the Uthgardt Elk Tribe, and her strength and scowl conceal a generous heart. She's a woman of few words who lets her actions (and punches) speak for her. A fearsome combatant when her ire is up, Holga wields anything that comes to hand—from weapons to snacks. Her unwavering loyalty makes her a fierce defender of allies, particularly her best friend, Edgin.\n\nAfter Holga was exiled from her clan, she wandered unmoored and craving connection. Now that she has forged a new home with Edgin and his band of thieves, she won't lose another family without a fight.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Holga Kilgore is a member of the Uthgardt Elk Tribe, and her strength and scowl conceal a generous heart. She's a woman of few words who lets her actions (and punches) speak for her. A fearsome combatant when her ire is up, Holga wields anything that comes to hand—from weapons to snacks. Her unwavering loyalty makes her a fierce defender of allies, particularly her best friend, Edgin.",
+            "After Holga was exiled from her clan, she wandered unmoored and craving connection. Now that she has forged a new home with Edgin and his band of thieves, she won't lose another family without a fight."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Holga Kilgore.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Holga Kilgore.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Holga Kilgore.webp"
+          },
+          "width": 683,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Reckless",
+          "entries": [
+            "At the start of her turn, Holga can gain advantage on melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+          ],
+          "entryBlocks": [
+            "At the start of her turn, Holga can gain advantage on melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+          ]
+        },
+        {
+          "name": "Special Equipment",
+          "entries": [
+            "Holga carries a darksteel greataxe, a magic weapon that grants her resistance to lightning damage while she carries it (included above)."
+          ],
+          "entryBlocks": [
+            "Holga carries a darksteel greataxe, a magic weapon that grants her resistance to lightning damage while she carries it (included above)."
+          ]
+        },
+        {
+          "name": "Unarmored Defense",
+          "entries": [
+            "While Holga isn't wearing armor, her AC includes her Constitution modifier."
+          ],
+          "entryBlocks": [
+            "While Holga isn't wearing armor, her AC includes her Constitution modifier."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Holga makes three Darksteel Greataxe or Improvised Weapon attacks, in any combination."
+          ],
+          "entryBlocks": [
+            "Holga makes three Darksteel Greataxe or Improvised Weapon attacks, in any combination."
+          ]
+        },
+        {
+          "name": "Darksteel Greataxe",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage."
+          ]
+        },
+        {
+          "name": "Improvised Weapon",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft., or range 20/60 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft., or range 20/60 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Wrestle",
+          "entries": [
+            "Holga shoves a creature within 5 feet of herself. That creature must succeed on a DC 15 Strength saving throw or be moved 5 feet into an unoccupied space of Holga's choice."
+          ],
+          "entryBlocks": [
+            "Holga shoves a creature within 5 feet of herself. That creature must succeed on a DC 15 Strength saving throw or be moved 5 feet into an unoccupied space of Holga's choice."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          {
+            "resist": [
+              "lightning"
+            ],
+            "note": "(granted by darksteel greataxe)"
+          }
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "lightning (granted by darksteel greataxe)"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Holga Kilgore",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": "humanoid",
+        "alignment": [
+          "C",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "Unarmored Defense"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 120,
+          "formula": "16d8 + 48"
+        },
+        "speed": {
+          "walk": 40
+        },
+        "str": 19,
+        "dex": 14,
+        "con": 16,
+        "int": 11,
+        "wis": 16,
+        "cha": 13,
+        "save": {
+          "str": "+7",
+          "con": "+6"
+        },
+        "skill": {
+          "athletics": "+7",
+          "intimidation": "+4",
+          "nature": "+3",
+          "survival": "+6"
+        },
+        "passive": 13,
+        "resist": [
+          {
+            "resist": [
+              "lightning"
+            ],
+            "note": "(granted by darksteel greataxe)"
+          }
+        ],
+        "languages": [
+          "Common",
+          "Halfling"
+        ],
+        "cr": "5",
+        "trait": [
+          {
+            "name": "Reckless",
+            "entries": [
+              "At the start of her turn, Holga can gain advantage on melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+            ]
+          },
+          {
+            "name": "Special Equipment",
+            "entries": [
+              "Holga carries a darksteel greataxe, a magic weapon that grants her resistance to lightning damage while she carries it (included above)."
+            ]
+          },
+          {
+            "name": "Unarmored Defense",
+            "entries": [
+              "While Holga isn't wearing armor, her AC includes her Constitution modifier."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Holga makes three Darksteel Greataxe or Improvised Weapon attacks, in any combination."
+            ]
+          },
+          {
+            "name": "Darksteel Greataxe",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage."
+            ]
+          },
+          {
+            "name": "Improvised Weapon",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +7 to hit, reach 5 ft., or range 20/60 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Wrestle",
+            "entries": [
+              "Holga shoves a creature within 5 feet of herself. That creature must succeed on a DC 15 Strength saving throw or be moved 5 feet into an unoccupied space of Holga's choice."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Reckless"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "H"
+        ],
+        "damageTags": [
+          "B",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW"
+        ],
+        "savingThrowForced": [
+          "strength"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Holga Kilgore\n\nMedium humanoid, Chaotic Good\n\nAC: 15 (Unarmored Defense)\n\nHP: 120 (16d8 + 48)\n\nSpeed: walk 40 ft.\n\nSTR: 19 | DEX: 14 | CON: 16 | INT: 11 | WIS: 16 | CHA: 13\n\nSaving Throws: str +7, con +6\n\nSkills: athletics +7, intimidation +4, nature +3, survival +6\n\nDamage Resistances: lightning (granted by darksteel greataxe)\n\nPassive Perception: 13\n\nLanguages: Common, Halfling\n\nChallenge: 5\n\nTraits\n\nReckless\nAt the start of her turn, Holga can gain advantage on melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn.\n\nSpecial Equipment\nHolga carries a darksteel greataxe, a magic weapon that grants her resistance to lightning damage while she carries it (included above).\n\nUnarmored Defense\nWhile Holga isn't wearing armor, her AC includes her Constitution modifier.\n\nActions\n\nMultiattack\nHolga makes three Darksteel Greataxe or Improvised Weapon attacks, in any combination.\n\nDarksteel Greataxe\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) slashing damage.\n\nImprovised Weapon\nMelee or Ranged Weapon Attack: +7 to hit, reach 5 ft., or range 20/60 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage.\n\nBonus Actions\n\nWrestle\nHolga shoves a creature within 5 feet of herself. That creature must succeed on a DC 15 Strength saving throw or be moved 5 feet into an unoccupied space of Holga's choice.\n\nBackground\n\nHolga Kilgore is a member of the Uthgardt Elk Tribe, and her strength and scowl conceal a generous heart. She's a woman of few words who lets her actions (and punches) speak for her. A fearsome combatant when her ire is up, Holga wields anything that comes to hand—from weapons to snacks. Her unwavering loyalty makes her a fierce defender of allies, particularly her best friend, Edgin.\n\nAfter Holga was exiled from her clan, she wandered unmoored and craving connection. Now that she has forged a new home with Edgin and his band of thieves, she won't lose another family without a fight.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d12 + 4",
+          "displayText": "1d12 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 4",
+          "displayText": "1d6 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "simon-aumar-hat-tg",
+      "name": "Simon Aumar",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 99,
+        "formula": "18d8 + 18",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 8,
+        "dex": 14,
+        "con": 13,
+        "int": 16,
+        "wis": 12,
+        "cha": 17
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Good",
+      "alignmentOptions": [
+        "C",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (sorcerer)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "sorcerer"
+        ]
+      },
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic",
+          "Elvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+6",
+        "deception": "+6",
+        "history": "+6",
+        "religion": "+6",
+        "survival": "+4"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+4",
+        "cha": "+6"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Roll a d6. On a roll of 1, Simon must roll on the Wild Magic Surge table in the Player's Handbook. On a roll of 2 or higher, Simon casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):"
+          ],
+          "will": [
+            "mage hand",
+            "minor illusion",
+            "prestidigitation",
+            "speak with dead (Simon must be holding his deathly token to cast this spell)"
+          ],
+          "daily": {
+            "2e": [
+              "fog cloud",
+              "mage armor",
+              "magic missile",
+              "spider climb"
+            ],
+            "1e": [
+              "Bigby's hand",
+              "major image"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nRoll a d6. On a roll of 1, Simon must roll on the Wild Magic Surge table in the Player's Handbook. On a roll of 2 or higher, Simon casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):\n\nAt will: mage hand, minor illusion, prestidigitation, speak with dead (Simon must be holding his deathly token to cast this spell)\n\n2/day each: fog cloud, mage armor, magic missile, spider climb\n\n1/day each: Bigby's hand, major image",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Simon Aumar suffers under the weight of his family name. Though he is a descendent of an elf and the legendary wizard Elminster Aumar, Simon's own sorcerous wild magic runs uncontrolled through his veins. Simon has not yet developed the ability to harness his power, and his spells explode or fizzle seemingly at random.\n\nThough he's dogged by doubt, the brave young mage has earned his place in Edgin's crew. He performs best under pressure, instinctively unleashing his magic in dire moments. How he will continue to unlock his potential and what he will do with his volatile gift are yet to be seen.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Simon Aumar suffers under the weight of his family name. Though he is a descendent of an elf and the legendary wizard Elminster Aumar, Simon's own sorcerous wild magic runs uncontrolled through his veins. Simon has not yet developed the ability to harness his power, and his spells explode or fizzle seemingly at random.",
+            "Though he's dogged by doubt, the brave young mage has earned his place in Edgin's crew. He performs best under pressure, instinctively unleashing his magic in dire moments. How he will continue to unlock his potential and what he will do with his volatile gift are yet to be seen."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Simon Aumar.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Simon Aumar.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Simon Aumar.webp"
+          },
+          "width": 979,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Fey Ancestry",
+          "entries": [
+            "Simon has advantage on saving throws he makes to avoid or end the charmed condition on himself, and magic can't put him to sleep."
+          ],
+          "entryBlocks": [
+            "Simon has advantage on saving throws he makes to avoid or end the charmed condition on himself, and magic can't put him to sleep."
+          ]
+        },
+        {
+          "name": "Special Equipment",
+          "entries": [
+            "Simon carries a bag of holding, two pairs of sending stones, and a deathly token (see Spellcasting)."
+          ],
+          "entryBlocks": [
+            "Simon carries a bag of holding, two pairs of sending stones, and a deathly token (see Spellcasting)."
+          ]
+        },
+        {
+          "name": "Wild Magic",
+          "entries": [
+            "When Simon takes 20 or more damage from a single source or takes damage from a critical hit, he must roll on the Wild Magic Surge table in the Player's Handbook."
+          ],
+          "entryBlocks": [
+            "When Simon takes 20 or more damage from a single source or takes damage from a critical hit, he must roll on the Wild Magic Surge table in the Player's Handbook."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Simon makes three Quarterstaff or Chaos Bolt attacks. He can replace one attack with one use of Spellcasting."
+          ],
+          "entryBlocks": [
+            "Simon makes three Quarterstaff or Chaos Bolt attacks. He can replace one attack with one use of Spellcasting."
+          ]
+        },
+        {
+          "name": "Quarterstaff",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage, or 3 (1d8 - 1) bludgeoning damage if used with two hands, plus 11 (2d10) force damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage, or 3 (1d8 - 1) bludgeoning damage if used with two hands, plus 11 (2d10) force damage."
+          ]
+        },
+        {
+          "name": "Chaos Bolt",
+          "entries": [
+            "Ranged Spell Attack: +6 to hit, range 60 ft., one target. Hit: 14 (2d10 + 3) damage of a random type determined by rolling a d8: 1, acid; 2, cold; 3, fire; 4, force; 5, lightning; 6, poison; 7, psychic; 8, thunder."
+          ],
+          "entryBlocks": [
+            "Ranged Spell Attack: +6 to hit, range 60 ft., one target. Hit: 14 (2d10 + 3) damage of a random type determined by rolling a d8: 1, acid; 2, cold; 3, fire; 4, force; 5, lightning; 6, poison; 7, psychic; 8, thunder."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Sheltering Shield (3/Day)",
+          "entries": [
+            "When Simon or another creature he can see within 10 feet of himself would take damage, he conjures a shimmering, 10-foot-radius sphere of magical force centered on himself. Creatures inside the sphere have resistance to the damage that triggered this reaction."
+          ],
+          "entryBlocks": [
+            "When Simon or another creature he can see within 10 feet of himself would take damage, he conjures a shimmering, 10-foot-radius sphere of magical force centered on himself. Creatures inside the sphere have resistance to the damage that triggered this reaction."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Simon Aumar",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "sorcerer"
+          ]
+        },
+        "alignment": [
+          "C",
+          "G"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 99,
+          "formula": "18d8 + 18"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 8,
+        "dex": 14,
+        "con": 13,
+        "int": 16,
+        "wis": 12,
+        "cha": 17,
+        "save": {
+          "con": "+4",
+          "cha": "+6"
+        },
+        "skill": {
+          "arcana": "+6",
+          "deception": "+6",
+          "history": "+6",
+          "religion": "+6",
+          "survival": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 11,
+        "languages": [
+          "Common",
+          "Draconic",
+          "Elvish"
+        ],
+        "cr": "5",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Roll a d6. On a roll of 1, Simon must roll on the Wild Magic Surge table in the Player's Handbook. On a roll of 2 or higher, Simon casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):"
+            ],
+            "will": [
+              "mage hand",
+              "minor illusion",
+              "prestidigitation",
+              "speak with dead (Simon must be holding his deathly token to cast this spell)"
+            ],
+            "daily": {
+              "2e": [
+                "fog cloud",
+                "mage armor",
+                "magic missile",
+                "spider climb"
+              ],
+              "1e": [
+                "Bigby's hand",
+                "major image"
+              ]
+            },
+            "ability": "cha",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Fey Ancestry",
+            "entries": [
+              "Simon has advantage on saving throws he makes to avoid or end the charmed condition on himself, and magic can't put him to sleep."
+            ]
+          },
+          {
+            "name": "Special Equipment",
+            "entries": [
+              "Simon carries a bag of holding, two pairs of sending stones, and a deathly token (see Spellcasting)."
+            ]
+          },
+          {
+            "name": "Wild Magic",
+            "entries": [
+              "When Simon takes 20 or more damage from a single source or takes damage from a critical hit, he must roll on the Wild Magic Surge table in the Player's Handbook."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Simon makes three Quarterstaff or Chaos Bolt attacks. He can replace one attack with one use of Spellcasting."
+            ]
+          },
+          {
+            "name": "Quarterstaff",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage, or 3 (1d8 - 1) bludgeoning damage if used with two hands, plus 11 (2d10) force damage."
+            ]
+          },
+          {
+            "name": "Chaos Bolt",
+            "entries": [
+              "Ranged Spell Attack: +6 to hit, range 60 ft., one target. Hit: 14 (2d10 + 3) damage of a random type determined by rolling a d8: 1, acid; 2, cold; 3, fire; 4, force; 5, lightning; 6, poison; 7, psychic; 8, thunder."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Sheltering Shield (3/Day)",
+            "entries": [
+              "When Simon or another creature he can see within 10 feet of himself would take damage, he conjures a shimmering, 10-foot-radius sphere of magical force centered on himself. Creatures inside the sphere have resistance to the damage that triggered this reaction."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "quarterstaff|phb"
+        ],
+        "traitTags": [
+          "Fey Ancestry"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "DR",
+          "E"
+        ],
+        "damageTags": [
+          "B",
+          "O"
+        ],
+        "damageTagsSpell": [
+          "B",
+          "O"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "AOE",
+          "MLW",
+          "MW"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Simon Aumar\n\nMedium humanoid (sorcerer), Chaotic Good\n\nAC: 12\n\nHP: 99 (18d8 + 18)\n\nSpeed: walk 30 ft.\n\nSTR: 8 | DEX: 14 | CON: 13 | INT: 16 | WIS: 12 | CHA: 17\n\nSaving Throws: con +4, cha +6\n\nSkills: arcana +6, deception +6, history +6, religion +6, survival +4\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 11\n\nLanguages: Common, Draconic, Elvish\n\nChallenge: 5\n\nSpellcasting\n\nSpellcasting\n\nRoll a d6. On a roll of 1, Simon must roll on the Wild Magic Surge table in the Player's Handbook. On a roll of 2 or higher, Simon casts one of the following spells, using Charisma as the spellcasting ability (spell save DC 14):\n\nAt will: mage hand, minor illusion, prestidigitation, speak with dead (Simon must be holding his deathly token to cast this spell)\n\n2/day each: fog cloud, mage armor, magic missile, spider climb\n\n1/day each: Bigby's hand, major image\n\nTraits\n\nFey Ancestry\nSimon has advantage on saving throws he makes to avoid or end the charmed condition on himself, and magic can't put him to sleep.\n\nSpecial Equipment\nSimon carries a bag of holding, two pairs of sending stones, and a deathly token (see Spellcasting).\n\nWild Magic\nWhen Simon takes 20 or more damage from a single source or takes damage from a critical hit, he must roll on the Wild Magic Surge table in the Player's Handbook.\n\nActions\n\nMultiattack\nSimon makes three Quarterstaff or Chaos Bolt attacks. He can replace one attack with one use of Spellcasting.\n\nQuarterstaff\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) bludgeoning damage, or 3 (1d8 - 1) bludgeoning damage if used with two hands, plus 11 (2d10) force damage.\n\nChaos Bolt\nRanged Spell Attack: +6 to hit, range 60 ft., one target. Hit: 14 (2d10 + 3) damage of a random type determined by rolling a d8: 1, acid; 2, cold; 3, fire; 4, force; 5, lightning; 6, poison; 7, psychic; 8, thunder.\n\nReactions\n\nSheltering Shield (3/Day)\nWhen Simon or another creature he can see within 10 feet of himself would take damage, he conjures a shimmering, 10-foot-radius sphere of magical force centered on himself. Creatures inside the sphere have resistance to the damage that triggered this reaction.\n\nBackground\n\nSimon Aumar suffers under the weight of his family name. Though he is a descendent of an elf and the legendary wizard Elminster Aumar, Simon's own sorcerous wild magic runs uncontrolled through his veins. Simon has not yet developed the ability to harness his power, and his spells explode or fizzle seemingly at random.\n\nThough he's dogged by doubt, the brave young mage has earned his place in Edgin's crew. He performs best under pressure, instinctively unleashing his magic in dire moments. How he will continue to unlock his potential and what he will do with his volatile gift are yet to be seen.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Bigby's hand",
+          "source": "PHB",
+          "displayText": "Bigby's hand",
+          "id": "spell_PHB_47dabd94c29239b840f7",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "fog cloud",
+          "source": "PHB",
+          "displayText": "fog cloud",
+          "id": "spell_PHB_d7592e09091c75dd14b6",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "displayText": "magic missile",
+          "id": "spell_PHB_04206bc38986a56ded49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "major image",
+          "source": "PHB",
+          "displayText": "major image",
+          "id": "spell_PHB_ed725c5359216b58c929",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "minor illusion",
+          "source": "PHB",
+          "displayText": "minor illusion",
+          "id": "spell_PHB_197eed434c01178e0c48",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "displayText": "prestidigitation",
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "speak with dead",
+          "source": "PHB",
+          "displayText": "speak with dead",
+          "id": "spell_PHB_3fec3de397b4fbdc5e31",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "spider climb",
+          "source": "PHB",
+          "displayText": "spider climb",
+          "id": "spell_PHB_78e37745f3ff6b5c087f",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "bag of holding",
+          "source": "DMG",
+          "displayText": "bag of holding"
+        },
+        {
+          "kind": "condition",
+          "name": "charmed",
+          "source": null,
+          "displayText": "charmed"
+        },
+        {
+          "kind": "item",
+          "name": "sending stones",
+          "source": "DMG",
+          "displayText": "sending stones"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "dice",
+          "expression": "d6",
+          "displayText": "d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 - 1",
+          "displayText": "1d6 - 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 - 1",
+          "displayText": "1d8 - 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d10",
+          "displayText": "2d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d10 + 3",
+          "displayText": "2d10 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "d8",
+          "displayText": "d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "sofina-hat-tg",
+      "name": "Sofina",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 161,
+        "formula": "19d8 + 76",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 14,
+          "from": [],
+          "condition": null,
+          "text": "14"
+        }
+      ],
+      "acText": "14",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 14,
+        "con": 18,
+        "int": 20,
+        "wis": 14,
+        "cha": 8
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (wizard)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "wizard"
+        ]
+      },
+      "cr": "15",
+      "crDetails": "15",
+      "proficiencyBonus": 5,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Abyssal",
+          "Common",
+          "Draconic",
+          "Infernal",
+          "Thayan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+10",
+        "history": "+10",
+        "insight": "+7"
+      },
+      "skillOptions": [],
+      "save": {
+        "int": "+10",
+        "wis": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Sofina casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):"
+          ],
+          "will": [
+            "mage hand",
+            "message",
+            "prestidigitation"
+          ],
+          "daily": {
+            "2e": [
+              "bestow curse",
+              "Bigby's hand",
+              "dimension door",
+              "mage armor",
+              "Otiluke's resilient sphere",
+              "thunderwave"
+            ],
+            "1e": [
+              "Evard's black tentacles",
+              "finger of death",
+              "time stop"
+            ]
+          },
+          "ability": "int",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nSofina casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):\n\nAt will: mage hand, message, prestidigitation\n\n2/day each: bestow curse, Bigby's hand, dimension door, mage armor, Otiluke's resilient sphere, thunderwave\n\n1/day each: Evard's black tentacles, finger of death, time stop",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Sofina is a Red Wizard of Thay, an elite practitioner of magic with ties to Thay's tyrannical magocracy. Sofina specializes in necromancy. Death magic and fear are both tools in her arsenal.\n\nAs Red Wizards are shunned outside Thay, Sofina conceals her affiliations and coldly rebuffs any who seek her friendship. A canny operator, she has patiently moved her pieces into place, and her grand designs now begin to take shape.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Sofina is a Red Wizard of Thay, an elite practitioner of magic with ties to Thay's tyrannical magocracy. Sofina specializes in necromancy. Death magic and fear are both tools in her arsenal.",
+            "As Red Wizards are shunned outside Thay, Sofina conceals her affiliations and coldly rebuffs any who seek her friendship. A canny operator, she has patiently moved her pieces into place, and her grand designs now begin to take shape."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Sofina.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Sofina.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Sofina.webp"
+          },
+          "width": 1000,
+          "height": 942
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Special Equipment",
+          "entries": [
+            "Sofina wears a magic robe that grants her a +2 bonus to AC and a +1 bonus to saving throws (included above)."
+          ],
+          "entryBlocks": [
+            "Sofina wears a magic robe that grants her a +2 bonus to AC and a +1 bonus to saving throws (included above)."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Sofina makes three Necrotic Strike attacks."
+          ],
+          "entryBlocks": [
+            "Sofina makes three Necrotic Strike attacks."
+          ]
+        },
+        {
+          "name": "Necrotic Strike",
+          "entries": [
+            "Melee or Ranged Spell Attack: +10 to hit, reach 5 ft. or range 120 ft., one target. Hit: 32 (5d10 + 5) necrotic damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Spell Attack: +10 to hit, reach 5 ft. or range 120 ft., one target. Hit: 32 (5d10 + 5) necrotic damage."
+          ]
+        },
+        {
+          "name": "Swarm of Meteors (1/Day)",
+          "entries": [
+            "Sofina magically calls down a meteor swarm that detonates in four 40-foot-radius spheres, each one centered on a point she can see within 1 mile of herself. These spheres can overlap. Each creature in one or more of these spheres must make a DC 18 Dexterity saving throw, taking 35 (10d6) fire damage and 35 (10d6) bludgeoning damage on a failed saving throw, or half as much damage on a successful one. A creature in multiple spheres takes this damage only once."
+          ],
+          "entryBlocks": [
+            "Sofina magically calls down a meteor swarm that detonates in four 40-foot-radius spheres, each one centered on a point she can see within 1 mile of herself. These spheres can overlap. Each creature in one or more of these spheres must make a DC 18 Dexterity saving throw, taking 35 (10d6) fire damage and 35 (10d6) bludgeoning damage on a failed saving throw, or half as much damage on a successful one. A creature in multiple spheres takes this damage only once."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Summon Wraith (1/Day)",
+          "entries": [
+            "Sofina magically summons the spirit of a Thayan assassin, which appears as a wraith (see the Monster Manual). The summoned wraith appears in an unoccupied space within 60 feet of Sofina, whom it obeys. The summoned wraith takes its turn immediately after Sofina. It lasts for 1 hour, until it or Sofina dies, or until Sofina dismisses it as a bonus action."
+          ],
+          "entryBlocks": [
+            "Sofina magically summons the spirit of a Thayan assassin, which appears as a wraith (see the Monster Manual). The summoned wraith appears in an unoccupied space within 60 feet of Sofina, whom it obeys. The summoned wraith takes its turn immediately after Sofina. It lasts for 1 hour, until it or Sofina dies, or until Sofina dismisses it as a bonus action."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "necrotic"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "necrotic"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Sofina",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "wizard"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          14
+        ],
+        "hp": {
+          "average": 161,
+          "formula": "19d8 + 76"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 12,
+        "dex": 14,
+        "con": 18,
+        "int": 20,
+        "wis": 14,
+        "cha": 8,
+        "save": {
+          "int": "+10",
+          "wis": "+7"
+        },
+        "skill": {
+          "arcana": "+10",
+          "history": "+10",
+          "insight": "+7"
+        },
+        "passive": 12,
+        "resist": [
+          "necrotic"
+        ],
+        "languages": [
+          "Abyssal",
+          "Common",
+          "Draconic",
+          "Infernal",
+          "Thayan"
+        ],
+        "cr": "15",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Sofina casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):"
+            ],
+            "will": [
+              "mage hand",
+              "message",
+              "prestidigitation"
+            ],
+            "daily": {
+              "2e": [
+                "bestow curse",
+                "Bigby's hand",
+                "dimension door",
+                "mage armor",
+                "Otiluke's resilient sphere",
+                "thunderwave"
+              ],
+              "1e": [
+                "Evard's black tentacles",
+                "finger of death",
+                "time stop"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Special Equipment",
+            "entries": [
+              "Sofina wears a magic robe that grants her a +2 bonus to AC and a +1 bonus to saving throws (included above)."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Sofina makes three Necrotic Strike attacks."
+            ]
+          },
+          {
+            "name": "Necrotic Strike",
+            "entries": [
+              "Melee or Ranged Spell Attack: +10 to hit, reach 5 ft. or range 120 ft., one target. Hit: 32 (5d10 + 5) necrotic damage."
+            ]
+          },
+          {
+            "name": "Swarm of Meteors (1/Day)",
+            "entries": [
+              "Sofina magically calls down a meteor swarm that detonates in four 40-foot-radius spheres, each one centered on a point she can see within 1 mile of herself. These spheres can overlap. Each creature in one or more of these spheres must make a DC 18 Dexterity saving throw, taking 35 (10d6) fire damage and 35 (10d6) bludgeoning damage on a failed saving throw, or half as much damage on a successful one. A creature in multiple spheres takes this damage only once."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Summon Wraith (1/Day)",
+            "entries": [
+              "Sofina magically summons the spirit of a Thayan assassin, which appears as a wraith (see the Monster Manual). The summoned wraith appears in an unoccupied space within 60 feet of Sofina, whom it obeys. The summoned wraith takes its turn immediately after Sofina. It lasts for 1 hour, until it or Sofina dies, or until Sofina dismisses it as a bonus action."
+            ]
+          }
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "AB",
+          "C",
+          "DR",
+          "I",
+          "OTH"
+        ],
+        "damageTags": [
+          "B",
+          "F",
+          "N"
+        ],
+        "damageTagsSpell": [
+          "B",
+          "N",
+          "O",
+          "T"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "AOE"
+        ],
+        "conditionInflictSpell": [
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution",
+          "dexterity",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Sofina\n\nMedium humanoid (wizard), Neutral Evil\n\nAC: 14\n\nHP: 161 (19d8 + 76)\n\nSpeed: walk 30 ft.\n\nSTR: 12 | DEX: 14 | CON: 18 | INT: 20 | WIS: 14 | CHA: 8\n\nSaving Throws: int +10, wis +7\n\nSkills: arcana +10, history +10, insight +7\n\nDamage Resistances: necrotic\n\nPassive Perception: 12\n\nLanguages: Abyssal, Common, Draconic, Infernal, Thayan\n\nChallenge: 15\n\nSpellcasting\n\nSpellcasting\n\nSofina casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):\n\nAt will: mage hand, message, prestidigitation\n\n2/day each: bestow curse, Bigby's hand, dimension door, mage armor, Otiluke's resilient sphere, thunderwave\n\n1/day each: Evard's black tentacles, finger of death, time stop\n\nTraits\n\nSpecial Equipment\nSofina wears a magic robe that grants her a +2 bonus to AC and a +1 bonus to saving throws (included above).\n\nActions\n\nMultiattack\nSofina makes three Necrotic Strike attacks.\n\nNecrotic Strike\nMelee or Ranged Spell Attack: +10 to hit, reach 5 ft. or range 120 ft., one target. Hit: 32 (5d10 + 5) necrotic damage.\n\nSwarm of Meteors (1/Day)\nSofina magically calls down a meteor swarm that detonates in four 40-foot-radius spheres, each one centered on a point she can see within 1 mile of herself. These spheres can overlap. Each creature in one or more of these spheres must make a DC 18 Dexterity saving throw, taking 35 (10d6) fire damage and 35 (10d6) bludgeoning damage on a failed saving throw, or half as much damage on a successful one. A creature in multiple spheres takes this damage only once.\n\nBonus Actions\n\nSummon Wraith (1/Day)\nSofina magically summons the spirit of a Thayan assassin, which appears as a wraith (see the Monster Manual). The summoned wraith appears in an unoccupied space within 60 feet of Sofina, whom it obeys. The summoned wraith takes its turn immediately after Sofina. It lasts for 1 hour, until it or Sofina dies, or until Sofina dismisses it as a bonus action.\n\nBackground\n\nSofina is a Red Wizard of Thay, an elite practitioner of magic with ties to Thay's tyrannical magocracy. Sofina specializes in necromancy. Death magic and fear are both tools in her arsenal.\n\nAs Red Wizards are shunned outside Thay, Sofina conceals her affiliations and coldly rebuffs any who seek her friendship. A canny operator, she has patiently moved her pieces into place, and her grand designs now begin to take shape.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "bestow curse",
+          "source": "PHB",
+          "displayText": "bestow curse",
+          "id": "spell_PHB_dae0a9c730b3e4aae53f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Bigby's hand",
+          "source": "PHB",
+          "displayText": "Bigby's hand",
+          "id": "spell_PHB_47dabd94c29239b840f7",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dimension door",
+          "source": "PHB",
+          "displayText": "dimension door",
+          "id": "spell_PHB_b463f46b0bde15ff88bb",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Evard's black tentacles",
+          "source": "PHB",
+          "displayText": "Evard's black tentacles",
+          "id": "spell_PHB_46f65904476cc61a5530",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "finger of death",
+          "source": "PHB",
+          "displayText": "finger of death",
+          "id": "spell_PHB_b42d32404a717e13fe5a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "message",
+          "source": "PHB",
+          "displayText": "message",
+          "id": "spell_PHB_d2570651f9f8d85c80ca",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Otiluke's resilient sphere",
+          "source": "PHB",
+          "displayText": "Otiluke's resilient sphere",
+          "id": "spell_PHB_aef0fa6a20c3f121d51c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "displayText": "prestidigitation",
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunderwave",
+          "source": "PHB",
+          "displayText": "thunderwave",
+          "id": "spell_PHB_89065ff1f2aa30c3f4cf",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "time stop",
+          "source": "PHB",
+          "displayText": "time stop",
+          "id": "spell_PHB_4cb555cc52ec9ac08fda",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "5d10 + 5",
+          "displayText": "5d10 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "10d6",
+          "displayText": "10d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "xenk-yendar-hat-tg",
+      "name": "Xenk Yendar",
+      "source": "hat-tg",
+      "sourceCode": "HAT-TG",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 157,
+        "formula": "21d8 + 63",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "half plate"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "half plate"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (half plate)"
+        }
+      ],
+      "acText": "15 (half plate)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 19,
+        "dex": 11,
+        "con": 16,
+        "int": 14,
+        "wis": 16,
+        "cha": 17
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Good",
+      "alignmentOptions": [
+        "L",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (paladin)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "paladin"
+        ]
+      },
+      "cr": "10",
+      "crDetails": "10",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Thayan",
+          "Undercommon"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+8",
+        "history": "+6",
+        "insight": "+7",
+        "survival": "+7"
+      },
+      "skillOptions": [],
+      "save": {
+        "str": "+8",
+        "cha": "+7"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Raised in the nation of Thay, Xenk Yendar has sworn an oath of devotion to aid the innocent. Every inch the knight in shining armor, he thrives when inspiring goodness in his allies. The words \"Neither virtue nor blade shall break\" are etched in Celestial on the blade of his daggersword.\n\nXenk ages more slowly than a normal human, and with this gift comes the burden of perspective. His longevity has something to do with Szass Tam's nightmarish rise to power and Xenk's narrow escape from the lich.\n\nNow based in Mornbryn's Shield, Xenk travels Faerûn in search of evil to thwart. He approaches problems with absolute seriousness of purpose—an outlook that clashes with Edgin's nonchalance.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Raised in the nation of Thay, Xenk Yendar has sworn an oath of devotion to aid the innocent. Every inch the knight in shining armor, he thrives when inspiring goodness in his allies. The words \"Neither virtue nor blade shall break\" are etched in Celestial on the blade of his daggersword.",
+            "Xenk ages more slowly than a normal human, and with this gift comes the burden of perspective. His longevity has something to do with Szass Tam's nightmarish rise to power and Xenk's narrow escape from the lich.",
+            "Now based in Mornbryn's Shield, Xenk travels Faerûn in search of evil to thwart. He approaches problems with absolute seriousness of purpose—an outlook that clashes with Edgin's nonchalance."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/HAT-TG/Xenk Yendar.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/HAT-TG/Xenk Yendar.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/HAT-TG/Xenk Yendar.webp"
+          },
+          "width": 747,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Aura of Protection",
+          "entries": [
+            "Xenk and his allies within 10 feet of him have advantage on saving throws."
+          ],
+          "entryBlocks": [
+            "Xenk and his allies within 10 feet of him have advantage on saving throws."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Xenk makes three Daggersword attacks and uses Daggersword Flourish. He can replace Daggersword Flourish with Cleansing Touch if it's available."
+          ],
+          "entryBlocks": [
+            "Xenk makes three Daggersword attacks and uses Daggersword Flourish. He can replace Daggersword Flourish with Cleansing Touch if it's available."
+          ]
+        },
+        {
+          "name": "Daggersword",
+          "entries": [
+            "Choose the attack that corresponds to the daggersword's current form (see Daggersword Shift below):"
+          ],
+          "entryBlocks": [
+            "Choose the attack that corresponds to the daggersword's current form (see Daggersword Shift below):"
+          ]
+        },
+        {
+          "name": "Longsword",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 6 (1d12) radiant damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 6 (1d12) radiant damage."
+          ]
+        },
+        {
+          "name": "Shortsword and Dagger",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 6 (1d12) radiant damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 6 (1d12) radiant damage."
+          ]
+        },
+        {
+          "name": "Daggersword Flourish",
+          "entries": [
+            "Choose the option that corresponds to the daggersword's current form (see Daggersword Shift below):"
+          ],
+          "entryBlocks": [
+            "Choose the option that corresponds to the daggersword's current form (see Daggersword Shift below):"
+          ]
+        },
+        {
+          "name": "Longsword",
+          "entries": [
+            "Xenk magically detaches the longsword's blade from its hilt, launching the blade at a creature he can see within 30 feet of himself. The target must make a DC 16 Dexterity saving throw. On a failed save, the target is impaled by the blade, taking 14 (3d6 + 4) piercing damage, and is knocked prone. At the end of the current turn, the blade magically reattaches to its hilt."
+          ],
+          "entryBlocks": [
+            "Xenk magically detaches the longsword's blade from its hilt, launching the blade at a creature he can see within 30 feet of himself. The target must make a DC 16 Dexterity saving throw. On a failed save, the target is impaled by the blade, taking 14 (3d6 + 4) piercing damage, and is knocked prone. At the end of the current turn, the blade magically reattaches to its hilt."
+          ]
+        },
+        {
+          "name": "Shortsword and Dagger",
+          "entries": [
+            "Xenk lashes out with both weapons. Each creature of his choice within 10 feet of him must make a DC 16 Dexterity throw. On a failed save, the creature takes 7 (2d6) piercing damage and has disadvantage on attack rolls until the start of Xenk's next turn. On a successful save, the creature takes half as much damage and suffers no other effect."
+          ],
+          "entryBlocks": [
+            "Xenk lashes out with both weapons. Each creature of his choice within 10 feet of him must make a DC 16 Dexterity throw. On a failed save, the creature takes 7 (2d6) piercing damage and has disadvantage on attack rolls until the start of Xenk's next turn. On a successful save, the creature takes half as much damage and suffers no other effect."
+          ]
+        },
+        {
+          "name": "Cleansing Touch (1/Day)",
+          "entries": [
+            "Xenk touches a creature within 5 feet of himself. The target magically regains 27 (6d8) hit points and gains the benefit of a lesser restoration spell."
+          ],
+          "entryBlocks": [
+            "Xenk touches a creature within 5 feet of himself. The target magically regains 27 (6d8) hit points and gains the benefit of a lesser restoration spell."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Daggersword Shift",
+          "entries": [
+            "Xenk changes the form of his daggersword, choosing one of the following forms: a longsword, or a shortsword in one hand and a dagger in the other."
+          ],
+          "entryBlocks": [
+            "Xenk changes the form of his daggersword, choosing one of the following forms: a longsword, or a shortsword in one hand and a dagger in the other."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "frightened",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; frightened; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Xenk Yendar",
+        "isNamedCreature": true,
+        "source": "HAT-TG",
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "paladin"
+          ]
+        },
+        "alignment": [
+          "L",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "half plate"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 157,
+          "formula": "21d8 + 63"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 19,
+        "dex": 11,
+        "con": 16,
+        "int": 14,
+        "wis": 16,
+        "cha": 17,
+        "save": {
+          "str": "+8",
+          "cha": "+7"
+        },
+        "skill": {
+          "athletics": "+8",
+          "history": "+6",
+          "insight": "+7",
+          "survival": "+7"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 13,
+        "conditionImmune": [
+          "charmed",
+          "frightened",
+          "poisoned"
+        ],
+        "languages": [
+          "Common",
+          "Thayan",
+          "Undercommon"
+        ],
+        "cr": "10",
+        "trait": [
+          {
+            "name": "Aura of Protection",
+            "entries": [
+              "Xenk and his allies within 10 feet of him have advantage on saving throws."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Xenk makes three Daggersword attacks and uses Daggersword Flourish. He can replace Daggersword Flourish with Cleansing Touch if it's available."
+            ]
+          },
+          {
+            "name": "Daggersword",
+            "entries": [
+              "Choose the attack that corresponds to the daggersword's current form (see Daggersword Shift below):"
+            ]
+          },
+          {
+            "name": "Longsword",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 6 (1d12) radiant damage."
+            ]
+          },
+          {
+            "name": "Shortsword and Dagger",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 6 (1d12) radiant damage."
+            ]
+          },
+          {
+            "name": "Daggersword Flourish",
+            "entries": [
+              "Choose the option that corresponds to the daggersword's current form (see Daggersword Shift below):"
+            ]
+          },
+          {
+            "name": "Longsword",
+            "entries": [
+              "Xenk magically detaches the longsword's blade from its hilt, launching the blade at a creature he can see within 30 feet of himself. The target must make a DC 16 Dexterity saving throw. On a failed save, the target is impaled by the blade, taking 14 (3d6 + 4) piercing damage, and is knocked prone. At the end of the current turn, the blade magically reattaches to its hilt."
+            ]
+          },
+          {
+            "name": "Shortsword and Dagger",
+            "entries": [
+              "Xenk lashes out with both weapons. Each creature of his choice within 10 feet of him must make a DC 16 Dexterity throw. On a failed save, the creature takes 7 (2d6) piercing damage and has disadvantage on attack rolls until the start of Xenk's next turn. On a successful save, the creature takes half as much damage and suffers no other effect."
+            ]
+          },
+          {
+            "name": "Cleansing Touch (1/Day)",
+            "entries": [
+              "Xenk touches a creature within 5 feet of himself. The target magically regains 27 (6d8) hit points and gains the benefit of a lesser restoration spell."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Daggersword Shift",
+            "entries": [
+              "Xenk changes the form of his daggersword, choosing one of the following forms: a longsword, or a shortsword in one hand and a dagger in the other."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "longsword|phb"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "OTH",
+          "U"
+        ],
+        "damageTags": [
+          "P",
+          "R",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "conditionInflict": [
+          "prone"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Xenk Yendar\n\nMedium humanoid (paladin), Lawful Good\n\nAC: 15 (half plate)\n\nHP: 157 (21d8 + 63)\n\nSpeed: walk 30 ft.\n\nSTR: 19 | DEX: 11 | CON: 16 | INT: 14 | WIS: 16 | CHA: 17\n\nSaving Throws: str +8, cha +7\n\nSkills: athletics +8, history +6, insight +7, survival +7\n\nCondition Immunities: charmed; frightened; poisoned\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 13\n\nLanguages: Common, Thayan, Undercommon\n\nChallenge: 10\n\nTraits\n\nAura of Protection\nXenk and his allies within 10 feet of him have advantage on saving throws.\n\nActions\n\nMultiattack\nXenk makes three Daggersword attacks and uses Daggersword Flourish. He can replace Daggersword Flourish with Cleansing Touch if it's available.\n\nDaggersword\nChoose the attack that corresponds to the daggersword's current form (see Daggersword Shift below):\n\nLongsword\nMelee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 6 (1d12) radiant damage.\n\nShortsword and Dagger\nMelee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) piercing damage plus 6 (1d12) radiant damage.\n\nDaggersword Flourish\nChoose the option that corresponds to the daggersword's current form (see Daggersword Shift below):\n\nLongsword\nXenk magically detaches the longsword's blade from its hilt, launching the blade at a creature he can see within 30 feet of himself. The target must make a DC 16 Dexterity saving throw. On a failed save, the target is impaled by the blade, taking 14 (3d6 + 4) piercing damage, and is knocked prone. At the end of the current turn, the blade magically reattaches to its hilt.\n\nShortsword and Dagger\nXenk lashes out with both weapons. Each creature of his choice within 10 feet of him must make a DC 16 Dexterity throw. On a failed save, the creature takes 7 (2d6) piercing damage and has disadvantage on attack rolls until the start of Xenk's next turn. On a successful save, the creature takes half as much damage and suffers no other effect.\n\nCleansing Touch (1/Day)\nXenk touches a creature within 5 feet of himself. The target magically regains 27 (6d8) hit points and gains the benefit of a lesser restoration spell.\n\nBonus Actions\n\nDaggersword Shift\nXenk changes the form of his daggersword, choosing one of the following forms: a longsword, or a shortsword in one hand and a dagger in the other.\n\nBackground\n\nRaised in the nation of Thay, Xenk Yendar has sworn an oath of devotion to aid the innocent. Every inch the knight in shining armor, he thrives when inspiring goodness in his allies. The words \"Neither virtue nor blade shall break\" are etched in Celestial on the blade of his daggersword.\n\nXenk ages more slowly than a normal human, and with this gift comes the burden of perspective. His longevity has something to do with Szass Tam's nightmarish rise to power and Xenk's narrow escape from the lich.\n\nNow based in Mornbryn's Shield, Xenk travels Faerûn in search of evil to thwart. He approaches problems with absolute seriousness of purpose—an outlook that clashes with Edgin's nonchalance.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "lesser restoration",
+          "source": "PHB",
+          "displayText": "lesser restoration",
+          "id": "spell_PHB_3d77d05b3c43ac73f14d",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "half plate armor",
+          "source": "PHB",
+          "displayText": "half plate"
+        },
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": null,
+          "displayText": "prone"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 4",
+          "displayText": "1d8 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 4",
+          "displayText": "1d10 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d12",
+          "displayText": "1d12",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 4",
+          "displayText": "1d6 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d6 + 4",
+          "displayText": "3d6 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "6d8",
+          "displayText": "6d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

@@ -1,0 +1,1003 @@
+{
+  "schemaVersion": 1,
+  "source": "SCC",
+  "traitCount": 8,
+  "traits": [
+    {
+      "id": "trait_feat_e0e722b2249f5b965bc5a62e",
+      "name": "Strixhaven Initiate",
+      "source": "SCC",
+      "kind": "feat",
+      "category": "Feat",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "",
+      "raceSource": "",
+      "subraceName": "",
+      "parentId": "",
+      "parentName": "",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "page": 36,
+      "entries": [
+        "You have studied some magical theory and have learned a few spells associated with Strixhaven University.",
+        "Choose one of Strixhaven's colleges: Lorehold, Prismari, Quandrix, Silverquill, or Witherbloom. You learn two cantrips and one 1st-level spell based on the college you choose, as specified in the Strixhaven Spells table.",
+        "You can cast the chosen 1st-level spell without a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast the spell using any spell slots you have.",
+        "Your spellcasting ability for this feat's spells is Intelligence, Wisdom, or Charisma (choose when you select this feat).",
+        {
+          "type": "table",
+          "columns": [
+            "College",
+            "Cantrips",
+            "1st-Level Spell"
+          ],
+          "rows": [
+            [
+              "Lorehold",
+              "Choose two from light, sacred flame, and thaumaturgy.",
+              "Choose one 1st-level cleric or wizard spell."
+            ],
+            [
+              "Prismari",
+              "Choose two from fire bolt, prestidigitation, and ray of frost.",
+              "Choose one 1st-level bard or sorcerer spell."
+            ],
+            [
+              "Quandrix",
+              "Choose two from druidcraft, guidance, and mage hand.",
+              "Choose one 1st-level druid or wizard spell."
+            ],
+            [
+              "Silverquill",
+              "Choose two from sacred flame, thaumaturgy, and vicious mockery.",
+              "Choose one 1st-level bard or cleric spell."
+            ],
+            [
+              "Witherbloom",
+              "Choose two from chill touch, druidcraft, and spare the dying.",
+              "Choose one 1st-level druid or wizard spell."
+            ]
+          ],
+          "caption": "Strixhaven Spells"
+        }
+      ],
+      "rulesText": "You have studied some magical theory and have learned a few spells associated with Strixhaven University.\n\nChoose one of Strixhaven's colleges: Lorehold, Prismari, Quandrix, Silverquill, or Witherbloom. You learn two cantrips and one 1st-level spell based on the college you choose, as specified in the Strixhaven Spells table.\n\nYou can cast the chosen 1st-level spell without a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast the spell using any spell slots you have.\n\nYour spellcasting ability for this feat's spells is Intelligence, Wisdom, or Charisma (choose when you select this feat).\n\nStrixhaven Spells\nCollege | Cantrips | 1st-Level Spell\nLorehold | Choose two from light, sacred flame, and thaumaturgy. | Choose one 1st-level cleric or wizard spell.\nPrismari | Choose two from fire bolt, prestidigitation, and ray of frost. | Choose one 1st-level bard or sorcerer spell.\nQuandrix | Choose two from druidcraft, guidance, and mage hand. | Choose one 1st-level druid or wizard spell.\nSilverquill | Choose two from sacred flame, thaumaturgy, and vicious mockery. | Choose one 1st-level bard or cleric spell.\nWitherbloom | Choose two from chill touch, druidcraft, and spare the dying. | Choose one 1st-level druid or wizard spell.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "additionalSpells": [
+          {
+            "name": "Lorehold 1",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "light#c",
+                "sacred flame#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=cleric;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Lorehold 2",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "light#c",
+                "thaumaturgy#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=cleric;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Lorehold 3",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "sacred flame#c",
+                "thaumaturgy#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=cleric;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Prismari 1",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "fire bolt#c",
+                "prestidigitation#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=bard;sorcerer"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Prismari 2",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "fire bolt#c",
+                "ray of frost#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=bard;sorcerer"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Prismari 3",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "prestidigitation#c",
+                "ray of frost#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=bard;sorcerer"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Quandrix 1",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "druidcraft#c",
+                "guidance#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=druid;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Quandrix 2",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "druidcraft#c",
+                "mage hand#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=druid;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Quandrix 3",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "guidance#c",
+                "mage hand#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=druid;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Silverquill 1",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "sacred flame#c",
+                "thaumaturgy#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=bard;cleric"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Silverquill 2",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "sacred flame#c",
+                "vicious mockery#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=bard;cleric"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Silverquill 3",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "thaumaturgy#c",
+                "vicious mockery#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=bard;cleric"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Witherbloom 1",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "chill touch#c",
+                "druidcraft#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=druid;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Witherbloom 2",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "chill touch#c",
+                "spare the dying#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=druid;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "Witherbloom 3",
+            "ability": {
+              "choose": [
+                "int",
+                "wis",
+                "cha"
+              ]
+            },
+            "known": {
+              "_": [
+                "druidcraft#c",
+                "spare the dying#c"
+              ]
+            },
+            "innate": {
+              "_": {
+                "daily": {
+                  "1": [
+                    {
+                      "choose": "level=1|class=druid;wizard"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "relatedTraits": [],
+      "relatedSpells": [
+        {
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "name": "Light",
+          "source": "PHB",
+          "level": 0,
+          "school": "Evocation",
+          "description": "Light\nCantrip Evocation\nCasting time: 1 action\nRange: Touch\nComponents: V, M (a firefly or phosphorescent moss)\nDuration: 1 hour\n\nYou touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds bright light in a 20-foot radius and dim light for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.\n\nIf you target an object held or worn by a hostile creature, that creature must succeed on a Dexterity saving throw to avoid the spell."
+        },
+        {
+          "id": "spell_PHB_4b10327887f2c92d41e6",
+          "name": "Sacred Flame",
+          "source": "PHB",
+          "level": 0,
+          "school": "Evocation",
+          "description": "Sacred Flame\nCantrip Evocation\nCasting time: 1 action\nRange: 60 feet\nComponents: V, S\nDuration: Instantaneous\n\nFlame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.\n\nThe spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8)."
+        },
+        {
+          "id": "spell_PHB_647150a84c19ee45feb8",
+          "name": "Thaumaturgy",
+          "source": "PHB",
+          "level": 0,
+          "school": "Transmutation",
+          "description": "Thaumaturgy\nCantrip Transmutation\nCasting time: 1 action\nRange: 30 feet\nComponents: V\nDuration: Up to 1 minute\n\nYou manifest a minor wonder, a sign of supernatural power, within range. You create one of the following magical effects within range:\n\n- Your voice booms up to three times as loud as normal for 1 minute.\n- You cause flames to flicker, brighten, dim, or change color for 1 minute.\n- You cause harmless tremors in the ground for 1 minute.\n- You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.\n- You instantaneously cause an unlocked door or window to fly open or slam shut.\n- You alter the appearance of your eyes for 1 minute.\n\nIf you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time, and you can dismiss such an effect as an action."
+        },
+        {
+          "id": "spell_PHB_47e89fb4e631a7e0fe15",
+          "name": "Fire Bolt",
+          "source": "PHB",
+          "level": 0,
+          "school": "Evocation",
+          "description": "Fire Bolt\nCantrip Evocation\nCasting time: 1 action\nRange: 120 feet\nComponents: V, S\nDuration: Instantaneous\n\nYou hurl a mote of fire at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 fire damage. A flammable object hit by this spell ignites if it isn't being worn or carried.\n\nThis spell's damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10)."
+        },
+        {
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "name": "Prestidigitation",
+          "source": "PHB",
+          "level": 0,
+          "school": "Transmutation",
+          "description": "Prestidigitation\nCantrip Transmutation\nCasting time: 1 action\nRange: 10 feet\nComponents: V, S\nDuration: Up to 1 hour\n\nThis spell is a minor magical trick that novice spellcasters use for practice. You create one of the following magical effects within range:\n\n- You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n- You instantaneously light or snuff out a candle, a torch, or a small campfire.\n- You instantaneously clean or soil an object no larger than 1 cubic foot.\n- You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n- You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n- You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.\n\nIf you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action."
+        },
+        {
+          "id": "spell_PHB_cc556f4121a528fbb1ee",
+          "name": "Ray of Frost",
+          "source": "PHB",
+          "level": 0,
+          "school": "Evocation",
+          "description": "Ray of Frost\nCantrip Evocation\nCasting time: 1 action\nRange: 60 feet\nComponents: V, S\nDuration: Instantaneous\n\nA frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 10 feet until the start of your next turn.\n\nThe spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8)."
+        },
+        {
+          "id": "spell_PHB_7f95bf958ca0225028d9",
+          "name": "Druidcraft",
+          "source": "PHB",
+          "level": 0,
+          "school": "Transmutation",
+          "description": "Druidcraft\nCantrip Transmutation\nCasting time: 1 action\nRange: 30 feet\nComponents: V, S\nDuration: Instantaneous\n\nWhispering to the spirits of nature, you create one of the following effects within range:\n\n- You create a tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect persists for 1 round.\n- You instantly make a flower blossom, a seed pod open, or a leaf bud bloom.\n- You create an instantaneous, harmless sensory effect, such as falling leaves, a puff of wind, the sound of a small animal, or the faint odor of skunk. The effect must fit in a 5-foot cube.\n- You instantly light or snuff out a candle, a torch, or a small campfire."
+        },
+        {
+          "id": "spell_PHB_88d47dd347f9f6564fcd",
+          "name": "Guidance",
+          "source": "PHB",
+          "level": 0,
+          "school": "Divination",
+          "description": "Guidance\nCantrip Divination\nCasting time: 1 action\nRange: Touch\nComponents: V, S\nDuration: Concentration, up to 1 minute\n\nYou touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice. It can roll the die before or after making the ability check. The spell then ends."
+        },
+        {
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "name": "Mage Hand",
+          "source": "PHB",
+          "level": 0,
+          "school": "Conjuration",
+          "description": "Mage Hand\nCantrip Conjuration\nCasting time: 1 action\nRange: 30 feet\nComponents: V, S\nDuration: 1 minute\n\nA spectral, floating hand appears at a point you choose within range. The hand lasts for the duration or until you dismiss it as an action. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.\n\nYou can use your action to control the hand. You can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial. You can move the hand up to 30 feet each time you use it.\n\nThe hand can't attack, activate magic items, or carry more than 10 pounds."
+        },
+        {
+          "id": "spell_PHB_275cfe88bb1b4ca66531",
+          "name": "Vicious Mockery",
+          "source": "PHB",
+          "level": 0,
+          "school": "Enchantment",
+          "description": "Vicious Mockery\nCantrip Enchantment\nCasting time: 1 action\nRange: 60 feet\nComponents: V\nDuration: Instantaneous\n\nYou unleash a string of insults laced with subtle enchantments at a creature you can see within range. If the target can hear you (though it need not understand you), it must succeed on a Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn.\n\nThis spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4)."
+        },
+        {
+          "id": "spell_PHB_95499542b9f2ea6f3f88",
+          "name": "Chill Touch",
+          "source": "PHB",
+          "level": 0,
+          "school": "Necromancy",
+          "description": "Chill Touch\nCantrip Necromancy\nCasting time: 1 action\nRange: 120 feet\nComponents: V, S\nDuration: 1 round\n\nYou create a ghostly, skeletal hand in the space of a creature within range. Make a ranged spell attack against the creature to assail it with the chill of the grave. On a hit, the target takes 1d8 necrotic damage, and it can't regain hit points until the start of your next turn. Until then, the hand clings to the target.\n\nIf you hit an undead target, it also has disadvantage on attack rolls against you until the end of your next turn.\n\nThis spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8)."
+        },
+        {
+          "id": "spell_PHB_739e06c53fda88cb8480",
+          "name": "Spare the Dying",
+          "source": "PHB",
+          "level": 0,
+          "school": "Necromancy",
+          "description": "Spare the Dying\nCantrip Necromancy\nCasting time: 1 action\nRange: Touch\nComponents: V, S\nDuration: Instantaneous\n\nYou touch a living creature that has 0 hit points. The creature becomes stable. This spell has no effect on undead or constructs."
+        }
+      ],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [
+        {
+          "kind": "catalogFilter",
+          "name": "cleric or wizard spell",
+          "source": "",
+          "catalog": "spells"
+        },
+        {
+          "kind": "catalogFilter",
+          "name": "bard or sorcerer spell",
+          "source": "",
+          "catalog": "spells"
+        },
+        {
+          "kind": "catalogFilter",
+          "name": "druid or wizard spell",
+          "source": "",
+          "catalog": "spells"
+        },
+        {
+          "kind": "catalogFilter",
+          "name": "bard or cleric spell",
+          "source": "",
+          "catalog": "spells"
+        }
+      ],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Strixhaven Initiate\n\nYou have studied some magical theory and have learned a few spells associated with Strixhaven University.\n\nChoose one of Strixhaven's colleges: Lorehold, Prismari, Quandrix, Silverquill, or Witherbloom. You learn two cantrips and one 1st-level spell based on the college you choose, as specified in the Strixhaven Spells table.\n\nYou can cast the chosen 1st-level spell without a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast the spell using any spell slots you have.\n\nYour spellcasting ability for this feat's spells is Intelligence, Wisdom, or Charisma (choose when you select this feat).\n\nStrixhaven Spells\nCollege | Cantrips | 1st-Level Spell\nLorehold | Choose two from light, sacred flame, and thaumaturgy. | Choose one 1st-level cleric or wizard spell.\nPrismari | Choose two from fire bolt, prestidigitation, and ray of frost. | Choose one 1st-level bard or sorcerer spell.\nQuandrix | Choose two from druidcraft, guidance, and mage hand. | Choose one 1st-level druid or wizard spell.\nSilverquill | Choose two from sacred flame, thaumaturgy, and vicious mockery. | Choose one 1st-level bard or cleric spell.\nWitherbloom | Choose two from chill touch, druidcraft, and spare the dying. | Choose one 1st-level druid or wizard spell.\n\nReferenced Spell\nLight\nCantrip Evocation\nCasting time: 1 action\nRange: Touch\nComponents: V, M (a firefly or phosphorescent moss)\nDuration: 1 hour\n\nYou touch one object that is no larger than 10 feet in any dimension. Until the spell ends, the object sheds bright light in a 20-foot radius and dim light for an additional 20 feet. The light can be colored as you like. Completely covering the object with something opaque blocks the light. The spell ends if you cast it again or dismiss it as an action.\n\nIf you target an object held or worn by a hostile creature, that creature must succeed on a Dexterity saving throw to avoid the spell.\n\nReferenced Spell\nSacred Flame\nCantrip Evocation\nCasting time: 1 action\nRange: 60 feet\nComponents: V, S\nDuration: Instantaneous\n\nFlame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 radiant damage. The target gains no benefit from cover for this saving throw.\n\nThe spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).\n\nReferenced Spell\nThaumaturgy\nCantrip Transmutation\nCasting time: 1 action\nRange: 30 feet\nComponents: V\nDuration: Up to 1 minute\n\nYou manifest a minor wonder, a sign of supernatural power, within range. You create one of the following magical effects within range:\n\n- Your voice booms up to three times as loud as normal for 1 minute.\n- You cause flames to flicker, brighten, dim, or change color for 1 minute.\n- You cause harmless tremors in the ground for 1 minute.\n- You create an instantaneous sound that originates from a point of your choice within range, such as a rumble of thunder, the cry of a raven, or ominous whispers.\n- You instantaneously cause an unlocked door or window to fly open or slam shut.\n- You alter the appearance of your eyes for 1 minute.\n\nIf you cast this spell multiple times, you can have up to three of its 1-minute effects active at a time, and you can dismiss such an effect as an action.\n\nReferenced Spell\nFire Bolt\nCantrip Evocation\nCasting time: 1 action\nRange: 120 feet\nComponents: V, S\nDuration: Instantaneous\n\nYou hurl a mote of fire at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 fire damage. A flammable object hit by this spell ignites if it isn't being worn or carried.\n\nThis spell's damage increases by 1d10 when you reach 5th level (2d10), 11th level (3d10), and 17th level (4d10).\n\nReferenced Spell\nPrestidigitation\nCantrip Transmutation\nCasting time: 1 action\nRange: 10 feet\nComponents: V, S\nDuration: Up to 1 hour\n\nThis spell is a minor magical trick that novice spellcasters use for practice. You create one of the following magical effects within range:\n\n- You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.\n- You instantaneously light or snuff out a candle, a torch, or a small campfire.\n- You instantaneously clean or soil an object no larger than 1 cubic foot.\n- You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.\n- You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.\n- You create a nonmagical trinket or an illusory image that can fit in your hand and that lasts until the end of your next turn.\n\nIf you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.\n\nReferenced Spell\nRay of Frost\nCantrip Evocation\nCasting time: 1 action\nRange: 60 feet\nComponents: V, S\nDuration: Instantaneous\n\nA frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 cold damage, and its speed is reduced by 10 feet until the start of your next turn.\n\nThe spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).\n\nReferenced Spell\nDruidcraft\nCantrip Transmutation\nCasting time: 1 action\nRange: 30 feet\nComponents: V, S\nDuration: Instantaneous\n\nWhispering to the spirits of nature, you create one of the following effects within range:\n\n- You create a tiny, harmless sensory effect that predicts what the weather will be at your location for the next 24 hours. The effect might manifest as a golden orb for clear skies, a cloud for rain, falling snowflakes for snow, and so on. This effect persists for 1 round.\n- You instantly make a flower blossom, a seed pod open, or a leaf bud bloom.\n- You create an instantaneous, harmless sensory effect, such as falling leaves, a puff of wind, the sound of a small animal, or the faint odor of skunk. The effect must fit in a 5-foot cube.\n- You instantly light or snuff out a candle, a torch, or a small campfire.\n\nReferenced Spell\nGuidance\nCantrip Divination\nCasting time: 1 action\nRange: Touch\nComponents: V, S\nDuration: Concentration, up to 1 minute\n\nYou touch one willing creature. Once before the spell ends, the target can roll a d4 and add the number rolled to one ability check of its choice. It can roll the die before or after making the ability check. The spell then ends.\n\nReferenced Spell\nMage Hand\nCantrip Conjuration\nCasting time: 1 action\nRange: 30 feet\nComponents: V, S\nDuration: 1 minute\n\nA spectral, floating hand appears at a point you choose within range. The hand lasts for the duration or until you dismiss it as an action. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.\n\nYou can use your action to control the hand. You can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial. You can move the hand up to 30 feet each time you use it.\n\nThe hand can't attack, activate magic items, or carry more than 10 pounds.\n\nReferenced Spell\nVicious Mockery\nCantrip Enchantment\nCasting time: 1 action\nRange: 60 feet\nComponents: V\nDuration: Instantaneous\n\nYou unleash a string of insults laced with subtle enchantments at a creature you can see within range. If the target can hear you (though it need not understand you), it must succeed on a Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn.\n\nThis spell's damage increases by 1d4 when you reach 5th level (2d4), 11th level (3d4), and 17th level (4d4).\n\nReferenced Spell\nChill Touch\nCantrip Necromancy\nCasting time: 1 action\nRange: 120 feet\nComponents: V, S\nDuration: 1 round\n\nYou create a ghostly, skeletal hand in the space of a creature within range. Make a ranged spell attack against the creature to assail it with the chill of the grave. On a hit, the target takes 1d8 necrotic damage, and it can't regain hit points until the start of your next turn. Until then, the hand clings to the target.\n\nIf you hit an undead target, it also has disadvantage on attack rolls against you until the end of your next turn.\n\nThis spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).\n\nReferenced Spell\nSpare the Dying\nCantrip Necromancy\nCasting time: 1 action\nRange: Touch\nComponents: V, S\nDuration: Instantaneous\n\nYou touch a living creature that has 0 hit points. The creature becomes stable. This spell has no effect on undead or constructs."
+    },
+    {
+      "id": "trait_feat_8ec23bc73ac02f223fe07ce7",
+      "name": "Strixhaven Mascot",
+      "source": "SCC",
+      "kind": "feat",
+      "category": "Feat",
+      "level": 4,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "",
+      "raceSource": "",
+      "subraceName": "",
+      "parentId": "",
+      "parentName": "",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "Level 4 or higher; Strixhaven Initiate feat",
+      "featureTypes": [],
+      "page": 37,
+      "entries": [
+        "You have learned how to summon a Strixhaven mascot to assist you, granting you these benefits:",
+        {
+          "type": "list",
+          "items": [
+            "You can cast the find familiar spell as a ritual. Your familiar can take the form of the mascot associated with the college you chose for the Strixhaven Initiate feat: a spirit statue mascot (Lorehold), an art elemental mascot (Prismari), a fractal mascot (Quandrix), an inkling mascot (Silverquill), or a pest mascot (Witherbloom).",
+            "When you take the Attack action on your turn, you can forgo one attack to allow your mascot familiar to make one attack of its own with its reaction.",
+            "If your mascot familiar is within 60 feet of you, you can teleport as an action, swapping places with the familiar. If your destination space is too small for you to occupy, the teleportation fails and is wasted. Once you teleport in this way, you can't do so again until you finish a long rest, unless you expend a spell slot of 2nd level or higher to do it again."
+          ]
+        }
+      ],
+      "rulesText": "You have learned how to summon a Strixhaven mascot to assist you, granting you these benefits:\n\n- You can cast the find familiar spell as a ritual. Your familiar can take the form of the mascot associated with the college you chose for the Strixhaven Initiate feat: a spirit statue mascot (Lorehold), an art elemental mascot (Prismari), a fractal mascot (Quandrix), an inkling mascot (Silverquill), or a pest mascot (Witherbloom).\n- When you take the Attack action on your turn, you can forgo one attack to allow your mascot familiar to make one attack of its own with its reaction.\n- If your mascot familiar is within 60 feet of you, you can teleport as an action, swapping places with the familiar. If your destination space is too small for you to occupy, the teleportation fails and is wasted. Once you teleport in this way, you can't do so again until you finish a long rest, unless you expend a spell slot of 2nd level or higher to do it again.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [
+        {
+          "level": 4,
+          "feat": [
+            "strixhaven initiate|scc"
+          ]
+        }
+      ],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "additionalSpells": [
+          {
+            "innate": {
+              "_": {
+                "ritual": [
+                  "find familiar"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "relatedTraits": [],
+      "relatedSpells": [
+        {
+          "id": "spell_PHB_baa2ae676ed6c2b5ea17",
+          "name": "Find Familiar",
+          "source": "PHB",
+          "level": 1,
+          "school": "Conjuration",
+          "description": "Find Familiar\nLevel 1 Conjuration\nCasting time: 1 hour\nRange: 10 feet\nComponents: V, S, M (10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)\nDuration: Instantaneous\n\nYou gain the service of a familiar, a spirit that takes an animal form you choose: bat, cat, crab, frog (toad), hawk, lizard, octopus, owl, poisonous snake, fish (quipper), rat, raven, sea horse, spider, or weasel. Appearing in an unoccupied space within range, the familiar has the statistics of the chosen form, though it is a celestial, fey, or fiend (your choice) instead of a beast.\n\nAdditional animal form choices may be available at the DM's discretion.\n\nYour familiar acts independently of you, but it always obeys your commands. In combat, it rolls its own initiative and acts on its own turn. A familiar can't attack, but it can take other actions as normal.\n\nWhen the familiar drops to 0 hit points, it disappears, leaving behind no physical form. It reappears after you cast this spell again. As an action, you can temporarily dismiss the familiar to a pocket dimension. Alternatively, you can dismiss it forever. As an action while it is temporarily dismissed, you can cause it to reappear in any unoccupied space within 30 feet of you. Whenever the familiar drops to 0 hit points or disappears into the pocket dimension, it leaves behind in its space anything it was wearing or carrying.\n\nWhile your familiar is within 100 feet of you, you can communicate with it telepathically. Additionally, as an action, you can see through your familiar's eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses that the familiar has. During this time, you are deaf and blind with regard to your own senses.\n\nYou can't have more than one familiar at a time. If you cast this spell while you already have a familiar, you instead cause it to adopt a new form. Choose one of the forms from the above list. Your familiar transforms into the chosen creature.\n\nFinally, when you cast a spell with a range of touch, your familiar can deliver the spell as if it had cast the spell. Your familiar must be within 100 feet of you, and it must use its reaction to deliver the spell when you cast it. If the spell requires an attack roll, you use your attack modifier for the roll."
+        }
+      ],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "spirit statue mascot",
+          "source": "scc"
+        },
+        {
+          "kind": "creature",
+          "name": "art elemental mascot",
+          "source": "scc"
+        },
+        {
+          "kind": "creature",
+          "name": "fractal mascot",
+          "source": "scc"
+        },
+        {
+          "kind": "creature",
+          "name": "inkling mascot",
+          "source": "scc"
+        },
+        {
+          "kind": "creature",
+          "name": "pest mascot",
+          "source": "scc"
+        },
+        {
+          "kind": "action",
+          "name": "Attack",
+          "source": "PHB"
+        }
+      ],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Strixhaven Mascot\nLevel: 4\nPrerequisite: Level 4 or higher; Strixhaven Initiate feat\n\nYou have learned how to summon a Strixhaven mascot to assist you, granting you these benefits:\n\n- You can cast the find familiar spell as a ritual. Your familiar can take the form of the mascot associated with the college you chose for the Strixhaven Initiate feat: a spirit statue mascot (Lorehold), an art elemental mascot (Prismari), a fractal mascot (Quandrix), an inkling mascot (Silverquill), or a pest mascot (Witherbloom).\n- When you take the Attack action on your turn, you can forgo one attack to allow your mascot familiar to make one attack of its own with its reaction.\n- If your mascot familiar is within 60 feet of you, you can teleport as an action, swapping places with the familiar. If your destination space is too small for you to occupy, the teleportation fails and is wasted. Once you teleport in this way, you can't do so again until you finish a long rest, unless you expend a spell slot of 2nd level or higher to do it again.\n\nReferenced Spell\nFind Familiar\nLevel 1 Conjuration\nCasting time: 1 hour\nRange: 10 feet\nComponents: V, S, M (10 gp worth of charcoal, incense, and herbs that must be consumed by fire in a brass brazier)\nDuration: Instantaneous\n\nYou gain the service of a familiar, a spirit that takes an animal form you choose: bat, cat, crab, frog (toad), hawk, lizard, octopus, owl, poisonous snake, fish (quipper), rat, raven, sea horse, spider, or weasel. Appearing in an unoccupied space within range, the familiar has the statistics of the chosen form, though it is a celestial, fey, or fiend (your choice) instead of a beast.\n\nAdditional animal form choices may be available at the DM's discretion.\n\nYour familiar acts independently of you, but it always obeys your commands. In combat, it rolls its own initiative and acts on its own turn. A familiar can't attack, but it can take other actions as normal.\n\nWhen the familiar drops to 0 hit points, it disappears, leaving behind no physical form. It reappears after you cast this spell again. As an action, you can temporarily dismiss the familiar to a pocket dimension. Alternatively, you can dismiss it forever. As an action while it is temporarily dismissed, you can cause it to reappear in any unoccupied space within 30 feet of you. Whenever the familiar drops to 0 hit points or disappears into the pocket dimension, it leaves behind in its space anything it was wearing or carrying.\n\nWhile your familiar is within 100 feet of you, you can communicate with it telepathically. Additionally, as an action, you can see through your familiar's eyes and hear what it hears until the start of your next turn, gaining the benefits of any special senses that the familiar has. During this time, you are deaf and blind with regard to your own senses.\n\nYou can't have more than one familiar at a time. If you cast this spell while you already have a familiar, you instead cause it to adopt a new form. Choose one of the forms from the above list. Your familiar transforms into the chosen creature.\n\nFinally, when you cast a spell with a range of touch, your familiar can deliver the spell as if it had cast the spell. Your familiar must be within 100 feet of you, and it must use its reaction to deliver the spell when you cast it. If the spell requires an attack roll, you use your attack modifier for the roll."
+    },
+    {
+      "id": "trait_racialTrait_4bc460cb00621d444a104dc5",
+      "name": "Ability Score Increase",
+      "source": "SCC",
+      "kind": "racialTrait",
+      "category": "Racial Trait",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "Owlin",
+      "raceSource": "SCC",
+      "subraceName": "",
+      "parentId": "trait_parent_race_688b0bafc0923e6d34cf3dbc",
+      "parentName": "Owlin",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "isNpcRace": false,
+      "page": 29,
+      "entries": [
+        "Choose ability bonuses: +2 to one score and +1 to a different score, OR +1 to each of three different scores."
+      ],
+      "rulesText": "Choose ability bonuses: +2 to one score and +1 to a different score, OR +1 to each of three different scores.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "choiceContext": {}
+      },
+      "relatedTraits": [],
+      "relatedSpells": [],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Ability Score Increase\nParent: Owlin\n\nChoose ability bonuses: +2 to one score and +1 to a different score, OR +1 to each of three different scores."
+    },
+    {
+      "id": "trait_racialTrait_cf5c83527cfa72ca7ff3e6d4",
+      "name": "Darkvision",
+      "source": "SCC",
+      "kind": "racialTrait",
+      "category": "Racial Trait",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "Owlin",
+      "raceSource": "SCC",
+      "subraceName": "",
+      "parentId": "trait_parent_race_688b0bafc0923e6d34cf3dbc",
+      "parentName": "Owlin",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "isNpcRace": false,
+      "page": 29,
+      "entries": [
+        "You can see in dim light within 120 feet of yourself as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray."
+      ],
+      "rulesText": "You can see in dim light within 120 feet of yourself as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "choiceContext": {}
+      },
+      "relatedTraits": [],
+      "relatedSpells": [],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Darkvision\nParent: Owlin\n\nYou can see in dim light within 120 feet of yourself as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray."
+    },
+    {
+      "id": "trait_racialTrait_e3785094373f1a8df0a2e1a8",
+      "name": "Flight",
+      "source": "SCC",
+      "kind": "racialTrait",
+      "category": "Racial Trait",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "Owlin",
+      "raceSource": "SCC",
+      "subraceName": "",
+      "parentId": "trait_parent_race_688b0bafc0923e6d34cf3dbc",
+      "parentName": "Owlin",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "isNpcRace": false,
+      "page": 29,
+      "entries": [
+        "Thanks to your wings, you have a flying speed equal to your walking speed. You can't use this flying speed if you're wearing medium or heavy armor."
+      ],
+      "rulesText": "Thanks to your wings, you have a flying speed equal to your walking speed. You can't use this flying speed if you're wearing medium or heavy armor.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "choiceContext": {}
+      },
+      "relatedTraits": [],
+      "relatedSpells": [],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Flight\nParent: Owlin\n\nThanks to your wings, you have a flying speed equal to your walking speed. You can't use this flying speed if you're wearing medium or heavy armor."
+    },
+    {
+      "id": "trait_racialTrait_4167eaec88da341b9bfc93d5",
+      "name": "Languages",
+      "source": "SCC",
+      "kind": "racialTrait",
+      "category": "Racial Trait",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "Owlin",
+      "raceSource": "SCC",
+      "subraceName": "",
+      "parentId": "trait_parent_race_688b0bafc0923e6d34cf3dbc",
+      "parentName": "Owlin",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "isNpcRace": false,
+      "page": 29,
+      "entries": [
+        "You know Common and one additional language agreed with your DM."
+      ],
+      "rulesText": "You know Common and one additional language agreed with your DM.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "choiceContext": {}
+      },
+      "relatedTraits": [],
+      "relatedSpells": [],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Languages\nParent: Owlin\n\nYou know Common and one additional language agreed with your DM."
+    },
+    {
+      "id": "trait_racialTrait_a6751fb8c1b7317f706ae1ac",
+      "name": "Silent Feathers",
+      "source": "SCC",
+      "kind": "racialTrait",
+      "category": "Racial Trait",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "Owlin",
+      "raceSource": "SCC",
+      "subraceName": "",
+      "parentId": "trait_parent_race_688b0bafc0923e6d34cf3dbc",
+      "parentName": "Owlin",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "isNpcRace": false,
+      "page": 29,
+      "entries": [
+        "You have proficiency in the Stealth skill."
+      ],
+      "rulesText": "You have proficiency in the Stealth skill.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "choiceContext": {}
+      },
+      "relatedTraits": [],
+      "relatedSpells": [],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": "PHB"
+        }
+      ],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Silent Feathers\nParent: Owlin\n\nYou have proficiency in the Stealth skill."
+    },
+    {
+      "id": "trait_racialTrait_fa1cac3d71caebfffea3ebd0",
+      "name": "Size",
+      "source": "SCC",
+      "kind": "racialTrait",
+      "category": "Racial Trait",
+      "level": null,
+      "className": "",
+      "classNames": [],
+      "classSource": "",
+      "subclassName": "",
+      "subclassSource": "",
+      "raceName": "Owlin",
+      "raceSource": "SCC",
+      "subraceName": "",
+      "parentId": "trait_parent_race_688b0bafc0923e6d34cf3dbc",
+      "parentName": "Owlin",
+      "variantName": "",
+      "isVariant": false,
+      "isNested": false,
+      "prerequisiteText": "",
+      "featureTypes": [],
+      "isNpcRace": false,
+      "page": 29,
+      "entries": [
+        "You are Medium or Small. You choose the size when you select this race."
+      ],
+      "rulesText": "You are Medium or Small. You choose the size when you select this race.",
+      "fluff": [],
+      "fluffText": "",
+      "prerequisites": [],
+      "abilityIncreaseText": "",
+      "mechanics": {
+        "choiceContext": {}
+      },
+      "relatedTraits": [],
+      "relatedSpells": [],
+      "relatedItems": [],
+      "referencedTables": [],
+      "externalReferences": [],
+      "dependencyIds": [],
+      "diceExpressions": [],
+      "embeddedTraitReferencesResolved": true,
+      "description": "Size\nParent: Owlin\n\nYou are Medium or Small. You choose the size when you select this race."
+    }
+  ]
+}

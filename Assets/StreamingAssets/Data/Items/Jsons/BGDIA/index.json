@@ -1,0 +1,525 @@
+{
+  "source": "BGDIA",
+  "items": [
+    {
+      "id": "item_BGDIA_6150ce0817bd9869b0cd",
+      "name": "Battle Standard of Infernal Power",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_e63b63b6295d79c0e190",
+      "name": "Blade of Avernus",
+      "type": "Melee Weapon",
+      "rarity": "artifact",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_5fddf9ad6a29c85acd05",
+      "name": "Candle Mace",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_644c4cd706b6ad08a9cb",
+      "name": "Fane-Eater",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_0be3335c3290d886c48d",
+      "name": "Gauntlets of Flaming Fury",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_3273529546f42da0efc2",
+      "name": "Hellfire Antimatter Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_6d69b7774a0316f9e663",
+      "name": "Hellfire Automatic Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_8850c81b2df061fbb685",
+      "name": "Hellfire Automatic Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_ee579e47405480ddebc5",
+      "name": "Hellfire Battleaxe",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_701ed7bc0b426198b2b8",
+      "name": "Hellfire Blowgun",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_c0daaf66cedff0e03fc7",
+      "name": "Hellfire Club",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_19b7cf8870895af918d5",
+      "name": "Hellfire Dagger",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_5c81cf4ac6c20e3078e0",
+      "name": "Hellfire Dart",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_34787f24995fbc0fd0ea",
+      "name": "Hellfire Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_277bf8e4f612e179549f",
+      "name": "Hellfire Flail",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_e7fc57fd372e8b09b680",
+      "name": "Hellfire Glaive",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_934fc8fd4bd32d72d65e",
+      "name": "Hellfire Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_5169a46d81a7c77e30d0",
+      "name": "Hellfire Greatclub",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_a7acfd3ec086070de4e6",
+      "name": "Hellfire Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_46899749fb698f4f1167",
+      "name": "Hellfire Halberd",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_6a267c60e402586d914f",
+      "name": "Hellfire Hand Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_0c8c9b93c046ee502bd2",
+      "name": "Hellfire Handaxe",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_80c8da7ae8b434521eac",
+      "name": "Hellfire Heavy Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_dddfff4a92cb7fb3de01",
+      "name": "Hellfire Hooked Shortspear",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_e2d81a62efe45c9ab9fe",
+      "name": "Hellfire Hoopak",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_a62cf5e486e5d81ff590",
+      "name": "Hellfire Hunting Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_2b93d1125321224aa45a",
+      "name": "Hellfire Javelin",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_ac7502685905da247636",
+      "name": "Hellfire Lance",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_33172c19029950702140",
+      "name": "Hellfire Laser Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_82d7f62532d4b2978a82",
+      "name": "Hellfire Laser Rifle",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_322e78d42ce362208be3",
+      "name": "Hellfire Light Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_49b54cf64b1faddf076b",
+      "name": "Hellfire Light Hammer",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_af5a6678f162b94c7c4c",
+      "name": "Hellfire Light Repeating Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_9f79d0dfb95c25377a72",
+      "name": "Hellfire Longbow",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_745713cd99a944eac9ee",
+      "name": "Hellfire Longsword",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_642fbbcf99c72c12ebb3",
+      "name": "Hellfire Mace",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_2a6427d6aa67dadb0073",
+      "name": "Hellfire Maul",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_491ba2db3a508b5aec2f",
+      "name": "Hellfire Morningstar",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_d550d1f2bed804f244b7",
+      "name": "Hellfire Musket",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_27988e008882012e340b",
+      "name": "Hellfire Net",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_38233e6d1465191271d0",
+      "name": "Hellfire Pike",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_bc9281814a9220645927",
+      "name": "Hellfire Pistol",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_48c76714e5206fbe0000",
+      "name": "Hellfire Quarterstaff",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_41345e532648802081ec",
+      "name": "Hellfire Rapier",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_fb6f12949addb621bf93",
+      "name": "Hellfire Revolver",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_062effd3edefff642c1e",
+      "name": "Hellfire Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_1d0fc7723a196392967a",
+      "name": "Hellfire Shortbow",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_7d1d60f5b9c972f1baed",
+      "name": "Hellfire Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_912ececd67c0ab2f2533",
+      "name": "Hellfire Shotgun",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_5722df5c704d33ad1e05",
+      "name": "Hellfire Sickle",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_14b74b595c782ec173f5",
+      "name": "Hellfire Sling",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_7b1570ce6dacdf95cdaa",
+      "name": "Hellfire Spear",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_36ecaca2dab248b51947",
+      "name": "Hellfire Trident",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_a4fe5fa3c2c9096259b0",
+      "name": "Hellfire War Pick",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_6a95c2d4162f8d59b20c",
+      "name": "Hellfire Warhammer",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_32d9928aa363cafeb597",
+      "name": "Hellfire Whip",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_abbcdbd6b821ec8e9d90",
+      "name": "Hellfire Yklwa",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_e5fcf06c655c4e6b45b5",
+      "name": "Helm of Devil Command",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_8ea8c10eaf6a3b68327e",
+      "name": "Infernal Puzzle Box",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_eb006a3c4fa3bfe2075f",
+      "name": "Matalotok",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_668ea28d169186661baf",
+      "name": "Obsidian Flint Dragon Plate",
+      "type": "Heavy Armor",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_abce634d7edf56895e8f",
+      "name": "Shatterstick",
+      "type": "Other",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_1d3583fe589580ae6043",
+      "name": "Shield of the Hidden Lord",
+      "type": "Shield",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_6a638ef944f117ac8093",
+      "name": "Soul Coin",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BGDIA_42189727ea6761637604",
+      "name": "Sword of Zariel",
+      "type": "Melee Weapon",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

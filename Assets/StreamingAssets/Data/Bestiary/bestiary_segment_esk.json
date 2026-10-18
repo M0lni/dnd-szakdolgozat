@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "esk",
+  "sourceCode": "ESK",
+  "monsterCount": 3,
+  "monsters": [
+    {
+      "id": "expert-esk",
+      "name": "Expert",
+      "source": "esk",
+      "sourceCode": "ESK",
+      "schemaVersion": "2.0.0",
+      "page": 63,
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "studded leather"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "studded leather"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (studded leather)"
+        }
+      ],
+      "acText": "14 (studded leather)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 15,
+        "con": 12,
+        "int": 13,
+        "wis": 10,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "",
+      "alignmentOptions": null,
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": {
+        "type": "humanoid",
+        "sidekickType": "expert",
+        "sidekickHidden": true
+      },
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "plus one of your choice"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "acrobatics": "+4",
+        "performance": "+4",
+        "persuasion": "+4",
+        "sleight of hand": "+4",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+4"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ESK/Expert.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Helpful",
+          "entries": [
+            "The expert can take the Help action as a bonus action."
+          ],
+          "entryBlocks": [
+            "The expert can take the Help action as a bonus action."
+          ]
+        },
+        {
+          "name": "Tools",
+          "entries": [
+            "The expert has thieves' tools and a musical instrument."
+          ],
+          "entryBlocks": [
+            "The expert has thieves' tools and a musical instrument."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Shortsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Shortbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Expert",
+        "source": "ESK",
+        "page": 63,
+        "referenceSources": [
+          "DC",
+          "SDW"
+        ],
+        "level": 1,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "sidekickType": "expert",
+          "sidekickHidden": true
+        },
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "studded leather"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 11,
+          "formula": "2d8 + 2"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 15,
+        "con": 12,
+        "int": 13,
+        "wis": 10,
+        "cha": 14,
+        "save": {
+          "dex": "+4"
+        },
+        "skill": {
+          "acrobatics": "+4",
+          "performance": "+4",
+          "persuasion": "+4",
+          "sleight of hand": "+4",
+          "stealth": "+4"
+        },
+        "passive": 10,
+        "languages": [
+          "Common",
+          "plus one of your choice"
+        ],
+        "trait": [
+          {
+            "name": "Helpful",
+            "entries": [
+              "The expert can take the Help action as a bonus action."
+            ]
+          },
+          {
+            "name": "Tools",
+            "entries": [
+              "The expert has thieves' tools and a musical instrument."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Shortsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Shortbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb",
+          "shortbow|phb",
+          "shortsword|phb"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW",
+          "THW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Expert\n\nMedium humanoid, \n\nAC: 14 (studded leather)\n\nHP: 11 (2d8 + 2)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 15 | CON: 12 | INT: 13 | WIS: 10 | CHA: 14\n\nSaving Throws: dex +4\n\nSkills: acrobatics +4, performance +4, persuasion +4, sleight of hand +4, stealth +4\n\nPassive Perception: 10\n\nLanguages: Common, plus one of your choice\n\nTraits\n\nHelpful\nThe expert can take the Help action as a bonus action.\n\nTools\nThe expert has thieves' tools and a musical instrument.\n\nActions\n\nShortsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nDagger\nMelee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.\n\nShortbow\nRanged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "studded leather armor",
+          "source": "phb",
+          "displayText": "studded leather"
+        },
+        {
+          "kind": "item",
+          "name": "thieves' tools",
+          "source": "phb",
+          "displayText": "thieves' tools"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4 + 2",
+          "displayText": "1d4 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "spellcaster-esk",
+      "name": "Spellcaster",
+      "source": "esk",
+      "sourceCode": "ESK",
+      "schemaVersion": "2.0.0",
+      "page": 63,
+      "hp": {
+        "average": 9,
+        "formula": "2d8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [
+          "leather armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "leather armor"
+          ],
+          "value": 12,
+          "condition": null,
+          "text": "12 (leather armor)"
+        }
+      ],
+      "acText": "12 (leather armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 12,
+        "con": 10,
+        "int": 15,
+        "wis": 14,
+        "cha": 13
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "",
+      "alignmentOptions": null,
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": {
+        "type": "humanoid",
+        "sidekickType": "spellcaster",
+        "sidekickHidden": true
+      },
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "plus one of your choice"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+4",
+        "investigation": "+4",
+        "religion": "+4"
+      },
+      "skillOptions": [],
+      "save": {
+        "wis": "+4"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting (Healer)",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The spellcaster's spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following cleric spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "guidance",
+                "sacred flame"
+              ]
+            },
+            "1": {
+              "slots": 2,
+              "spells": [
+                "cure wounds"
+              ]
+            }
+          },
+          "ability": "wis"
+        },
+        {
+          "name": "Spellcasting (Mage)",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The spellcaster's spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following wizard spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "fire bolt",
+                "light"
+              ]
+            },
+            "1": {
+              "slots": 2,
+              "spells": [
+                "sleep"
+              ]
+            }
+          },
+          "ability": "int"
+        }
+      ],
+      "spellcastingText": "Spellcasting (Healer)\n\nThe spellcaster's spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following cleric spells prepared:\n\nCantrips (at will): guidance, sacred flame\n\nLevel 1 (2 slots): cure wounds\n\nSpellcasting (Mage)\n\nThe spellcaster's spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following wizard spells prepared:\n\nCantrips (at will): fire bolt, light\n\nLevel 1 (2 slots): sleep",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ESK/Spellcaster.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Magical Role",
+          "entries": [
+            "Choose a role for the spellcaster: healer or mage. Your choice determines which Spellcasting trait to use below."
+          ],
+          "entryBlocks": [
+            "Choose a role for the spellcaster: healer or mage. Your choice determines which Spellcasting trait to use below."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Quarterstaff",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, or 4 (1d8) bludgeoning damage if used with two hands."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, or 4 (1d8) bludgeoning damage if used with two hands."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Spellcaster",
+        "source": "ESK",
+        "page": 63,
+        "referenceSources": [
+          "DC",
+          "SDW"
+        ],
+        "level": 1,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "sidekickType": "spellcaster",
+          "sidekickHidden": true
+        },
+        "ac": [
+          {
+            "ac": 12,
+            "from": [
+              "leather armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 9,
+          "formula": "2d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 12,
+        "con": 10,
+        "int": 15,
+        "wis": 14,
+        "cha": 13,
+        "save": {
+          "wis": "+4"
+        },
+        "skill": {
+          "arcana": "+4",
+          "investigation": "+4",
+          "religion": "+4"
+        },
+        "passive": 12,
+        "languages": [
+          "Common",
+          "plus one of your choice"
+        ],
+        "spellcasting": [
+          {
+            "name": "Spellcasting (Healer)",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The spellcaster's spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following cleric spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "guidance",
+                  "sacred flame"
+                ]
+              },
+              "1": {
+                "slots": 2,
+                "spells": [
+                  "cure wounds"
+                ]
+              }
+            },
+            "ability": "wis"
+          },
+          {
+            "name": "Spellcasting (Mage)",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The spellcaster's spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following wizard spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "fire bolt",
+                  "light"
+                ]
+              },
+              "1": {
+                "slots": 2,
+                "spells": [
+                  "sleep"
+                ]
+              }
+            },
+            "ability": "int"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Magical Role",
+            "entries": [
+              "Choose a role for the spellcaster: healer or mage. Your choice determines which Spellcasting trait to use below."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Quarterstaff",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, or 4 (1d8) bludgeoning damage if used with two hands."
+            ]
+          }
+        ],
+        "altArt": [
+          {
+            "name": "Spellcaster (Healer)",
+            "source": "ESK"
+          }
+        ],
+        "attachedItems": [
+          "quarterstaff|phb"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "damageTagsSpell": [
+          "F",
+          "R"
+        ],
+        "spellcastingTags": [
+          "CC",
+          "CW"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Spellcaster\n\nMedium humanoid, \n\nAC: 12 (leather armor)\n\nHP: 9 (2d8)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 12 | CON: 10 | INT: 15 | WIS: 14 | CHA: 13\n\nSaving Throws: wis +4\n\nSkills: arcana +4, investigation +4, religion +4\n\nPassive Perception: 12\n\nLanguages: Common, plus one of your choice\n\nSpellcasting\n\nSpellcasting (Healer)\n\nThe spellcaster's spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following cleric spells prepared:\n\nCantrips (at will): guidance, sacred flame\n\nLevel 1 (2 slots): cure wounds\n\nSpellcasting (Mage)\n\nThe spellcaster's spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). The spellcaster has following wizard spells prepared:\n\nCantrips (at will): fire bolt, light\n\nLevel 1 (2 slots): sleep\n\nTraits\n\nMagical Role\nChoose a role for the spellcaster: healer or mage. Your choice determines which Spellcasting trait to use below.\n\nActions\n\nQuarterstaff\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, or 4 (1d8) bludgeoning damage if used with two hands.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "fire bolt",
+          "source": "PHB",
+          "displayText": "fire bolt",
+          "id": "spell_PHB_47e89fb4e631a7e0fe15",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "guidance",
+          "source": "PHB",
+          "displayText": "guidance",
+          "id": "spell_PHB_88d47dd347f9f6564fcd",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sacred flame",
+          "source": "PHB",
+          "displayText": "sacred flame",
+          "id": "spell_PHB_4b10327887f2c92d41e6",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sleep",
+          "source": "PHB",
+          "displayText": "sleep",
+          "id": "spell_PHB_c3fa367b67938e816472",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "leather armor",
+          "source": "phb",
+          "displayText": "leather armor"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8",
+          "displayText": "1d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "warrior-esk",
+      "name": "Warrior",
+      "source": "esk",
+      "sourceCode": "ESK",
+      "schemaVersion": "2.0.0",
+      "page": 63,
+      "hp": {
+        "average": 13,
+        "formula": "2d8 + 4",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "chain shirt",
+          "shield"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "chain shirt",
+            "shield"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (chain shirt, shield)"
+        }
+      ],
+      "acText": "16 (chain shirt, shield)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 15,
+        "dex": 13,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "",
+      "alignmentOptions": null,
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": {
+        "type": "humanoid",
+        "sidekickType": "warrior",
+        "sidekickHidden": true
+      },
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "plus one of your choice"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+4",
+        "perception": "+3",
+        "survival": "+3"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+4"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ESK/Warrior.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Martial Role",
+          "entries": [
+            "The warrior has one of the following traits of your choice:\n\n• Attacker\nThe warrior gains a +2 bonus to attack rolls.\n• Defender\nThe warrior gains the Protection reaction below."
+          ],
+          "entryBlocks": [
+            "The warrior has one of the following traits of your choice:",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "type": "item",
+                  "name": "Attacker",
+                  "entry": "The warrior gains a +2 bonus to attack rolls."
+                },
+                {
+                  "type": "item",
+                  "name": "Defender",
+                  "entry": "The warrior gains the Protection reaction below."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Longsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+          ]
+        },
+        {
+          "name": "Longbow",
+          "entries": [
+            "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Protection (Defender Only)",
+          "entries": [
+            "The warrior imposes disadvantage on the attack roll of a creature within 5 feet of it whose target isn't the warrior. The warrior must be able to see the attacker."
+          ],
+          "entryBlocks": [
+            "The warrior imposes disadvantage on the attack roll of a creature within 5 feet of it whose target isn't the warrior. The warrior must be able to see the attacker."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Warrior",
+        "source": "ESK",
+        "page": 63,
+        "referenceSources": [
+          "DC",
+          "SDW"
+        ],
+        "level": 1,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "sidekickType": "warrior",
+          "sidekickHidden": true
+        },
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "chain shirt",
+              "shield"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 13,
+          "formula": "2d8 + 4"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 15,
+        "dex": 13,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 10,
+        "save": {
+          "con": "+4"
+        },
+        "skill": {
+          "athletics": "+4",
+          "perception": "+3",
+          "survival": "+3"
+        },
+        "passive": 13,
+        "languages": [
+          "Common",
+          "plus one of your choice"
+        ],
+        "trait": [
+          {
+            "name": "Martial Role",
+            "entries": [
+              "The warrior has one of the following traits of your choice:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "type": "item",
+                    "name": "Attacker",
+                    "entry": "The warrior gains a +2 bonus to attack rolls."
+                  },
+                  {
+                    "type": "item",
+                    "name": "Defender",
+                    "entry": "The warrior gains the Protection reaction below."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Longsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+            ]
+          },
+          {
+            "name": "Longbow",
+            "entries": [
+              "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Protection (Defender Only)",
+            "entries": [
+              "The warrior imposes disadvantage on the attack roll of a creature within 5 feet of it whose target isn't the warrior. The warrior must be able to see the attacker."
+            ]
+          }
+        ],
+        "altArt": [
+          {
+            "name": "Warrior (Defender)",
+            "source": "ESK"
+          }
+        ],
+        "attachedItems": [
+          "longbow|phb",
+          "longsword|phb"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Warrior\n\nMedium humanoid, \n\nAC: 16 (chain shirt, shield)\n\nHP: 13 (2d8 + 4)\n\nSpeed: walk 30 ft.\n\nSTR: 15 | DEX: 13 | CON: 14 | INT: 10 | WIS: 12 | CHA: 10\n\nSaving Throws: con +4\n\nSkills: athletics +4, perception +3, survival +3\n\nPassive Perception: 13\n\nLanguages: Common, plus one of your choice\n\nTraits\n\nMartial Role\nThe warrior has one of the following traits of your choice:\n\n• Attacker\nThe warrior gains a +2 bonus to attack rolls.\n• Defender\nThe warrior gains the Protection reaction below.\n\nActions\n\nLongsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.\n\nLongbow\nRanged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage.\n\nReactions\n\nProtection (Defender Only)\nThe warrior imposes disadvantage on the attack roll of a creature within 5 feet of it whose target isn't the warrior. The warrior must be able to see the attacker.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "chain shirt",
+          "source": "phb",
+          "displayText": "chain shirt"
+        },
+        {
+          "kind": "item",
+          "name": "shield",
+          "source": "phb",
+          "displayText": "shield"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 2",
+          "displayText": "1d10 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 1",
+          "displayText": "1d8 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

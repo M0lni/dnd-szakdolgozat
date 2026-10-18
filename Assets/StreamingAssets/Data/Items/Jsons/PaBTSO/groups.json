@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "PaBTSO",
+  "groups": [
+    {
+      "id": "group_PaBTSO_08e895c1880ed05f7285",
+      "name": "Mind Crystal",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "group",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "varies",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "These gemstones contain a crystallized bit of spellcasting magic. Different types of mind crystals exist, each with a different single-use effect.\n\nWhen you cast a spell that has a casting time of 1 action while holding a mind crystal, you can modify the spell in a specific way. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use a mind crystal, it becomes a nonmagical gem worth 50 gp.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal\nType: Wondrous Item\nRarity: varies\n\nThese gemstones contain a crystallized bit of spellcasting magic. Different types of mind crystals exist, each with a different single-use effect.\n\nWhen you cast a spell that has a casting time of 1 action while holding a mind crystal, you can modify the spell in a specific way. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use a mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nGroup members\n\nMind Crystal (Careful)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose up to three creatures affected by the spell. The chosen creatures automatically succeed on their saving throws against the spell.\n\nMind Crystal (Distant)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a range of 5 feet or more and doesn't have a range of self, the spell's range increases by 100 feet. If the spell has a range of touch, its range becomes 30 feet.\n\nMind Crystal (Empowered)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nWhen you roll damage for the spell, you can reroll up to three damage dice. You must use the new rolls.\n\nMind Crystal (Extended)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a duration of 1 minute or longer, double the spell's duration, to a maximum duration of 24 hours.\n\nMind Crystal (Heightened)\nType: Wondrous Item\nRarity: rare\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose one creature affected by the spell. That creature has disadvantage on the first saving throw it makes against the spell.\n\nMind Crystal (Quickened)\nType: Wondrous Item\nRarity: rare\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou change the spell's casting time to 1 bonus action for this casting.\n\nMind Crystal (Subtle)\nType: Wondrous Item\nRarity: common\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou cast the spell without any somatic or verbal components for this casting.",
+      "textFullyResolved": true,
+      "members": [
+        {
+          "id": "item_PaBTSO_8c34b95001eed6fb5010",
+          "name": "Mind Crystal (Careful)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Careful)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose up to three creatures affected by the spell. The chosen creatures automatically succeed on their saving throws against the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_PaBTSO_f2f2a628ed73834d5150",
+          "name": "Mind Crystal (Distant)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Distant)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a range of 5 feet or more and doesn't have a range of self, the spell's range increases by 100 feet. If the spell has a range of touch, its range becomes 30 feet.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_PaBTSO_92b2011e2e767695c24c",
+          "name": "Mind Crystal (Empowered)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Empowered)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nWhen you roll damage for the spell, you can reroll up to three damage dice. You must use the new rolls.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_PaBTSO_45d6ec4c784ac01a0598",
+          "name": "Mind Crystal (Extended)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Extended)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a duration of 1 minute or longer, double the spell's duration, to a maximum duration of 24 hours.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_PaBTSO_8d724ec79d29018f6cad",
+          "name": "Mind Crystal (Heightened)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Heightened)\nType: Wondrous Item\nRarity: rare\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose one creature affected by the spell. That creature has disadvantage on the first saving throw it makes against the spell.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_PaBTSO_ee88d24b25304de1621c",
+          "name": "Mind Crystal (Quickened)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Quickened)\nType: Wondrous Item\nRarity: rare\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou change the spell's casting time to 1 bonus action for this casting.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_PaBTSO_abd2a73c437d9567f160",
+          "name": "Mind Crystal (Subtle)",
+          "source": "PaBTSO",
+          "recordKind": "item",
+          "description": "Mind Crystal (Subtle)\nType: Wondrous Item\nRarity: common\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou cast the spell without any somatic or verbal components for this casting.",
+          "textFullyResolved": true
+        }
+      ]
+    }
+  ]
+}

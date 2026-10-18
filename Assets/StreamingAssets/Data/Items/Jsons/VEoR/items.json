@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "VEoR",
+  "items": [
+    {
+      "id": "item_VEoR_1f39421ccf97d2c15802",
+      "name": "Chime of Exile",
+      "source": "VEoR",
+      "page": 46,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "banishment"
+            ]
+          }
+        }
+      },
+      "rulesText": "This silver chime is engraved with delicate magic sigils. While holding the chime, you can use an action to cast the Banishment spell (spell save DC 20). If the target of the spell has 50 hit points or fewer, it automatically fails its saving throw. Once the chime has been used to cast the spell, it can't be used this way again until the next dawn.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/VEoR/Chime of Exile.webp",
+          "kind": "internal",
+          "width": 507,
+          "height": 1000,
+          "credit": "Irina Nordsol"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Chime of Exile\nType: Wondrous Item\nRarity: very rare\n\nThis silver chime is engraved with delicate magic sigils. While holding the chime, you can use an action to cast the Banishment spell (spell save DC 20). If the target of the spell has 50 hit points or fewer, it automatically fails its saving throw. Once the chime has been used to cast the spell, it can't be used this way again until the next dawn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VEoR_8ba423700271e04f9b44",
+      "name": "Crown of Lies",
+      "source": "VEoR",
+      "page": 6,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "artifact",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "After betraying and nearly destroying the lich Vecna, the warrior Kas found himself trapped in the Shadowfell, imprisoned in a Domain of Dread called Tovag. There, he languished as a vampire. In time, the Dark Powers of the Domain of Dread lured Kas to a hidden forge, where he found the Crown of Lies. Once Kas vowed to deliver Vecna into the Dark Powers' clutches and donned the crown, the Dark Powers released Kas. From there, Kas set out to ruin his former master. Should Kas fail, the Dark Powers will reclaim him.\n\nThe crown is made of burnished and entwined metal rods. To attune to it, you must place it on your head and speak a true desire of your heart. You know how to attune to the crown when you touch it.\n\nRandom Properties\nThe Crown of Lies has the following random properties (see the Dungeon Master's Guide for options):\n\n- 1 minor beneficial property\n- 1 major beneficial property\n- 1 minor detrimental property\n\nPerfect Disguise\nWhile attuned to the crown, you can use an action to transform yourself to look and feel like any creature you've seen at least once and whose size is no more than one size smaller or larger than yours.\n\nThe new form mimics the chosen creature's appearance exactly, including its voice. Your size and speed are replaced by the chosen creature's. You otherwise retain your own game statistics. While in this new form, the crown melds into your person and is undetectable.\n\nYour new form lasts until you die, your attunement to the crown ends, or you use another action to transform into a different creature or your true form. Interactions with you while you are transformed by the crown reveal no illusory magic, nor do they reveal anything other than details about the creature you're disguised as. You count as the chosen creature for the purposes of spells, traps, and other defenses that wouldn't target the chosen creature.\n\nWhile in your disguised form, any lies you tell always seem to be true, no matter what magical or mundane methods are used to try to detect your falsehoods. You are the recipient of Sending spells addressed to you and the creature you are disguised as, and Scrying and similar spells that target the creature you are disguised as actually target you. The only way to reveal your true nature while transformed by the crown is with a Wish spell.\n\nWhile wearing this crown in your true form, you can choose for the crown to be visible if you wish.\n\nDestroying the Crown\nIf a creature wearing the crown is killed by the creature it is disguised as, the crown disintegrates and is destroyed.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/VEoR/Crown of Lies.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 919,
+          "credit": "Lauren Walsh"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Dungeon Master's Guide",
+          "source": "DMG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Scrying",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Sending",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Wish",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "table",
+          "name": "Artifact Properties; Major Beneficial Properties",
+          "source": "dmg",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "table",
+          "name": "Artifact Properties; Minor Beneficial Properties",
+          "source": "dmg",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "table",
+          "name": "Artifact Properties; Minor Detrimental Properties",
+          "source": "dmg",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Crown of Lies\nType: Wondrous Item\nRarity: artifact\nRequires attunement\n\nAfter betraying and nearly destroying the lich Vecna, the warrior Kas found himself trapped in the Shadowfell, imprisoned in a Domain of Dread called Tovag. There, he languished as a vampire. In time, the Dark Powers of the Domain of Dread lured Kas to a hidden forge, where he found the Crown of Lies. Once Kas vowed to deliver Vecna into the Dark Powers' clutches and donned the crown, the Dark Powers released Kas. From there, Kas set out to ruin his former master. Should Kas fail, the Dark Powers will reclaim him.\n\nThe crown is made of burnished and entwined metal rods. To attune to it, you must place it on your head and speak a true desire of your heart. You know how to attune to the crown when you touch it.\n\nRandom Properties\nThe Crown of Lies has the following random properties (see the Dungeon Master's Guide for options):\n\n- 1 minor beneficial property\n- 1 major beneficial property\n- 1 minor detrimental property\n\nPerfect Disguise\nWhile attuned to the crown, you can use an action to transform yourself to look and feel like any creature you've seen at least once and whose size is no more than one size smaller or larger than yours.\n\nThe new form mimics the chosen creature's appearance exactly, including its voice. Your size and speed are replaced by the chosen creature's. You otherwise retain your own game statistics. While in this new form, the crown melds into your person and is undetectable.\n\nYour new form lasts until you die, your attunement to the crown ends, or you use another action to transform into a different creature or your true form. Interactions with you while you are transformed by the crown reveal no illusory magic, nor do they reveal anything other than details about the creature you're disguised as. You count as the chosen creature for the purposes of spells, traps, and other defenses that wouldn't target the chosen creature.\n\nWhile in your disguised form, any lies you tell always seem to be true, no matter what magical or mundane methods are used to try to detect your falsehoods. You are the recipient of Sending spells addressed to you and the creature you are disguised as, and Scrying and similar spells that target the creature you are disguised as actually target you. The only way to reveal your true nature while transformed by the crown is with a Wish spell.\n\nWhile wearing this crown in your true form, you can choose for the crown to be visible if you wish.\n\nDestroying the Crown\nIf a creature wearing the crown is killed by the creature it is disguised as, the crown disintegrates and is destroyed.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VEoR_2fba6531035ef7c14d22",
+      "name": "Rod of Seven Parts",
+      "source": "VEoR",
+      "page": 8,
+      "recordKind": "item",
+      "type": {
+        "name": "Rod",
+        "source": "DMG",
+        "description": "",
+        "code": "RD"
+      },
+      "rarity": "artifact",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_8f5506960f37df17649d",
+        "name": "Quarterstaff",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "bonusWeapon": "+3",
+        "recharge": "dawn",
+        "rechargeAmount": "1d4 + 3",
+        "charges": 7,
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "arcane gate",
+              "commune",
+              "detect evil and good",
+              "find the path",
+              "mirage arcane",
+              "regenerate",
+              "reverse gravity",
+              "simulacrum"
+            ]
+          }
+        },
+        "weapon": true
+      },
+      "rulesText": "Eons ago, a war between the primordials and the gods scarred the planes of existence. A demon lord named Miska the Wolf-Spider eventually pushed the primordials' enemies to the brink of annihilation.\n\nDesperate to save themselves and their allies, powerful elemental beings called the Wind Dukes of Aaqa rose against Miska. Committed to the concept of law, the Wind Dukes descended from a people called the vaati, who once ruled many worlds. Seven Wind Dukes wove their power into an artifact called the Rod of Law. The dukes used the rod to imprison Miska on the plane of Pandemonium. As a result, the rod shattered into seven parts that were scattered throughout the multiverse. The rod thus became known as the Rod of Seven Parts.\n\nPossessing the Broken Rod\nThe rod can't be attuned to while it is broken. While holding one piece of the broken rod, you know the general location of the next consecutive piece, as the rod yearns to be a complete artifact. Multiple rod pieces can be assembled into one piece or disassembled again, each requiring an action, although a partially complete rod doesn't gain any other abilities.\n\nAdditionally, while holding one piece of the broken rod, you can use an action to cast the spell associated with that piece, as listed on the Rod Pieces table. Once that piece of the rod has been used to cast a spell, it can't be used that way again until the next dawn.\n\nRod Pieces\nPiece | Spell\nFirst | Commune\nSecond | Arcane Gate\nThird | Reverse Gravity (spell save DC 18)\nFourth | Regenerate\nFifth | Find the Path\nSixth | Mirage Arcane\nSeventh | Simulacrum\n\nPossessing the Whole Rod\nOnce all seven pieces are reassembled, a creature can attune to the Rod of Seven Parts. While attuned to the rod, you gain the following benefits:\n\nMagic Weapon\nThe Rod of Seven Parts functions for you as a magic quarterstaff that grants a +3 bonus to attack and damage rolls made with it.\n\nRod Spellcasting\nThe Rod of Seven Parts has 7 charges and regains 1d4 + 3 expended charges daily at dawn. While holding the rod, you can use an action to expend 1 charge and cast any of the spells in the Rod Pieces table. You can also use an action to cast Detect Evil and Good from the rod without using any charges.\n\nUltimate Law\nIf you are not of a lawful alignment, you find your worldview shifting toward keeping a personal code. You are more apt to keep your promises, follow through on your declarations, and adhere to your beliefs.\n\nDestroying the Rod\nThe only way to destroy the Rod of Seven Parts is to immerse the assembled rod in lava in the Abyss. It must remain in the lava for fifty years before it finally is consumed.\n\nA piece of the rod may be temporarily destroyed in this way, but each piece re-forms one year after it has succumbed. A re-formed piece teleports to a random place in the multiverse.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/VEoR/Rod of Seven Parts.webp",
+          "kind": "internal",
+          "width": 315,
+          "height": 1000,
+          "credit": "CoupleofKooks"
+        },
+        {
+          "path": "Data/Items/Images/VEoR/Rod of Seven Parts Piece.webp",
+          "kind": "internal",
+          "width": 850,
+          "height": 1151,
+          "credit": "CoupleofKooks",
+          "title": "A piece of the Rod of Seven Parts"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "Miska the Wolf-Spider",
+          "source": "VEoR",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "arcane gate",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "commune",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect evil and good",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "find the path",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirage arcane",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "regenerate",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "reverse gravity",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "simulacrum",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Rod of Seven Parts\nType: Rod\nRarity: artifact\nRequires attunement\nWeight: 4 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 7\nRecharge: 1d4 + 3 (dawn)\nWeapon attack and damage bonus: +3\n\nEons ago, a war between the primordials and the gods scarred the planes of existence. A demon lord named Miska the Wolf-Spider eventually pushed the primordials' enemies to the brink of annihilation.\n\nDesperate to save themselves and their allies, powerful elemental beings called the Wind Dukes of Aaqa rose against Miska. Committed to the concept of law, the Wind Dukes descended from a people called the vaati, who once ruled many worlds. Seven Wind Dukes wove their power into an artifact called the Rod of Law. The dukes used the rod to imprison Miska on the plane of Pandemonium. As a result, the rod shattered into seven parts that were scattered throughout the multiverse. The rod thus became known as the Rod of Seven Parts.\n\nPossessing the Broken Rod\nThe rod can't be attuned to while it is broken. While holding one piece of the broken rod, you know the general location of the next consecutive piece, as the rod yearns to be a complete artifact. Multiple rod pieces can be assembled into one piece or disassembled again, each requiring an action, although a partially complete rod doesn't gain any other abilities.\n\nAdditionally, while holding one piece of the broken rod, you can use an action to cast the spell associated with that piece, as listed on the Rod Pieces table. Once that piece of the rod has been used to cast a spell, it can't be used that way again until the next dawn.\n\nRod Pieces\nPiece | Spell\nFirst | Commune\nSecond | Arcane Gate\nThird | Reverse Gravity (spell save DC 18)\nFourth | Regenerate\nFifth | Find the Path\nSixth | Mirage Arcane\nSeventh | Simulacrum\n\nPossessing the Whole Rod\nOnce all seven pieces are reassembled, a creature can attune to the Rod of Seven Parts. While attuned to the rod, you gain the following benefits:\n\nMagic Weapon\nThe Rod of Seven Parts functions for you as a magic quarterstaff that grants a +3 bonus to attack and damage rolls made with it.\n\nRod Spellcasting\nThe Rod of Seven Parts has 7 charges and regains 1d4 + 3 expended charges daily at dawn. While holding the rod, you can use an action to expend 1 charge and cast any of the spells in the Rod Pieces table. You can also use an action to cast Detect Evil and Good from the rod without using any charges.\n\nUltimate Law\nIf you are not of a lawful alignment, you find your worldview shifting toward keeping a personal code. You are more apt to keep your promises, follow through on your declarations, and adhere to your beliefs.\n\nDestroying the Rod\nThe only way to destroy the Rod of Seven Parts is to immerse the assembled rod in lava in the Abyss. It must remain in the lava for fifty years before it finally is consumed.\n\nA piece of the rod may be temporarily destroyed in this way, but each piece re-forms one year after it has succumbed. A re-formed piece teleports to a random place in the multiverse.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": "RMBRE",
+  "items": [
+    {
+      "id": "item_RMBRE_4b6790da7be880849ddd",
+      "name": "Concertina",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

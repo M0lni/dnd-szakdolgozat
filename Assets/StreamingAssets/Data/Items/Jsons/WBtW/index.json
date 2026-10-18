@@ -1,0 +1,157 @@
+{
+  "source": "WBtW",
+  "items": [
+    {
+      "id": "item_WBtW_b31538f347cf52b54f0d",
+      "name": "Black Chromatic Rose",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_2059b490ba699e9f55fe",
+      "name": "Blue Chromatic Rose",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_605a4c1aa77d97f91f3b",
+      "name": "Bobbing Lily Pad",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_86fe98c35c95ee924393",
+      "name": "Dust of Corrosion",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_9f272e5e1ed64b342171",
+      "name": "Eldritch Staff",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_485d4748b7700d68b17e",
+      "name": "Feywild Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_8b57054973ceb302ef99",
+      "name": "Green Chromatic Rose",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_60dfa46040fa063a015d",
+      "name": "Iggwilv's Cauldron",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_8c3fe1f2d11927ccbc00",
+      "name": "Ornithopter of Flying",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_cc8d76daff053d03625f",
+      "name": "Pixie Dust",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_6cf614ffbc912ac1e856",
+      "name": "Potion of Advantage",
+      "type": "Potion",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_c7a250fa8f0e7069c65a",
+      "name": "Red Chromatic Rose",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_c9a00443e4297b6bd271",
+      "name": "Scissors of Shadow Snipping",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_4c693fc70867ec0f01aa",
+      "name": "Snicker-Snack",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_ced936de9803ae7ec380",
+      "name": "Steel",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_b4a8121e3dae5a33fa7c",
+      "name": "White Chromatic Rose",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_f5d104fec159a3851a05",
+      "name": "Witchlight Vane",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_346874ca52edb7f52440",
+      "name": "Witchlight Watch",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WBtW_a0e3ca96c03c7fc9b4ea",
+      "name": "Woodcutter's Axe",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

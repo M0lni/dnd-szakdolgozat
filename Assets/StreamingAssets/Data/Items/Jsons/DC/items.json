@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "DC",
+  "items": [
+    {
+      "id": "item_DC_80814d02355130fd2802",
+      "name": "Gnomengarde Grenade",
+      "source": "DC",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "varies",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This small metallic object is comprised of rune-covered parts made from different metals, linked together with a variety of gears, bands, bits, and bobs. The metals are all different colors, making the grenade shine with a rainbow of color when held up in the light.\n\nAs a bonus action, a creature can turn a special key to arm the grenade. Once armed, the grenade explodes in a matter of seconds. As an action, the wielder can hurl the grenade up to 120 feet. At the end of their turn, the grenade explodes. All creatures within 60 feet of the grenade when it explodes suffer the following effects:\n\n- Each creature must make a DC 15 Dexterity saving throw, taking 28 (8d6) fire damage on a failed save, or half as much fire damage on a successful one.\n- Each creature must make a DC 15 Constitution saving throw. On a failed save, it takes 28 (8d6) thunder damage and is stunned until the end of its next turn. On a successful save, it takes half as much thunder damage and is not stunned.\n- The wielder rolls on the chart* for the wand of wonder three times, rerolling any duplicate results. Any effects that specify a target affect all creatures in range of the grenade when it explodes. Any effects that would affect the wielder of the wand instead affect the closest creature to the grenade when it goes off.\n\nThe grenade explodes immediately if a creature places it in an extradimensional space or teleports while in possession of it. The effects of the explosion will be felt at both the origin and terminus of the teleportation, but only affecting all creatures within 30 feet of either location.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_DMG_4f0b49fac81424a18f67",
+          "name": "Wand of Wonder",
+          "source": "DMG",
+          "recordKind": "item",
+          "description": "Wand of Wonder\nType: Wand\nRarity: rare\nRequires attunement by a spellcaster\nWeight: 1 lb.\nCharges: 7\nRecharge: 1d6 + 1 (dawn)\n\nThis wand has 7 charges. While holding it, you can use an action to expend 1 of its charges and choose a target within 120 feet of you. The target can be a creature, an object, or a point in space. Roll d100 and consult the following table to discover what happens.\n\nIf the effect causes you to cast a spell from the wand, the spell's save DC is 15. If the spell normally has a range expressed in feet, its range becomes 120 feet if it isn't already.\n\nIf an effect covers an area, you must center the spell on and include the target. If an effect has multiple possible subjects, the DM randomly determines which ones are affected.\n\nThe wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into dust and is destroyed.\n\nd100 | Effect\n01-05 | You cast slow.\n06-10 | You cast faerie fire.\n11-15 | You are stunned until the start of your next turn, believing something awesome just happened.\n16-20 | You cast gust of wind.\n21-25 | You cast detect thoughts on the target you chose. If you didn't target a creature, you instead take 1d6 psychic damage.\n26-30 | You cast stinking cloud.\n31-33 | Heavy rain falls in a 60-foot radius centered on the target. The area becomes lightly obscured. The rain falls until the start of your next turn.\n34-36 | An animal appears in the unoccupied space nearest the target. The animal isn't under your control and acts as it normally would. Roll a d100 to determine which animal appears. On a 01-25, a rhinoceros appears; on a 26-50, an elephant appears; and on a 51-100, a rat appears.\n37-46 | You cast lightning bolt.\n47-49 | A cloud of 600 oversized butterflies fills a 30-foot radius centered on the target. The area becomes heavily obscured. The butterflies remain for 10 minutes.\n50-53 | You enlarge the target as if you had cast enlarge/reduce. If the target can't be affected by that spell or if you didn't target a creature, you become the target.\n54-58 | You cast darkness.\n59-62 | Grass grows on the ground in a 60-foot radius centered on the target. If grass is already there, it grows to ten times its normal size and remains overgrown for 1 minute.\n63-65 | An object of the DM's choice disappears into the Ethereal Plane. The object must be neither worn nor carried, within 120 feet of the target, and no larger than 10 feet in any dimension.\n66-69 | You shrink yourself as if you had cast enlarge/reduce on yourself.\n70-79 | You cast fireball.\n80-84 | You cast invisibility on yourself.\n85-87 | Leaves grow from the target. If you chose a point in space as the target, leaves sprout from the creature nearest to that point. Unless they are picked off, the leaves turn brown and fall off after 24 hours.\n88-90 | A stream of 1d4 × 10 gems, each worth 1 gp, shoots from the wand's tip in a line 30 feet long and 5 feet wide. Each gem deals 1 bludgeoning damage, and the total damage of the gems is divided equally among all creatures in the line.\n91-95 | A burst of colorful shimmering light extends from you in a 30-foot radius. You and each creature in the area that can see must succeed on a DC 15 Constitution saving throw or become blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n96-97 | The target's skin turns bright blue for 1d10 days. If you chose a point in space, the creature nearest to that point is affected.\n98-00 | If you targeted a creature, it must make a DC 15 Constitution saving throw. If you didn't target a creature, you become the target and must make the saving throw. If the saving throw fails by 5 or more, the target is instantly petrified. On any other failed save, the target is restrained and begins to turn to stone. While restrained in this way, the target must repeat the saving throw at the end of its next turn, becoming petrified on a failure or ending the effect on a success. The petrification lasts until the target is freed by the greater restoration spell or similar magic."
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "blinded",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "stunned",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "elephant",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "rat",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "rhinoceros",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "darkness",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect thoughts",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "enlarge/reduce",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "faerie fire",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "fireball",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "greater restoration",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "gust of wind",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "lightning bolt",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "slow",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "stinking cloud",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Gnomengarde Grenade\nType: Wondrous Item\nRarity: varies\n\nThis small metallic object is comprised of rune-covered parts made from different metals, linked together with a variety of gears, bands, bits, and bobs. The metals are all different colors, making the grenade shine with a rainbow of color when held up in the light.\n\nAs a bonus action, a creature can turn a special key to arm the grenade. Once armed, the grenade explodes in a matter of seconds. As an action, the wielder can hurl the grenade up to 120 feet. At the end of their turn, the grenade explodes. All creatures within 60 feet of the grenade when it explodes suffer the following effects:\n\n- Each creature must make a DC 15 Dexterity saving throw, taking 28 (8d6) fire damage on a failed save, or half as much fire damage on a successful one.\n- Each creature must make a DC 15 Constitution saving throw. On a failed save, it takes 28 (8d6) thunder damage and is stunned until the end of its next turn. On a successful save, it takes half as much thunder damage and is not stunned.\n- The wielder rolls on the chart* for the wand of wonder three times, rerolling any duplicate results. Any effects that specify a target affect all creatures in range of the grenade when it explodes. Any effects that would affect the wielder of the wand instead affect the closest creature to the grenade when it goes off.\n\nThe grenade explodes immediately if a creature places it in an extradimensional space or teleports while in possession of it. The effects of the explosion will be felt at both the origin and terminus of the teleportation, but only affecting all creatures within 30 feet of either location.\n\nReferenced item rules\n\nWand of Wonder\nType: Wand\nRarity: rare\nRequires attunement by a spellcaster\nWeight: 1 lb.\nCharges: 7\nRecharge: 1d6 + 1 (dawn)\n\nThis wand has 7 charges. While holding it, you can use an action to expend 1 of its charges and choose a target within 120 feet of you. The target can be a creature, an object, or a point in space. Roll d100 and consult the following table to discover what happens.\n\nIf the effect causes you to cast a spell from the wand, the spell's save DC is 15. If the spell normally has a range expressed in feet, its range becomes 120 feet if it isn't already.\n\nIf an effect covers an area, you must center the spell on and include the target. If an effect has multiple possible subjects, the DM randomly determines which ones are affected.\n\nThe wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll a d20. On a 1, the wand crumbles into dust and is destroyed.\n\nd100 | Effect\n01-05 | You cast slow.\n06-10 | You cast faerie fire.\n11-15 | You are stunned until the start of your next turn, believing something awesome just happened.\n16-20 | You cast gust of wind.\n21-25 | You cast detect thoughts on the target you chose. If you didn't target a creature, you instead take 1d6 psychic damage.\n26-30 | You cast stinking cloud.\n31-33 | Heavy rain falls in a 60-foot radius centered on the target. The area becomes lightly obscured. The rain falls until the start of your next turn.\n34-36 | An animal appears in the unoccupied space nearest the target. The animal isn't under your control and acts as it normally would. Roll a d100 to determine which animal appears. On a 01-25, a rhinoceros appears; on a 26-50, an elephant appears; and on a 51-100, a rat appears.\n37-46 | You cast lightning bolt.\n47-49 | A cloud of 600 oversized butterflies fills a 30-foot radius centered on the target. The area becomes heavily obscured. The butterflies remain for 10 minutes.\n50-53 | You enlarge the target as if you had cast enlarge/reduce. If the target can't be affected by that spell or if you didn't target a creature, you become the target.\n54-58 | You cast darkness.\n59-62 | Grass grows on the ground in a 60-foot radius centered on the target. If grass is already there, it grows to ten times its normal size and remains overgrown for 1 minute.\n63-65 | An object of the DM's choice disappears into the Ethereal Plane. The object must be neither worn nor carried, within 120 feet of the target, and no larger than 10 feet in any dimension.\n66-69 | You shrink yourself as if you had cast enlarge/reduce on yourself.\n70-79 | You cast fireball.\n80-84 | You cast invisibility on yourself.\n85-87 | Leaves grow from the target. If you chose a point in space as the target, leaves sprout from the creature nearest to that point. Unless they are picked off, the leaves turn brown and fall off after 24 hours.\n88-90 | A stream of 1d4 × 10 gems, each worth 1 gp, shoots from the wand's tip in a line 30 feet long and 5 feet wide. Each gem deals 1 bludgeoning damage, and the total damage of the gems is divided equally among all creatures in the line.\n91-95 | A burst of colorful shimmering light extends from you in a 30-foot radius. You and each creature in the area that can see must succeed on a DC 15 Constitution saving throw or become blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n96-97 | The target's skin turns bright blue for 1d10 days. If you chose a point in space, the creature nearest to that point is affected.\n98-00 | If you targeted a creature, it must make a DC 15 Constitution saving throw. If you didn't target a creature, you become the target and must make the saving throw. If the saving throw fails by 5 or more, the target is instantly petrified. On any other failed save, the target is restrained and begins to turn to stone. While restrained in this way, the target must repeat the saving throw at the end of its next turn, becoming petrified on a failure or ending the effect on a success. The petrification lasts until the target is freed by the greater restoration spell or similar magic.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_DC_f061f4ffa4d3b59dcb25",
+      "name": "Ruinstone",
+      "source": "DC",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "artifact",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "A fiery red crystal the size of a human palm.\n\nOnce per day as a bonus action, a villain can activate the ruinstone to undo one deed they have performed. The possibilities here are broad, but in combat it's simplest to allow them the opportunity to \"rewind\" one action and take it again, or to reroll a failed saving throw (if it can still take actions).\n\nEach use of the artifact has a terrible side effect: someone known to the wielder is also erased from reality. After the villain uses the ruinstone, roll a d20: on a 5-20, one of their allies disintegrates, on an 1-4, one of the player characters disintegrates.\n\nIf a creature bound its soul to the ruinstone in the \"Thalivar's Beacon\" quest, the artifact explodes when used and the creature who is bound to it disintegrates, disappearing from reality and can only be brought back with a wish spell, or similar magic.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "wish",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Ruinstone\nType: Wondrous Item\nRarity: artifact\n\nA fiery red crystal the size of a human palm.\n\nOnce per day as a bonus action, a villain can activate the ruinstone to undo one deed they have performed. The possibilities here are broad, but in combat it's simplest to allow them the opportunity to \"rewind\" one action and take it again, or to reroll a failed saving throw (if it can still take actions).\n\nEach use of the artifact has a terrible side effect: someone known to the wielder is also erased from reality. After the villain uses the ruinstone, roll a d20: on a 5-20, one of their allies disintegrates, on an 1-4, one of the player characters disintegrates.\n\nIf a creature bound its soul to the ruinstone in the \"Thalivar's Beacon\" quest, the artifact explodes when used and the creature who is bound to it disintegrates, disappearing from reality and can only be brought back with a wish spell, or similar magic.",
+      "textFullyResolved": true
+    }
+  ]
+}

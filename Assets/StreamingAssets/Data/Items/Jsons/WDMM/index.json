@@ -1,0 +1,213 @@
+{
+  "source": "WDMM",
+  "items": [
+    {
+      "id": "item_WDMM_d6022520f3c9ec9556f9",
+      "name": "Black Crystal Tablet",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_175fa40aef1ba1c94a4d",
+      "name": "Blast Scepter",
+      "type": "Rod",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_86d8e8cb7c05d712522f",
+      "name": "Chest of Preserving",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_5d34e258f6b3bfead87f",
+      "name": "Circlet of Human Perfection",
+      "type": "Other",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_b80a2423ea3a2a422c18",
+      "name": "Dagger of Blindsight",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_8d4917e73cbc315e7f57",
+      "name": "Dagger of Guitar Solos",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_7ab010ce96253773364a",
+      "name": "Dodecahedron of Doom",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_946e3dd1002b46c65855",
+      "name": "Falkir's Helm of Pigheadedness",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_a57825056b9c3d588f6d",
+      "name": "Helm of the Scavenger",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_ba03dd160cf2c6bb2d27",
+      "name": "Horn of the Endless Maze",
+      "type": "Instrument",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_9a462d064e1759c2167f",
+      "name": "Horned Ring",
+      "type": "Ring",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_1bdf7e1b7c9509f73cc1",
+      "name": "Jade Serpent Staff",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_3ff36eb89e438146d25f",
+      "name": "Maddgoth's Helm",
+      "type": "Other",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_e6e231d0ca5ae4188e52",
+      "name": "Mind Flayer Skull",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_312a326a2fb512c5c60f",
+      "name": "Orb of Gonging",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_9ace55898723335e9f1d",
+      "name": "Pearl of Undead Detection",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_ba1b73099ec5513e3144",
+      "name": "Potion of Comprehension",
+      "type": "Potion",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_f20c6cb5b05e1587cebb",
+      "name": "Potion of Watchful Rest",
+      "type": "Potion",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_7598ff48f8219c307c19",
+      "name": "Professor Orb",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_4051c85046d77a548a4f",
+      "name": "Propeller Helm",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_a27991db948b8d9cfb61",
+      "name": "Shield of the Uven Rune",
+      "type": "Shield",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_4c73a216d0bcba40f3c2",
+      "name": "Tangler Grenade",
+      "type": "Other",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_45a179e6496c9ce5ed23",
+      "name": "Tearulai",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_1fca5b49e346253a92eb",
+      "name": "Vanrak's Mithral Shirt",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_faf98da6180390bfa349",
+      "name": "Vial of Stardust",
+      "type": "Other",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_WDMM_8c3c27d9357676874616",
+      "name": "Wyllow's Staff of Flowers",
+      "type": "Staff",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

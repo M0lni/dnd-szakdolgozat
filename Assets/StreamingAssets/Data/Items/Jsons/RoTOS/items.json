@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "RoTOS",
+  "items": [
+    {
+      "id": "item_RoTOS_ae818d6cf851c32878dc",
+      "name": "Blue Dragon Mask",
+      "source": "RoTOS",
+      "page": 4,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "lightning"
+        ],
+        "wondrous": true,
+        "grantsLanguage": true
+      },
+      "rulesText": "This mask of glossy azure has spikes around its edges and a ridged horn in its center. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\nDamage Absorption\nYou have resistance against lightning damage. If you already have resistance to lightning damage from another source, you instead have immunity to lightning damage. If you already have immunity to lightning damage from another source, whenever you are subjected to lightning damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against Blue Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nLingering Shock\nIf you deal lightning damage to a creature, it can't take reactions until its next turn.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "sense",
+          "name": "blindsight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Blue Dragon Mask\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nDamage resistance: lightning\n\nThis mask of glossy azure has spikes around its edges and a ridged horn in its center. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\nDamage Absorption\nYou have resistance against lightning damage. If you already have resistance to lightning damage from another source, you instead have immunity to lightning damage. If you already have immunity to lightning damage from another source, whenever you are subjected to lightning damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against Blue Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nLingering Shock\nIf you deal lightning damage to a creature, it can't take reactions until its next turn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoTOS_267dd964fc4578fe3ae1",
+      "name": "Green Dragon Mask",
+      "source": "RoTOS",
+      "page": 4,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "poison"
+        ],
+        "wondrous": true,
+        "grantsLanguage": true
+      },
+      "rulesText": "This mottled green mask is surmounted by a frilled crest and has leathery spiked plates along its jaw. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties\n\nDamage Absorption\nYou have resistance against poison damage. If you already have resistance to poison damage from another source, you instead have immunity to poison damage. If you already have immunity to poison damage from another source, whenever you are subjected to poison damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against Green Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nWater Breathing\nYou can breathe underwater.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "sense",
+          "name": "blindsight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Green Dragon Mask\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nDamage resistance: poison\n\nThis mottled green mask is surmounted by a frilled crest and has leathery spiked plates along its jaw. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties\n\nDamage Absorption\nYou have resistance against poison damage. If you already have resistance to poison damage from another source, you instead have immunity to poison damage. If you already have immunity to poison damage from another source, whenever you are subjected to poison damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against Green Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nWater Breathing\nYou can breathe underwater.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoTOS_52485cdc4b38a03f710d",
+      "name": "Red Dragon Mask",
+      "source": "RoTOS",
+      "page": 4,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "fire"
+        ],
+        "wondrous": true,
+        "grantsLanguage": true
+      },
+      "rulesText": "This mask of glossy crimson has swept-back horns and spiked cheek ridges. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\nDamage Absorption\nYou have resistance against fire damage. If you already have resistance to fire damage from another source, you instead have immunity to fire damage. If you already have immunity to fire damage from another source, whenever you are subjected to fire damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against Red Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nDragon Fire\nIf you deal fire damage to a creature or flammable object, it starts burning. At the start of each of its turns, a creature burning in this way takes 1d6 fire damage. A creature that can reach the burning target can use an action to extinguish the fire.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "sense",
+          "name": "blindsight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Red Dragon Mask\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nDamage resistance: fire\n\nThis mask of glossy crimson has swept-back horns and spiked cheek ridges. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\nDamage Absorption\nYou have resistance against fire damage. If you already have resistance to fire damage from another source, you instead have immunity to fire damage. If you already have immunity to fire damage from another source, whenever you are subjected to fire damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against Red Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nDragon Fire\nIf you deal fire damage to a creature or flammable object, it starts burning. At the start of each of its turns, a creature burning in this way takes 1d6 fire damage. A creature that can reach the burning target can use an action to extinguish the fire.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoTOS_dd85c114ba959868d0dd",
+      "name": "White Dragon Mask",
+      "source": "RoTOS",
+      "page": 4,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "cold"
+        ],
+        "wondrous": true,
+        "grantsLanguage": true
+      },
+      "rulesText": "This gleaming mask is white with highlights of pale blue and is topped by a spined crest. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\nDamage Absorption\nYou have resistance against cold damage. If you already have resistance to cold damage from another source, you instead have immunity to cold damage. If you already have immunity to cold damage from another source, whenever you are subjected to cold damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against White Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nWinter's Fury\nWhile your current hit points are equal to or less than half your hit point maximum, you deal an extra 1d8 cold damage with your melee attacks.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "sense",
+          "name": "blindsight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "White Dragon Mask\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nDamage resistance: cold\n\nThis gleaming mask is white with highlights of pale blue and is topped by a spined crest. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\nDamage Absorption\nYou have resistance against cold damage. If you already have resistance to cold damage from another source, you instead have immunity to cold damage. If you already have immunity to cold damage from another source, whenever you are subjected to cold damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\nDraconic Majesty\nWhile you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\nDragon Breath\nIf you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\nDragon Sight\nYou gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\nDragon Tongue\nYou can speak and understand Draconic. You also have advantage on any Charisma check you make against White Dragons.\n\nLegendary Resistance\n(1/Day) If you fail a saving throw, you can choose to succeed instead.\n\nWinter's Fury\nWhile your current hit points are equal to or less than half your hit point maximum, you deal an extra 1d8 cold damage with your melee attacks.",
+      "textFullyResolved": true
+    }
+  ]
+}

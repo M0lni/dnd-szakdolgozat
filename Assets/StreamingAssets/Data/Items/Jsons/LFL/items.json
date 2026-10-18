@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "LFL",
+  "items": [
+    {
+      "id": "item_LFL_2458b56942dd195a5db3",
+      "name": "Reliquary of Dawn",
+      "source": "LFL",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This talisman contains a discarded claw, scale, or fang from Eirdu, which many believe is the incarnation of the sun in Lorwyn. While you wear a Reliquary of Dawn, you are immune to the effects of Eventide.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Reliquary of Dawn\nType: Wondrous Item\nRarity: uncommon\n\nThis talisman contains a discarded claw, scale, or fang from Eirdu, which many believe is the incarnation of the sun in Lorwyn. While you wear a Reliquary of Dawn, you are immune to the effects of Eventide.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LFL_08400d7b8f29940e4b62",
+      "name": "Reliquary of Twilight",
+      "source": "LFL",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This talisman contains a discarded claw, scale, or fang from Isilu, which many believe is the incarnation of the moon in Shadowmoor. While you wear a Reliquary of Twilight, you are immune to the effects of Morningtide.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Reliquary of Twilight\nType: Wondrous Item\nRarity: uncommon\n\nThis talisman contains a discarded claw, scale, or fang from Isilu, which many believe is the incarnation of the moon in Shadowmoor. While you wear a Reliquary of Twilight, you are immune to the effects of Morningtide.",
+      "textFullyResolved": true
+    }
+  ]
+}

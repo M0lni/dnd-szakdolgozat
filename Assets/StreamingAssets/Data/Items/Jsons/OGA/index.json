@@ -1,0 +1,13 @@
+{
+  "source": "OGA",
+  "items": [
+    {
+      "id": "item_OGA_fff4de21854545fa2b98",
+      "name": "Whistle-Stick",
+      "type": "Instrument",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

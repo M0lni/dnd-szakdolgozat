@@ -1,0 +1,1710 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "IDRotF",
+  "items": [
+    {
+      "id": "item_IDRotF_c234e81b0ef998891586",
+      "name": "Abracadabrus",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 25,
+        "recharge": "dawn",
+        "rechargeAmount": "1d20",
+        "charges": 20,
+        "miscTags": [
+          "CF/W"
+        ]
+      },
+      "rulesText": "An abracadabrus is an ornate, gemstone-studded wooden chest that weighs 25 pounds while empty. Its interior compartment is a cube measuring 1½ feet on a side.\n\nThe chest has 20 charges. A creature can use an action to touch the closed lid of the chest and expend 1 of the chest's charges while naming one or more nonmagical objects (including raw materials, foodstuffs, and liquids) worth a total of 1 gp or less. The named objects magically appear in the chest, provided they can all fit inside it and the chest doesn't contain anything else. For example, the chest can conjure a plate of strawberries, a bowl of hot soup, a flagon of water, a stuffed animal, or a bag of twenty caltrops. Food and drink conjured by the chest are delicious, and they spoil if not consumed after 24 hours. Gems and precious metals created by the chest disappear after 1 minute.\n\nThe chest regains 1d20 expended charges daily at dawn. If the item's last charge is expended, roll a d20. On a 1, the chest loses its magic (becoming an ordinary chest), and its gemstones turn to dust.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Abracadabrus\nType: Wondrous Item\nRarity: very rare\nWeight: 25 lb.\nCharges: 20\nRecharge: 1d20 (dawn)\n\nAn abracadabrus is an ornate, gemstone-studded wooden chest that weighs 25 pounds while empty. Its interior compartment is a cube measuring 1½ feet on a side.\n\nThe chest has 20 charges. A creature can use an action to touch the closed lid of the chest and expend 1 of the chest's charges while naming one or more nonmagical objects (including raw materials, foodstuffs, and liquids) worth a total of 1 gp or less. The named objects magically appear in the chest, provided they can all fit inside it and the chest doesn't contain anything else. For example, the chest can conjure a plate of strawberries, a bowl of hot soup, a flagon of water, a stuffed animal, or a bag of twenty caltrops. Food and drink conjured by the chest are delicious, and they spoil if not consumed after 24 hours. Gems and precious metals created by the chest disappear after 1 minute.\n\nThe chest regains 1d20 expended charges daily at dawn. If the item's last charge is expended, roll a d20. On a 1, the chest loses its magic (becoming an ordinary chest), and its gemstones turn to dust.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_33032ff4d14d3c2efca7",
+      "name": "Axe Beak",
+      "source": "IDRotF",
+      "page": 20,
+      "recordKind": "item",
+      "type": {
+        "name": "Mount",
+        "source": "PHB",
+        "description": "",
+        "code": "MNT"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 5000
+      },
+      "rulesText": "An axe beak's splayed toes allow it to run across snow, and it can carry as much weight as a mule. A domesticated axe beak can be purchased in Ten-Towns for 50 gp.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/IDRotF/Axe Beak.webp",
+          "kind": "internal",
+          "width": 850,
+          "height": 942
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "axe beak",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Axe Beak\nType: Mount\nRarity: none\nValue: 5000 cp\n\nAn axe beak's splayed toes allow it to run across snow, and it can carry as much weight as a mule. A domesticated axe beak can be purchased in Ten-Towns for 50 gp.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_82c4006648fd750f9c26",
+      "name": "Cauldron of Plenty",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 50,
+        "miscTags": [
+          "CF/W"
+        ]
+      },
+      "rulesText": "This cauldron is made of thick copper that has turned green with age. It is 4 feet wide, has a mouth 3½ feet in diameter, weighs 50 pounds, and can hold up to 30 gallons of liquid. Embossed on its bulging sides are images of satyrs and nymphs in repose, holding ladles. The cauldron comes with a lid and has side handles. It sits on five little clawed feet that keep it from tipping.\n\nIf water is poured into the cauldron and stirred for 1 minute, it transforms into a hearty, hot stew, which can provide one nourishing meal for up to four people per gallon. The stew remains hot while in the cauldron, then cools naturally after it is removed. The outside of the cauldron remains safe to touch despite the heat of the stew.\n\nThe cauldron can create stew three times. It then ceases to function until the next dawn, when it regains all its uses.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Cauldron of Plenty\nType: Wondrous Item\nRarity: rare\nWeight: 50 lb.\n\nThis cauldron is made of thick copper that has turned green with age. It is 4 feet wide, has a mouth 3½ feet in diameter, weighs 50 pounds, and can hold up to 30 gallons of liquid. Embossed on its bulging sides are images of satyrs and nymphs in repose, holding ladles. The cauldron comes with a lid and has side handles. It sits on five little clawed feet that keep it from tipping.\n\nIf water is poured into the cauldron and stirred for 1 minute, it transforms into a hearty, hot stew, which can provide one nourishing meal for up to four people per gallon. The stew remains hot while in the cauldron, then cools naturally after it is removed. The outside of the cauldron remains safe to touch despite the heat of the stew.\n\nThe cauldron can create stew three times. It then ceases to function until the next dawn, when it regains all its uses.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_924eed7fc5f391570aa3",
+      "name": "Clothing, cold weather",
+      "source": "IDRotF",
+      "page": 20,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 5,
+        "value": 1000
+      },
+      "rulesText": "This outfit consists of a heavy fur coat or cloak over layers of wool clothing, as well as a fur-lined hat or hood, goggles, and fur-lined leather boots and gloves.\n\nAs long as cold weather clothing remains dry, its wearer automatically succeeds on saving throws against the effects of extreme cold.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "hazard",
+          "name": "extreme cold",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Clothing, cold weather\nType: Adventuring Gear\nRarity: none\nWeight: 5 lb.\nValue: 1000 cp\n\nThis outfit consists of a heavy fur coat or cloak over layers of wool clothing, as well as a fur-lined hat or hood, goggles, and fur-lined leather boots and gloves.\n\nAs long as cold weather clothing remains dry, its wearer automatically succeeds on saving throws against the effects of extreme cold.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_3462245b510c51f9f49e",
+      "name": "Crampons",
+      "source": "IDRotF",
+      "page": 20,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 0.25,
+        "value": 200
+      },
+      "rulesText": "A crampon is a metal plate with spikes that is strapped to the sole of a boot. A creature wearing crampons can't fall prone while moving across slippery ice.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "hazard",
+          "name": "slippery ice",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Crampons\nType: Adventuring Gear\nRarity: none\nWeight: 0.25 lb.\nValue: 200 cp\n\nA crampon is a metal plate with spikes that is strapped to the sole of a boot. A creature wearing crampons can't fall prone while moving across slippery ice.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_cd886d63053f4e3db81b",
+      "name": "Dogsled",
+      "source": "IDRotF",
+      "page": 20,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Land)",
+        "source": "PHB",
+        "description": "",
+        "code": "VEH"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 300,
+        "value": 2000
+      },
+      "rulesText": "An empty sled costs 20 gp, weighs 300 pounds, and has room at the back for one driver.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Dogsled\nType: Vehicle (Land)\nRarity: none\nWeight: 300 lb.\nValue: 2000 cp\n\nAn empty sled costs 20 gp, weighs 300 pounds, and has room at the back for one driver.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_04e6c9cb63c7ff9592b8",
+      "name": "Hook of Fisher's Delight",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "miscTags": [
+          "CF/W"
+        ]
+      },
+      "rulesText": "This tiny silver fishhook has a little gold feather attached to it. For it to function, the feathered hook must be tied to the end of a fishing line and immersed in enough water to fill at least a 10-foot cube. At the end of each uninterrupted hour of immersion, roll a d6. On a 6, a floppy, 6-inch-long magical fish appears on the end of the hook. The color and properties of the conjured fish are determined by rolling on the Hook of Fisher's Delight table. Once the hook conjures a fish, it can't do so again until the next dawn.\n\nHook of Fisher's Delight\nd20 | Fish Color | Result\n1-10 | Green with copper bands | This tasty fish provides a day's worth of nourishment to one creature that eats it. The fish loses this property and rots if it's not eaten within 24 hours of being caught.\n11-14 | Yellow with black stripes | Once removed from the hook, this awful-tasting fish can be thrown up to 120 feet, targeting a creature the thrower can see. The target must succeed on a DC 15 Strength saving throw or be knocked prone. The fish then disappears.\n15-18 | Blue with white bands | When released from the hook, this fish squirms free, sprouts wings, follows you around, and sings a beautiful tune in Aquan. It disappears after 2d4 hours or when reduced to 0 hit points. The fish uses the quipper stat block, except that it can breathe air and has a flying speed of 30 feet.\n19-20 | Gold with silver stripes | This tasty fish provides a day's worth of nourishment to one creature that eats it and grants 2d10 temporary hit points to that creature. The fish loses these properties and rots if it's not eaten within 24 hours of being caught.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "quipper",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Hook of Fisher's Delight\nType: Wondrous Item\nRarity: rare\n\nThis tiny silver fishhook has a little gold feather attached to it. For it to function, the feathered hook must be tied to the end of a fishing line and immersed in enough water to fill at least a 10-foot cube. At the end of each uninterrupted hour of immersion, roll a d6. On a 6, a floppy, 6-inch-long magical fish appears on the end of the hook. The color and properties of the conjured fish are determined by rolling on the Hook of Fisher's Delight table. Once the hook conjures a fish, it can't do so again until the next dawn.\n\nHook of Fisher's Delight\nd20 | Fish Color | Result\n1-10 | Green with copper bands | This tasty fish provides a day's worth of nourishment to one creature that eats it. The fish loses this property and rots if it's not eaten within 24 hours of being caught.\n11-14 | Yellow with black stripes | Once removed from the hook, this awful-tasting fish can be thrown up to 120 feet, targeting a creature the thrower can see. The target must succeed on a DC 15 Strength saving throw or be knocked prone. The fish then disappears.\n15-18 | Blue with white bands | When released from the hook, this fish squirms free, sprouts wings, follows you around, and sings a beautiful tune in Aquan. It disappears after 2d4 hours or when reduced to 0 hit points. The fish uses the quipper stat block, except that it can breathe air and has a flying speed of 30 feet.\n19-20 | Gold with silver stripes | This tasty fish provides a day's worth of nourishment to one creature that eats it and grants 2d10 temporary hit points to that creature. The fish loses these properties and rots if it's not eaten within 24 hours of being caught.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_21143d820c968e768c31",
+      "name": "Icewind Dale Trinket",
+      "source": "IDRotF",
+      "page": 263,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "Icewind Dale Trinkets\nd100 | Trinket\n01–04 | A small wooden figurine of a yawning walrus, painted in red and black\n05–08 | A pair of scrimshaw cufflinks with an image of a fisherman on a boat engraved on them\n09–12 | A small iron key with a frayed blue and gold cord tied to it\n13–16 | A small illustrated book of Northlander myths that has pages missing\n17–20 | A damaged scrimshaw cameo depicting a merfolk\n21–24 | A stone from a burial cairn with a tiny Dwarvish rune carved into it\n25–28 | A ripped cloth sail with a symbol you don't recognize\n29–32 | An Ulu knife with a scrimshaw handle\n33–36 | A jar containing an unidentifiable, sweet, sticky substance\n37–40 | A delicate glass ball painted with snowflakes, capped by a metal loop with a tiny hook attached to it\n41–44 | An expedition log with missing pages and a pressed flower used as a bookmark\n45–48 | An owl figurine carved from whalebone\n49–52 | A sewing box that smells of old wood and has three spools of blue thread inside\n53–56 | A scrimshaw-handled ink pen with black runic designs along its length\n57–60 | A brooch made from a small insect encased in amber\n61–64 | A scrimshaw pepper shaker etched with the letter W\n65–68 | An old, wooden-handled ice pick stained with blood that won't wash off\n69–72 | A fabric doll bearing an angry expression\n73–76 | A set of wind chimes made from seashells\n77–80 | A beautiful silver tin that, when opened, emits the smell of rotting fish\n81–84 | A bloodstained dreamcatcher made from fishing line, gold wire, and snowy owlbear feathers\n85–88 | A figurine of a polar bear made of ice that never melts\n89–92 | A snow globe that doesn't need to be shaken\n93–96 | A piece of sea glass shaped like a unicorn's horn\n97–00 | A dark blue scarf that gets lighter in shade the higher the altitude of the wearer",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/IDRotF/Icewind Dale Trinket.webp",
+          "kind": "internal",
+          "width": 1700,
+          "height": 1075
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Icewind Dale Trinket\nType: Adventuring Gear\nRarity: none\n\nIcewind Dale Trinkets\nd100 | Trinket\n01–04 | A small wooden figurine of a yawning walrus, painted in red and black\n05–08 | A pair of scrimshaw cufflinks with an image of a fisherman on a boat engraved on them\n09–12 | A small iron key with a frayed blue and gold cord tied to it\n13–16 | A small illustrated book of Northlander myths that has pages missing\n17–20 | A damaged scrimshaw cameo depicting a merfolk\n21–24 | A stone from a burial cairn with a tiny Dwarvish rune carved into it\n25–28 | A ripped cloth sail with a symbol you don't recognize\n29–32 | An Ulu knife with a scrimshaw handle\n33–36 | A jar containing an unidentifiable, sweet, sticky substance\n37–40 | A delicate glass ball painted with snowflakes, capped by a metal loop with a tiny hook attached to it\n41–44 | An expedition log with missing pages and a pressed flower used as a bookmark\n45–48 | An owl figurine carved from whalebone\n49–52 | A sewing box that smells of old wood and has three spools of blue thread inside\n53–56 | A scrimshaw-handled ink pen with black runic designs along its length\n57–60 | A brooch made from a small insect encased in amber\n61–64 | A scrimshaw pepper shaker etched with the letter W\n65–68 | An old, wooden-handled ice pick stained with blood that won't wash off\n69–72 | A fabric doll bearing an angry expression\n73–76 | A set of wind chimes made from seashells\n77–80 | A beautiful silver tin that, when opened, emits the smell of rotting fish\n81–84 | A bloodstained dreamcatcher made from fishing line, gold wire, and snowy owlbear feathers\n85–88 | A figurine of a polar bear made of ice that never melts\n89–92 | A snow globe that doesn't need to be shaken\n93–96 | A piece of sea glass shaped like a unicorn's horn\n97–00 | A dark blue scarf that gets lighter in shade the higher the altitude of the wearer",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_b00848333f6a6fe18c03",
+      "name": "Iron Ball",
+      "source": "IDRotF",
+      "page": 238,
+      "recordKind": "item",
+      "type": {
+        "name": "Ranged Weapon",
+        "source": "PHB",
+        "description": "Range\nA weapon that can be used to make a ranged attack has a range shown in parentheses after the ammunition or thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second indicates the weapon's maximum range. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can't attack a target beyond the weapon's long range.",
+        "code": "R"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Finesse",
+          "source": "PHB",
+          "description": "Finesse\nWhen making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.",
+          "code": "F",
+          "displayName": "finesse"
+        },
+        {
+          "name": "Thrown",
+          "source": "PHB",
+          "description": "Thrown\nIf a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property.",
+          "code": "T",
+          "displayName": "thrown (120 ft.)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weaponCategory": "simple",
+        "range": "120",
+        "dmg1": "1d4",
+        "dmgType": "bludgeoning"
+      },
+      "rulesText": "This ball is used to play a game of Chain Lightning.\n\nItem type rules\nRange\nA weapon that can be used to make a ranged attack has a range shown in parentheses after the ammunition or thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second indicates the weapon's maximum range. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can't attack a target beyond the weapon's long range.\n\nFinesse\nWhen making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n\nThrown\nIf a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "adventure",
+          "name": "Chain Lightning",
+          "source": "IDRotF",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Iron Ball\nType: Ranged Weapon\nRarity: unknown\nDamage: 1d4 bludgeoning\nWeapon category: simple\nProperties: finesse, thrown (120 ft.)\nRange: 120 ft.\n\nThis ball is used to play a game of Chain Lightning.\n\nItem type rules\nRange\nA weapon that can be used to make a ranged attack has a range shown in parentheses after the ammunition or thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second indicates the weapon's maximum range. When attacking a target beyond normal range, you have disadvantage on the attack roll. You can't attack a target beyond the weapon's long range.\n\nFinesse\nWhen making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n\nThrown\nIf a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_e70f1be9d8f52a51ea3b",
+      "name": "Lantern of Tracking (Aberrations)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Aberrations type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Aberrations)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Aberrations type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_5f850502df9e18e638b0",
+      "name": "Lantern of Tracking (Celestials)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Celestials type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Celestials)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Celestials type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_53ffc44e47525aa53397",
+      "name": "Lantern of Tracking (Constructs)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Constructs type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Constructs)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Constructs type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_756fa4957f282827dbe8",
+      "name": "Lantern of Tracking (Dragons)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Dragons type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Dragons)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Dragons type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_01d6819a521603580577",
+      "name": "Lantern of Tracking (Elementals)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Elementals type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Elementals)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Elementals type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_6055cfd11ccb0eef4370",
+      "name": "Lantern of Tracking (Fey)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Fey type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Fey)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Fey type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_9f65170851b69349ca33",
+      "name": "Lantern of Tracking (Fiends)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Fiends type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Fiends)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Fiends type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_9826c5bc1ed21fa1409e",
+      "name": "Lantern of Tracking (Giants)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Giants type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Giants)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Giants type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_95baa4eaf69d3dd149f9",
+      "name": "Lantern of Tracking (Monstrosities)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Monstrosities type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Monstrosities)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Monstrosities type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_1c9ec9aa987043ec2019",
+      "name": "Lantern of Tracking (Undead)",
+      "source": "IDRotF",
+      "page": 314,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 30,
+            "dim": 60
+          }
+        ]
+      },
+      "rulesText": "This hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Undead type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lantern of Tracking (Undead)\nType: Wondrous Item\nRarity: common\n\nThis hooded lantern burns for 6 hours on 1 pint of oil, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.\n\nWhile the lantern is within 300 feet of the Undead type, its flame turns bright green. The lantern doesn't pinpoint the creature's exact location, however.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_1427318b6116395bc622",
+      "name": "Orc Stone",
+      "source": "IDRotF",
+      "page": 264,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a recipient only"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "I saved the life of an orc, who gave me a stone with the symbol of the Many-Arrows tribe (a humanoid skull pierced by three arrows) carved into it. The stone is an uncommon magic item that requires attunement, and only I can attune to it.\n\nAs an action, I can use the stone to summon the spirit of an orc warrior, which appears within 30 feet of me. The spirit uses the orc war chief stat block in the Monster Manual and disappears after 10 minutes or when reduced to 0 hit points. The spirit understands any language I speak and obeys my commands.\n\nAfter the stone is used three times, it turns to dust. (See Appendix B of Icewind Dale: Rime of the Frostmaiden)",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "orc war chief",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Orc Stone\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a recipient only\n\nI saved the life of an orc, who gave me a stone with the symbol of the Many-Arrows tribe (a humanoid skull pierced by three arrows) carved into it. The stone is an uncommon magic item that requires attunement, and only I can attune to it.\n\nAs an action, I can use the stone to summon the spirit of an orc warrior, which appears within 30 feet of me. The spirit uses the orc war chief stat block in the Monster Manual and disappears after 10 minutes or when reduced to 0 hit points. The spirit understands any language I speak and obeys my commands.\n\nAfter the stone is used three times, it turns to dust. (See Appendix B of Icewind Dale: Rime of the Frostmaiden)",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_ef6f8a36048bf153bbcf",
+      "name": "Professor Skant",
+      "source": "IDRotF",
+      "page": 315,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "sentient": true,
+        "weight": 5,
+        "attachedSpells": {
+          "will": [
+            "mage hand"
+          ],
+          "ability": "int"
+        }
+      },
+      "rulesText": "The professor orb owned by Vellynne Harpell and stolen by Nass Lantomir calls itself Professor Skant. It is lawful good, and it has a Wisdom of 11 and a Charisma of 9 (as a professor orb, it has an Intelligence of 18). It speaks and reads Common, Draconic, Elvish, and Loross (the dead language of the Empire of Netheril). Professor Skant is a chatterbox and assumes all humanoids are dunderheads. When elaborating on its areas of expertise, it adopts an unintentionally patronizing tone. It has the following four areas of expertise:\n\n- The history of Netheril (see the \"Fate of Netheril\" sidebar)\n- Vampirism and the traits of vampires\n- Rituals surrounding the making, bottling, and drinking of Elverquisst (a rare, ruby-colored elven liquor distilled from sunshine and rare summer fruits)\n- The tarrasque (see the Monster Manual)\n\nWhen making an Intelligence check to recall lore from any of its areas of expertise, the orb has a +9 bonus to its roll (including its Intelligence modifier).\n\nProfessor Skant takes the form of a smooth, solid, 5-pound sphere of smoky gray quartz about the size of a grapefruit. Close examination reveals two or more pinpricks of silver light deep inside the sphere.\n\nProfessor Skant can see and hear normally out to a range of 60 feet. Unlike most sentient items, the orb has no will of its own and can't initiate a conflict with the creature in possession of it.\n\nIn addition to the knowledge it possesses, Professor Skant can cast the mage hand cantrip at will. It uses the spell only to transport itself. Its spellcasting ability is Intelligence.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_WDMM_7598ff48f8219c307c19",
+          "name": "Professor Orb",
+          "source": "WDMM",
+          "recordKind": "item",
+          "description": "Professor Orb\nType: Wondrous Item\nRarity: rare\nWeight: 5 lb.\n\nEach professor orb takes the form of a smooth, solid, 5-pound sphere of smoky gray quartz about the size of a grapefruit. Close examination reveals two or more pinpricks of silver light deep inside the sphere.\n\nA Professor Orb is sentient and has the personality of a scholar. Its alignment is determined by rolling on the alignment table in the \"Sentient Magic Items\" section in chapter 7 of the Dungeon Master's Guide. Regardless of its disposition, the orb has an Intelligence of 18, and Wisdom and Charisma scores determined by rolling 3d6 for each ability. The orb speaks, reads, and understands four languages, and can see and hear normally out to a range of 60 feet. Unlike most sentient items, the orb has no will of its own and can't initiate a conflict with the creature in possession of it.\n\nA Professor Orb has extensive knowledge of four narrow academic subjects. When making an Intelligence check to recall lore from any of its areas of expertise, the orb has a +9 bonus to its roll (including its Intelligence modifier).\n\nIn addition to the knowledge it possesses, a professor orb can cast the mage hand cantrip at will. It uses the spell only to transport itself. Its spellcasting ability is Intelligence."
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "adventure",
+          "name": "Fate of Netheril",
+          "source": "IDRotF",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "book",
+          "name": "Sentient Magic Items",
+          "source": "DMG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "book",
+          "name": "Dungeon Master's Guide",
+          "source": "dmg",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "tarrasque",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "int",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Professor Skant\nType: Wondrous Item\nRarity: rare\nWeight: 5 lb.\n\nThe professor orb owned by Vellynne Harpell and stolen by Nass Lantomir calls itself Professor Skant. It is lawful good, and it has a Wisdom of 11 and a Charisma of 9 (as a professor orb, it has an Intelligence of 18). It speaks and reads Common, Draconic, Elvish, and Loross (the dead language of the Empire of Netheril). Professor Skant is a chatterbox and assumes all humanoids are dunderheads. When elaborating on its areas of expertise, it adopts an unintentionally patronizing tone. It has the following four areas of expertise:\n\n- The history of Netheril (see the \"Fate of Netheril\" sidebar)\n- Vampirism and the traits of vampires\n- Rituals surrounding the making, bottling, and drinking of Elverquisst (a rare, ruby-colored elven liquor distilled from sunshine and rare summer fruits)\n- The tarrasque (see the Monster Manual)\n\nWhen making an Intelligence check to recall lore from any of its areas of expertise, the orb has a +9 bonus to its roll (including its Intelligence modifier).\n\nProfessor Skant takes the form of a smooth, solid, 5-pound sphere of smoky gray quartz about the size of a grapefruit. Close examination reveals two or more pinpricks of silver light deep inside the sphere.\n\nProfessor Skant can see and hear normally out to a range of 60 feet. Unlike most sentient items, the orb has no will of its own and can't initiate a conflict with the creature in possession of it.\n\nIn addition to the knowledge it possesses, Professor Skant can cast the mage hand cantrip at will. It uses the spell only to transport itself. Its spellcasting ability is Intelligence.\n\nReferenced item rules\n\nProfessor Orb\nType: Wondrous Item\nRarity: rare\nWeight: 5 lb.\n\nEach professor orb takes the form of a smooth, solid, 5-pound sphere of smoky gray quartz about the size of a grapefruit. Close examination reveals two or more pinpricks of silver light deep inside the sphere.\n\nA Professor Orb is sentient and has the personality of a scholar. Its alignment is determined by rolling on the alignment table in the \"Sentient Magic Items\" section in chapter 7 of the Dungeon Master's Guide. Regardless of its disposition, the orb has an Intelligence of 18, and Wisdom and Charisma scores determined by rolling 3d6 for each ability. The orb speaks, reads, and understands four languages, and can see and hear normally out to a range of 60 feet. Unlike most sentient items, the orb has no will of its own and can't initiate a conflict with the creature in possession of it.\n\nA Professor Orb has extensive knowledge of four narrow academic subjects. When making an Intelligence check to recall lore from any of its areas of expertise, the orb has a +9 bonus to its roll (including its Intelligence modifier).\n\nIn addition to the knowledge it possesses, a professor orb can cast the mage hand cantrip at will. It uses the spell only to transport itself. Its spellcasting ability is Intelligence.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_d65841a72c76e42abd3b",
+      "name": "Psi Crystal",
+      "source": "IDRotF",
+      "page": 315,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a creature with an intelligence score of 3 or higher"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "int": 3
+          }
+        ],
+        "wondrous": true,
+        "light": [
+          {
+            "dim": 5
+          },
+          {
+            "bright": 5,
+            "dim": 10
+          },
+          {
+            "bright": 10,
+            "dim": 20
+          },
+          {
+            "bright": 15,
+            "dim": 30
+          }
+        ]
+      },
+      "rulesText": "This crystal grants you telepathy for as long as you remain attuned to it. See the introduction of the Monster Manual for rules on how this telepathy works.\n\nThe crystal also glows with a purplish inner light while you are attuned to it.\n\nThe higher your intelligence, the greater the light's intensity and the greater the range of the telepathy (see the Psi Crystal Properties table).\n\nPsi Crystal Properties\nIntelligence Score | Range of Telepathy | Light Intensity\n3-7 | 15 feet | Dim light out to a range of 5 feet\n8-11 | 30 feet | Bright light in a 5-foot radius and dim light for an additional 5 feet\n12-15 | 60 feet | Bright light in a 10-foot radius and dim light for an additional 10 feet\n16 or higher | 120 feet | Bright light in a 15-foot radius and dim light for an additional 15 feet",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/IDRotF/Psi Crystal.webp",
+          "kind": "internal",
+          "width": 816,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "introduction of the Monster Manual",
+          "source": "MM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Psi Crystal\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a creature with an intelligence score of 3 or higher\n\nThis crystal grants you telepathy for as long as you remain attuned to it. See the introduction of the Monster Manual for rules on how this telepathy works.\n\nThe crystal also glows with a purplish inner light while you are attuned to it.\n\nThe higher your intelligence, the greater the light's intensity and the greater the range of the telepathy (see the Psi Crystal Properties table).\n\nPsi Crystal Properties\nIntelligence Score | Range of Telepathy | Light Intensity\n3-7 | 15 feet | Dim light out to a range of 5 feet\n8-11 | 30 feet | Bright light in a 5-foot radius and dim light for an additional 5 feet\n12-15 | 60 feet | Bright light in a 10-foot radius and dim light for an additional 10 feet\n16 or higher | 120 feet | Bright light in a 15-foot radius and dim light for an additional 15 feet",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_a9922904641d54ef91d3",
+      "name": "Scroll of Tarrasque Summoning",
+      "source": "IDRotF",
+      "page": 315,
+      "recordKind": "item",
+      "type": {
+        "name": "Scroll",
+        "source": "DMG",
+        "description": "",
+        "code": "SC"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "Using an action to read the scroll causes the tarrasque (see the creature's entry in the Monster Manual) to appear in an unoccupied space you can see within 1 mile of you. The tarrasque disappears when it drops to 0 hit points and is hostile toward all creatures other than itself.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "tarrasque",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Scroll of Tarrasque Summoning\nType: Scroll\nRarity: legendary\n\nUsing an action to read the scroll causes the tarrasque (see the creature's entry in the Monster Manual) to appear in an unoccupied space you can see within 1 mile of you. The tarrasque disappears when it drops to 0 hit points and is hostile toward all creatures other than itself.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_47cef7e1e97d40721a2b",
+      "name": "Scroll of the Comet",
+      "source": "IDRotF",
+      "page": 315,
+      "recordKind": "item",
+      "type": {
+        "name": "Scroll",
+        "source": "DMG",
+        "description": "",
+        "code": "SC"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "By using an action to read the scroll, you cause a comet to fall from the sky and crash to the ground at a point you can see up to 1 mile away from you. You must be outdoors when you use the scroll, or nothing happens and the scroll is wasted.\n\nThe comet creates a 50-foot-deep, 500-foot-radius crater on impact. Any creature in that radius must make a DC 20 Dexterity saving throw, taking 30d10 force damage on a failed saving throw, or half as much damage on a successful one. All structures in the crater are destroyed, as are all nonmagical objects that aren't being worn or held.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Scroll of the Comet\nType: Scroll\nRarity: legendary\n\nBy using an action to read the scroll, you cause a comet to fall from the sky and crash to the ground at a point you can see up to 1 mile away from you. You must be outdoors when you use the scroll, or nothing happens and the scroll is wasted.\n\nThe comet creates a 50-foot-deep, 500-foot-radius crater on impact. Any creature in that radius must make a DC 20 Dexterity saving throw, taking 30d10 force damage on a failed saving throw, or half as much damage on a successful one. All structures in the crater are destroyed, as are all nonmagical objects that aren't being worn or held.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_a7fe9201184aea25ee6b",
+      "name": "Shield Guardian Amulet",
+      "source": "IDRotF",
+      "page": 149,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a humanoid"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "creatureType": "humanoid"
+          }
+        ],
+        "wondrous": true
+      },
+      "rulesText": "The amulet is a 4-inch-wide disk composed of silver-framed wood, with a rune carved into its face. A detect magic spell reveals a magical aura of enchantment around the amulet.\n\nEvery shield guardian has an amulet magically linked to it. A shield guardian can have only one corresponding amulet, and if that amulet is destroyed, the shield guardian is incapacitated until a replacement amulet is created.\n\nA shield guardian's amulet is subject to direct attack if it isn't being worn or carried. It has AC 10, 10 hit points, and immunity to poison and psychic damage. Crafting an amulet requires 1 week and costs 1,000 gp in components.\n\nA shield guardian's solitary focus is to protect the amulet's wearer. The amulet's wearer can command the guardian to attack its enemies or to guard the wielder against attack. If an attack threatens to injure the wearer, the construct can magically absorb the blow into its own body, even at a distance.\n\nA humanoid that attunes to this amulet knows the distance and direction of the shield guardian, provided the amulet and the guardian are on the same plane of existence. As an action, the amulet's attuned wearer can try to reactivate the shield guardian, doing so with a successful DC 20 Intelligence (Arcana) check. Reactivation can only be attempted while the amulet and guardian are within 10 feet of each other.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/IDRotF/Shield Guardian Amulet.webp",
+          "kind": "internal",
+          "width": 850,
+          "height": 1107
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "shield guardian",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Arcana",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect magic",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shield Guardian Amulet\nType: Wondrous Item\nRarity: rare\nRequires attunement by a humanoid\n\nThe amulet is a 4-inch-wide disk composed of silver-framed wood, with a rune carved into its face. A detect magic spell reveals a magical aura of enchantment around the amulet.\n\nEvery shield guardian has an amulet magically linked to it. A shield guardian can have only one corresponding amulet, and if that amulet is destroyed, the shield guardian is incapacitated until a replacement amulet is created.\n\nA shield guardian's amulet is subject to direct attack if it isn't being worn or carried. It has AC 10, 10 hit points, and immunity to poison and psychic damage. Crafting an amulet requires 1 week and costs 1,000 gp in components.\n\nA shield guardian's solitary focus is to protect the amulet's wearer. The amulet's wearer can command the guardian to attack its enemies or to guard the wielder against attack. If an attack threatens to injure the wearer, the construct can magically absorb the blow into its own body, even at a distance.\n\nA humanoid that attunes to this amulet knows the distance and direction of the shield guardian, provided the amulet and the guardian are on the same plane of existence. As an action, the amulet's attuned wearer can try to reactivate the shield guardian, doing so with a successful DC 20 Intelligence (Arcana) check. Reactivation can only be attempted while the amulet and guardian are within 10 feet of each other.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_354883591bd74a619463",
+      "name": "Sled Dog",
+      "source": "IDRotF",
+      "page": 20,
+      "recordKind": "item",
+      "type": {
+        "name": "Mount",
+        "source": "PHB",
+        "description": "",
+        "code": "MNT"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 5000
+      },
+      "rulesText": "A sled dog (use the wolf stat block in appendix A of the Monster Manual) costs 50 gp and can pull 360 pounds.\n\nSled dogs must take a short rest after pulling a sled for 1 hour; otherwise, they gain one level of exhaustion.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "exhaustion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "wolf",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Sled Dog\nType: Mount\nRarity: none\nValue: 5000 cp\n\nA sled dog (use the wolf stat block in appendix A of the Monster Manual) costs 50 gp and can pull 360 pounds.\n\nSled dogs must take a short rest after pulling a sled for 1 hour; otherwise, they gain one level of exhaustion.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_8246208512fe4386e1c8",
+      "name": "Snowshoes",
+      "source": "IDRotF",
+      "page": 20,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 4,
+        "value": 200
+      },
+      "rulesText": "Snowshoes reduce the likelihood of their wearer getting stuck in the deep snow.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Snowshoes\nType: Adventuring Gear\nRarity: none\nWeight: 4 lb.\nValue: 200 cp\n\nSnowshoes reduce the likelihood of their wearer getting stuck in the deep snow.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_a208ec979e5e415790a5",
+      "name": "The Codicil of White",
+      "source": "IDRotF",
+      "page": 317,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "The Codicil of White is a tall, thin volume bound in white ermine fur over seasoned boards of white pine and sealed with a clasp and lock of tarnished silver. The book is cold to the touch, and the fur is worn about the edges from use. The twenty-seven pages within are of vellum painted with silver gilt on the outer edges. The whole is sewn to a leather binding with strips of sinews, making it quite durable.\n\nA creature with the codicil in its possession has resistance to cold damage.\n\nThe codicil was written by followers of Auril as a primer on her worship. The first page is a title page with the snowflake symbol of Auril on it. The remaining pages describe various priestly rituals and ceremonies in chilling detail. Nestled among these descriptions is a spell that wizards can learn (frost fingers), and a poem called \"Rime of the Frostmaiden\" (see appendix E). The poem is an incantation, the power of which can be used to split a glacier (see chapter 6). The poem might have other capabilities, at your discretion",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/IDRotF/The Codicil of White.webp",
+          "kind": "internal",
+          "width": 800,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "frost fingers",
+          "source": "IDRotF",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "The Codicil of White\nType: Wondrous Item\nRarity: unknown (magic)\n\nThe Codicil of White is a tall, thin volume bound in white ermine fur over seasoned boards of white pine and sealed with a clasp and lock of tarnished silver. The book is cold to the touch, and the fur is worn about the edges from use. The twenty-seven pages within are of vellum painted with silver gilt on the outer edges. The whole is sewn to a leather binding with strips of sinews, making it quite durable.\n\nA creature with the codicil in its possession has resistance to cold damage.\n\nThe codicil was written by followers of Auril as a primer on her worship. The first page is a title page with the snowflake symbol of Auril on it. The remaining pages describe various priestly rituals and ceremonies in chilling detail. Nestled among these descriptions is a spell that wizards can learn (frost fingers), and a poem called \"Rime of the Frostmaiden\" (see appendix E). The poem is an incantation, the power of which can be used to split a glacier (see chapter 6). The poem might have other capabilities, at your discretion",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_9f42b75bb01629e05ba6",
+      "name": "The Incantations of Iriolarthas",
+      "source": "IDRotF",
+      "page": 317,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 3
+      },
+      "rulesText": "The Incantations of Iriolarthas is a weighty spellbook. Its black leather covers have dead, toothy worms glued to them, sheathed in glossy varnish. Set into this morbid display on the front cover is a gold rune that resembles a stylized eye with a pupil shaped like a candle flame—the sigil of Iriolarthas, a Netherese lich.\n\nThe book contains sixty pages of brittle yellow vellum. Written on these pages are the following wizard spells:\n\n- 1st level: alarm, detect magic, identify, magic missile, shield, Tasha's hideous laughter, thunderwave\n- 2nd level: arcane lock, continual flame, invisibility, knock, levitate, Melf's acid arrow, mirror image\n- 3rd level: animate dead, bestow curse, clairvoyance, counterspell, dispel magic, fireball, glyph of warding\n- 4th level: arcane eye, banishment, blight, dimension door, Evard's black tentacles, phantasmal killer\n- 5th level: Bigby's hand, cloudkill, dominate person, planar binding, scrying, telekinesis\n- 6th level: create undead, disintegrate, globe of invulnerability, move earth, Otto's irresistible dance\n- 7th level: create magen, finger of death, prismatic spray, teleport\n- 8th level: demiplane, dominate monster, mind blank, power word stun\n- 9th level: blade of disaster, power word kill",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/IDRotF/The Incantations of Iriolarthas.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 804
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "create magen",
+          "source": "IDRotF",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "alarm",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "animate dead",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "arcane eye",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "arcane lock",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "bestow curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Bigby's hand",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "blight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "clairvoyance",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "cloudkill",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "continual flame",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "counterspell",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "create undead",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "demiplane",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect magic",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "dimension door",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "disintegrate",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "dispel magic",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "dominate monster",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "dominate person",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Evard's black tentacles",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "finger of death",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "fireball",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "globe of invulnerability",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "glyph of warding",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "identify",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "knock",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "levitate",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Melf's acid arrow",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mind blank",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "move earth",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Otto's irresistible dance",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "phantasmal killer",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "planar binding",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "power word kill",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "power word stun",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "prismatic spray",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "scrying",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Tasha's hideous laughter",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "telekinesis",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "teleport",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "thunderwave",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "blade of disaster",
+          "source": "TCE",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "The Incantations of Iriolarthas\nType: Adventuring Gear\nRarity: unknown\nWeight: 3 lb.\n\nThe Incantations of Iriolarthas is a weighty spellbook. Its black leather covers have dead, toothy worms glued to them, sheathed in glossy varnish. Set into this morbid display on the front cover is a gold rune that resembles a stylized eye with a pupil shaped like a candle flame—the sigil of Iriolarthas, a Netherese lich.\n\nThe book contains sixty pages of brittle yellow vellum. Written on these pages are the following wizard spells:\n\n- 1st level: alarm, detect magic, identify, magic missile, shield, Tasha's hideous laughter, thunderwave\n- 2nd level: arcane lock, continual flame, invisibility, knock, levitate, Melf's acid arrow, mirror image\n- 3rd level: animate dead, bestow curse, clairvoyance, counterspell, dispel magic, fireball, glyph of warding\n- 4th level: arcane eye, banishment, blight, dimension door, Evard's black tentacles, phantasmal killer\n- 5th level: Bigby's hand, cloudkill, dominate person, planar binding, scrying, telekinesis\n- 6th level: create undead, disintegrate, globe of invulnerability, move earth, Otto's irresistible dance\n- 7th level: create magen, finger of death, prismatic spray, teleport\n- 8th level: demiplane, dominate monster, mind blank, power word stun\n- 9th level: blade of disaster, power word kill",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_1ccc7fdad9cf0273b6e6",
+      "name": "Thermal Cube",
+      "source": "IDRotF",
+      "page": 316,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This 3-inch cube of solid brimstone generates enough dry heat to keep the temperature within 15 feet of it at 95 degrees Fahrenheit (35 degrees Celsius).",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Thermal Cube\nType: Wondrous Item\nRarity: common\n\nThis 3-inch cube of solid brimstone generates enough dry heat to keep the temperature within 15 feet of it at 95 degrees Fahrenheit (35 degrees Celsius).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IDRotF_f2e6d0259855f1b6ec34",
+      "name": "Ythryn Mythallar",
+      "source": "IDRotF",
+      "page": 316,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 300,
+            "dim": 600
+          }
+        ],
+        "attachedSpells": {
+          "will": [
+            "control weather"
+          ]
+        }
+      },
+      "rulesText": "A mythallar looks like an enormous crystal ball held in an ornate cradle. The globe sheds bright light in a 300-foot radius and dim light for an additional 300 feet. The globe draws magic from the Weave that can be harnessed for various purposes. For example, Netherese mages used mythallars to keep their cities aloft and empower their magic items. The bigger the mythallar, the more magic it can hold. The largest mythallars are 150 feet in diameter.\n\nThe Ythryn mythallar is a relatively small device—a mere 50 feet in diameter. To attune to this mythallar, a creature must finish a short rest within 30 feet of it, meditating on the mythallar. Up to eight creatures can be attuned to it at one time; otherwise, the Ythryn mythallar follows the attunement rules in the Dungeon Master's Guide. If a ninth creature tries to attune to the mythallar, nothing happens.\n\nAll creatures attuned to the Ythryn mythallar can sense when the device is being used. A creature attuned to the device can use any of its properties, but only if all other creatures attuned to the device agree to allow it. The Ythryn mythallar's properties are as follows:\n\n- While you're on the same plane of existence as the Ythryn mythallar, you can use an action to cause it to fly in any direction you choose at a speed of 30 feet. All matter within 500 feet of the device moves with it. The Ythryn mythallar and all structures held aloft by it hover in place when not in motion.\n- As an action, you can cause one magic item you are holding within 30 feet of the Ythryn mythallar to immediately regain all its expended charges or uses. A magic item recharged in this manner can't be recharged by the Ythryn mythallar again until after the item regains expended charges or uses on its own.\n- You can use the Ythryn mythallar to cast the control weather spell without requiring any components and without the need for you to be outdoors. This casting of the spell has a 50-mile radius. For the duration of the spell's casting time, you must be within 30 feet of the Ythryn mythallar or the spell fails.\n\nTouching the Mythallar\nAny creature that touches the globe of the mythallar must make a DC 22 Constitution saving throw, taking 180 (20d10 + 70) radiant damage on a failed save, or half as much damage on a successful one. Undead have disadvantage on this saving throw. Any object that touches the globe, other than an artifact or the mythallar's cradle, is disintegrated instantly (no save).",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "control weather",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Ythryn Mythallar\nType: Wondrous Item\nRarity: legendary\nRequires attunement by a spellcaster\n\nA mythallar looks like an enormous crystal ball held in an ornate cradle. The globe sheds bright light in a 300-foot radius and dim light for an additional 300 feet. The globe draws magic from the Weave that can be harnessed for various purposes. For example, Netherese mages used mythallars to keep their cities aloft and empower their magic items. The bigger the mythallar, the more magic it can hold. The largest mythallars are 150 feet in diameter.\n\nThe Ythryn mythallar is a relatively small device—a mere 50 feet in diameter. To attune to this mythallar, a creature must finish a short rest within 30 feet of it, meditating on the mythallar. Up to eight creatures can be attuned to it at one time; otherwise, the Ythryn mythallar follows the attunement rules in the Dungeon Master's Guide. If a ninth creature tries to attune to the mythallar, nothing happens.\n\nAll creatures attuned to the Ythryn mythallar can sense when the device is being used. A creature attuned to the device can use any of its properties, but only if all other creatures attuned to the device agree to allow it. The Ythryn mythallar's properties are as follows:\n\n- While you're on the same plane of existence as the Ythryn mythallar, you can use an action to cause it to fly in any direction you choose at a speed of 30 feet. All matter within 500 feet of the device moves with it. The Ythryn mythallar and all structures held aloft by it hover in place when not in motion.\n- As an action, you can cause one magic item you are holding within 30 feet of the Ythryn mythallar to immediately regain all its expended charges or uses. A magic item recharged in this manner can't be recharged by the Ythryn mythallar again until after the item regains expended charges or uses on its own.\n- You can use the Ythryn mythallar to cast the control weather spell without requiring any components and without the need for you to be outdoors. This casting of the spell has a 50-mile radius. For the duration of the spell's casting time, you must be within 30 feet of the Ythryn mythallar or the spell fails.\n\nTouching the Mythallar\nAny creature that touches the globe of the mythallar must make a DC 22 Constitution saving throw, taking 180 (20d10 + 70) radiant damage on a failed save, or half as much damage on a successful one. Undead have disadvantage on this saving throw. Any object that touches the globe, other than an artifact or the mythallar's cradle, is disintegrated instantly (no save).",
+      "textFullyResolved": true
+    }
+  ]
+}

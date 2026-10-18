@@ -1,0 +1,117 @@
+{
+  "source": "CoS",
+  "items": [
+    {
+      "id": "item_CoS_2f367d717005e449616d",
+      "name": "Blood Spear",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_146f33175de7210fe1bd",
+      "name": "Crusader's Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_7ed2d79f3ca8cd50195e",
+      "name": "Green Copper Ewer",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_497f307906fd258f39d9",
+      "name": "Gulthias Staff",
+      "type": "Staff",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_22780e25dd9a6fe288fa",
+      "name": "Holy Symbol of Ravenkind",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_57ee637bee06997aa814",
+      "name": "Icon of Ravenloft",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_b71a476fe540b617e407",
+      "name": "Jakarion's Staff of Frost",
+      "type": "Staff",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_e09ae217941ae156ffef",
+      "name": "Saint Markovia's Thighbone",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_ad960fc97899ae05607d",
+      "name": "Shield of the Silver Dragon",
+      "type": "Shield",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_2f8afe58da8ee9c7e2e1",
+      "name": "Statuette of Saint Markovia",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_72aeaf2fb74564a9b1d8",
+      "name": "Sunsword",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_bcace2cbf217892a52d4",
+      "name": "Tome of Strahd",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_939039edbdf095b25c3a",
+      "name": "Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_CoS_21efeab7076285a0517a",
+      "name": "Yester Hill Axe",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

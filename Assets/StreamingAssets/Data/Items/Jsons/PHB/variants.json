@@ -1,0 +1,741 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "PHB",
+  "variants": [
+    {
+      "id": "variant_PHB_c563d440fe0f5807ffce",
+      "name": "Barding",
+      "source": "PHB",
+      "page": 157,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "barding": true
+      },
+      "rulesText": "Barding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table in this chapter can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_PHB_d4b0a28b230663333fcb",
+          "name": "Breastplate Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Breastplate",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_08ef20dc0dc8024e2dff",
+          "name": "Chain Mail Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Chain Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_b1ce18c9182d11010ad9",
+          "name": "Chain Shirt Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Chain Shirt",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_2c471e9f3b3e01ab6c95",
+          "name": "Half Plate Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Half Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_9e84bb3ed72afb80db94",
+          "name": "Hide Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Hide Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_acf731c8202ac705d726",
+          "name": "Leather Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Leather Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_57262922adce852b540b",
+          "name": "Padded Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Padded Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_830669cd4a93741bb3da",
+          "name": "Plate Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_69ad43ef766163f61634",
+          "name": "Ring Mail Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Ring Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_f65d794ba7434843ce88",
+          "name": "Scale Mail Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Scale Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_dbaf1f80fdaad7444d4c",
+          "name": "Spiked Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Spiked Armor",
+            "source": "SCAG"
+          }
+        },
+        {
+          "id": "item_PHB_ba52f220a917969031f9",
+          "name": "Splint Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Splint Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_a20c93a966f6f5769235",
+          "name": "Studded Leather Barding",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Studded Leather Armor",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Barding\nType: Generic Variant\nRarity: none\n\nBarding is armor designed to protect an animal's head, neck, chest, and body. Any type of armor shown on the Armor table in this chapter can be purchased as barding. The cost is four times the equivalent armor made for humanoids, and it weighs twice as much.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_PHB_cead7e97f43d31ec4bbb",
+      "name": "Silvered Ammunition",
+      "source": "PHB",
+      "page": 148,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "tier": "minor"
+      },
+      "rulesText": "Some monsters that have immunity or resistance to nonmagical weapons are susceptible to silver ammunition, so cautious adventurers invest extra coin to plate their ammunition in silver. You can silver ten pieces of ammunition for 100 gp. This cost represents not only the price of the silver, but the time and expertise needed to add silver to the ammunition without making it less effective.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_PHB_4fe19a2d381443fcf50d",
+          "name": "Silvered Arrow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Arrow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_23bf2e3982ce09e32c51",
+          "name": "Silvered Blowgun Needle",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Blowgun Needle",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_1e50148a7a2f9858f2e6",
+          "name": "Silvered Crossbow Bolt",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Crossbow Bolt",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_6c815bd253f81e0fbcf8",
+          "name": "Silvered Modern Bullet",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Modern Bullet",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_c43d60abb41bf73c262c",
+          "name": "Silvered Renaissance Bullet",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Renaissance Bullet",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_8d083f314564e4e5cd3b",
+          "name": "Silvered Sling Bullet",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Sling Bullet",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Silvered Ammunition\nType: Generic Variant\nRarity: unknown\n\nSome monsters that have immunity or resistance to nonmagical weapons are susceptible to silver ammunition, so cautious adventurers invest extra coin to plate their ammunition in silver. You can silver ten pieces of ammunition for 100 gp. This cost represents not only the price of the silver, but the time and expertise needed to add silver to the ammunition without making it less effective.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_PHB_467597d2bb4bc1f1c0eb",
+      "name": "Silvered Weapon",
+      "source": "PHB",
+      "page": 148,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "tier": "major"
+      },
+      "rulesText": "Some monsters that have immunity or resistance to nonmagical weapons are susceptible to silver weapons, so cautious adventurers invest extra coin to plate their weapons with silver. You can silver a single weapon for 100 gp. This cost represents not only the price of the silver, but the time and expertise needed to add silver to the weapon without making it less effective.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_PHB_9d9505b7e8dc059e6ec6",
+          "name": "Silvered Antimatter Rifle",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Antimatter Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_010e58ec16081f831996",
+          "name": "Silvered Automatic Pistol",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Automatic Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_1825235c7cb98f1386bc",
+          "name": "Silvered Automatic Rifle",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Automatic Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_5aa00ce8655f66cac1de",
+          "name": "Silvered Battleaxe",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Battleaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_f00117d69a5c9597eaa9",
+          "name": "Silvered Blowgun",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Blowgun",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_1d1d8e4c43cc32b0e2bc",
+          "name": "Silvered Club",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Club",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_6b9d722ff98ed154690a",
+          "name": "Silvered Dagger",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Dagger",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_8d3afa40f7810c0ee213",
+          "name": "Silvered Dart",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Dart",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_0fe49e3412f5ab066fa1",
+          "name": "Silvered Double-Bladed Scimitar",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Double-Bladed Scimitar",
+            "source": "ERLW"
+          }
+        },
+        {
+          "id": "item_PHB_66c06130a4e9081a3417",
+          "name": "Silvered Flail",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Flail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_9e7b4bf2ef18da7ee2a4",
+          "name": "Silvered Glaive",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Glaive",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_220094e678562e13de7d",
+          "name": "Silvered Greataxe",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Greataxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_777e3810bbabbadc6c66",
+          "name": "Silvered Greatclub",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Greatclub",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_3c1ab2f6c47ef3ef8ba1",
+          "name": "Silvered Greatsword",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Greatsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_24a4d37ca5b4116e50e4",
+          "name": "Silvered Halberd",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Halberd",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_4aef6cd7f8a2aa2a194e",
+          "name": "Silvered Hand Crossbow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Hand Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_07d505fef27267ad48ea",
+          "name": "Silvered Handaxe",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Handaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_a9cfcb71900c1ea32bcc",
+          "name": "Silvered Heavy Crossbow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Heavy Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_cc00036d006de71634f3",
+          "name": "Silvered Hooked Shortspear",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Hooked Shortspear",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_PHB_a1a66e26279ec92fac21",
+          "name": "Silvered Hoopak",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Hoopak",
+            "source": "DSotDQ"
+          }
+        },
+        {
+          "id": "item_PHB_80b217bcc04eea4ac357",
+          "name": "Silvered Hunting Rifle",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Hunting Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_999ed36e8db2ebc244dd",
+          "name": "Silvered Javelin",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Javelin",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_3a9e90d455a46ca05410",
+          "name": "Silvered Lance",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Lance",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_67f4d4ed248008201a13",
+          "name": "Silvered Laser Pistol",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Laser Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_1a8e0b0b9c45d2539d37",
+          "name": "Silvered Laser Rifle",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Laser Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_09126dc4799d0413f5ba",
+          "name": "Silvered Light Crossbow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Light Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_d56fdc1cf4623d8cbe5e",
+          "name": "Silvered Light Hammer",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Light Hammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_c76def84b33c35242c04",
+          "name": "Silvered Light Repeating Crossbow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Light Repeating Crossbow",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_PHB_55c85b47bd7518f17e1a",
+          "name": "Silvered Longbow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Longbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_684716b70714d04d710a",
+          "name": "Silvered Longsword",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Longsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_3804ecc531fc4064b0d0",
+          "name": "Silvered Mace",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Mace",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_2e18d4666d15d0c1acd5",
+          "name": "Silvered Maul",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Maul",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_6aa6a9a7532747849d8f",
+          "name": "Silvered Morningstar",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Morningstar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_cbac3800e0fdeab10130",
+          "name": "Silvered Musket",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Musket",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_c6b9427f69990a98ecbb",
+          "name": "Silvered Pike",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Pike",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_0442ae0e9bb9a544758e",
+          "name": "Silvered Pistol",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_e123536b800554cc977e",
+          "name": "Silvered Quarterstaff",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Quarterstaff",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_7d5225ee29720e24ae9a",
+          "name": "Silvered Rapier",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Rapier",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_3c08c5b60da72218b563",
+          "name": "Silvered Revolver",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Revolver",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_79314ab862108c76f99e",
+          "name": "Silvered Scimitar",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Scimitar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_0d76bae25fe350e7c44f",
+          "name": "Silvered Shortbow",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Shortbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_67cf591a8d2db1128a9a",
+          "name": "Silvered Shortsword",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Shortsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_727eb8ab7e511d88781b",
+          "name": "Silvered Shotgun",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Shotgun",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_PHB_38df6789ddcc9ef2221d",
+          "name": "Silvered Sickle",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Sickle",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_38a9403307a4d4adea59",
+          "name": "Silvered Sling",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Sling",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_94c8ec342eeb6ac918fb",
+          "name": "Silvered Spear",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Spear",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_237bd4314700358edb68",
+          "name": "Silvered Trident",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Trident",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_efeb4076f54fd4cc79ca",
+          "name": "Silvered War Pick",
+          "source": "PHB",
+          "baseItem": {
+            "name": "War Pick",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_77511941700fe75b6fda",
+          "name": "Silvered Warhammer",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Warhammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_e79ad6ead74d047fe6dc",
+          "name": "Silvered Whip",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Whip",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_PHB_0c4c30ad03c874a7cb69",
+          "name": "Silvered Yklwa",
+          "source": "PHB",
+          "baseItem": {
+            "name": "Yklwa",
+            "source": "ToA"
+          }
+        }
+      ],
+      "description": "Silvered Weapon\nType: Generic Variant\nRarity: unknown\n\nSome monsters that have immunity or resistance to nonmagical weapons are susceptible to silver weapons, so cautious adventurers invest extra coin to plate their weapons with silver. You can silver a single weapon for 100 gp. This cost represents not only the price of the silver, but the time and expertise needed to add silver to the weapon without making it less effective.",
+      "textFullyResolved": true
+    }
+  ]
+}

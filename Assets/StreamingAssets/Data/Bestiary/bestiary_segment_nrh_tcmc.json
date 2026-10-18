@@ -1,0 +1,197 @@
+{
+  "monsters": [
+    {
+      "id": "mr-honeycutt-nrh-tcmc",
+      "name": "Mr. Honeycutt",
+      "source": "nrh-tcmc",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-TCMC/Mr. Honeycutt.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NRH-TCMC/Mr. Honeycutt.webp",
+      "environment": [],
+      "group": [],
+      "page": 10,
+      "otherSources": [
+        {
+          "source": "NRH-AVitW",
+          "page": 9
+        },
+        {
+          "source": "NRH-ASS",
+          "page": 9
+        },
+        {
+          "source": "NRH-CoI",
+          "page": 10
+        },
+        {
+          "source": "NRH-TLT",
+          "page": 9
+        },
+        {
+          "source": "NRH-AWoL",
+          "page": 7
+        },
+        {
+          "source": "NRH-AT",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "slurmy-nrh-tcmc",
+      "name": "Slurmy",
+      "source": "nrh-tcmc",
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft."
+      },
+      "abilityScores": {
+        "str": 8,
+        "dex": 14,
+        "con": 12,
+        "int": 8,
+        "wis": 14,
+        "cha": 8
+      },
+      "size": [
+        "S"
+      ],
+      "alignment": "N, E",
+      "type": "humanoid (goblinoid)",
+      "cr": "1/8",
+      "passive": 12,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Nimble Escape",
+          "entries": [
+            "Slurmy can take the Disengage or Hide action as a bonus action on each of their turns."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit to hit, reach 5 ft., one target. 5 (1d6 + 2) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+4"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-TCMC/Slurmy.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/NRH-TCMC/Slurmy.webp",
+      "environment": [],
+      "group": [],
+      "page": 10,
+      "otherSources": []
+    }
+  ]
+}

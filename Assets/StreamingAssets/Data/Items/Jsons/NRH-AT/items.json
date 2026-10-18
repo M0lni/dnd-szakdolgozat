@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "NRH-AT",
+  "items": [
+    {
+      "id": "item_NRH-AT_5e2bf5e41ed5da4fb443",
+      "name": "Amulet of Harmony",
+      "source": "NRH-AT",
+      "page": 8,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "The amulet is a golden disk about 4 inches across. There are symbols etched into its surface and there are six bezels that hold the Gems of Power.\n\nThe Amulet of Harmony has the following properties:\n\n- While attuned to this amulet, you feel a pull in the direction of the Prismatic Well.\n- If the Prismatic Well is dormant, you can restore its power by expending your own energy. You must be within 10-feet of the well to restore its power and you must say the words, \"I invoke the power of the Prismatic Well and restore the colors of Harmony for all.\" If you do so, roll a d6. On a 2-6, the power of the well is restored. On a 1, the well is restored but you fall into a deep, magical slumber for 1 year and cannot be roused except by a remove curse spell or similar magic.\n- You can turn off the power of the Prismatic Well, plunging all of Harmony into a polarized world where everything is horribly black and white. To do this, you must be within 10-feet of the well and you must say the words, \"I revoke the power of the Prismatic Well and withhold the colors of Harmony to all.\" If you do so, roll a d6. On a 3-6, the well is turned off. On 1-2, the power of the well remains and you turn into a statue of black stone.\n\nOnly a wish spell can undo this effect.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Amulet of Harmony\nType: Wondrous Item\nRarity: legendary\nRequires attunement\n\nThe amulet is a golden disk about 4 inches across. There are symbols etched into its surface and there are six bezels that hold the Gems of Power.\n\nThe Amulet of Harmony has the following properties:\n\n- While attuned to this amulet, you feel a pull in the direction of the Prismatic Well.\n- If the Prismatic Well is dormant, you can restore its power by expending your own energy. You must be within 10-feet of the well to restore its power and you must say the words, \"I invoke the power of the Prismatic Well and restore the colors of Harmony for all.\" If you do so, roll a d6. On a 2-6, the power of the well is restored. On a 1, the well is restored but you fall into a deep, magical slumber for 1 year and cannot be roused except by a remove curse spell or similar magic.\n- You can turn off the power of the Prismatic Well, plunging all of Harmony into a polarized world where everything is horribly black and white. To do this, you must be within 10-feet of the well and you must say the words, \"I revoke the power of the Prismatic Well and withhold the colors of Harmony to all.\" If you do so, roll a d6. On a 3-6, the well is turned off. On 1-2, the power of the well remains and you turn into a statue of black stone.\n\nOnly a wish spell can undo this effect.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_NRH-AT_04dea1bf9b70030b4600",
+      "name": "Prismatic Well",
+      "source": "NRH-AT",
+      "page": 8,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This well enhances the colors of the city of Harmony and invigorates the population. When the well is at full power, all good-aligned creatures that see the colors experience feelings of happiness and have advantage on all Charisma checks.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Prismatic Well\nType: Wondrous Item\nRarity: legendary\n\nThis well enhances the colors of the city of Harmony and invigorates the population. When the well is at full power, all good-aligned creatures that see the colors experience feelings of happiness and have advantage on all Charisma checks.",
+      "textFullyResolved": true
+    }
+  ]
+}

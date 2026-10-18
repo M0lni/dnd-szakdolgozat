@@ -1,0 +1,37 @@
+{
+  "source": "MTF",
+  "items": [
+    {
+      "id": "item_MTF_6fdd738e41023c7bbeb7",
+      "name": "Elven Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_MTF_58dae7b8e10304a8a220",
+      "name": "Greater Silver Sword",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_MTF_1b62de835e05b01ab754",
+      "name": "Infernal Tack",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_MTF_461f17af6a1f9b818ebf",
+      "name": "Silver Sword",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

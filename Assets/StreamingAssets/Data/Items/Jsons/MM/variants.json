@@ -1,0 +1,1944 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "MM",
+  "variants": [
+    {
+      "id": "variant_MM_2af238d345a2073afe48",
+      "name": "Drow +1 Armor",
+      "source": "MM",
+      "page": 126,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusAc": "+1"
+      },
+      "rulesText": "You have a +1 bonus to AC while wearing this armor. This armor loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MM_4d482013faf3da243423",
+          "name": "Drow +1 Breastplate",
+          "source": "MM",
+          "baseItem": {
+            "name": "Breastplate",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_76cc12c26a64ff7cfc16",
+          "name": "Drow +1 Chain Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Chain Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_385f1245ff3f52264c8e",
+          "name": "Drow +1 Chain Shirt",
+          "source": "MM",
+          "baseItem": {
+            "name": "Chain Shirt",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a01f9e326b2a853d03e5",
+          "name": "Drow +1 Half Plate Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Half Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_80b7adb7c7b01103302a",
+          "name": "Drow +1 Hide Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hide Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c8bc685497fbc372956a",
+          "name": "Drow +1 Leather Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Leather Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_dc7577545eac6b0afd4e",
+          "name": "Drow +1 Padded Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Padded Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_6f293fd5071279923d3b",
+          "name": "Drow +1 Plate Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_47c815ddf1c073a8fcaa",
+          "name": "Drow +1 Ring Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Ring Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a687e5d62148ed69d47b",
+          "name": "Drow +1 Scale Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Scale Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_f705636529d92e373823",
+          "name": "Drow +1 Spiked Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Spiked Armor",
+            "source": "SCAG"
+          }
+        },
+        {
+          "id": "item_MM_4c91b0c7ba9d659245f7",
+          "name": "Drow +1 Splint Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Splint Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_82f93043216b908afcc0",
+          "name": "Drow +1 Studded Leather Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Studded Leather Armor",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Drow +1 Armor\nType: Generic Variant\nRarity: unknown (magic)\nAC bonus: +1\n\nYou have a +1 bonus to AC while wearing this armor. This armor loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_MM_5ba418b14231f692f518",
+      "name": "Drow +1 Weapon",
+      "source": "MM",
+      "page": 126,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusWeapon": "+1"
+      },
+      "rulesText": "You have a +1 bonus to attack and damage rolls made with this weapon. This weapon loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MM_7ccccac558785ebf1bd6",
+          "name": "Drow +1 Antimatter Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Antimatter Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_5cb330e2219980f12664",
+          "name": "Drow +1 Automatic Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Automatic Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_5c39426638aa6a665c79",
+          "name": "Drow +1 Automatic Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Automatic Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_8a960863752901d8e8b9",
+          "name": "Drow +1 Battleaxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Battleaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_7de5c599d1f3e1684029",
+          "name": "Drow +1 Blowgun",
+          "source": "MM",
+          "baseItem": {
+            "name": "Blowgun",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5f2621b96b195843037f",
+          "name": "Drow +1 Club",
+          "source": "MM",
+          "baseItem": {
+            "name": "Club",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_102378de33aa0b2001d1",
+          "name": "Drow +1 Dagger",
+          "source": "MM",
+          "baseItem": {
+            "name": "Dagger",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_2cb14aad63119d17e673",
+          "name": "Drow +1 Dart",
+          "source": "MM",
+          "baseItem": {
+            "name": "Dart",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_66173de50c6a1d33cbf3",
+          "name": "Drow +1 Double-Bladed Scimitar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Double-Bladed Scimitar",
+            "source": "ERLW"
+          }
+        },
+        {
+          "id": "item_MM_a6663d6e07a96f671ecd",
+          "name": "Drow +1 Flail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Flail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a423062a55c83f4c86ef",
+          "name": "Drow +1 Glaive",
+          "source": "MM",
+          "baseItem": {
+            "name": "Glaive",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_7a657e829944175c0f78",
+          "name": "Drow +1 Greataxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greataxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_09b670c12c282150c71a",
+          "name": "Drow +1 Greatclub",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greatclub",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_dd41a534d3b8b14ac3db",
+          "name": "Drow +1 Greatsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greatsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_d5bff3d54695975cb72f",
+          "name": "Drow +1 Halberd",
+          "source": "MM",
+          "baseItem": {
+            "name": "Halberd",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_8f0284bf3a3180c9a634",
+          "name": "Drow +1 Hand Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hand Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_f073dbf5572ccbb14cfd",
+          "name": "Drow +1 Handaxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Handaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c4c31c4c78145c85f5e5",
+          "name": "Drow +1 Heavy Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Heavy Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a49bd24c04536cd75af3",
+          "name": "Drow +1 Hooked Shortspear",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hooked Shortspear",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_MM_5ef9f80f3fc44d8a2572",
+          "name": "Drow +1 Hoopak",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hoopak",
+            "source": "DSotDQ"
+          }
+        },
+        {
+          "id": "item_MM_56b68b03b82f4b1214a5",
+          "name": "Drow +1 Hunting Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hunting Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_073b5e18a11d70627181",
+          "name": "Drow +1 Javelin",
+          "source": "MM",
+          "baseItem": {
+            "name": "Javelin",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_360cb4e2521e4721f54f",
+          "name": "Drow +1 Lance",
+          "source": "MM",
+          "baseItem": {
+            "name": "Lance",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5e46f45e0046da9774e8",
+          "name": "Drow +1 Laser Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Laser Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_54e872354e4e1c01954d",
+          "name": "Drow +1 Laser Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Laser Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_10939f6163eef6894960",
+          "name": "Drow +1 Light Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_478b9db2923e1a95ed13",
+          "name": "Drow +1 Light Hammer",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Hammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_28c88d3749fcb4b0b42d",
+          "name": "Drow +1 Light Repeating Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Repeating Crossbow",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_MM_4f0a9c5a443956e4612d",
+          "name": "Drow +1 Longbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Longbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5bdf786e54bc7d4b2ab5",
+          "name": "Drow +1 Longsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Longsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_b3e9488ac7d806926a8e",
+          "name": "Drow +1 Mace",
+          "source": "MM",
+          "baseItem": {
+            "name": "Mace",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_deb39ded2b95a0d488ee",
+          "name": "Drow +1 Maul",
+          "source": "MM",
+          "baseItem": {
+            "name": "Maul",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_78384699beb613ef7210",
+          "name": "Drow +1 Morningstar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Morningstar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_38875dd60c1460177eec",
+          "name": "Drow +1 Musket",
+          "source": "MM",
+          "baseItem": {
+            "name": "Musket",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_f6f34114b84a259daeae",
+          "name": "Drow +1 Pike",
+          "source": "MM",
+          "baseItem": {
+            "name": "Pike",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_cb63770fda94947ba4fa",
+          "name": "Drow +1 Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_b92f952c60f6693ceb2a",
+          "name": "Drow +1 Quarterstaff",
+          "source": "MM",
+          "baseItem": {
+            "name": "Quarterstaff",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_1602113f78ba930d8e79",
+          "name": "Drow +1 Rapier",
+          "source": "MM",
+          "baseItem": {
+            "name": "Rapier",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_be90746f996a19640214",
+          "name": "Drow +1 Revolver",
+          "source": "MM",
+          "baseItem": {
+            "name": "Revolver",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_c6475402b792fdacf8dd",
+          "name": "Drow +1 Scimitar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Scimitar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c72c6a65ff026f802874",
+          "name": "Drow +1 Shortbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shortbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ac3a7a91d1348b2ea313",
+          "name": "Drow +1 Shortsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shortsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_7218ef9b17ed1c8f22ef",
+          "name": "Drow +1 Shotgun",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shotgun",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_c581f123e1ecd969a36b",
+          "name": "Drow +1 Sickle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Sickle",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_81215d96b9de3c921385",
+          "name": "Drow +1 Sling",
+          "source": "MM",
+          "baseItem": {
+            "name": "Sling",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_769ad993a23daf471dd8",
+          "name": "Drow +1 Spear",
+          "source": "MM",
+          "baseItem": {
+            "name": "Spear",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_05cce9470c7ed2be3292",
+          "name": "Drow +1 Trident",
+          "source": "MM",
+          "baseItem": {
+            "name": "Trident",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ef30cae2b1273da1763c",
+          "name": "Drow +1 War Pick",
+          "source": "MM",
+          "baseItem": {
+            "name": "War Pick",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_6ceb30a55d4bda0785ad",
+          "name": "Drow +1 Warhammer",
+          "source": "MM",
+          "baseItem": {
+            "name": "Warhammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_932e261a3aa279c337f9",
+          "name": "Drow +1 Whip",
+          "source": "MM",
+          "baseItem": {
+            "name": "Whip",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_399724058d65acce5dba",
+          "name": "Drow +1 Yklwa",
+          "source": "MM",
+          "baseItem": {
+            "name": "Yklwa",
+            "source": "ToA"
+          }
+        }
+      ],
+      "description": "Drow +1 Weapon\nType: Generic Variant\nRarity: unknown (magic)\nWeapon attack and damage bonus: +1\n\nYou have a +1 bonus to attack and damage rolls made with this weapon. This weapon loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_MM_e66c2768675708834b60",
+      "name": "Drow +2 Armor",
+      "source": "MM",
+      "page": 126,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusAc": "+2"
+      },
+      "rulesText": "You have a +2 bonus to AC while wearing this armor. This armor loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MM_0a7e11d91ca42cf67b23",
+          "name": "Drow +2 Breastplate",
+          "source": "MM",
+          "baseItem": {
+            "name": "Breastplate",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5d7baf2ba1b7651691fa",
+          "name": "Drow +2 Chain Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Chain Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ad80c4c19f50619211a2",
+          "name": "Drow +2 Chain Shirt",
+          "source": "MM",
+          "baseItem": {
+            "name": "Chain Shirt",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_85c5021779f6790961c8",
+          "name": "Drow +2 Half Plate Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Half Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_9b3b8f4ce435ffb3df5a",
+          "name": "Drow +2 Hide Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hide Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_fbdf95698a71f3c70875",
+          "name": "Drow +2 Leather Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Leather Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_15bc320453e4503aeaf3",
+          "name": "Drow +2 Padded Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Padded Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_7ceb896c4a93a20903d4",
+          "name": "Drow +2 Plate Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_710ed12807ad3f7d4d05",
+          "name": "Drow +2 Ring Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Ring Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_71f8fe4a3f1a9a7418a6",
+          "name": "Drow +2 Scale Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Scale Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c71bae71e88e2c8faac4",
+          "name": "Drow +2 Spiked Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Spiked Armor",
+            "source": "SCAG"
+          }
+        },
+        {
+          "id": "item_MM_ff314bf1a0666f64253f",
+          "name": "Drow +2 Splint Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Splint Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c7d4e3c3cdabd16f9d7f",
+          "name": "Drow +2 Studded Leather Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Studded Leather Armor",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Drow +2 Armor\nType: Generic Variant\nRarity: unknown (magic)\nAC bonus: +2\n\nYou have a +2 bonus to AC while wearing this armor. This armor loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_MM_9d1fe1def9bd0e2349d3",
+      "name": "Drow +2 Weapon",
+      "source": "MM",
+      "page": 126,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusWeapon": "+2"
+      },
+      "rulesText": "You have a +2 bonus to attack and damage rolls made with this weapon. This weapon loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MM_1f960459dba5e93db7a2",
+          "name": "Drow +2 Antimatter Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Antimatter Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_42b8965cb08bf2a7c9c4",
+          "name": "Drow +2 Automatic Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Automatic Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_a3bfd4abf705440da5d8",
+          "name": "Drow +2 Automatic Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Automatic Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_da42fc1b0055b291e62d",
+          "name": "Drow +2 Battleaxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Battleaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_866f304ec3b767bb78d9",
+          "name": "Drow +2 Blowgun",
+          "source": "MM",
+          "baseItem": {
+            "name": "Blowgun",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_9487bf2dc6a7ba281e5c",
+          "name": "Drow +2 Club",
+          "source": "MM",
+          "baseItem": {
+            "name": "Club",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ce1886b06f7f64771af7",
+          "name": "Drow +2 Dagger",
+          "source": "MM",
+          "baseItem": {
+            "name": "Dagger",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ce8f4cb1a7f195d02024",
+          "name": "Drow +2 Dart",
+          "source": "MM",
+          "baseItem": {
+            "name": "Dart",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_e7391a51a0323fcef898",
+          "name": "Drow +2 Double-Bladed Scimitar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Double-Bladed Scimitar",
+            "source": "ERLW"
+          }
+        },
+        {
+          "id": "item_MM_1ac51167144f84253ac9",
+          "name": "Drow +2 Flail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Flail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_e0e7922f9c6409d0803a",
+          "name": "Drow +2 Glaive",
+          "source": "MM",
+          "baseItem": {
+            "name": "Glaive",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_b8156cdbd14ea9feeaa4",
+          "name": "Drow +2 Greataxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greataxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_4364e6eed0eca73aa7ec",
+          "name": "Drow +2 Greatclub",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greatclub",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_64a6bac539f9a2ac760a",
+          "name": "Drow +2 Greatsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greatsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_f48baad3decf9347a287",
+          "name": "Drow +2 Halberd",
+          "source": "MM",
+          "baseItem": {
+            "name": "Halberd",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_deaab4c82f11871e4c52",
+          "name": "Drow +2 Hand Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hand Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_245c4275f26839c6b471",
+          "name": "Drow +2 Handaxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Handaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_857d8dba71234425929a",
+          "name": "Drow +2 Heavy Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Heavy Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_fc753b3a0000e18434a7",
+          "name": "Drow +2 Hooked Shortspear",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hooked Shortspear",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_MM_63f998069bc73d8bc1f8",
+          "name": "Drow +2 Hoopak",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hoopak",
+            "source": "DSotDQ"
+          }
+        },
+        {
+          "id": "item_MM_23fa00cba88dfe986210",
+          "name": "Drow +2 Hunting Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hunting Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_a794aec292b1f4e21ea1",
+          "name": "Drow +2 Javelin",
+          "source": "MM",
+          "baseItem": {
+            "name": "Javelin",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_f0b641a8630af1f929ea",
+          "name": "Drow +2 Lance",
+          "source": "MM",
+          "baseItem": {
+            "name": "Lance",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_010660b5ff06b77e5e57",
+          "name": "Drow +2 Laser Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Laser Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_70db988470187798a176",
+          "name": "Drow +2 Laser Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Laser Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_fb7489787f9a7d9d781f",
+          "name": "Drow +2 Light Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_48706327c1a1d661127b",
+          "name": "Drow +2 Light Hammer",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Hammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_e65d75a2320c5f5c57a2",
+          "name": "Drow +2 Light Repeating Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Repeating Crossbow",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_MM_c1ad6633019b2a060669",
+          "name": "Drow +2 Longbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Longbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_f6dda225cc149f843dfa",
+          "name": "Drow +2 Longsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Longsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_534cdf97ee42045362ac",
+          "name": "Drow +2 Mace",
+          "source": "MM",
+          "baseItem": {
+            "name": "Mace",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_90ed8ac5b377daf92b21",
+          "name": "Drow +2 Maul",
+          "source": "MM",
+          "baseItem": {
+            "name": "Maul",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_fede766437eaa4a68dea",
+          "name": "Drow +2 Morningstar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Morningstar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_702bdd449d1bc67e6740",
+          "name": "Drow +2 Musket",
+          "source": "MM",
+          "baseItem": {
+            "name": "Musket",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_218f46971a397db4c800",
+          "name": "Drow +2 Pike",
+          "source": "MM",
+          "baseItem": {
+            "name": "Pike",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c95bc2e234ae8f39afd6",
+          "name": "Drow +2 Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_fee7fcd06a5e999a6e2a",
+          "name": "Drow +2 Quarterstaff",
+          "source": "MM",
+          "baseItem": {
+            "name": "Quarterstaff",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_8d31693ab530fc3aec85",
+          "name": "Drow +2 Rapier",
+          "source": "MM",
+          "baseItem": {
+            "name": "Rapier",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_b031aea71ce2fdbef178",
+          "name": "Drow +2 Revolver",
+          "source": "MM",
+          "baseItem": {
+            "name": "Revolver",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_a41c7d3af54f334ce28f",
+          "name": "Drow +2 Scimitar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Scimitar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_951e14199624f36bd3a0",
+          "name": "Drow +2 Shortbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shortbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_11145933ee94c12db9bb",
+          "name": "Drow +2 Shortsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shortsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_3efe3db5d1d8fc33f2f9",
+          "name": "Drow +2 Shotgun",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shotgun",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_222d9c3b4b998760179d",
+          "name": "Drow +2 Sickle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Sickle",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_3a189f3a78382ee0d8d0",
+          "name": "Drow +2 Sling",
+          "source": "MM",
+          "baseItem": {
+            "name": "Sling",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5b66f713d9deb384b752",
+          "name": "Drow +2 Spear",
+          "source": "MM",
+          "baseItem": {
+            "name": "Spear",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_9d63026ea8c110122222",
+          "name": "Drow +2 Trident",
+          "source": "MM",
+          "baseItem": {
+            "name": "Trident",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_e6b0eb74e524d81ab705",
+          "name": "Drow +2 War Pick",
+          "source": "MM",
+          "baseItem": {
+            "name": "War Pick",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_14aa760d1b5f107d1aec",
+          "name": "Drow +2 Warhammer",
+          "source": "MM",
+          "baseItem": {
+            "name": "Warhammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_3e478528ba08bcae1950",
+          "name": "Drow +2 Whip",
+          "source": "MM",
+          "baseItem": {
+            "name": "Whip",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_955e3390034688dd7f29",
+          "name": "Drow +2 Yklwa",
+          "source": "MM",
+          "baseItem": {
+            "name": "Yklwa",
+            "source": "ToA"
+          }
+        }
+      ],
+      "description": "Drow +2 Weapon\nType: Generic Variant\nRarity: unknown (magic)\nWeapon attack and damage bonus: +2\n\nYou have a +2 bonus to attack and damage rolls made with this weapon. This weapon loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_MM_9fd00a3c90f990453dba",
+      "name": "Drow +3 Armor",
+      "source": "MM",
+      "page": 126,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusAc": "+3"
+      },
+      "rulesText": "You have a +3 bonus to AC while wearing this armor. This armor loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MM_bc654a379d47a74a16e6",
+          "name": "Drow +3 Breastplate",
+          "source": "MM",
+          "baseItem": {
+            "name": "Breastplate",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5bb00e6c6e71fe9709b9",
+          "name": "Drow +3 Chain Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Chain Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_8d3d628e32b6825b5604",
+          "name": "Drow +3 Chain Shirt",
+          "source": "MM",
+          "baseItem": {
+            "name": "Chain Shirt",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_d6384a5edaf559244da6",
+          "name": "Drow +3 Half Plate Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Half Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ca5af2a2a58fbe20995f",
+          "name": "Drow +3 Hide Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hide Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a65f403d418040ad825b",
+          "name": "Drow +3 Leather Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Leather Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_382fcb995183269c9ac1",
+          "name": "Drow +3 Padded Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Padded Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_046db0132c4b32f3909b",
+          "name": "Drow +3 Plate Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_8b63110de31815014932",
+          "name": "Drow +3 Ring Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Ring Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_6e77f7a81963c5f49f22",
+          "name": "Drow +3 Scale Mail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Scale Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_b39ffb91a76f03de976b",
+          "name": "Drow +3 Spiked Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Spiked Armor",
+            "source": "SCAG"
+          }
+        },
+        {
+          "id": "item_MM_6b311da6dfdcea2ec46b",
+          "name": "Drow +3 Splint Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Splint Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_31979fbd9f87f3d3c848",
+          "name": "Drow +3 Studded Leather Armor",
+          "source": "MM",
+          "baseItem": {
+            "name": "Studded Leather Armor",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Drow +3 Armor\nType: Generic Variant\nRarity: unknown (magic)\nAC bonus: +3\n\nYou have a +3 bonus to AC while wearing this armor. This armor loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_MM_584020513c4e7f2cedb1",
+      "name": "Drow +3 Weapon",
+      "source": "MM",
+      "page": 126,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusWeapon": "+3"
+      },
+      "rulesText": "You have a +3 bonus to attack and damage rolls made with this weapon. This weapon loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MM_9b9eb3bd81a60a9386e2",
+          "name": "Drow +3 Antimatter Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Antimatter Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_37ed68b52da3261666a9",
+          "name": "Drow +3 Automatic Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Automatic Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_566dcee59f8cafd74bce",
+          "name": "Drow +3 Automatic Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Automatic Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_9b34ef856ab2044c2eb9",
+          "name": "Drow +3 Battleaxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Battleaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_28a8b124d69f87440c07",
+          "name": "Drow +3 Blowgun",
+          "source": "MM",
+          "baseItem": {
+            "name": "Blowgun",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ba41c347f49d4129fc06",
+          "name": "Drow +3 Club",
+          "source": "MM",
+          "baseItem": {
+            "name": "Club",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_767b92d384f7d2f88a1b",
+          "name": "Drow +3 Dagger",
+          "source": "MM",
+          "baseItem": {
+            "name": "Dagger",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_51f4f2e6bf97e784a77b",
+          "name": "Drow +3 Dart",
+          "source": "MM",
+          "baseItem": {
+            "name": "Dart",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_89f759c09b8c20e8da1a",
+          "name": "Drow +3 Double-Bladed Scimitar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Double-Bladed Scimitar",
+            "source": "ERLW"
+          }
+        },
+        {
+          "id": "item_MM_3350c5de029004ec738e",
+          "name": "Drow +3 Flail",
+          "source": "MM",
+          "baseItem": {
+            "name": "Flail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_8602945119be70a52186",
+          "name": "Drow +3 Glaive",
+          "source": "MM",
+          "baseItem": {
+            "name": "Glaive",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a7b90a4e7f97dfa9f793",
+          "name": "Drow +3 Greataxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greataxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_815a3bf4ca063901bbd9",
+          "name": "Drow +3 Greatclub",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greatclub",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_60bb09f39646cc8e1725",
+          "name": "Drow +3 Greatsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Greatsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_58a1eff229933bfe8095",
+          "name": "Drow +3 Halberd",
+          "source": "MM",
+          "baseItem": {
+            "name": "Halberd",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_7c7c1784b4ae1c0527bc",
+          "name": "Drow +3 Hand Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hand Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_02ab6fe4531410b564ad",
+          "name": "Drow +3 Handaxe",
+          "source": "MM",
+          "baseItem": {
+            "name": "Handaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_2d1b2811c7366512d89f",
+          "name": "Drow +3 Heavy Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Heavy Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_8b5ae4e5d11b82dde01e",
+          "name": "Drow +3 Hooked Shortspear",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hooked Shortspear",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_MM_e6617207df6b14e99a65",
+          "name": "Drow +3 Hoopak",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hoopak",
+            "source": "DSotDQ"
+          }
+        },
+        {
+          "id": "item_MM_d896d90853fa6bce85e7",
+          "name": "Drow +3 Hunting Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Hunting Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_2d06ac5e9e9b1149b024",
+          "name": "Drow +3 Javelin",
+          "source": "MM",
+          "baseItem": {
+            "name": "Javelin",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_dc938566aa42cad35df7",
+          "name": "Drow +3 Lance",
+          "source": "MM",
+          "baseItem": {
+            "name": "Lance",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ed7397b239946cb83e13",
+          "name": "Drow +3 Laser Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Laser Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_a323a1ac2365a8396ff7",
+          "name": "Drow +3 Laser Rifle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Laser Rifle",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_17dda2883988e617f16c",
+          "name": "Drow +3 Light Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Crossbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_e90e568e4a1da13350de",
+          "name": "Drow +3 Light Hammer",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Hammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_46d9aa7c684c1d402031",
+          "name": "Drow +3 Light Repeating Crossbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Light Repeating Crossbow",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_MM_f65d494c9130a3308dc7",
+          "name": "Drow +3 Longbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Longbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_28e78e96ec98634e3aea",
+          "name": "Drow +3 Longsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Longsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_98a9c6d586a672a3b35c",
+          "name": "Drow +3 Mace",
+          "source": "MM",
+          "baseItem": {
+            "name": "Mace",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_a574465f14970a410007",
+          "name": "Drow +3 Maul",
+          "source": "MM",
+          "baseItem": {
+            "name": "Maul",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_ddc8f95173ce12427266",
+          "name": "Drow +3 Morningstar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Morningstar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_836ec3c29c14a910e053",
+          "name": "Drow +3 Musket",
+          "source": "MM",
+          "baseItem": {
+            "name": "Musket",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_ab3d086c957bb3c65340",
+          "name": "Drow +3 Pike",
+          "source": "MM",
+          "baseItem": {
+            "name": "Pike",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_d3288b79edea7cdb147e",
+          "name": "Drow +3 Pistol",
+          "source": "MM",
+          "baseItem": {
+            "name": "Pistol",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_a61f550bb0187fc9c3d5",
+          "name": "Drow +3 Quarterstaff",
+          "source": "MM",
+          "baseItem": {
+            "name": "Quarterstaff",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_f26281417e4b3d716951",
+          "name": "Drow +3 Rapier",
+          "source": "MM",
+          "baseItem": {
+            "name": "Rapier",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_fabeb08aa17ab2e1a946",
+          "name": "Drow +3 Revolver",
+          "source": "MM",
+          "baseItem": {
+            "name": "Revolver",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_727b7c4613f41af1ec37",
+          "name": "Drow +3 Scimitar",
+          "source": "MM",
+          "baseItem": {
+            "name": "Scimitar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_71d162c74e73a0e3b319",
+          "name": "Drow +3 Shortbow",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shortbow",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_9bea3ebd8bb22469232d",
+          "name": "Drow +3 Shortsword",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shortsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_2f16eb4633322a5e8f80",
+          "name": "Drow +3 Shotgun",
+          "source": "MM",
+          "baseItem": {
+            "name": "Shotgun",
+            "source": "DMG"
+          }
+        },
+        {
+          "id": "item_MM_1e7338a30f8f38fcf752",
+          "name": "Drow +3 Sickle",
+          "source": "MM",
+          "baseItem": {
+            "name": "Sickle",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_320206f97787f4fe280d",
+          "name": "Drow +3 Sling",
+          "source": "MM",
+          "baseItem": {
+            "name": "Sling",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_5cfdb872d8627b52303c",
+          "name": "Drow +3 Spear",
+          "source": "MM",
+          "baseItem": {
+            "name": "Spear",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_39e2ff0c67f1a985383b",
+          "name": "Drow +3 Trident",
+          "source": "MM",
+          "baseItem": {
+            "name": "Trident",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_1e31653a53a70d12d503",
+          "name": "Drow +3 War Pick",
+          "source": "MM",
+          "baseItem": {
+            "name": "War Pick",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_adeee1e745084ff74022",
+          "name": "Drow +3 Warhammer",
+          "source": "MM",
+          "baseItem": {
+            "name": "Warhammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_1297cc32be9c4ba0a788",
+          "name": "Drow +3 Whip",
+          "source": "MM",
+          "baseItem": {
+            "name": "Whip",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MM_c45a6cdbb5f8b6bd785a",
+          "name": "Drow +3 Yklwa",
+          "source": "MM",
+          "baseItem": {
+            "name": "Yklwa",
+            "source": "ToA"
+          }
+        }
+      ],
+      "description": "Drow +3 Weapon\nType: Generic Variant\nRarity: unknown (magic)\nWeapon attack and damage bonus: +3\n\nYou have a +3 bonus to attack and damage rolls made with this weapon. This weapon loses its enchantment bonus permanently if it is exposed to sunlight for 1 hour or longer.",
+      "textFullyResolved": true
+    }
+  ]
+}

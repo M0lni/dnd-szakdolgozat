@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "MOT",
+  "variants": [
+    {
+      "id": "variant_MOT_f84531f78b3858021921",
+      "name": "Molten Bronze Skin",
+      "source": "MOT",
+      "page": 197,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "fire"
+        ],
+        "stealth": false
+      },
+      "rulesText": "This magical armor appears as a jug of molten bronze. When you attune to it, the bronze adheres and contours to your skin. The armor can be worn under normal clothes, but it doesn't impede bodily functions. Once you put it on, it can't be removed unless you choose to do so.\n\nWhile wearing the armor, you have resistance to fire damage. The armor also doesn't impose disadvantage on Dexterity (Stealth) checks.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_MOT_0715473d08f5a3801991",
+          "name": "Molten Bronze Skin Breastplate",
+          "source": "MOT",
+          "baseItem": {
+            "name": "Breastplate",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MOT_24c325117ec3df168d7e",
+          "name": "Molten Bronze Skin Half Plate Armor",
+          "source": "MOT",
+          "baseItem": {
+            "name": "Half Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_MOT_523126a93c51855e79d7",
+          "name": "Molten Bronze Skin Plate Armor",
+          "source": "MOT",
+          "baseItem": {
+            "name": "Plate Armor",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Molten Bronze Skin\nType: Generic Variant\nRarity: rare\nRequires attunement\nDamage resistance: fire\n\nThis magical armor appears as a jug of molten bronze. When you attune to it, the bronze adheres and contours to your skin. The armor can be worn under normal clothes, but it doesn't impede bodily functions. Once you put it on, it can't be removed unless you choose to do so.\n\nWhile wearing the armor, you have resistance to fire damage. The armor also doesn't impose disadvantage on Dexterity (Stealth) checks.",
+      "textFullyResolved": true
+    }
+  ]
+}

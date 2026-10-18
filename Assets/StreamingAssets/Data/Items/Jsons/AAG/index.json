@@ -1,0 +1,165 @@
+{
+  "source": "AAG",
+  "items": [
+    {
+      "id": "item_AAG_ee427fc5f36062dce086",
+      "name": "Basic Fishing Equipment",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_998d06a986186140baa6",
+      "name": "Bombard",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_cab0f64c02982e0b3b45",
+      "name": "Damselfly Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7f96352e0e445459092d",
+      "name": "Fish Suit",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_285e16b0f31b8aa40e25",
+      "name": "Flying Fish Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_9e220129bf84df48095d",
+      "name": "Hammerhead Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7fcf152b02aa05355504",
+      "name": "Lamprey Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7775c01f9f3cd3350602",
+      "name": "Living Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_b86144e5ba7571a3130c",
+      "name": "Nautiloid",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7d4a267d344db531082b",
+      "name": "Nightspider",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_3e7727b01613a29fe2b5",
+      "name": "Scorpion Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_6310e3a95c5a1fb6d92e",
+      "name": "Shrike Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_1bd392ce81c3b80078df",
+      "name": "Space Galleon",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_85c65501931dafad4243",
+      "name": "Spelljamming Helm",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_5e89b80916d5d3a27640",
+      "name": "Squid Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_73783f268b696362d620",
+      "name": "Star Moth",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_291b7796d1ad2e988245",
+      "name": "Turtle Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_8242a1b2de60da4e804c",
+      "name": "Tyrant Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_d9a8472bc0012ba274ef",
+      "name": "Wasp Ship",
+      "type": "Vehicle (Space)",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_da6fc79f7b725532bf3c",
+      "name": "Wildspace Orrery",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

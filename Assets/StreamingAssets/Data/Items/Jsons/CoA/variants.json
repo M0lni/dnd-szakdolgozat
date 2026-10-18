@@ -1,0 +1,608 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "CoA",
+  "variants": [
+    {
+      "id": "variant_CoA_22c8f4d08f22d333c00c",
+      "name": "Demonbone Polearm",
+      "source": "CoA",
+      "page": 268,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "curse": true,
+        "bonusWeapon": "+2"
+      },
+      "rulesText": "You have a +2 bonus to attack and damage rolls made with this magic weapon. In addition, when you're damaged by a creature in reach, you may use your reaction to make one melee attack against it with this weapon.\n\nCurse\nYou're unwilling to part with this weapon while attuned to it. While attuned, you have disadvantage on attack rolls with weapons other than this one.\n\nWhenever a hostile creature damages you, you must succeed on a DC 15 Wisdom saving throw or go berserk. While berserk, you must use your action on each of your turns to attack the creature nearest to you with the weapon. If you can make extra attacks as part of the Attack action, you use those extra attacks, moving to attack the next nearest creature after you fell your current target. If you have multiple possible targets, you attack one at random.\n\nYou're berserk until you start your turn with no creatures within 60 feet of you that you can see or hear. Alternatively, an ally can use an action to make a DC 15 Charisma (Persuasion) check and if successful, you're no longer berserk. Only the Remove Curse spell allows you to end attunement to this item.\n\nCorrupting\nThis item corrupts. See the \"Infernal Item Corruption\" section.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Attack",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "adventure",
+          "name": "Infernal Item Corruption",
+          "source": "CoA",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Persuasion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Remove Curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_CoA_fbc95703935a640878b1",
+          "name": "Demonbone Glaive",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Glaive",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_a5088711d0e440bbee04",
+          "name": "Demonbone Halberd",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Halberd",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Demonbone Polearm\nType: Generic Variant\nRarity: very rare\nRequires attunement\nWeapon attack and damage bonus: +2\n\nYou have a +2 bonus to attack and damage rolls made with this magic weapon. In addition, when you're damaged by a creature in reach, you may use your reaction to make one melee attack against it with this weapon.\n\nCurse\nYou're unwilling to part with this weapon while attuned to it. While attuned, you have disadvantage on attack rolls with weapons other than this one.\n\nWhenever a hostile creature damages you, you must succeed on a DC 15 Wisdom saving throw or go berserk. While berserk, you must use your action on each of your turns to attack the creature nearest to you with the weapon. If you can make extra attacks as part of the Attack action, you use those extra attacks, moving to attack the next nearest creature after you fell your current target. If you have multiple possible targets, you attack one at random.\n\nYou're berserk until you start your turn with no creatures within 60 feet of you that you can see or hear. Alternatively, an ally can use an action to make a DC 15 Charisma (Persuasion) check and if successful, you're no longer berserk. Only the Remove Curse spell allows you to end attunement to this item.\n\nCorrupting\nThis item corrupts. See the \"Infernal Item Corruption\" section.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_CoA_66208e0a103557398365",
+      "name": "Stygian Spear",
+      "source": "CoA",
+      "page": 270,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "curse": true,
+        "bonusWeapon": "+2"
+      },
+      "rulesText": "You have a +2 bonus to attack and damage rolls made with this magic weapon. When you throw it, it deals one extra die of damage on a hit. After you throw it and it hits or misses, it flies back to your hand immediately.\n\nCurse\nYou're unwilling to part with this weapon while attuned to it. In addition, you have disadvantage on attack rolls made with weapons other than this one.\n\nWhenever you roll a 1 on an attack roll using this weapon, your target changes to your closest ally.\n\nIf there are multiple allies, randomly determine which is the target. Make a new attack roll with advantage against your ally. If the attack hits, in addition to the standard damage you deal an extra 2d6 poison damage. Only the Remove Curse spell allows you to end attunement to this item.\n\nCorrupting\nThis item corrupts. See the \"Infernal Item Corruption\" section.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "adventure",
+          "name": "Infernal Item Corruption",
+          "source": "CoA",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Remove Curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_CoA_c0943d2200ef7d9561e7",
+          "name": "Stygian Javelin",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Javelin",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_d939f66e4c777768c756",
+          "name": "Stygian Spear",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Spear",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Stygian Spear\nType: Generic Variant\nRarity: very rare\nRequires attunement\nWeapon attack and damage bonus: +2\n\nYou have a +2 bonus to attack and damage rolls made with this magic weapon. When you throw it, it deals one extra die of damage on a hit. After you throw it and it hits or misses, it flies back to your hand immediately.\n\nCurse\nYou're unwilling to part with this weapon while attuned to it. In addition, you have disadvantage on attack rolls made with weapons other than this one.\n\nWhenever you roll a 1 on an attack roll using this weapon, your target changes to your closest ally.\n\nIf there are multiple allies, randomly determine which is the target. Make a new attack roll with advantage against your ally. If the attack hits, in addition to the standard damage you deal an extra 2d6 poison damage. Only the Remove Curse spell allows you to end attunement to this item.\n\nCorrupting\nThis item corrupts. See the \"Infernal Item Corruption\" section.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_CoA_f320df46414a944cc451",
+      "name": "Sword of Retribution",
+      "source": "CoA",
+      "page": 270,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "curse": true,
+        "bonusWeapon": "+3"
+      },
+      "rulesText": "You gain a +3 bonus to attack and damage rolls made with this sword. Hit points lost to this weapon's damage can be regained only through a short or long rest, rather than by regeneration, magic, or any other means.\n\nCurse\nYou're unwilling to part with this weapon while attuned to it. While attuned to this weapon, you also have disadvantage on attack rolls made with weapons other than this one.\n\nThe vengeful spirit possessing the sword shares its history and lust for vengeance with the wielder. After each successful long rest, you experience nightmares of the spirit's past, culminating in its death. When you wake, you must make a DC 11 Constitution saving throw. On a failed save, you only gain the benefits of a short rest. Only the Remove Curse spell allows you to end attunement to this item.\n\nCorrupting\nThis item corrupts. See the \"Infernal Item Corruption\" section.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "adventure",
+          "name": "Infernal Item Corruption",
+          "source": "CoA",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Remove Curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_CoA_82acdbde5ea0f31144fc",
+          "name": "Double-Bladed Scimitar of Retribution",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Double-Bladed Scimitar",
+            "source": "ERLW"
+          }
+        },
+        {
+          "id": "item_CoA_345a1bf9c8a3118f2397",
+          "name": "Greatsword of Retribution",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Greatsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_a313516fc05d65cd3201",
+          "name": "Longsword of Retribution",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Longsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_3dd4cc9182b3ec7fc005",
+          "name": "Rapier of Retribution",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Rapier",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_b04673ad646f4f15d7bc",
+          "name": "Scimitar of Retribution",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Scimitar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_0564bff3530a62a11bfd",
+          "name": "Shortsword of Retribution",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Shortsword",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Sword of Retribution\nType: Generic Variant\nRarity: very rare\nRequires attunement\nWeapon attack and damage bonus: +3\n\nYou gain a +3 bonus to attack and damage rolls made with this sword. Hit points lost to this weapon's damage can be regained only through a short or long rest, rather than by regeneration, magic, or any other means.\n\nCurse\nYou're unwilling to part with this weapon while attuned to it. While attuned to this weapon, you also have disadvantage on attack rolls made with weapons other than this one.\n\nThe vengeful spirit possessing the sword shares its history and lust for vengeance with the wielder. After each successful long rest, you experience nightmares of the spirit's past, culminating in its death. When you wake, you must make a DC 11 Constitution saving throw. On a failed save, you only gain the benefits of a short rest. Only the Remove Curse spell allows you to end attunement to this item.\n\nCorrupting\nThis item corrupts. See the \"Infernal Item Corruption\" section.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "variant_CoA_ed252bf995edb8196737",
+      "name": "Weapon of Agonizing Paralysis",
+      "source": "CoA",
+      "page": 271,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusWeapon": "+3"
+      },
+      "rulesText": "You have a +3 bonus to attack and damage rolls made with this magic weapon. When this weapon reduces a creature to 0 hit points, the creature doesn't die. Instead, infernal runes appear as if carved into their flesh and they're healed to 1 hit point. They now have the paralyzed condition until the condition is removed by a Lesser Restoration spell or similar magic. When the condition is removed, the runes disappear. At the start of each of their turns while they're paralyzed, the creature suffers immense pain and gains a level of exhaustion.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "exhaustion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "paralyzed",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Lesser Restoration",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_CoA_734b48b4c43a846809ef",
+          "name": "Battleaxe of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Battleaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_4ad13f2c26b5f5d46608",
+          "name": "Club of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Club",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_c489993f4775f1106ec4",
+          "name": "Dagger of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Dagger",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_9ee9bc5f65ffd0121a50",
+          "name": "Double-Bladed Scimitar of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Double-Bladed Scimitar",
+            "source": "ERLW"
+          }
+        },
+        {
+          "id": "item_CoA_7317386b8d2e63bdfe04",
+          "name": "Flail of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Flail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_bf50d11c1402df056bee",
+          "name": "Glaive of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Glaive",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_126c2c3ca82954158fd7",
+          "name": "Greataxe of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Greataxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_42ecc66b026a7eddf115",
+          "name": "Greatclub of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Greatclub",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_b63a217f9094b3b986ed",
+          "name": "Greatsword of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Greatsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_b4e96001d8f3f41bd967",
+          "name": "Halberd of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Halberd",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_02ee067577738acb5a6c",
+          "name": "Handaxe of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Handaxe",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_bf4c3f4b45f02c948b7b",
+          "name": "Hooked Shortspear of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Hooked Shortspear",
+            "source": "OotA"
+          }
+        },
+        {
+          "id": "item_CoA_c6bb78d61b5fb96a329f",
+          "name": "Hoopak of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Hoopak",
+            "source": "DSotDQ"
+          }
+        },
+        {
+          "id": "item_CoA_4f1992d84db4499a7da3",
+          "name": "Javelin of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Javelin",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_7aeccf7503ec9aa5294f",
+          "name": "Lance of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Lance",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_15a9b01f744e22bb1330",
+          "name": "Light Hammer of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Light Hammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_17284d80d49c77ceef47",
+          "name": "Longsword of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Longsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_1ff88e4b8fdd364a865b",
+          "name": "Mace of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Mace",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_e73e605e8e7d4b63fce3",
+          "name": "Maul of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Maul",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_94cab26d4cec180b6510",
+          "name": "Morningstar of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Morningstar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_617eef78c59bd1df6137",
+          "name": "Pike of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Pike",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_79c5ae92cec4a11b0c9e",
+          "name": "Quarterstaff of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Quarterstaff",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_1d689e2d8000b1732e9a",
+          "name": "Rapier of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Rapier",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_203c825442c81ecac3c9",
+          "name": "Scimitar of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Scimitar",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_5227c6e4d479c6218b49",
+          "name": "Shortsword of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Shortsword",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_3010fc4e939b6ca04d37",
+          "name": "Sickle of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Sickle",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_4d656c7e899ee0304880",
+          "name": "Spear of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Spear",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_b8fe6ee5a04279f14794",
+          "name": "Trident of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Trident",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_27cc0d88ea66894b12ab",
+          "name": "War Pick of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "War Pick",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_0e77da276b3150d27f68",
+          "name": "Warhammer of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Warhammer",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_fc9d40f2cb51b6e0e8ff",
+          "name": "Whip of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Whip",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_CoA_665ca2fab1e28570004a",
+          "name": "Yklwa of Agonizing Paralysis",
+          "source": "CoA",
+          "baseItem": {
+            "name": "Yklwa",
+            "source": "ToA"
+          }
+        }
+      ],
+      "description": "Weapon of Agonizing Paralysis\nType: Generic Variant\nRarity: very rare\nRequires attunement\nWeapon attack and damage bonus: +3\n\nYou have a +3 bonus to attack and damage rolls made with this magic weapon. When this weapon reduces a creature to 0 hit points, the creature doesn't die. Instead, infernal runes appear as if carved into their flesh and they're healed to 1 hit point. They now have the paralyzed condition until the condition is removed by a Lesser Restoration spell or similar magic. When the condition is removed, the runes disappear. At the start of each of their turns while they're paralyzed, the creature suffers immense pain and gains a level of exhaustion.",
+      "textFullyResolved": true
+    }
+  ]
+}

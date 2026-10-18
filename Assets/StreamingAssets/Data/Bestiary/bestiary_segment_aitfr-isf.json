@@ -1,0 +1,988 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "aitfr-isf",
+  "sourceCode": "AitFR-ISF",
+  "monsterCount": 2,
+  "monsters": [
+    {
+      "id": "exul-aitfr-isf",
+      "name": "Exul",
+      "source": "aitfr-isf",
+      "sourceCode": "AitFR-ISF",
+      "schemaVersion": "2.0.0",
+      "page": 12,
+      "hp": {
+        "average": 200,
+        "formula": "16d10 + 112",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (natural armor)"
+        }
+      ],
+      "acText": "17 (natural armor)",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": 60,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft., fly 60 ft.",
+        "options": {
+          "walk": 40,
+          "fly": 60
+        }
+      },
+      "abilityScores": {
+        "str": 22,
+        "dex": 12,
+        "con": 24,
+        "int": 16,
+        "wis": 15,
+        "cha": 16
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "elemental",
+      "typeText": "elemental",
+      "typeDetails": "elemental",
+      "cr": "11",
+      "crDetails": "11",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Ignan",
+          "Terran"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "int": "+7",
+        "cha": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Exul's innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
+          ],
+          "will": [
+            "detect magic"
+          ],
+          "daily": {
+            "3e": [
+              "comprehend languages",
+              "tongues"
+            ],
+            "1e": [
+              "conjure elemental (earth or fire elemental only)",
+              "invisibility",
+              "major image",
+              "plane shift",
+              "wall of fire"
+            ]
+          }
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nExul's innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He can innately cast the following spells, requiring no material components:\n\nAt will: detect magic\n\n3/day each: comprehend languages, tongues\n\n1/day each: conjure elemental (earth or fire elemental only), invisibility, major image, plane shift, wall of fire",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "With his skin aglow like searing coal, a beard like sheafs of burnt paper, and hair billowing like smoke, Exul's physical form does nothing to hide his elemental nature. He was born as a spirit of earth and flame. This physical manifestation is a dalliance of mere decades, he hopes.\n\nExul serves Tyreus not out of loyalty, but due to a geas. Exul bears Tyreus only a little ill will, however, as occasional \"arrangements\" with mortal wizards are no great hassle. Exul resents and avoids the pain of the geas, ideally, but has no intention of dying for Tyreus's petty, mortal ambitions.",
+      "fluffEntries": [
+        "With his skin aglow like searing coal, a beard like sheafs of burnt paper, and hair billowing like smoke, Exul's physical form does nothing to hide his elemental nature. He was born as a spirit of earth and flame. This physical manifestation is a dalliance of mere decades, he hopes.",
+        "Exul serves Tyreus not out of loyalty, but due to a geas. Exul bears Tyreus only a little ill will, however, as occasional \"arrangements\" with mortal wizards are no great hassle. Exul resents and avoids the pain of the geas, ideally, but has no intention of dying for Tyreus's petty, mortal ambitions."
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/AitFR-ISF/Exul.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Elemental Demise",
+          "entries": [
+            "If Exul dies, his body disintegrates in a flash of fire and puff of smoke, leaving behind only the equipment he was wearing or carrying."
+          ],
+          "entryBlocks": [
+            "If Exul dies, his body disintegrates in a flash of fire and puff of smoke, leaving behind only the equipment he was wearing or carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Exul makes two handaxe attacks or uses his Hurl Flame twice."
+          ],
+          "entryBlocks": [
+            "Exul makes two handaxe attacks or uses his Hurl Flame twice."
+          ]
+        },
+        {
+          "name": "Handaxe",
+          "entries": [
+            "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 3 (1d6) fire damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 3 (1d6) fire damage."
+          ]
+        },
+        {
+          "name": "Hurl Flame",
+          "entries": [
+            "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage."
+          ],
+          "entryBlocks": [
+            "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "fire"
+        ],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [
+        "fire"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Exul",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "AitFR-ISF",
+        "page": 12,
+        "size": [
+          "L"
+        ],
+        "type": "elemental",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 200,
+          "formula": "16d10 + 112"
+        },
+        "speed": {
+          "walk": 40,
+          "fly": 60
+        },
+        "str": 22,
+        "dex": 12,
+        "con": 24,
+        "int": 16,
+        "wis": 15,
+        "cha": 16,
+        "save": {
+          "int": "+7",
+          "cha": "+7"
+        },
+        "senses": [
+          "darkvision 120 ft."
+        ],
+        "passive": 12,
+        "immune": [
+          "fire"
+        ],
+        "languages": [
+          "Common",
+          "Ignan",
+          "Terran"
+        ],
+        "cr": "11",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Exul's innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
+            ],
+            "will": [
+              "detect magic"
+            ],
+            "daily": {
+              "3e": [
+                "comprehend languages",
+                "tongues"
+              ],
+              "1e": [
+                "conjure elemental (earth or fire elemental only)",
+                "invisibility",
+                "major image",
+                "plane shift",
+                "wall of fire"
+              ]
+            }
+          }
+        ],
+        "trait": [
+          {
+            "name": "Elemental Demise",
+            "entries": [
+              "If Exul dies, his body disintegrates in a flash of fire and puff of smoke, leaving behind only the equipment he was wearing or carrying."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Exul makes two handaxe attacks or uses his Hurl Flame twice."
+            ]
+          },
+          {
+            "name": "Handaxe",
+            "entries": [
+              "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 3 (1d6) fire damage."
+            ]
+          },
+          {
+            "name": "Hurl Flame",
+            "entries": [
+              "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "handaxe|phb"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "IG",
+          "T"
+        ],
+        "damageTagsSpell": [
+          "F"
+        ],
+        "spellcastingTags": [
+          "I"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "conditionInflictSpell": [
+          "invisible"
+        ],
+        "savingThrowForcedSpell": [
+          "charisma",
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Exul\n\nLarge elemental, Neutral Evil\n\nAC: 17 (natural armor)\n\nHP: 200 (16d10 + 112)\n\nSpeed: walk 40 ft., fly 60 ft.\n\nSTR: 22 | DEX: 12 | CON: 24 | INT: 16 | WIS: 15 | CHA: 16\n\nSaving Throws: int +7, cha +7\n\nDamage Immunities: fire\n\nSenses: darkvision 120 ft.\n\nPassive Perception: 12\n\nLanguages: Common, Ignan, Terran\n\nChallenge: 11\n\nSpellcasting\n\nInnate Spellcasting\n\nExul's innate spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He can innately cast the following spells, requiring no material components:\n\nAt will: detect magic\n\n3/day each: comprehend languages, tongues\n\n1/day each: conjure elemental (earth or fire elemental only), invisibility, major image, plane shift, wall of fire\n\nTraits\n\nElemental Demise\nIf Exul dies, his body disintegrates in a flash of fire and puff of smoke, leaving behind only the equipment he was wearing or carrying.\n\nActions\n\nMultiattack\nExul makes two handaxe attacks or uses his Hurl Flame twice.\n\nHandaxe\nMelee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 3 (1d6) fire damage.\n\nHurl Flame\nRanged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage.\n\nBackground\n\nWith his skin aglow like searing coal, a beard like sheafs of burnt paper, and hair billowing like smoke, Exul's physical form does nothing to hide his elemental nature. He was born as a spirit of earth and flame. This physical manifestation is a dalliance of mere decades, he hopes.\n\nExul serves Tyreus not out of loyalty, but due to a geas. Exul bears Tyreus only a little ill will, however, as occasional \"arrangements\" with mortal wizards are no great hassle. Exul resents and avoids the pain of the geas, ideally, but has no intention of dying for Tyreus's petty, mortal ambitions.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "comprehend languages",
+          "source": "PHB",
+          "displayText": "comprehend languages",
+          "id": "spell_PHB_995c64d7a1c60f18ea3b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "conjure elemental",
+          "source": "PHB",
+          "displayText": "conjure elemental",
+          "id": "spell_PHB_f83424d69b9ac05da20c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "detect magic",
+          "source": "PHB",
+          "displayText": "detect magic",
+          "id": "spell_PHB_4046bb44110d037c3642",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "displayText": "invisibility",
+          "id": "spell_PHB_a3c9e78efa98aa243e08",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "major image",
+          "source": "PHB",
+          "displayText": "major image",
+          "id": "spell_PHB_ed725c5359216b58c929",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "plane shift",
+          "source": "PHB",
+          "displayText": "plane shift",
+          "id": "spell_PHB_c1d467cca86409ffee97",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "tongues",
+          "source": "PHB",
+          "displayText": "tongues",
+          "id": "spell_PHB_defab36e7d8182f0e8e3",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "wall of fire",
+          "source": "PHB",
+          "displayText": "wall of fire",
+          "id": "spell_PHB_732f321b2d97ae0df0d6",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [],
+      "markupResolved": true
+    },
+    {
+      "id": "malivar-aitfr-isf",
+      "name": "Malivar",
+      "source": "aitfr-isf",
+      "sourceCode": "AitFR-ISF",
+      "schemaVersion": "2.0.0",
+      "page": 12,
+      "hp": {
+        "average": 40,
+        "formula": "9d8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 9,
+        "dex": 14,
+        "con": 11,
+        "int": 17,
+        "wis": 12,
+        "cha": 17
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "6",
+      "crDetails": "6",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic",
+          "Ignan",
+          "Infernal"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+6",
+        "history": "+6"
+      },
+      "skillOptions": [],
+      "save": {
+        "int": "+6",
+        "wis": "+4"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Malivar is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). He has the following wizard spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "acid splash",
+                "mage hand",
+                "poison spray",
+                "prestidigitation"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "mage armor",
+                "magic missile",
+                "unseen servant*"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "cloud of daggers*",
+                "misty step*",
+                "web*"
+              ]
+            },
+            "3": {
+              "slots": 3,
+              "spells": [
+                "fireball",
+                "thunder step*"
+              ]
+            },
+            "4": {
+              "slots": 3,
+              "spells": [
+                "Evard's black tentacles*",
+                "stoneskin"
+              ]
+            },
+            "5": {
+              "slots": 2,
+              "spells": [
+                "cone of cold*",
+                "conjure elemental*"
+              ]
+            }
+          },
+          "footerEntries": [
+            "*Conjuration spell of 1st level or higher"
+          ],
+          "ability": "int"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nMalivar is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). He has the following wizard spells prepared:\n\nCantrips (at will): acid splash, mage hand, poison spray, prestidigitation\n\nLevel 1 (4 slots): mage armor, magic missile, unseen servant*\n\nLevel 2 (3 slots): cloud of daggers*, misty step*, web*\n\nLevel 3 (3 slots): fireball, thunder step*\n\nLevel 4 (3 slots): Evard's black tentacles*, stoneskin\n\nLevel 5 (2 slots): cone of cold*, conjure elemental*\n\n*Conjuration spell of 1st level or higher",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Malivar Kresk is a Red Wizard of Thay, a conjurer, and recent apprentice to the treacherous Red Wizard named Morwena. Young, pale white, plain, and slender, Malivar usually hates his own appearance but hopes his red robes and smooth scalp give him a \"lean and mean\" look.\n\nNow alone on his mission, Malivar doesn't hesitate to use or abuse the trust of others if it means he can get revenge, return to Thay alive, and report on Morwena's betrayal.",
+      "fluffEntries": [
+        "Malivar Kresk is a Red Wizard of Thay, a conjurer, and recent apprentice to the treacherous Red Wizard named Morwena. Young, pale white, plain, and slender, Malivar usually hates his own appearance but hopes his red robes and smooth scalp give him a \"lean and mean\" look.",
+        "Now alone on his mission, Malivar doesn't hesitate to use or abuse the trust of others if it means he can get revenge, return to Thay alive, and report on Morwena's betrayal."
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/AitFR-ISF/Malivar.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Benign Transportation (Recharges after Malivar Casts a Conjuration Spell of 1st Level or Higher)",
+          "entries": [
+            "As a bonus action, Malivar teleports up to 30 feet to an unoccupied space that he can see.\n\nIf he instead chooses a space within range that is occupied by a willing Small or Medium creature, they both teleport, swapping places."
+          ],
+          "entryBlocks": [
+            "As a bonus action, Malivar teleports up to 30 feet to an unoccupied space that he can see.",
+            "If he instead chooses a space within range that is occupied by a willing Small or Medium creature, they both teleport, swapping places."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Malivar",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "AitFR-ISF",
+        "page": 12,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 40,
+          "formula": "9d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 9,
+        "dex": 14,
+        "con": 11,
+        "int": 17,
+        "wis": 12,
+        "cha": 17,
+        "save": {
+          "int": "+6",
+          "wis": "+4"
+        },
+        "skill": {
+          "arcana": "+6",
+          "history": "+6"
+        },
+        "passive": 11,
+        "languages": [
+          "Common",
+          "Draconic",
+          "Ignan",
+          "Infernal"
+        ],
+        "cr": "6",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Malivar is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). He has the following wizard spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "acid splash",
+                  "mage hand",
+                  "poison spray",
+                  "prestidigitation"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "mage armor",
+                  "magic missile",
+                  "unseen servant*"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "cloud of daggers*",
+                  "misty step*",
+                  "web*"
+                ]
+              },
+              "3": {
+                "slots": 3,
+                "spells": [
+                  "fireball",
+                  "thunder step*"
+                ]
+              },
+              "4": {
+                "slots": 3,
+                "spells": [
+                  "Evard's black tentacles*",
+                  "stoneskin"
+                ]
+              },
+              "5": {
+                "slots": 2,
+                "spells": [
+                  "cone of cold*",
+                  "conjure elemental*"
+                ]
+              }
+            },
+            "footerEntries": [
+              "*Conjuration spell of 1st level or higher"
+            ],
+            "ability": "int"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Benign Transportation (Recharges after Malivar Casts a Conjuration Spell of 1st Level or Higher)",
+            "entries": [
+              "As a bonus action, Malivar teleports up to 30 feet to an unoccupied space that he can see.",
+              "If he instead chooses a space within range that is occupied by a willing Small or Medium creature, they both teleport, swapping places."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "dagger|phb"
+        ],
+        "languageTags": [
+          "C",
+          "DR",
+          "I",
+          "IG"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "damageTagsSpell": [
+          "A",
+          "B",
+          "C",
+          "F",
+          "I",
+          "O",
+          "S",
+          "T"
+        ],
+        "spellcastingTags": [
+          "CW"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ],
+        "conditionInflictSpell": [
+          "restrained"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution",
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Malivar\n\nMedium humanoid (human), Chaotic Evil\n\nAC: 12\n\nHP: 40 (9d8)\n\nSpeed: walk 30 ft.\n\nSTR: 9 | DEX: 14 | CON: 11 | INT: 17 | WIS: 12 | CHA: 17\n\nSaving Throws: int +6, wis +4\n\nSkills: arcana +6, history +6\n\nPassive Perception: 11\n\nLanguages: Common, Draconic, Ignan, Infernal\n\nChallenge: 6\n\nSpellcasting\n\nSpellcasting\n\nMalivar is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). He has the following wizard spells prepared:\n\nCantrips (at will): acid splash, mage hand, poison spray, prestidigitation\n\nLevel 1 (4 slots): mage armor, magic missile, unseen servant*\n\nLevel 2 (3 slots): cloud of daggers*, misty step*, web*\n\nLevel 3 (3 slots): fireball, thunder step*\n\nLevel 4 (3 slots): Evard's black tentacles*, stoneskin\n\nLevel 5 (2 slots): cone of cold*, conjure elemental*\n\n*Conjuration spell of 1st level or higher\n\nTraits\n\nBenign Transportation (Recharges after Malivar Casts a Conjuration Spell of 1st Level or Higher)\nAs a bonus action, Malivar teleports up to 30 feet to an unoccupied space that he can see.\n\nIf he instead chooses a space within range that is occupied by a willing Small or Medium creature, they both teleport, swapping places.\n\nActions\n\nDagger\nMelee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.\n\nBackground\n\nMalivar Kresk is a Red Wizard of Thay, a conjurer, and recent apprentice to the treacherous Red Wizard named Morwena. Young, pale white, plain, and slender, Malivar usually hates his own appearance but hopes his red robes and smooth scalp give him a \"lean and mean\" look.\n\nNow alone on his mission, Malivar doesn't hesitate to use or abuse the trust of others if it means he can get revenge, return to Thay alive, and report on Morwena's betrayal.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "acid splash",
+          "source": "PHB",
+          "displayText": "acid splash",
+          "id": "spell_PHB_82b646e5262447edd192",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cloud of daggers",
+          "source": "PHB",
+          "displayText": "cloud of daggers",
+          "id": "spell_PHB_980c7cd5894c4e7786d0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cone of cold",
+          "source": "PHB",
+          "displayText": "cone of cold",
+          "id": "spell_PHB_130c5aa5eb23a7a2ad69",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "conjure elemental",
+          "source": "PHB",
+          "displayText": "conjure elemental",
+          "id": "spell_PHB_f83424d69b9ac05da20c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Evard's black tentacles",
+          "source": "PHB",
+          "displayText": "Evard's black tentacles",
+          "id": "spell_PHB_46f65904476cc61a5530",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "fireball",
+          "source": "PHB",
+          "displayText": "fireball",
+          "id": "spell_PHB_3cff605e505032d4fbeb",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "displayText": "magic missile",
+          "id": "spell_PHB_04206bc38986a56ded49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "misty step",
+          "source": "PHB",
+          "displayText": "misty step",
+          "id": "spell_PHB_fdc77db007a65362a8a5",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "poison spray",
+          "source": "PHB",
+          "displayText": "poison spray",
+          "id": "spell_PHB_18c4df674dfcae952ad5",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "displayText": "prestidigitation",
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "stoneskin",
+          "source": "PHB",
+          "displayText": "stoneskin",
+          "id": "spell_PHB_52f996f835ee824abac1",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "unseen servant",
+          "source": "PHB",
+          "displayText": "unseen servant",
+          "id": "spell_PHB_2d4b14ae7d7fd822bb1f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "web",
+          "source": "PHB",
+          "displayText": "web",
+          "id": "spell_PHB_ca3a5cef202a692797a5",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunder step",
+          "source": "XGE",
+          "displayText": "thunder step",
+          "id": "spell_XGE_759374f89437054eabe4",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 2",
+          "displayText": "1d4 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

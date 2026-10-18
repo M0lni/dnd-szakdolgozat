@@ -1,0 +1,45 @@
+{
+  "source": "SatO",
+  "items": [
+    {
+      "id": "item_SatO_1eb1ababf07a14ea3477",
+      "name": "Gate Warden Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_e97b6ab0b2e3a9d2812d",
+      "name": "Mimir",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_68f1262350f96f064b0b",
+      "name": "Planar Philosopher Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_31fd592ccb872e0f5471",
+      "name": "Portal Compass",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SatO_75382ee2e24e0674d0b4",
+      "name": "Sensory Stone",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

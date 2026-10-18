@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "SatO",
+  "spellCount": 2,
+  "spells": [
+    {
+      "id": "spell_SatO_8ee329d1a2b899847a81",
+      "name": "Gate Seal",
+      "source": "SatO",
+      "page": 12,
+      "level": 4,
+      "levelText": "Level 4",
+      "school": "Abjuration",
+      "schoolCode": "A",
+      "ritual": false,
+      "concentration": false,
+      "castingTime": {
+        "text": "1 minute",
+        "options": [
+          {
+            "number": 1,
+            "unit": "minute",
+            "condition": ""
+          }
+        ]
+      },
+      "range": {
+        "text": "60 feet",
+        "type": "point",
+        "distance": {
+          "type": "feet",
+          "amount": 60
+        }
+      },
+      "components": {
+        "text": "V, S, M (a broken portal key, which the spell consumes)",
+        "verbal": true,
+        "somatic": true,
+        "royalty": false,
+        "material": {
+          "text": "a broken portal key, which the spell consumes",
+          "costCp": null,
+          "consumption": "required"
+        }
+      },
+      "duration": {
+        "text": "24 hours",
+        "options": [
+          {
+            "type": "timed",
+            "duration": {
+              "type": "hour",
+              "amount": 24
+            },
+            "text": "24 hours"
+          }
+        ]
+      },
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "classAccess": [
+        {
+          "className": "Sorcerer",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": "SatO"
+        },
+        {
+          "className": "Warlock",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": "SatO"
+        },
+        {
+          "className": "Wizard",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": "SatO"
+        }
+      ],
+      "aliases": [],
+      "entries": [
+        "You fortify the fabric of the planes in a 30-foot cube you can see within range. Within that area, portals close and can't be opened for the duration. Spells and other effects that allow planar travel or open portals, such as gate or plane shift, fail if used to enter or leave the area. The cube is stationary."
+      ],
+      "higherLevelEntries": [
+        {
+          "type": "entries",
+          "name": "At Higher Levels",
+          "entries": [
+            "When you cast this spell using a spell slot of 6th level or higher, the spell lasts until dispelled."
+          ]
+        }
+      ],
+      "fluffEntries": [],
+      "rulesText": "You fortify the fabric of the planes in a 30-foot cube you can see within range. Within that area, portals close and can't be opened for the duration. Spells and other effects that allow planar travel or open portals, such as gate or plane shift, fail if used to enter or leave the area. The cube is stationary.",
+      "higherLevelText": "At Higher Levels\nWhen you cast this spell using a spell slot of 6th level or higher, the spell lasts until dispelled.",
+      "fluffText": "",
+      "mechanics": {
+        "miscTags": [
+          "SGT"
+        ]
+      },
+      "relatedSpells": [
+        {
+          "id": "spell_PHB_d5d4d4dd6bad71563a53",
+          "name": "Gate",
+          "source": "PHB",
+          "isDirect": true,
+          "description": "Gate\nLevel 9 Conjuration\nSource: PHB, p. 244\nCasting Time: 1 action\nRange: 60 feet\nComponents: V, S, M (a diamond worth at least 5,000 gp)\nDuration: Concentration, up to 1 minute\nClasses: Cleric, Sorcerer, Warlock (variant list; TCE), Wizard\n\nYou conjure a portal linking an unoccupied space you can see within range to a precise location on a different plane of existence. The portal is a circular opening, which you can make 5 to 20 feet in diameter. You can orient the portal in any direction you choose. The portal lasts for the duration.\n\nThe portal has a front and a back on each plane where it appears. Travel through the portal is possible only by moving through its front. Anything that does so is instantly transported to the other plane, appearing in the unoccupied space nearest to the portal.\n\nDeities and other planar rulers can prevent portals created by this spell from opening in their presence or anywhere within their domains.\n\nWhen you cast this spell, you can speak the name of a specific creature (a pseudonym, title, or nickname doesn't work). If that creature is on a plane other than the one you are on, the portal opens in the named creature's immediate vicinity and draws the creature through it to the nearest unoccupied space on your side of the portal. You gain no special power over the creature, and it is free to act as the DM deems appropriate. It might leave, attack you, or help you."
+        },
+        {
+          "id": "spell_PHB_c1d467cca86409ffee97",
+          "name": "Plane Shift",
+          "source": "PHB",
+          "isDirect": true,
+          "description": "Plane Shift\nLevel 7 Conjuration\nSource: PHB, p. 266\nCasting Time: 1 action\nRange: Touch\nComponents: V, S, M (a forked, metal rod worth at least 250 gp, attuned to a particular plane of existence)\nDuration: Instantaneous\nClasses: Cleric, Druid, Sorcerer, Warlock, Wizard\n\nYou and up to eight willing creatures who link hands in a circle are transported to a different plane of existence. You can specify a target destination in general terms, such as the City of Brass on the Elemental Plane of Fire or the palace of Dispater on the second level of the Nine Hells, and you appear in or near that destination. If you are trying to reach the City of Brass, for example, you might arrive in its Street of Steel, before its Gate of Ashes, or looking at the city from across the Sea of Fire, at the DM's discretion.\n\nAlternatively, if you know the sigil sequence of a teleportation circle on another plane of existence, this spell can take you to that circle. If the teleportation circle is too small to hold all the creatures you transported, they appear in the closest unoccupied spaces next to the circle.\n\nYou can use this spell to banish an unwilling creature to another plane. Choose a creature within your reach and make a melee spell attack against it. On a hit, the creature must make a Charisma saving throw. If the creature fails this save, it is transported to a random location on the plane of existence you specify. A creature so transported must find its own way back to your current plane of existence."
+        }
+      ],
+      "externalReferences": [],
+      "markupResolved": true,
+      "diceExpressions": [],
+      "description": "Gate Seal\nLevel 4 Abjuration\nSource: SatO, p. 12\nCasting Time: 1 minute\nRange: 60 feet\nComponents: V, S, M (a broken portal key, which the spell consumes)\nDuration: 24 hours\nClasses: Sorcerer, Warlock, Wizard\n\nYou fortify the fabric of the planes in a 30-foot cube you can see within range. Within that area, portals close and can't be opened for the duration. Spells and other effects that allow planar travel or open portals, such as gate or plane shift, fail if used to enter or leave the area. The cube is stationary.\n\nAt Higher Levels\nWhen you cast this spell using a spell slot of 6th level or higher, the spell lasts until dispelled.\n\nReferenced spell rules\n\nGate\nLevel 9 Conjuration\nSource: PHB, p. 244\nCasting Time: 1 action\nRange: 60 feet\nComponents: V, S, M (a diamond worth at least 5,000 gp)\nDuration: Concentration, up to 1 minute\nClasses: Cleric, Sorcerer, Warlock (variant list; TCE), Wizard\n\nYou conjure a portal linking an unoccupied space you can see within range to a precise location on a different plane of existence. The portal is a circular opening, which you can make 5 to 20 feet in diameter. You can orient the portal in any direction you choose. The portal lasts for the duration.\n\nThe portal has a front and a back on each plane where it appears. Travel through the portal is possible only by moving through its front. Anything that does so is instantly transported to the other plane, appearing in the unoccupied space nearest to the portal.\n\nDeities and other planar rulers can prevent portals created by this spell from opening in their presence or anywhere within their domains.\n\nWhen you cast this spell, you can speak the name of a specific creature (a pseudonym, title, or nickname doesn't work). If that creature is on a plane other than the one you are on, the portal opens in the named creature's immediate vicinity and draws the creature through it to the nearest unoccupied space on your side of the portal. You gain no special power over the creature, and it is free to act as the DM deems appropriate. It might leave, attack you, or help you.\n\nPlane Shift\nLevel 7 Conjuration\nSource: PHB, p. 266\nCasting Time: 1 action\nRange: Touch\nComponents: V, S, M (a forked, metal rod worth at least 250 gp, attuned to a particular plane of existence)\nDuration: Instantaneous\nClasses: Cleric, Druid, Sorcerer, Warlock, Wizard\n\nYou and up to eight willing creatures who link hands in a circle are transported to a different plane of existence. You can specify a target destination in general terms, such as the City of Brass on the Elemental Plane of Fire or the palace of Dispater on the second level of the Nine Hells, and you appear in or near that destination. If you are trying to reach the City of Brass, for example, you might arrive in its Street of Steel, before its Gate of Ashes, or looking at the city from across the Sea of Fire, at the DM's discretion.\n\nAlternatively, if you know the sigil sequence of a teleportation circle on another plane of existence, this spell can take you to that circle. If the teleportation circle is too small to hold all the creatures you transported, they appear in the closest unoccupied spaces next to the circle.\n\nYou can use this spell to banish an unwilling creature to another plane. Choose a creature within your reach and make a melee spell attack against it. On a hit, the creature must make a Charisma saving throw. If the creature fails this save, it is transported to a random location on the plane of existence you specify. A creature so transported must find its own way back to your current plane of existence."
+    },
+    {
+      "id": "spell_SatO_8b477a63a271b497a61a",
+      "name": "Warp Sense",
+      "source": "SatO",
+      "page": 12,
+      "level": 2,
+      "levelText": "Level 2",
+      "school": "Divination",
+      "schoolCode": "D",
+      "ritual": false,
+      "concentration": true,
+      "castingTime": {
+        "text": "1 action",
+        "options": [
+          {
+            "number": 1,
+            "unit": "action",
+            "condition": ""
+          }
+        ]
+      },
+      "range": {
+        "text": "Self",
+        "type": "point",
+        "distance": {
+          "type": "self"
+        }
+      },
+      "components": {
+        "text": "V, S, M (a razorvine leaf)",
+        "verbal": true,
+        "somatic": true,
+        "royalty": false,
+        "material": {
+          "text": "a razorvine leaf",
+          "costCp": null,
+          "consumption": "none"
+        }
+      },
+      "duration": {
+        "text": "Concentration, up to 1 minute",
+        "options": [
+          {
+            "type": "timed",
+            "duration": {
+              "type": "minute",
+              "amount": 1
+            },
+            "concentration": true,
+            "text": "Concentration, up to 1 minute"
+          }
+        ]
+      },
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "classAccess": [
+        {
+          "className": "Sorcerer",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": "SatO"
+        },
+        {
+          "className": "Warlock",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": "SatO"
+        },
+        {
+          "className": "Wizard",
+          "classSource": "PHB",
+          "accessType": "base",
+          "definedInSource": "SatO"
+        }
+      ],
+      "aliases": [],
+      "entries": [
+        "For the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.",
+        "If you detect a portal in this way, you can use your action to study it. Make a DC 15 ability check using your spellcasting ability. On a successful check, you learn the destination plane of the portal and what portal key it requires, then the spell ends. On a failed check, you learn nothing and can't study that portal again using this spell until you cast it again.",
+        "The spell can penetrate most barriers but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt."
+      ],
+      "higherLevelEntries": [],
+      "fluffEntries": [],
+      "rulesText": "For the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.\n\nIf you detect a portal in this way, you can use your action to study it. Make a DC 15 ability check using your spellcasting ability. On a successful check, you learn the destination plane of the portal and what portal key it requires, then the spell ends. On a failed check, you learn nothing and can't study that portal again using this spell until you cast it again.\n\nThe spell can penetrate most barriers but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt.",
+      "higherLevelText": "",
+      "fluffText": "",
+      "mechanics": {},
+      "relatedSpells": [],
+      "externalReferences": [],
+      "markupResolved": true,
+      "diceExpressions": [],
+      "description": "Warp Sense\nLevel 2 Divination\nSource: SatO, p. 12\nCasting Time: 1 action\nRange: Self\nComponents: V, S, M (a razorvine leaf)\nDuration: Concentration, up to 1 minute\nClasses: Sorcerer, Warlock, Wizard\n\nFor the duration, you sense the presence of portals, even inactive ones, within 30 feet of yourself.\n\nIf you detect a portal in this way, you can use your action to study it. Make a DC 15 ability check using your spellcasting ability. On a successful check, you learn the destination plane of the portal and what portal key it requires, then the spell ends. On a failed check, you learn nothing and can't study that portal again using this spell until you cast it again.\n\nThe spell can penetrate most barriers but is blocked by 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt."
+    }
+  ]
+}

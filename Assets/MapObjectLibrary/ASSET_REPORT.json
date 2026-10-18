@@ -1,0 +1,319 @@
+{
+  "objects": 157,
+  "png_files": 115,
+  "sources": {
+    "Mark Gosbell • Dungeon": 50,
+    "Mark Gosbell • Nature": 44,
+    "Mark Gosbell • Decorations": 20,
+    "Kenney • Indoor (pixel art)": 43
+  },
+  "omitted": [
+    {
+      "pack": "mark_dungeon",
+      "file": "effectsBlacksquare1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "effectsgradientlinear.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "effectsgradientradial.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "effectsgradientradial2.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "effectswhitesquare1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "grasstile5x5.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number0-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number1-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number2-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number3-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number4-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number5-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number6-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number7-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number8-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "number9-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "numberB-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "stonytile5x5.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_dungeon",
+      "file": "tile5x5.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_nature",
+      "file": "DarkTGrad-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_nature",
+      "file": "FoamB- 5x5tile.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_nature",
+      "file": "FoamW- 5x5tile.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_nature",
+      "file": "LightTGrad-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_nature",
+      "file": "transparentcanopy--2x2.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_nature",
+      "file": "Waterwaves - 5x5tile.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "blackdot-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassCleanBlank-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassCleanNaked-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassCleanNakedwithWhite-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassCleanWithLetters-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassCleanWithLettersAndWhite-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassRoughBlank-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassRoughNaked-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassRoughNakedwithWhite-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassRoughWithLetters-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "CompassRoughWithLettersAndWhite-1400x1400.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "silohoutte-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    },
+    {
+      "pack": "mark_decor",
+      "file": "silohoutte2-1x1.png",
+      "reason": "background texture, helper, number, compass or silhouette"
+    }
+  ],
+  "png_sha256": {
+    "PNG/kenney_indoor/roguelikeIndoor_transparent.png": "ab482e791c26bf7e483fbd9e2ead88d487502da362cc650b62ade3734c002b6c",
+    "PNG/mark_decor/rug2-2x2.png": "4ac727884e0137270356a130fe52cc90826d9f28682cff6d42b9afb5afe9d446",
+    "PNG/mark_decor/porticullis-1x1.png": "32107f7be3db4365738cdcfa40ce5b26a0964066cde2c15f72ae701f04635b87",
+    "PNG/mark_decor/stairspiral2-1x1.png": "3f38c64a8a03110d45274b4fbb2cd2524d2e32f95565522d6f439ec350a0e379",
+    "PNG/mark_decor/sword-1x1.png": "6392dc00cc583e1e99db8a8ac353f35223132e1cd36e503a4efd2820cec4a77b",
+    "PNG/mark_decor/rug4-1x1.png": "a8c7ab4e243c077b6515097623c777d491480d15c7298597c821ff639915e686",
+    "PNG/mark_decor/shield-1x1.png": "0c7f5d63a93ead312864ab82debd88e2fa4e8391cbb75da1c7463f923085d649",
+    "PNG/mark_decor/goopblood-2x2.png": "6a62036cdabecbf863f75fb4cb773660e3cf9b71c16fc04583018fa66f65195a",
+    "PNG/mark_decor/rug3-2x2.png": "6c97687ec96e3d7a4d5c86355ce2f4e1c4be49193c225fc865da656397ad5294",
+    "PNG/mark_decor/rug4-2x2.png": "9f19be9c6ac6c47dee5a159c4264040b5e5284ca10be7f42e1afe5272166f36a",
+    "PNG/mark_decor/rug-1x1.png": "40f04c1c08ceffef9b6271394e9c32db7336481f881f28cbacc86b35e6f6801d",
+    "PNG/mark_decor/crack-2x2.png": "4e6ce2786a4600cc717faea2fe7b66f5f186a263e9f9d2b42fcd6397ddf319da",
+    "PNG/mark_decor/bow-1x1.png": "6afe563dfcafb5be1b4eb9db5ab770d68504283f0a6be1996b72b3a3cb1fd146",
+    "PNG/mark_decor/star-2x2.png": "177c8e2eff4c04929a8b11656864fadee72a39e974e82018001bceb255863898",
+    "PNG/mark_decor/rug3-1x1.png": "21773180b0a4ba1b219688dc0cf3a549a7d279b932f4db86706df909edafce54",
+    "PNG/mark_decor/rug-2x2.png": "6b4be3742e85920f765dfc23204a3c32e9c70bbc4caea078dc62fccbc57681d7",
+    "PNG/mark_decor/staff-1x1.png": "216e45446f2695d922b56b1ed7c47d7a12f4cd6f4324e3f12cd87f209157a68c",
+    "PNG/mark_decor/crack-1x1.png": "223c5e642195ee193f8818b22855b8afc2132db19799278f41fe021bc84be4bc",
+    "PNG/mark_decor/shield2-1x1.png": "2d45275248670491cf911875e7e64e507201f169677e59fd23bd982847061848",
+    "PNG/mark_decor/stairspiral-1x1.png": "0bfd395639741cf2b2f5991e9ac13ddcd830004900fc3ddb9b778d4e9f9925d3",
+    "PNG/mark_decor/rug2-1x1.png": "9d19c0e806855522505a41d98c6c25272c5312177e94f01904ce78b9cac8f301",
+    "PNG/mark_nature/plant1-1x1.png": "1a4256b2859765a3172c2b0b4286edac8a9a34a3a0eb974c70d32ca200d6ffc2",
+    "PNG/mark_nature/log-2x2.png": "b3294b1b98c30bc6cf845e4e3eba566eaf600b90135d03fa9b9cd8327ebfe281",
+    "PNG/mark_nature/Stump3-1x1.png": "8a981318b6b8f36b9277fe4355a1e5423b4c775ac8476549910f1749db753ba2",
+    "PNG/mark_nature/pebbles-2x2.png": "ff903d8a57d535fcdea94419d81fc1a0e9c08c97b88e40091e0fde1978c5c1aa",
+    "PNG/mark_nature/Bush1-2x2.png": "614980bb578de042a3e811df01a26c55b03933fdf638edf0463d362c8543a5cd",
+    "PNG/mark_nature/Grass-2x2.png": "29a22fc29af9d16ab4e8791fe693c0b920d61f44968ea52915427c5d49efcc50",
+    "PNG/mark_nature/Bush3-2x2.png": "8d3482dace8abaf9f8e2805c1656ce24feb634986d393b63ce1211d04b5bda4e",
+    "PNG/mark_nature/plant2-1x1.png": "d65fd364204e12beb630ead0d413a082a9a6582bf85065a99167d1a71927fd20",
+    "PNG/mark_nature/leaves1-2x2.png": "98ed39327cbbe79499f922e0daa6c598e5b10bfe8d309b08e0ae8d1428c93297",
+    "PNG/mark_nature/mushroom3-1x1.png": "9263f87f5ffbdcfa2ada598efadaec465bf492c175c40a9da1453bfea689ae92",
+    "PNG/mark_nature/flowers3-1x1.png": "2710359179d3259a6c38e89d4bd3a0e4aa0cdfafaa26d53ffd73d231b692e5b4",
+    "PNG/mark_nature/Spikes-2x2.png": "9ba24ee181ba040224e9a42f566220a6a9aa88f160b33d414e79350c00bdc541",
+    "PNG/mark_nature/leaves2-2x2.png": "b85224ba10a33b9fbf2e71d340577397a992cf66644dc22dbd69e1fd4ac0385e",
+    "PNG/mark_nature/BridgeEnd2-2x2.png": "fbf695901601c77a7cbeea7db8fc4240470b2dbecb233a81c9c52b67a9769fcd",
+    "PNG/mark_nature/Rock2-1x1.png": "291557a8558ed856f2523a256c34d3d8e6525c1e7127aaf1f2d803fca5aa2d33",
+    "PNG/mark_nature/lilypadlotus-1x1.png": "c257a7978fff16bd0e841c74e1c51b383162fdaf733f8e4bf80c0a19a0e38839",
+    "PNG/mark_nature/Grass2-2x2.png": "e04bd03cfc5ce0e8bb0815ca93d0f5ee27ed8ebd674203264bc1a6b6834b24f1",
+    "PNG/mark_nature/Bridge-2x2.png": "e9912a21e118b039f7b06a36466dfbc9d8e06a01e885500d302c08e3f3725fbd",
+    "PNG/mark_nature/mushroom2-1x1.png": "bc8620ea59290997f94aebfb132aadf772573fe847c4ddb1528ebf4798d517a3",
+    "PNG/mark_nature/BridgeHalf-2x2.png": "391bed98627ad76c3fa9d48ede241a06174986af9704066560baa3fd374fca8e",
+    "PNG/mark_nature/mushroom4-1x1.png": "9e04855535d7fa5d18db966aa1b3014e3990fc5e58b0d4cf061ea5502d8b9ac7",
+    "PNG/mark_nature/branch--2x2.png": "552a210cd82aeb52bcc198d6aab7f678f64fd40cd8260bc074fa54317c7ba7ef",
+    "PNG/mark_nature/tent-2x2.png": "305f787849ec21d2032b2ef01e6909af46812cccd7500f1c308fd0107eaf99e3",
+    "PNG/mark_nature/Rock5-1x1.png": "8815fc1ac856e26e7a3b096c9c1d98778ee39d1e310a15520681dee27c1bbbab",
+    "PNG/mark_nature/flowers2-1x1.png": "32c1806147ee852a722751a3c52c5cdb8c8ea9e02528e45048d5dc0cb91eacdf",
+    "PNG/mark_nature/plant3-2x2.png": "8efa7623b27f49fc4035c5f43506e3c481e3a2ee3dc7c86e767a27c4235263d9",
+    "PNG/mark_nature/Bush2-1x1.png": "f6b0034ee26ad72dd4a12a2a7a02c6daf5215a6db79cc5c2e1605529ea85afae",
+    "PNG/mark_nature/lilypad2-1x1.png": "c020237cf0576dd6751d2e8fea896b7291dffe9a6b9a97e727064dc96624731d",
+    "PNG/mark_nature/Rock1-1x1.png": "29f1bb0388bf0640975118544fd063b5465ecff51282c22eeab2a861f8992612",
+    "PNG/mark_nature/Rock4-1x1.png": "8cd9844a3c3ad8ec6eff25d6f9dc8bf0a48476e57dd1edb1d3a466d2f7c2c509",
+    "PNG/mark_nature/Stump2-1x1.png": "a0aa66dbf0f7bc28ef58f1d1263ae300048500a3004ffb57955698286642d4ee",
+    "PNG/mark_nature/hole-2x2.png": "0286a2b7337eaedbcab88cf377b380bc1fdca3e1fb1cfc8dce4415bfaaa59b76",
+    "PNG/mark_nature/mushroom1-1x1.png": "1e60441db732a448303846b18f73a172944ab76c56cdf131f6f1d220f927b0b7",
+    "PNG/mark_nature/Rock-2x2.png": "a46a12b7e651e3e39787f2b014012d9284ad379a5425dc54e8ea7bc0edb3a27c",
+    "PNG/mark_nature/plant4-2x2.png": "216385b88571d3cb52ab01a5b74e8bfd09e0a19e0f38df17c3950e4d6ab86e43",
+    "PNG/mark_nature/Stump4-1x1.png": "997d397d3d4766a65eb27e21793198c2983ec7fa99695b00c5483d27583a6252",
+    "PNG/mark_nature/flowers1-1x1.png": "3056894a151ab90125d69c98af2f071bcdbdf0f3eef6f28e5af1d3565285b6fb",
+    "PNG/mark_nature/BridgeHalf2-2x2.png": "96966388eac17fb25d701fdaa8d977b7f53a511c6ced6bdb20dea99e04e14487",
+    "PNG/mark_nature/lilypad-1x1.png": "f3950a9fae820069422540d8848b37e3be3f4f9326999f36e556e90cf19b06df",
+    "PNG/mark_nature/BridgeEnd-2x2.png": "d7cb52a5ffeee99dac4644122c0e4d60f3cdde4e4b789cf201dde87c0f0a08a0",
+    "PNG/mark_nature/deepcrack-4x4.png": "2e0f207e54edde2cb6650150754d4c89e42e2b7a3acd9927051852af75e0b6f2",
+    "PNG/mark_nature/Teepee-2x2.png": "276569bb84c8b6e06390be30f519bce09d264d95239c42a727f50e40d0970432",
+    "PNG/mark_nature/Rock3-1x1.png": "ef11993b01db400748bde5a0f1064411e3587877433f15c409ece48ecc1a8483",
+    "PNG/mark_nature/Stump-1x1.png": "656862f1de276a9b7e5a0b8b0194645ad6a7e7b4d040c44e386ecbe4d95bb50e",
+    "PNG/mark_dungeon/hay1x1.png": "66ba5bc0aab78c1c8295afaee0b0e60902740a01a4956d7c3e7bdec4798ea101",
+    "PNG/mark_dungeon/tableCircleRough1x1.png": "4636f0617d39a82e23f4d10a7f4b3e8c3597c142b3d5d722f8f636aece858a2a",
+    "PNG/mark_dungeon/toilet1x1.png": "512fd54800b8959dcf28796fb8c5c6b64b92218edff710ade71a4b322009f6b9",
+    "PNG/mark_dungeon/arrow1x1.png": "84a52a4c7f3f4218bb035c9c72badad7fc9c0f9546df6509c06a7b1849aed6e3",
+    "PNG/mark_dungeon/treasurepile2x2.png": "9ce05894d0a477f9d891278d7102da4d434313c6be3e557ae10e578cae01d6d2",
+    "PNG/mark_dungeon/beddouble2x2.png": "1eac8e4a1528c743ad124695e38a02da41315d29f40266490eb245e0fd9e2e50",
+    "PNG/mark_dungeon/campfiretwo1x1.png": "1f7084d5e8c170a93a5a9b9a019e47a7e174f5f6d3d9e11bc8e632f577aeba4a",
+    "PNG/mark_dungeon/campfire1x1.png": "2981ff8f02b472e70e42c1d42ee8bfb1cc23a7507fea3f7a01040eb4b0b19718",
+    "PNG/mark_dungeon/sacktwo1x1.png": "433b92a24392cfbf89360cec85b2d1794c9a0d3e9523d980ba85ebf567220c90",
+    "PNG/mark_dungeon/bedtwodouble2x2.png": "7682212757f9c80fb1a85408b16e925f2c9b49a09a3a25ef4c41aa7970265d9a",
+    "PNG/mark_dungeon/paper1x1.png": "5761f2e98b82f3f8712c5c9676690aa56e0af6f4701581dcb28d7dbf77a1d25a",
+    "PNG/mark_dungeon/sack1x1.png": "3ec10b265549a1164096ad7edc88d41e4d6bf740946e25117de6af95b2df1d1f",
+    "PNG/mark_dungeon/dresser1x1.png": "b187859e1ccec1c41a4b589adfa3987770c340bb56f7d8d02125608fd5da5841",
+    "PNG/mark_dungeon/window1x1.png": "1f19663f3267540fe40056d32887982fbeb7abbcb71fbadee1b5c031cf405939",
+    "PNG/mark_dungeon/crate1x1.png": "62920de988807fc6441522c9fc537a52b59e9290c2a0959c03167b1f13b3bcce",
+    "PNG/mark_dungeon/bookcase1x1.png": "0f8a875928f1c2dac24e0b78cc379013e19fafa5382603032075716ac120fa2c",
+    "PNG/mark_dungeon/shelf1x1.png": "a459c378d1068c0dd8d9600b46d24851b094e75469a5fcfe664ca59e9bbeb3c5",
+    "PNG/mark_dungeon/potplant1x1.png": "4971f43daa8db98c0bef02637fc8d9e2446a0bf5172d511804ea98b4afa374ab",
+    "PNG/mark_dungeon/book1x1.png": "0b008583770881d6e939ec69e8ed2b56fca7d860992a8cef4be047ea7cc62443",
+    "PNG/mark_dungeon/table1x1.png": "873475eb97f15899f8f3073e86a4c3f80b9ccbeb2ce828cda6e6e4fd2a471479",
+    "PNG/mark_dungeon/chesttwo1x1.png": "4c7d3e9cff7644a7118c52d8fcfcbe1d72f15d076a43c02b929d0371d13ea033",
+    "PNG/mark_dungeon/tableRough1x1.png": "03885afc3fd5ac6ac0dcb8435b5a8e076bee3bcf1ddb19988bc738d2eaed9a74",
+    "PNG/mark_dungeon/chest1x1.png": "849b4a29ab8e51db8fda6d83970dd31b2467a025cb1ae1c4e57287e09eb38505",
+    "PNG/mark_dungeon/booktwo1x1.png": "d16e3027f3464fc14e66938261ac1dad9d28b286bde7a2b9f77912cee8095c05",
+    "PNG/mark_dungeon/table1x2-rough.png": "d8b5ea8c9e791e586ad6920530ea3730d1aa0523cb9d052b99188fe3bb27149d",
+    "PNG/mark_dungeon/doortransparentflip.1x1.png": "81dc4efbac513f5c12925f248af74672163c0a335a9887cf862075fbfb689856",
+    "PNG/mark_dungeon/Pitcircle1x1.png": "ed68b61e39a78af711614f2ace9c27e39a9d8ea1016dc1b753853e97ab2d936b",
+    "PNG/mark_dungeon/bath1x2.png": "1ceca0ba17d2e17b1996f94e1902e420b1d01ccf71728bba017c869c99de695b",
+    "PNG/mark_dungeon/doorflip1x1.png": "2558fe225c2669ae50ffc9121ada8c2c2352fde09f81c83af49d1ec5f1b97898",
+    "PNG/mark_dungeon/fire.png": "d73c9413a1a186008cabe2c054b45052eff6140127efee2c5ce957ae067bd9e3",
+    "PNG/mark_dungeon/opencrate1x1.png": "5a361cec3801f91ae21554afbd504cc4b4f3289215121eab0df5e25a3165c745",
+    "PNG/mark_dungeon/paper-pile1x1.png": "0ce06a0332a7da6609c736f1140f304c8a2db3cdf0f8870fbe6e1358fc8ee083",
+    "PNG/mark_dungeon/pot1x1.png": "8b84de02aa1467db9e6be601b3cf5e26cf666fa786f4c36dd124b0f9acf557aa",
+    "PNG/mark_dungeon/barreltwo1x1.png": "fbdd9ea7037391bdbd75bffad830f1b688e6649e9ddfabf0a2017d0e93e06052",
+    "PNG/mark_dungeon/bed1x2.png": "c3b7531eafba9dcaed8ab03f5d6acd62eb757255ab6e9d5f98aa33be1b64de7f",
+    "PNG/mark_dungeon/bedtwo1x2.png": "8bd8d93614232b454b28bad5c7e202535f61e892027bdfde597cf81ad0d393d4",
+    "PNG/mark_dungeon/Pit1x1.png": "d66e4fc8b895e4d4704d5d68f7cd1d4e839d200b7be8a4e77b675a9c5f20ca98",
+    "PNG/mark_dungeon/Chair1x1.png": "11af898c4d2fd6165cd841dff321e87f9880c8d712ffd210b9fb47765a7f457f",
+    "PNG/mark_dungeon/doortransparent1x1.png": "70120ebefd7ab67d1515b0d7c44eb8841bd4e0d8bcdc486e716577aa50f44035",
+    "PNG/mark_dungeon/treasurepile1x1.png": "c69b1c885c6e81f0102b49938b190a7a79dafbfeb79ef26e420c7fe0e148e6b4",
+    "PNG/mark_dungeon/cratetwo1x1.png": "fbec2aacd96e9356d0e577a6c0f6bfe863e03ffd3185aada01dc7fd634543ddf",
+    "PNG/mark_dungeon/hay2x2.png": "5999c38cd80d994edac3afbe80597064efd436366ac101a4fac265059c097791",
+    "PNG/mark_dungeon/stairs1x1.png": "a0ba1c2868f3b88d092d6a6b8fc0d86043b01a6d7720f2d1f031a575943209cf",
+    "PNG/mark_dungeon/table1x2.png": "a0ebc03d1630f1a0a14aeb676e31878203751699011eee4633a6a8c1cbfb97cb",
+    "PNG/mark_dungeon/barrel1x1.png": "b1224a94b79c9ba35921b3f478dfca26d6ec67371800bcbbab14ef6eb31b3a33",
+    "PNG/mark_dungeon/potplanttwo1x1.png": "565dd5953a9307e16bccd91e14b63d3b44129ac0af8edaf30dba85c3c7cfb41e",
+    "PNG/mark_dungeon/door1x1.png": "e9412f1a875b776ce08e909cc791c497105c72aabc2c3c55f922c93607c6606e",
+    "PNG/mark_dungeon/windowtwo1x1.png": "eaf6b07b23133aab7772fc30bd62ba1d8e3f4de45fec538e80ae1c655ae855e2",
+    "PNG/mark_dungeon/tableCircleRough2x2.png": "b57dd087f47bec40478d8529760f2e3d0243a456956e626732ea5e9591620974",
+    "PNG/mark_dungeon/TableCircle1x1.png": "a0d1476bb094d838e0b9bbc7f161a8087d2d01d9cf77f7d03dd76b0b34a77f8c"
+  }
+}

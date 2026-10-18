@@ -1,0 +1,1661 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "PSX",
+  "items": [
+    {
+      "id": "item_PSX_40d240db565835111365",
+      "name": "Amulet of dinosaur feathers (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Amulet of dinosaur feathers (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_2ea1b4c5dc4ff76cfc12",
+      "name": "Bejeweled ivory drinking horn with gold inlay (Brazen Coalition)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Bejeweled ivory drinking horn with gold inlay (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_388c5a7f11f85682b632",
+      "name": "Bronze spyglass (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Bronze spyglass (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_df1adf73dadfbb21f004",
+      "name": "Carved jade statuette (River Heralds)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Carved jade statuette (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_bbb7d19f63206bbc1516",
+      "name": "Ceremonial silver dagger with gold pommel and black pearl (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Ceremonial silver dagger with gold pommel and black pearl (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_1c7195e1e5e8cde00ee3",
+      "name": "Cloth-of-gold vestments (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Cloth-of-gold vestments (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_be0c9ada043fc4cf11f9",
+      "name": "Copper stein with silver filigree (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Copper stein with silver filigree (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_a869abe5ae514f90b1b1",
+      "name": "Eye patch with a mock eye set in blue sapphire and moonstone (Brazen Coalition)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Eye patch with a mock eye set in blue sapphire and moonstone (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5aa2706451e1fafe1faf",
+      "name": "Feathered mantle with emerald clasp (Sun Empire)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Feathered mantle with emerald clasp (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_3b7d6ae9d59acb9ddd7d",
+      "name": "Fine gold chain with fire opals (Legion of Dusk)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Fine gold chain with fire opals (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_db6837cd2624572868d2",
+      "name": "Fine robe with dinosaur feathers and silver embroidery (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Fine robe with dinosaur feathers and silver embroidery (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_738c990d809fef7e41d2",
+      "name": "Fine steel rapier with gold filigree hilt (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Fine steel rapier with gold filigree hilt (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_937ffe2e473b8932857f",
+      "name": "Finely articulated jade glove (River Heralds)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Finely articulated jade glove (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_0920d65aae0daf4143b0",
+      "name": "Gold basin with rubies (Legion of Dusk)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold basin with rubies (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b74a9c8c3087b5bf541d",
+      "name": "Gold chalice (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold chalice (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_6bdf537061987b8d072d",
+      "name": "Gold chalice set with emeralds (Legion of Dusk)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold chalice set with emeralds (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_fbef39d6d13b644cb446",
+      "name": "Gold jewelry box with platinum filigree (Brazen Coalition)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold jewelry box with platinum filigree (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_402b1cfb04367bd8847b",
+      "name": "Gold locket with a painted portrait inside (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold locket with a painted portrait inside (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5086ec34c7f7e72b8fac",
+      "name": "Gold music box (Brazen Coalition)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold music box (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_ccd3aa0e7aaaec68b89c",
+      "name": "Gold pendant with black onyx (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold pendant with black onyx (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_28b506f36e656319af4d",
+      "name": "Gold ring with turquoise (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold ring with turquoise (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_4fc3ecad91b613e1dbd7",
+      "name": "Gold-plated ceremonial helmet and pauldrons (Legion of Dusk)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold-plated ceremonial helmet and pauldrons (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_1c37bfa01e588dceca85",
+      "name": "Gold-plated sextant with topaz (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Gold-plated sextant with topaz (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5a199ed617a0528c3bd1",
+      "name": "Jade bowl (River Heralds)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Jade bowl (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_c91abd86ebd948d46ad6",
+      "name": "Jade breastplate (River Heralds)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Jade breastplate (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_d1902c3b002fa3ddd3ea",
+      "name": "Jade headpiece (River Heralds)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Jade headpiece (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_ede0abcdf5576dab1007",
+      "name": "Jade sword with amber (River Heralds)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Jade sword with amber (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_16ea3e5f91b49e67124d",
+      "name": "Jade totem with diamond eyes (River Heralds)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Jade totem with diamond eyes (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_9dce5fef6e698d187396",
+      "name": "Jeweled anklet (Brazen Coalition)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Jeweled anklet (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_4995b5ab98236d21fedd",
+      "name": "Large gold bracelet (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Large gold bracelet (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_44a75a2988015aac0b1a",
+      "name": "Large jade totem (River Heralds)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Large jade totem (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_ba355bcc8701ed4fe53f",
+      "name": "Large well-made tapestry (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Large well-made tapestry (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_e778ec960ccce2e8f3f1",
+      "name": "Lute crafted of exotic wood with mother-of-pearl inlay and zircon gems (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_8b5387df142585a5e51f",
+        "name": "Lute",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "value": 75000,
+        "weight": 2
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lute crafted of exotic wood with mother-of-pearl inlay and zircon gems (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nWeight: 2 lb.\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_400e92ab52dcd326fbc8",
+      "name": "Marble font with gold inlay (Legion of Dusk)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Marble font with gold inlay (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b42d2e6fa008f9d6fe2d",
+      "name": "Masterpiece painting in mahogany frame with gold inlay (Legion of Dusk)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Masterpiece painting in mahogany frame with gold inlay (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_21a04029dda368bb021f",
+      "name": "Necklace of electrum medallions with red and blue tourmalines (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Necklace of electrum medallions with red and blue tourmalines (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_bc47336ebac0a77accd7",
+      "name": "Necklace of jade and pink pearls (River Heralds)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Necklace of jade and pink pearls (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_4bfa6faf6597d6d3a534",
+      "name": "Pair of engraved bone dice (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Pair of engraved bone dice (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_24dd0110a966452d4fcd",
+      "name": "Pewter mug with green spinels (Brazen Coalition)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Pewter mug with green spinels (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_5acfb0b1370927f82818",
+      "name": "Platinum headdress with topaz sun symbol (Sun Empire)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 250000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Platinum headdress with topaz sun symbol (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 250000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b50e80ce8f30af2cb93d",
+      "name": "Platinum ring with yellow sapphire (Sun Empire)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Platinum ring with yellow sapphire (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_b9a22054615ea7ebf02d",
+      "name": "Platinum staff topped with amber (Sun Empire)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Platinum staff topped with amber (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_7ad3b305982e09643afe",
+      "name": "Silver headdress with amber and red-coral feathers (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Silver headdress with amber and red-coral feathers (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_1824c6b11ace93afa8a1",
+      "name": "Silver medallion (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Silver medallion (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_d486883f0e2571208a91",
+      "name": "Silver necklace with an amber pendant (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 25000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Silver necklace with an amber pendant (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 25000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_9dbf4e8972ccccc7e587",
+      "name": "Silver shoulder piece with amber and garnet (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 75000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Silver shoulder piece with amber and garnet (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 75000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_fbc16586c4ce99890d70",
+      "name": "Sun amulet on a beaded chain (Sun Empire)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Sun amulet on a beaded chain (Sun Empire)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_868c5f278ef04495d969",
+      "name": "Tiny jade figurine (River Heralds)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Tiny jade figurine (River Heralds)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_489b77289ee9325cda43",
+      "name": "Treasure chest crafted of exotic wood with gold fittings and opals (Brazen Coalition)",
+      "source": "PSX",
+      "page": 25,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 750000
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Treasure chest crafted of exotic wood with gold fittings and opals (Brazen Coalition)\nType: Treasure (Art Object)\nRarity: none\nValue: 750000 cp",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PSX_786913ded4c63a77e04e",
+      "name": "Velvet doublet with gold buttons (Legion of Dusk)",
+      "source": "PSX",
+      "page": 24,
+      "recordKind": "item",
+      "type": {
+        "name": "Treasure (Art Object)",
+        "source": "DMG",
+        "description": "",
+        "code": "$A"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Velvet doublet with gold buttons (Legion of Dusk)\nType: Treasure (Art Object)\nRarity: none\nValue: 2500 cp",
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "source": "VGM",
+  "items": [
+    {
+      "id": "item_VGM_2b94efd6a9b0b0a08272",
+      "name": "Flensing Claws (Huge)",
+      "type": "Other",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_6c37c9150cd2846ae6b8",
+      "name": "Flensing Claws (Large)",
+      "type": "Other",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_c746a215028e7b970941",
+      "name": "Flensing Claws (Medium)",
+      "type": "Other",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_3a9a0fc46d73643fd976",
+      "name": "Flensing Claws (Small)",
+      "type": "Other",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_7c4ce4c959429fd25dfb",
+      "name": "Mind Blade Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_2e1c204c21241275258a",
+      "name": "Mind Blade Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_868a316be954f14c5bf9",
+      "name": "Mind Blade Longsword",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_d6aec0a016f9f1e6a8ba",
+      "name": "Mind Blade Rapier",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_dab21054276e5aaaecad",
+      "name": "Mind Blade Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_94d15b07179f65952434",
+      "name": "Mind Blade Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_f72c50d05d18ebe3dfb7",
+      "name": "Mind Carapace Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_5ac423fa0fc39897cd63",
+      "name": "Mind Carapace Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_402235ef9425f3e5f9c3",
+      "name": "Mind Carapace Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_57c1b962a1947e2483ee",
+      "name": "Mind Carapace Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_3153c270e2f0167d9826",
+      "name": "Mind Lash",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_6bf659e543ac208e3fbe",
+      "name": "Shield of Far Sight",
+      "type": "Shield",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VGM_1341f3e38e7a62f442ff",
+      "name": "Survival Mantle",
+      "type": "Medium Armor",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

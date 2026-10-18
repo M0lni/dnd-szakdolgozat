@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "TftYP",
+  "groups": [
+    {
+      "id": "group_TftYP_5c15e4e02efb6ad674c0",
+      "name": "Potion of Mind Control",
+      "source": "TftYP",
+      "page": 229,
+      "recordKind": "group",
+      "type": {
+        "name": "Potion",
+        "source": "PHB",
+        "description": "",
+        "code": "P"
+      },
+      "rarity": "varies",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Potion of Mind Control\nType: Potion\nRarity: varies\n\nGroup members\n\nPotion of Mind Control (beast)\nType: Potion\nRarity: rare\n\nWhen you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.\n\nA potion of mind control produces the effect of a dominate beast spell. If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time.\n\nPotion of Mind Control (humanoid)\nType: Potion\nRarity: rare\n\nWhen you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.\n\nA potion of mind control produces the effect of a dominate person spell. If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time.\n\nPotion of Mind Control (monster)\nType: Potion\nRarity: very rare\n\nWhen you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.\n\nA potion of mind control produces the effect of a dominate monster spell. If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time.",
+      "textFullyResolved": true,
+      "members": [
+        {
+          "id": "item_TftYP_b02125302d38df3432f5",
+          "name": "Potion of Mind Control (beast)",
+          "source": "TftYP",
+          "recordKind": "item",
+          "description": "Potion of Mind Control (beast)\nType: Potion\nRarity: rare\n\nWhen you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.\n\nA potion of mind control produces the effect of a dominate beast spell. If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_TftYP_9c0129683f128d2aebae",
+          "name": "Potion of Mind Control (humanoid)",
+          "source": "TftYP",
+          "recordKind": "item",
+          "description": "Potion of Mind Control (humanoid)\nType: Potion\nRarity: rare\n\nWhen you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.\n\nA potion of mind control produces the effect of a dominate person spell. If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time.",
+          "textFullyResolved": true
+        },
+        {
+          "id": "item_TftYP_2fbd5642228e4c65a541",
+          "name": "Potion of Mind Control (monster)",
+          "source": "TftYP",
+          "recordKind": "item",
+          "description": "Potion of Mind Control (monster)\nType: Potion\nRarity: very rare\n\nWhen you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.\n\nA potion of mind control produces the effect of a dominate monster spell. If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time.",
+          "textFullyResolved": true
+        }
+      ]
+    }
+  ]
+}

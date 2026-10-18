@@ -1,0 +1,725 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "nrh-tcmc",
+  "sourceCode": "NRH-TCMC",
+  "monsterCount": 2,
+  "monsters": [
+    {
+      "id": "mr-honeycutt-nrh-tcmc",
+      "name": "Mr. Honeycutt",
+      "source": "nrh-tcmc",
+      "sourceCode": "NRH-TCMC",
+      "schemaVersion": "2.0.0",
+      "page": 10,
+      "hp": {
+        "average": 33,
+        "formula": "6d8 + 6",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 15,
+        "con": 12,
+        "int": 11,
+        "wis": 10,
+        "cha": 8
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human, shapechanger)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human",
+          "shapechanger"
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft. (rat form only)"
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common (can't speak in rat form)"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+2",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-TCMC/Mr. Honeycutt.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [
+        "Lycanthropes"
+      ],
+      "otherSources": [
+        {
+          "source": "NRH-AVitW",
+          "page": 9
+        },
+        {
+          "source": "NRH-ASS",
+          "page": 9
+        },
+        {
+          "source": "NRH-CoI",
+          "page": 10
+        },
+        {
+          "source": "NRH-TLT",
+          "page": 9
+        },
+        {
+          "source": "NRH-AWoL",
+          "page": 7
+        },
+        {
+          "source": "NRH-AT",
+          "page": 12
+        }
+      ],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Shapechanger",
+          "entries": [
+            "Mr. Honeycutt can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+          ],
+          "entryBlocks": [
+            "Mr. Honeycutt can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+          ]
+        },
+        {
+          "name": "Keen Smell",
+          "entries": [
+            "Mr. Honeycutt has advantage on Wisdom (Perception) checks that rely on smell."
+          ],
+          "entryBlocks": [
+            "Mr. Honeycutt has advantage on Wisdom (Perception) checks that rely on smell."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack (Humanoid or Hybrid Form Only)",
+          "entries": [
+            "Mr. Honeycutt makes two attacks, only one of which can be a bite."
+          ],
+          "entryBlocks": [
+            "Mr. Honeycutt makes two attacks, only one of which can be a bite."
+          ]
+        },
+        {
+          "name": "Bite (Rat or Hybrid Form Only)",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a humanoid, it must succeed on a DC 11 Constitution saving throw or be cursed with wererat lycanthropy."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a humanoid, it must succeed on a DC 11 Constitution saving throw or be cursed with wererat lycanthropy."
+          ]
+        },
+        {
+          "name": "Shortsword (Humanoid or Hybrid Form Only)",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Hand Crossbow (Humanoid or Hybrid Form Only)",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          {
+            "immune": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks that aren't silvered",
+            "cond": true
+          }
+        ],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [
+        "bludgeoning; piercing; slashing from nonmagical attacks that aren't silvered"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Mr. Honeycutt",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "NRH-TCMC",
+        "page": 10,
+        "otherSources": [
+          {
+            "source": "NRH-AVitW",
+            "page": 9
+          },
+          {
+            "source": "NRH-ASS",
+            "page": 9
+          },
+          {
+            "source": "NRH-CoI",
+            "page": 10
+          },
+          {
+            "source": "NRH-TLT",
+            "page": 9
+          },
+          {
+            "source": "NRH-AWoL",
+            "page": 7
+          },
+          {
+            "source": "NRH-AT",
+            "page": 12
+          }
+        ],
+        "referenceSources": [
+          "NRH-ASS",
+          "NRH-AVitW",
+          "NRH-AWoL",
+          "NRH-CoI",
+          "NRH-TLT"
+        ],
+        "tokenCustom": true,
+        "hasToken": true,
+        "group": [
+          "Lycanthropes"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human",
+            "shapechanger"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 33,
+          "formula": "6d8 + 6"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 15,
+        "con": 12,
+        "int": 11,
+        "wis": 10,
+        "cha": 8,
+        "skill": {
+          "perception": "+2",
+          "stealth": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft. (rat form only)"
+        ],
+        "passive": 12,
+        "immune": [
+          {
+            "immune": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks that aren't silvered",
+            "cond": true
+          }
+        ],
+        "languages": [
+          "Common (can't speak in rat form)"
+        ],
+        "cr": "2",
+        "trait": [
+          {
+            "name": "Shapechanger",
+            "entries": [
+              "Mr. Honeycutt can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+            ]
+          },
+          {
+            "name": "Keen Smell",
+            "entries": [
+              "Mr. Honeycutt has advantage on Wisdom (Perception) checks that rely on smell."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack (Humanoid or Hybrid Form Only)",
+            "entries": [
+              "Mr. Honeycutt makes two attacks, only one of which can be a bite."
+            ]
+          },
+          {
+            "name": "Bite (Rat or Hybrid Form Only)",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a humanoid, it must succeed on a DC 11 Constitution saving throw or be cursed with wererat lycanthropy."
+            ]
+          },
+          {
+            "name": "Shortsword (Humanoid or Hybrid Form Only)",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Hand Crossbow (Humanoid or Hybrid Form Only)",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "hand crossbow|phb",
+          "shortsword|phb"
+        ],
+        "traitTags": [
+          "Keen Senses",
+          "Shapechanger"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "CS"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "CUR",
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Mr. Honeycutt\n\nMedium humanoid (human, shapechanger), Lawful Evil\n\nAC: 12\n\nHP: 33 (6d8 + 6)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 15 | CON: 12 | INT: 11 | WIS: 10 | CHA: 8\n\nSkills: perception +2, stealth +4\n\nDamage Immunities: bludgeoning; piercing; slashing from nonmagical attacks that aren't silvered\n\nSenses: darkvision 60 ft. (rat form only)\n\nPassive Perception: 12\n\nLanguages: Common (can't speak in rat form)\n\nChallenge: 2\n\nTraits\n\nShapechanger\nMr. Honeycutt can use its action to polymorph into a rat-humanoid hybrid or into a giant rat, or back into its true form, which is humanoid. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.\n\nKeen Smell\nMr. Honeycutt has advantage on Wisdom (Perception) checks that rely on smell.\n\nActions\n\nMultiattack (Humanoid or Hybrid Form Only)\nMr. Honeycutt makes two attacks, only one of which can be a bite.\n\nBite (Rat or Hybrid Form Only)\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a humanoid, it must succeed on a DC 11 Constitution saving throw or be cursed with wererat lycanthropy.\n\nShortsword (Humanoid or Hybrid Form Only)\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nHand Crossbow (Humanoid or Hybrid Form Only)\nRanged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Player Characters as Lycanthropes",
+          "source": "MM",
+          "displayText": "lycanthropy"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 2",
+          "displayText": "1d4 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "slurmy-nrh-tcmc",
+      "name": "Slurmy",
+      "source": "nrh-tcmc",
+      "sourceCode": "NRH-TCMC",
+      "schemaVersion": "2.0.0",
+      "page": 10,
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (natural armor)"
+        }
+      ],
+      "acText": "14 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 8,
+        "dex": 14,
+        "con": 12,
+        "int": 8,
+        "wis": 14,
+        "cha": 8
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (goblinoid)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "goblinoid"
+        ]
+      },
+      "cr": "1/8",
+      "crDetails": "1/8",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-TCMC/Slurmy.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Nimble Escape",
+          "entries": [
+            "Slurmy can take the Disengage or Hide action as a bonus action on each of their turns."
+          ],
+          "entryBlocks": [
+            "Slurmy can take the Disengage or Hide action as a bonus action on each of their turns."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Slurmy",
+        "isNamedCreature": true,
+        "source": "NRH-TCMC",
+        "page": 10,
+        "size": [
+          "S"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "goblinoid"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 11,
+          "formula": "2d8 + 2"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 8,
+        "dex": 14,
+        "con": 12,
+        "int": 8,
+        "wis": 14,
+        "cha": 8,
+        "skill": {
+          "perception": "+4"
+        },
+        "passive": 12,
+        "languages": [
+          "Common"
+        ],
+        "cr": "1/8",
+        "trait": [
+          {
+            "name": "Nimble Escape",
+            "entries": [
+              "Slurmy can take the Disengage or Hide action as a bonus action on each of their turns."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Claw",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "S"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Slurmy\n\nSmall humanoid (goblinoid), Neutral Evil\n\nAC: 14 (natural armor)\n\nHP: 11 (2d8 + 2)\n\nSpeed: walk 30 ft.\n\nSTR: 8 | DEX: 14 | CON: 12 | INT: 8 | WIS: 14 | CHA: 8\n\nSkills: perception +4\n\nPassive Perception: 12\n\nLanguages: Common\n\nChallenge: 1/8\n\nTraits\n\nNimble Escape\nSlurmy can take the Disengage or Hide action as a bonus action on each of their turns.\n\nActions\n\nClaw\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": null,
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": null,
+          "displayText": "Hide"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

@@ -1,0 +1,3711 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "lr",
+  "sourceCode": "LR",
+  "monsterCount": 6,
+  "monsters": [
+    {
+      "id": "amble-lr",
+      "name": "Amble",
+      "source": "lr",
+      "sourceCode": "LR",
+      "schemaVersion": "2.0.0",
+      "page": 15,
+      "hp": {
+        "average": 90,
+        "formula": "12d8 + 36",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "natural armor",
+          "ring of protection"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor",
+            "ring of protection"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (natural armor, ring of protection)"
+        }
+      ],
+      "acText": "18 (natural armor, ring of protection)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 10,
+        "con": 16,
+        "int": 10,
+        "wis": 18,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Good",
+      "alignmentOptions": [
+        "L",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (tortle)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "tortle"
+        ]
+      },
+      "cr": "10",
+      "crDetails": "10",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 18,
+      "passiveText": "18",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Aquan",
+          "Common",
+          "Druidic"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "animal handling": "+8",
+        "insight": "+8",
+        "medicine": "+8",
+        "perception": "+8",
+        "survival": "+8"
+      },
+      "skillOptions": [],
+      "save": {
+        "str": "+6",
+        "dex": "+4",
+        "con": "+7",
+        "int": "+4",
+        "wis": "+8",
+        "cha": "+6"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Amble is a 12th-level spellcaster. Their spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). Amble has the following druid spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "guidance",
+                "mending",
+                "shape water",
+                "shillelagh"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "absorb elements",
+                "cure wounds",
+                "entangle",
+                "speak with animals"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "darkvision",
+                "hold person",
+                "lesser restoration",
+                "moonbeam"
+              ]
+            },
+            "3": {
+              "slots": 3,
+              "spells": [
+                "conjure animals",
+                "dispel magic",
+                "water breathing"
+              ]
+            },
+            "4": {
+              "slots": 3,
+              "spells": [
+                "charm monster",
+                "freedom of movement"
+              ]
+            },
+            "5": {
+              "slots": 2,
+              "spells": [
+                "greater restoration",
+                "mass cure wounds"
+              ]
+            },
+            "6": {
+              "slots": 1,
+              "spells": [
+                "conjure fey"
+              ]
+            }
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nAmble is a 12th-level spellcaster. Their spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). Amble has the following druid spells prepared:\n\nCantrips (at will): guidance, mending, shape water, shillelagh\n\nLevel 1 (4 slots): absorb elements, cure wounds, entangle, speak with animals\n\nLevel 2 (3 slots): darkvision, hold person, lesser restoration, moonbeam\n\nLevel 3 (3 slots): conjure animals, dispel magic, water breathing\n\nLevel 4 (3 slots): charm monster, freedom of movement\n\nLevel 5 (2 slots): greater restoration, mass cure wounds\n\nLevel 6 (1 slot): conjure fey",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LR/Amble.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Hearth of Moonlight and Shadow",
+          "entries": [
+            "At the start of a short or long rest, Amble can touch a point in space, and an invisible, 30-foot-radius sphere of magic appears, centered on that point. Total cover blocks the sphere.\n\nWhile within the sphere, Amble and their allies gain a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames in the sphere isn't visible outside it.\n\nThe sphere vanishes at the end of the rest or when Amble leaves the sphere."
+          ],
+          "entryBlocks": [
+            "At the start of a short or long rest, Amble can touch a point in space, and an invisible, 30-foot-radius sphere of magic appears, centered on that point. Total cover blocks the sphere.",
+            "While within the sphere, Amble and their allies gain a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames in the sphere isn't visible outside it.",
+            "The sphere vanishes at the end of the rest or when Amble leaves the sphere."
+          ]
+        },
+        {
+          "name": "Hold Breath",
+          "entries": [
+            "Amble can hold their breath for up to 1 hour at a time."
+          ],
+          "entryBlocks": [
+            "Amble can hold their breath for up to 1 hour at a time."
+          ]
+        },
+        {
+          "name": "Balm of the Summer Court (12d6)",
+          "entries": [
+            "(As a Bonus Action) Amble can choose one creature they can see within 120 feet of them and spend up to 6d6 of their die pool. Roll the spent dice and add them together. The target regains a number of hit points equal to the total. The target also gains 1 temporary hit point per die spent. Amble regains all expended dice when they finish a long rest."
+          ],
+          "entryBlocks": [
+            "(As a Bonus Action) Amble can choose one creature they can see within 120 feet of them and spend up to 6d6 of their die pool. Roll the spent dice and add them together. The target regains a number of hit points equal to the total. The target also gains 1 temporary hit point per die spent. Amble regains all expended dice when they finish a long rest."
+          ]
+        },
+        {
+          "name": "Hidden Paths (4/Day)",
+          "entries": [
+            "(As a Bonus Action) Amble may teleport up to 60 feet to an unoccupied space they can see."
+          ],
+          "entryBlocks": [
+            "(As a Bonus Action) Amble may teleport up to 60 feet to an unoccupied space they can see."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Change Shape (2/Day)",
+          "entries": [
+            "Amble magically polymorphs into a beast with a challenge rating of 1 or less, and can remain in this form for up to 6 hours. Amble's equipment melds with their new form. Amble reverts to their true form if they die or fall unconscious. Amble can revert to their true form using a bonus action on their turn.\n\nAmble's game statistics are replaced by the statistics of the beast, but they retain their alignment, personality, and Intelligence, Wisdom, and Charisma scores. Amble also retains all their skill and saving throw proficiencies, in addition to gaining those of the creature. If the creature has the same proficiency as Amble and the bonus in its stat block is higher, use the creature's bonus instead of Amble's.\n\nWhen Amble transforms, they assume the beast's hit points and Hit Dice. When Amble reverts to their normal form, they return to the number of hit points they had before they transformed. However, if Amble reverts as a result of dropping to 0 hit points, any excess damage carries over their normal form.\n\nAmble can't cast spells, and their ability to speak or take any action that requires hands is limited to the capabilities of their beast form. Transforming doesn't break Amble's concentration on a spell they've already cast however, or prevent them from taking actions that are part of a spell."
+          ],
+          "entryBlocks": [
+            "Amble magically polymorphs into a beast with a challenge rating of 1 or less, and can remain in this form for up to 6 hours. Amble's equipment melds with their new form. Amble reverts to their true form if they die or fall unconscious. Amble can revert to their true form using a bonus action on their turn.",
+            "Amble's game statistics are replaced by the statistics of the beast, but they retain their alignment, personality, and Intelligence, Wisdom, and Charisma scores. Amble also retains all their skill and saving throw proficiencies, in addition to gaining those of the creature. If the creature has the same proficiency as Amble and the bonus in its stat block is higher, use the creature's bonus instead of Amble's.",
+            "When Amble transforms, they assume the beast's hit points and Hit Dice. When Amble reverts to their normal form, they return to the number of hit points they had before they transformed. However, if Amble reverts as a result of dropping to 0 hit points, any excess damage carries over their normal form.",
+            "Amble can't cast spells, and their ability to speak or take any action that requires hands is limited to the capabilities of their beast form. Transforming doesn't break Amble's concentration on a spell they've already cast however, or prevent them from taking actions that are part of a spell."
+          ]
+        },
+        {
+          "name": "Claws",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage."
+          ]
+        },
+        {
+          "name": "Club",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit (+8 to hit with shillelagh), reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage with shillelagh."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit (+8 to hit with shillelagh), reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage with shillelagh."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Amble",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LR",
+        "page": 15,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "tortle"
+          ]
+        },
+        "alignment": [
+          "L",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "natural armor",
+              "ring of protection"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 90,
+          "formula": "12d8 + 36"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 14,
+        "dex": 10,
+        "con": 16,
+        "int": 10,
+        "wis": 18,
+        "cha": 14,
+        "save": {
+          "str": "+6",
+          "dex": "+4",
+          "con": "+7",
+          "int": "+4",
+          "wis": "+8",
+          "cha": "+6"
+        },
+        "skill": {
+          "animal handling": "+8",
+          "insight": "+8",
+          "medicine": "+8",
+          "perception": "+8",
+          "survival": "+8"
+        },
+        "passive": 18,
+        "languages": [
+          "Aquan",
+          "Common",
+          "Druidic"
+        ],
+        "cr": "10",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Amble is a 12th-level spellcaster. Their spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). Amble has the following druid spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "guidance",
+                  "mending",
+                  "shape water",
+                  "shillelagh"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "absorb elements",
+                  "cure wounds",
+                  "entangle",
+                  "speak with animals"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "darkvision",
+                  "hold person",
+                  "lesser restoration",
+                  "moonbeam"
+                ]
+              },
+              "3": {
+                "slots": 3,
+                "spells": [
+                  "conjure animals",
+                  "dispel magic",
+                  "water breathing"
+                ]
+              },
+              "4": {
+                "slots": 3,
+                "spells": [
+                  "charm monster",
+                  "freedom of movement"
+                ]
+              },
+              "5": {
+                "slots": 2,
+                "spells": [
+                  "greater restoration",
+                  "mass cure wounds"
+                ]
+              },
+              "6": {
+                "slots": 1,
+                "spells": [
+                  "conjure fey"
+                ]
+              }
+            },
+            "ability": "wis"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Hearth of Moonlight and Shadow",
+            "entries": [
+              "At the start of a short or long rest, Amble can touch a point in space, and an invisible, 30-foot-radius sphere of magic appears, centered on that point. Total cover blocks the sphere.",
+              "While within the sphere, Amble and their allies gain a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames in the sphere isn't visible outside it.",
+              "The sphere vanishes at the end of the rest or when Amble leaves the sphere."
+            ]
+          },
+          {
+            "name": "Hold Breath",
+            "entries": [
+              "Amble can hold their breath for up to 1 hour at a time."
+            ]
+          },
+          {
+            "name": "Balm of the Summer Court (12d6)",
+            "entries": [
+              "(As a Bonus Action) Amble can choose one creature they can see within 120 feet of them and spend up to 6d6 of their die pool. Roll the spent dice and add them together. The target regains a number of hit points equal to the total. The target also gains 1 temporary hit point per die spent. Amble regains all expended dice when they finish a long rest."
+            ]
+          },
+          {
+            "name": "Hidden Paths (4/Day)",
+            "entries": [
+              "(As a Bonus Action) Amble may teleport up to 60 feet to an unoccupied space they can see."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Change Shape (2/Day)",
+            "entries": [
+              "Amble magically polymorphs into a beast with a challenge rating of 1 or less, and can remain in this form for up to 6 hours. Amble's equipment melds with their new form. Amble reverts to their true form if they die or fall unconscious. Amble can revert to their true form using a bonus action on their turn.",
+              "Amble's game statistics are replaced by the statistics of the beast, but they retain their alignment, personality, and Intelligence, Wisdom, and Charisma scores. Amble also retains all their skill and saving throw proficiencies, in addition to gaining those of the creature. If the creature has the same proficiency as Amble and the bonus in its stat block is higher, use the creature's bonus instead of Amble's.",
+              "When Amble transforms, they assume the beast's hit points and Hit Dice. When Amble reverts to their normal form, they return to the number of hit points they had before they transformed. However, if Amble reverts as a result of dropping to 0 hit points, any excess damage carries over their normal form.",
+              "Amble can't cast spells, and their ability to speak or take any action that requires hands is limited to the capabilities of their beast form. Transforming doesn't break Amble's concentration on a spell they've already cast however, or prevent them from taking actions that are part of a spell."
+            ]
+          },
+          {
+            "name": "Claws",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage."
+            ]
+          },
+          {
+            "name": "Club",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit (+8 to hit with shillelagh), reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage with shillelagh."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "club|phb"
+        ],
+        "traitTags": [
+          "Hold Breath"
+        ],
+        "actionTags": [
+          "Shapechanger"
+        ],
+        "languageTags": [
+          "AQ",
+          "C",
+          "DU"
+        ],
+        "damageTags": [
+          "B",
+          "S"
+        ],
+        "damageTagsSpell": [
+          "R"
+        ],
+        "spellcastingTags": [
+          "CD"
+        ],
+        "miscTags": [
+          "AOE",
+          "MLW",
+          "MW"
+        ],
+        "conditionInflictSpell": [
+          "charmed",
+          "paralyzed",
+          "restrained"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution",
+          "strength",
+          "wisdom"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Amble\n\nMedium humanoid (tortle), Lawful Good\n\nAC: 18 (natural armor, ring of protection)\n\nHP: 90 (12d8 + 36)\n\nSpeed: walk 30 ft.\n\nSTR: 14 | DEX: 10 | CON: 16 | INT: 10 | WIS: 18 | CHA: 14\n\nSaving Throws: str +6, dex +4, con +7, int +4, wis +8, cha +6\n\nSkills: animal handling +8, insight +8, medicine +8, perception +8, survival +8\n\nPassive Perception: 18\n\nLanguages: Aquan, Common, Druidic\n\nChallenge: 10\n\nSpellcasting\n\nSpellcasting\n\nAmble is a 12th-level spellcaster. Their spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks). Amble has the following druid spells prepared:\n\nCantrips (at will): guidance, mending, shape water, shillelagh\n\nLevel 1 (4 slots): absorb elements, cure wounds, entangle, speak with animals\n\nLevel 2 (3 slots): darkvision, hold person, lesser restoration, moonbeam\n\nLevel 3 (3 slots): conjure animals, dispel magic, water breathing\n\nLevel 4 (3 slots): charm monster, freedom of movement\n\nLevel 5 (2 slots): greater restoration, mass cure wounds\n\nLevel 6 (1 slot): conjure fey\n\nTraits\n\nHearth of Moonlight and Shadow\nAt the start of a short or long rest, Amble can touch a point in space, and an invisible, 30-foot-radius sphere of magic appears, centered on that point. Total cover blocks the sphere.\n\nWhile within the sphere, Amble and their allies gain a +5 bonus to Dexterity (Stealth) and Wisdom (Perception) checks, and any light from open flames in the sphere isn't visible outside it.\n\nThe sphere vanishes at the end of the rest or when Amble leaves the sphere.\n\nHold Breath\nAmble can hold their breath for up to 1 hour at a time.\n\nBalm of the Summer Court (12d6)\n(As a Bonus Action) Amble can choose one creature they can see within 120 feet of them and spend up to 6d6 of their die pool. Roll the spent dice and add them together. The target regains a number of hit points equal to the total. The target also gains 1 temporary hit point per die spent. Amble regains all expended dice when they finish a long rest.\n\nHidden Paths (4/Day)\n(As a Bonus Action) Amble may teleport up to 60 feet to an unoccupied space they can see.\n\nActions\n\nChange Shape (2/Day)\nAmble magically polymorphs into a beast with a challenge rating of 1 or less, and can remain in this form for up to 6 hours. Amble's equipment melds with their new form. Amble reverts to their true form if they die or fall unconscious. Amble can revert to their true form using a bonus action on their turn.\n\nAmble's game statistics are replaced by the statistics of the beast, but they retain their alignment, personality, and Intelligence, Wisdom, and Charisma scores. Amble also retains all their skill and saving throw proficiencies, in addition to gaining those of the creature. If the creature has the same proficiency as Amble and the bonus in its stat block is higher, use the creature's bonus instead of Amble's.\n\nWhen Amble transforms, they assume the beast's hit points and Hit Dice. When Amble reverts to their normal form, they return to the number of hit points they had before they transformed. However, if Amble reverts as a result of dropping to 0 hit points, any excess damage carries over their normal form.\n\nAmble can't cast spells, and their ability to speak or take any action that requires hands is limited to the capabilities of their beast form. Transforming doesn't break Amble's concentration on a spell they've already cast however, or prevent them from taking actions that are part of a spell.\n\nClaws\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage.\n\nClub\nMelee Weapon Attack: +6 to hit (+8 to hit with shillelagh), reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage, or 8 (1d8 + 4) bludgeoning damage with shillelagh.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "conjure animals",
+          "source": "PHB",
+          "displayText": "conjure animals",
+          "id": "spell_PHB_332c262c3e740166a9f0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "conjure fey",
+          "source": "PHB",
+          "displayText": "conjure fey",
+          "id": "spell_PHB_5e6a92e69b1c5126af30",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "darkvision",
+          "source": "PHB",
+          "displayText": "darkvision",
+          "id": "spell_PHB_edded9af512409ae1b9b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dispel magic",
+          "source": "PHB",
+          "displayText": "dispel magic",
+          "id": "spell_PHB_be7c2066c6857ac47c67",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "entangle",
+          "source": "PHB",
+          "displayText": "entangle",
+          "id": "spell_PHB_40b587aa6cc8993cb706",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "freedom of movement",
+          "source": "PHB",
+          "displayText": "freedom of movement",
+          "id": "spell_PHB_3613d094fb1462f5b4e9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "greater restoration",
+          "source": "PHB",
+          "displayText": "greater restoration",
+          "id": "spell_PHB_f77f660b9f98842e40db",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "guidance",
+          "source": "PHB",
+          "displayText": "guidance",
+          "id": "spell_PHB_88d47dd347f9f6564fcd",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "hold person",
+          "source": "PHB",
+          "displayText": "hold person",
+          "id": "spell_PHB_867db572aeff804d8b76",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lesser restoration",
+          "source": "PHB",
+          "displayText": "lesser restoration",
+          "id": "spell_PHB_3d77d05b3c43ac73f14d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mass cure wounds",
+          "source": "PHB",
+          "displayText": "mass cure wounds",
+          "id": "spell_PHB_73ad26c21ed903cba834",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mending",
+          "source": "PHB",
+          "displayText": "mending",
+          "id": "spell_PHB_2c6b831adfd474212d92",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "moonbeam",
+          "source": "PHB",
+          "displayText": "moonbeam",
+          "id": "spell_PHB_8fb15960b4a4565c7241",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shillelagh",
+          "source": "PHB",
+          "displayText": "shillelagh",
+          "id": "spell_PHB_dc88a870821e2113b7aa",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "speak with animals",
+          "source": "PHB",
+          "displayText": "speak with animals",
+          "id": "spell_PHB_0b0c926f868dbb156c76",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water breathing",
+          "source": "PHB",
+          "displayText": "water breathing",
+          "id": "spell_PHB_fa46a229e7ca41f0e1f9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "absorb elements",
+          "source": "XGE",
+          "displayText": "absorb elements",
+          "id": "spell_XGE_f55ad6332c63ae6a4567",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "charm monster",
+          "source": "XGE",
+          "displayText": "charm monster",
+          "id": "spell_XGE_85d35c4961182525ccb0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shape water",
+          "source": "XGE",
+          "displayText": "shape water",
+          "id": "spell_XGE_a8504c34b6ace61a5a8b",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        },
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": null,
+          "displayText": "Stealth"
+        },
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": null,
+          "displayText": "concentration"
+        },
+        {
+          "kind": "condition",
+          "name": "invisible",
+          "source": null,
+          "displayText": "invisible"
+        },
+        {
+          "kind": "item",
+          "name": "ring of protection",
+          "source": "DMG",
+          "displayText": "ring of protection"
+        },
+        {
+          "kind": "condition",
+          "name": "unconscious",
+          "source": null,
+          "displayText": "unconscious"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "dice",
+          "expression": "6d6",
+          "displayText": "6d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4 + 2",
+          "displayText": "1d4 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 4",
+          "displayText": "1d8 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "fhenimore-lr",
+      "name": "Fhenimore",
+      "source": "lr",
+      "sourceCode": "LR",
+      "schemaVersion": "2.0.0",
+      "page": 20,
+      "hp": {
+        "average": 75,
+        "formula": "10d8 + 30",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 13,
+          "condition": null,
+          "text": "13 (natural armor)"
+        }
+      ],
+      "acText": "13 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 30,
+        "hover": false,
+        "text": "walk 30 ft., swim 30 ft.",
+        "options": {
+          "walk": 30,
+          "swim": 30
+        }
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 10,
+        "con": 16,
+        "int": 10,
+        "wis": 15,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 15,
+      "passiveText": "15",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Aquan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+5"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Fhenimore's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
+          ],
+          "will": [
+            "command",
+            "create or destroy water"
+          ],
+          "daily": {
+            "3e": [
+              "control water",
+              "darkness",
+              "water breathing",
+              "water walk"
+            ],
+            "1e": [
+              "Evard's black tentacles",
+              "lightning bolt"
+            ]
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nFhenimore's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: command, create or destroy water\n\n3/day each: control water, darkness, water breathing, water walk\n\n1/day each: Evard's black tentacles, lightning bolt",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LR/Fhenimore.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "Fhenimore can breathe air and water."
+          ],
+          "entryBlocks": [
+            "Fhenimore can breathe air and water."
+          ]
+        },
+        {
+          "name": "Blood Frenzy",
+          "entries": [
+            "Fhenimore has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+          ],
+          "entryBlocks": [
+            "Fhenimore has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Thunderous Touch",
+          "entries": [
+            "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage."
+          ],
+          "entryBlocks": [
+            "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage."
+          ]
+        },
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Fhenimore can attack once with her bite attack and once with Thunderous Touch."
+          ],
+          "entryBlocks": [
+            "Fhenimore can attack once with her bite attack and once with Thunderous Touch."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "bludgeoning; piercing; slashing from nonmagical attacks"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Fhenimore",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LR",
+        "page": 20,
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 13,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "str": 16,
+        "languages": [
+          "Common",
+          "Aquan"
+        ],
+        "tokenCustom": true,
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "AQ",
+          "C"
+        ],
+        "damageTags": [
+          "P",
+          "T"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true,
+        "size": [
+          "M"
+        ],
+        "hp": {
+          "average": 75,
+          "formula": "10d8 + 30"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "dex": 10,
+        "con": 16,
+        "int": 10,
+        "wis": 15,
+        "cha": 14,
+        "skill": {
+          "perception": "+5"
+        },
+        "passive": 15,
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "cr": "5",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Fhenimore's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
+            ],
+            "will": [
+              "command",
+              "create or destroy water"
+            ],
+            "daily": {
+              "3e": [
+                "control water",
+                "darkness",
+                "water breathing",
+                "water walk"
+              ],
+              "1e": [
+                "Evard's black tentacles",
+                "lightning bolt"
+              ]
+            },
+            "ability": "wis"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "Fhenimore can breathe air and water."
+            ]
+          },
+          {
+            "name": "Blood Frenzy",
+            "entries": [
+              "Fhenimore has advantage on melee attack rolls against any creature that doesn't have all its hit points."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Thunderous Touch",
+            "entries": [
+              "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage."
+            ]
+          },
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Fhenimore can attack once with her bite attack and once with Thunderous Touch."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "damageTagsSpell": [
+          "B",
+          "L"
+        ],
+        "spellcastingTags": [
+          "I"
+        ],
+        "conditionInflict": [
+          "frightened"
+        ],
+        "conditionInflictSpell": [
+          "prone",
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "charisma"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "strength",
+          "wisdom"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Fhenimore\n\nMedium humanoid (human), Lawful Evil\n\nAC: 13 (natural armor)\n\nHP: 75 (10d8 + 30)\n\nSpeed: walk 30 ft., swim 30 ft.\n\nSTR: 16 | DEX: 10 | CON: 16 | INT: 10 | WIS: 15 | CHA: 14\n\nSkills: perception +5\n\nDamage Resistances: bludgeoning; piercing; slashing from nonmagical attacks\n\nPassive Perception: 15\n\nLanguages: Common, Aquan\n\nChallenge: 5\n\nSpellcasting\n\nInnate Spellcasting\n\nFhenimore's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: command, create or destroy water\n\n3/day each: control water, darkness, water breathing, water walk\n\n1/day each: Evard's black tentacles, lightning bolt\n\nTraits\n\nAmphibious\nFhenimore can breathe air and water.\n\nBlood Frenzy\nFhenimore has advantage on melee attack rolls against any creature that doesn't have all its hit points.\n\nActions\n\nThunderous Touch\nMelee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage.\n\nMultiattack\nFhenimore can attack once with her bite attack and once with Thunderous Touch.\n\nBite\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "command",
+          "source": "PHB",
+          "displayText": "command",
+          "id": "spell_PHB_1ab9febd85bdcde80a6c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "control water",
+          "source": "PHB",
+          "displayText": "control water",
+          "id": "spell_PHB_012b7d3372c8300a0469",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "create or destroy water",
+          "source": "PHB",
+          "displayText": "create or destroy water",
+          "id": "spell_PHB_fec09b0526d83024fc9f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "darkness",
+          "source": "PHB",
+          "displayText": "darkness",
+          "id": "spell_PHB_b71ac77979343410cbdc",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Evard's black tentacles",
+          "source": "PHB",
+          "displayText": "Evard's black tentacles",
+          "id": "spell_PHB_46f65904476cc61a5530",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lightning bolt",
+          "source": "PHB",
+          "displayText": "lightning bolt",
+          "id": "spell_PHB_9cb9caa233b2cf31253d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water breathing",
+          "source": "PHB",
+          "displayText": "water breathing",
+          "id": "spell_PHB_fa46a229e7ca41f0e1f9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water walk",
+          "source": "PHB",
+          "displayText": "water walk",
+          "id": "spell_PHB_1e0399301dea266473ac",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "5d10",
+          "displayText": "5d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 3",
+          "displayText": "1d10 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "gar-shatterkeel-lr",
+      "name": "Gar Shatterkeel",
+      "source": "lr",
+      "sourceCode": "LR",
+      "schemaVersion": "2.0.0",
+      "page": 18,
+      "hp": {
+        "average": 144,
+        "formula": "17d8 + 68",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (natural armor)"
+        }
+      ],
+      "acText": "17 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 30,
+        "hover": false,
+        "text": "walk 30 ft., swim 30 ft.",
+        "options": {
+          "walk": 30,
+          "swim": 30
+        }
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 16,
+        "con": 18,
+        "int": 12,
+        "wis": 20,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": "humanoid",
+      "cr": "15",
+      "crDetails": "15",
+      "proficiencyBonus": 5,
+      "proficiencyNote": "",
+      "passive": 20,
+      "passiveText": "20",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Aquan",
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "nature": "+11",
+        "perception": "+10",
+        "survival": "+10"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Gar is a 13th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). He has the following druid spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "frostbite",
+                "mending",
+                "resistance",
+                "shape water",
+                "thunderclap*"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "create or destroy water",
+                "charm person",
+                "cure wounds",
+                "thunderwave"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "darkvision",
+                "hold person",
+                "mirror image*",
+                "misty step*",
+                "pass without trace",
+                "protection from poison"
+              ]
+            },
+            "3": {
+              "slots": 3,
+              "spells": [
+                "conjure animals",
+                "dispel magic",
+                "tidal wave",
+                "water breathing*",
+                "water walk*"
+              ]
+            },
+            "4": {
+              "slots": 3,
+              "spells": [
+                "charm monster",
+                "control water*",
+                "dominate beast",
+                "freedom of movement*",
+                "watery sphere"
+              ]
+            },
+            "5": {
+              "slots": 2,
+              "spells": [
+                "conjure elemental*",
+                "maelstrom",
+                "scrying*",
+                "tree stride"
+              ]
+            },
+            "6": {
+              "slots": 1,
+              "spells": [
+                "heal"
+              ]
+            },
+            "7": {
+              "slots": 1,
+              "spells": [
+                "plane shift"
+              ]
+            }
+          },
+          "footerEntries": [
+            "*Circle spells don't count against spells prepared."
+          ],
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nGar is a 13th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). He has the following druid spells prepared:\n\nCantrips (at will): frostbite, mending, resistance, shape water, thunderclap*\n\nLevel 1 (4 slots): create or destroy water, charm person, cure wounds, thunderwave\n\nLevel 2 (3 slots): darkvision, hold person, mirror image*, misty step*, pass without trace, protection from poison\n\nLevel 3 (3 slots): conjure animals, dispel magic, tidal wave, water breathing*, water walk*\n\nLevel 4 (3 slots): charm monster, control water*, dominate beast, freedom of movement*, watery sphere\n\nLevel 5 (2 slots): conjure elemental*, maelstrom, scrying*, tree stride\n\nLevel 6 (1 slot): heal\n\nLevel 7 (1 slot): plane shift\n\n*Circle spells don't count against spells prepared.",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LR/Gar Shatterkeel.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LR/Gar Shatterkeel.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LR/Gar Shatterkeel.webp"
+          },
+          "credit": "Raymond Swanland",
+          "width": 1533,
+          "height": 956
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 3,
+      "legendaryActionsLair": null,
+      "legendaryGroup": {
+        "name": "Gar Shatterkeel",
+        "source": "LR",
+        "page": 18,
+        "lairActions": [
+          "Gar can employ lair actions while he's within the coral mountain.",
+          "On initiative count 20 (losing initiative ties), Gar Shatterkeel takes a lair action to cause one of the following effects; Gar can't use the same effect two rounds in a row.",
+          {
+            "type": "list",
+            "items": [
+              "Gar may teleport anywhere within the coral mountain, bringing up to five willing creatures with him.",
+              "The coral in a 60-foot radius grows rapidly around creatures inside the coral mountain. Each creature must succeed on a DC 18 Strength saving throw or become restrained. Restrained creatures can take an action on their turn to make a DC 18 Strength (Athletics) or Dexterity (Acrobatics) check to free themselves. This effect lasts for 1 minute unless dispelled (it counts as a 6th level spell), and doesn't require Gar to maintain concentration. Gar Shatterkeel and any creatures he designates are immune to this effect.",
+              "Up to five corpses that Gar can see within 60 feet rise up as drowned blades and attack anyone Gar directs them to on his turn."
+            ]
+          }
+        ]
+      },
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "Gar can breathe air and water."
+          ],
+          "entryBlocks": [
+            "Gar can breathe air and water."
+          ]
+        },
+        {
+          "name": "Legendary Resistance (3/Day)",
+          "entries": [
+            "If Gar fails a saving throw, he can choose to succeed instead."
+          ],
+          "entryBlocks": [
+            "If Gar fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Water Walk",
+          "entries": [
+            "Gar can stand and move on liquid surfaces as if they were solid ground."
+          ],
+          "entryBlocks": [
+            "Gar can stand and move on liquid surfaces as if they were solid ground."
+          ]
+        },
+        {
+          "name": "Watery Fall",
+          "entries": [
+            "When Gar drops to 0 hit points, his body collapses into a pool of inky water that rapidly disperses. Except for Wave and his claw, anything he was wearing or carrying is left behind."
+          ],
+          "entryBlocks": [
+            "When Gar drops to 0 hit points, his body collapses into a pool of inky water that rapidly disperses. Except for Wave and his claw, anything he was wearing or carrying is left behind."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Gar makes two melee attacks, one with his claw and one with Wave."
+          ],
+          "entryBlocks": [
+            "Gar makes two melee attacks, one with his claw and one with Wave."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 16). Until the grapple ends, Gar can't attack other creatures with his claw."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 16). Until the grapple ends, Gar can't attack other creatures with his claw."
+          ]
+        },
+        {
+          "name": "Wave",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +11 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 9 (1d6 + 6) piercing damage or 10 (1d8 + 6) piercing damage when used with two hands. If Gar scores a critical hit with this weapon, the target takes extra necrotic damage equal to half its hit point maximum."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +11 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 9 (1d6 + 6) piercing damage or 10 (1d8 + 6) piercing damage when used with two hands. If Gar scores a critical hit with this weapon, the target takes extra necrotic damage equal to half its hit point maximum."
+          ]
+        },
+        {
+          "name": "Umberlee's Wake (Recharge 5–6)",
+          "entries": [
+            "Power ripples out in a 60-foot radius sphere from a point within range (150 ft.) as the will of Umberlee affects all in her watery embrace. Each creature in that area must succeed on a DC 18 Constitution saving throw. On a failed save, the creature can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save. This only affects targets that are submerged or floating in water. Gar Shatterkeel and any undead serving him are immune to this effect."
+          ],
+          "entryBlocks": [
+            "Power ripples out in a 60-foot radius sphere from a point within range (150 ft.) as the will of Umberlee affects all in her watery embrace. Each creature in that area must succeed on a DC 18 Constitution saving throw. On a failed save, the creature can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save. This only affects targets that are submerged or floating in water. Gar Shatterkeel and any undead serving him are immune to this effect."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [
+        {
+          "name": "Move",
+          "entries": [
+            "Gar moves up to his speed without provoking opportunity attacks."
+          ],
+          "entryBlocks": [
+            "Gar moves up to his speed without provoking opportunity attacks."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Gar makes one attack with his claw."
+          ],
+          "entryBlocks": [
+            "Gar makes one attack with his claw."
+          ]
+        },
+        {
+          "name": "Wave (Costs 2 Actions)",
+          "entries": [
+            "Gar makes one attack with Wave with advantage."
+          ],
+          "entryBlocks": [
+            "Gar makes one attack with Wave with advantage."
+          ]
+        }
+      ],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "cold"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "cold"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [
+        "Gar can employ lair actions while he's within the coral mountain.",
+        "On initiative count 20 (losing initiative ties), Gar Shatterkeel takes a lair action to cause one of the following effects; Gar can't use the same effect two rounds in a row.",
+        {
+          "type": "list",
+          "items": [
+            "Gar may teleport anywhere within the coral mountain, bringing up to five willing creatures with him.",
+            "The coral in a 60-foot radius grows rapidly around creatures inside the coral mountain. Each creature must succeed on a DC 18 Strength saving throw or become restrained. Restrained creatures can take an action on their turn to make a DC 18 Strength (Athletics) or Dexterity (Acrobatics) check to free themselves. This effect lasts for 1 minute unless dispelled (it counts as a 6th level spell), and doesn't require Gar to maintain concentration. Gar Shatterkeel and any creatures he designates are immune to this effect.",
+            "Up to five corpses that Gar can see within 60 feet rise up as drowned blades and attack anyone Gar directs them to on his turn."
+          ]
+        }
+      ],
+      "lairActionsText": "Gar can employ lair actions while he's within the coral mountain.\n\nOn initiative count 20 (losing initiative ties), Gar Shatterkeel takes a lair action to cause one of the following effects; Gar can't use the same effect two rounds in a row.\n\n• Gar may teleport anywhere within the coral mountain, bringing up to five willing creatures with him.\n• The coral in a 60-foot radius grows rapidly around creatures inside the coral mountain. Each creature must succeed on a DC 18 Strength saving throw or become restrained. Restrained creatures can take an action on their turn to make a DC 18 Strength (Athletics) or Dexterity (Acrobatics) check to free themselves. This effect lasts for 1 minute unless dispelled (it counts as a 6th level spell), and doesn't require Gar to maintain concentration. Gar Shatterkeel and any creatures he designates are immune to this effect.\n• Up to five corpses that Gar can see within 60 feet rise up as drowned blades and attack anyone Gar directs them to on his turn.",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Gar Shatterkeel",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LR",
+        "page": 18,
+        "size": [
+          "M"
+        ],
+        "type": "humanoid",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 144,
+          "formula": "17d8 + 68"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "str": 16,
+        "dex": 16,
+        "con": 18,
+        "int": 12,
+        "wis": 20,
+        "cha": 14,
+        "skill": {
+          "nature": "+11",
+          "perception": "+10",
+          "survival": "+10"
+        },
+        "passive": 20,
+        "resist": [
+          "cold"
+        ],
+        "languages": [
+          "Aquan",
+          "Common"
+        ],
+        "cr": "15",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Gar is a 13th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). He has the following druid spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "frostbite",
+                  "mending",
+                  "resistance",
+                  "shape water",
+                  "thunderclap*"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "create or destroy water",
+                  "charm person",
+                  "cure wounds",
+                  "thunderwave"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "darkvision",
+                  "hold person",
+                  "mirror image*",
+                  "misty step*",
+                  "pass without trace",
+                  "protection from poison"
+                ]
+              },
+              "3": {
+                "slots": 3,
+                "spells": [
+                  "conjure animals",
+                  "dispel magic",
+                  "tidal wave",
+                  "water breathing*",
+                  "water walk*"
+                ]
+              },
+              "4": {
+                "slots": 3,
+                "spells": [
+                  "charm monster",
+                  "control water*",
+                  "dominate beast",
+                  "freedom of movement*",
+                  "watery sphere"
+                ]
+              },
+              "5": {
+                "slots": 2,
+                "spells": [
+                  "conjure elemental*",
+                  "maelstrom",
+                  "scrying*",
+                  "tree stride"
+                ]
+              },
+              "6": {
+                "slots": 1,
+                "spells": [
+                  "heal"
+                ]
+              },
+              "7": {
+                "slots": 1,
+                "spells": [
+                  "plane shift"
+                ]
+              }
+            },
+            "footerEntries": [
+              "*Circle spells don't count against spells prepared."
+            ],
+            "ability": "wis"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "Gar can breathe air and water."
+            ]
+          },
+          {
+            "name": "Legendary Resistance (3/Day)",
+            "entries": [
+              "If Gar fails a saving throw, he can choose to succeed instead."
+            ]
+          },
+          {
+            "name": "Water Walk",
+            "entries": [
+              "Gar can stand and move on liquid surfaces as if they were solid ground."
+            ]
+          },
+          {
+            "name": "Watery Fall",
+            "entries": [
+              "When Gar drops to 0 hit points, his body collapses into a pool of inky water that rapidly disperses. Except for Wave and his claw, anything he was wearing or carrying is left behind."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Gar makes two melee attacks, one with his claw and one with Wave."
+            ]
+          },
+          {
+            "name": "Claw",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 16). Until the grapple ends, Gar can't attack other creatures with his claw."
+            ]
+          },
+          {
+            "name": "Wave",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +11 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 9 (1d6 + 6) piercing damage or 10 (1d8 + 6) piercing damage when used with two hands. If Gar scores a critical hit with this weapon, the target takes extra necrotic damage equal to half its hit point maximum."
+            ]
+          },
+          {
+            "name": "Umberlee's Wake (Recharge 5–6)",
+            "entries": [
+              "Power ripples out in a 60-foot radius sphere from a point within range (150 ft.) as the will of Umberlee affects all in her watery embrace. Each creature in that area must succeed on a DC 18 Constitution saving throw. On a failed save, the creature can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save. This only affects targets that are submerged or floating in water. Gar Shatterkeel and any undead serving him are immune to this effect."
+            ]
+          }
+        ],
+        "legendary": [
+          {
+            "name": "Move",
+            "entries": [
+              "Gar moves up to his speed without provoking opportunity attacks."
+            ]
+          },
+          {
+            "name": "Claw",
+            "entries": [
+              "Gar makes one attack with his claw."
+            ]
+          },
+          {
+            "name": "Wave (Costs 2 Actions)",
+            "entries": [
+              "Gar makes one attack with Wave with advantage."
+            ]
+          }
+        ],
+        "legendaryGroup": {
+          "name": "Gar Shatterkeel",
+          "source": "LR"
+        },
+        "attachedItems": [
+          "wave|dmg"
+        ],
+        "traitTags": [
+          "Amphibious",
+          "Legendary Resistances"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "AQ",
+          "C"
+        ],
+        "damageTags": [
+          "B",
+          "P"
+        ],
+        "damageTagsSpell": [
+          "B",
+          "C",
+          "T"
+        ],
+        "spellcastingTags": [
+          "CD"
+        ],
+        "miscTags": [
+          "AOE",
+          "MW",
+          "RW"
+        ],
+        "conditionInflict": [
+          "grappled"
+        ],
+        "conditionInflictLegendary": [
+          "restrained"
+        ],
+        "conditionInflictSpell": [
+          "charmed",
+          "paralyzed",
+          "prone",
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ],
+        "savingThrowForcedLegendary": [
+          "strength"
+        ],
+        "savingThrowForcedSpell": [
+          "charisma",
+          "constitution",
+          "dexterity",
+          "strength",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Gar Shatterkeel\n\nMedium humanoid, Neutral Evil\n\nAC: 17 (natural armor)\n\nHP: 144 (17d8 + 68)\n\nSpeed: walk 30 ft., swim 30 ft.\n\nSTR: 16 | DEX: 16 | CON: 18 | INT: 12 | WIS: 20 | CHA: 14\n\nSkills: nature +11, perception +10, survival +10\n\nDamage Resistances: cold\n\nPassive Perception: 20\n\nLanguages: Aquan, Common\n\nChallenge: 15\n\nSpellcasting\n\nSpellcasting\n\nGar is a 13th-level spellcaster. His spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). He has the following druid spells prepared:\n\nCantrips (at will): frostbite, mending, resistance, shape water, thunderclap*\n\nLevel 1 (4 slots): create or destroy water, charm person, cure wounds, thunderwave\n\nLevel 2 (3 slots): darkvision, hold person, mirror image*, misty step*, pass without trace, protection from poison\n\nLevel 3 (3 slots): conjure animals, dispel magic, tidal wave, water breathing*, water walk*\n\nLevel 4 (3 slots): charm monster, control water*, dominate beast, freedom of movement*, watery sphere\n\nLevel 5 (2 slots): conjure elemental*, maelstrom, scrying*, tree stride\n\nLevel 6 (1 slot): heal\n\nLevel 7 (1 slot): plane shift\n\n*Circle spells don't count against spells prepared.\n\nTraits\n\nAmphibious\nGar can breathe air and water.\n\nLegendary Resistance (3/Day)\nIf Gar fails a saving throw, he can choose to succeed instead.\n\nWater Walk\nGar can stand and move on liquid surfaces as if they were solid ground.\n\nWatery Fall\nWhen Gar drops to 0 hit points, his body collapses into a pool of inky water that rapidly disperses. Except for Wave and his claw, anything he was wearing or carrying is left behind.\n\nActions\n\nMultiattack\nGar makes two melee attacks, one with his claw and one with Wave.\n\nClaw\nMelee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 16). Until the grapple ends, Gar can't attack other creatures with his claw.\n\nWave\nMelee or Ranged Weapon Attack: +11 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 9 (1d6 + 6) piercing damage or 10 (1d8 + 6) piercing damage when used with two hands. If Gar scores a critical hit with this weapon, the target takes extra necrotic damage equal to half its hit point maximum.\n\nUmberlee's Wake (Recharge 5–6)\nPower ripples out in a 60-foot radius sphere from a point within range (150 ft.) as the will of Umberlee affects all in her watery embrace. Each creature in that area must succeed on a DC 18 Constitution saving throw. On a failed save, the creature can't use reactions, its speed is halved, and it can't make more than one attack on its turn. In addition, the creature can use either an action or a bonus action on its turn, but not both. These effects last for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save. This only affects targets that are submerged or floating in water. Gar Shatterkeel and any undead serving him are immune to this effect.\n\nLegendary Actions\n\nMove\nGar moves up to his speed without provoking opportunity attacks.\n\nClaw\nGar makes one attack with his claw.\n\nWave (Costs 2 Actions)\nGar makes one attack with Wave with advantage.\n\nLair Actions\n\nGar can employ lair actions while he's within the coral mountain.\n\nOn initiative count 20 (losing initiative ties), Gar Shatterkeel takes a lair action to cause one of the following effects; Gar can't use the same effect two rounds in a row.\n\n• Gar may teleport anywhere within the coral mountain, bringing up to five willing creatures with him.\n• The coral in a 60-foot radius grows rapidly around creatures inside the coral mountain. Each creature must succeed on a DC 18 Strength saving throw or become restrained. Restrained creatures can take an action on their turn to make a DC 18 Strength (Athletics) or Dexterity (Acrobatics) check to free themselves. This effect lasts for 1 minute unless dispelled (it counts as a 6th level spell), and doesn't require Gar to maintain concentration. Gar Shatterkeel and any creatures he designates are immune to this effect.\n• Up to five corpses that Gar can see within 60 feet rise up as drowned blades and attack anyone Gar directs them to on his turn.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "charm person",
+          "source": "PHB",
+          "displayText": "charm person",
+          "id": "spell_PHB_8572ec6051ab60a2d040",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "conjure animals",
+          "source": "PHB",
+          "displayText": "conjure animals",
+          "id": "spell_PHB_332c262c3e740166a9f0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "conjure elemental",
+          "source": "PHB",
+          "displayText": "conjure elemental",
+          "id": "spell_PHB_f83424d69b9ac05da20c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "control water",
+          "source": "PHB",
+          "displayText": "control water",
+          "id": "spell_PHB_012b7d3372c8300a0469",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "create or destroy water",
+          "source": "PHB",
+          "displayText": "create or destroy water",
+          "id": "spell_PHB_fec09b0526d83024fc9f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "darkvision",
+          "source": "PHB",
+          "displayText": "darkvision",
+          "id": "spell_PHB_edded9af512409ae1b9b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dispel magic",
+          "source": "PHB",
+          "displayText": "dispel magic",
+          "id": "spell_PHB_be7c2066c6857ac47c67",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dominate beast",
+          "source": "PHB",
+          "displayText": "dominate beast",
+          "id": "spell_PHB_6b4ad01cbe8ed93e95c4",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "freedom of movement",
+          "source": "PHB",
+          "displayText": "freedom of movement",
+          "id": "spell_PHB_3613d094fb1462f5b4e9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "heal",
+          "source": "PHB",
+          "displayText": "heal",
+          "id": "spell_PHB_17ebc6e56df2103ddb26",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "hold person",
+          "source": "PHB",
+          "displayText": "hold person",
+          "id": "spell_PHB_867db572aeff804d8b76",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mending",
+          "source": "PHB",
+          "displayText": "mending",
+          "id": "spell_PHB_2c6b831adfd474212d92",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "displayText": "mirror image",
+          "id": "spell_PHB_204ec34f5fd00b5b6136",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "misty step",
+          "source": "PHB",
+          "displayText": "misty step",
+          "id": "spell_PHB_fdc77db007a65362a8a5",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "pass without trace",
+          "source": "PHB",
+          "displayText": "pass without trace",
+          "id": "spell_PHB_08332858c5660dc86fd0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "plane shift",
+          "source": "PHB",
+          "displayText": "plane shift",
+          "id": "spell_PHB_c1d467cca86409ffee97",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "protection from poison",
+          "source": "PHB",
+          "displayText": "protection from poison",
+          "id": "spell_PHB_ef10af6156e43450313a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "resistance",
+          "source": "PHB",
+          "displayText": "resistance",
+          "id": "spell_PHB_a4620dd3c66de2fbb6cb",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "scrying",
+          "source": "PHB",
+          "displayText": "scrying",
+          "id": "spell_PHB_c07b5a925014237ede55",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunderwave",
+          "source": "PHB",
+          "displayText": "thunderwave",
+          "id": "spell_PHB_89065ff1f2aa30c3f4cf",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "tree stride",
+          "source": "PHB",
+          "displayText": "tree stride",
+          "id": "spell_PHB_00c1f15943f3bb9808fd",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water breathing",
+          "source": "PHB",
+          "displayText": "water breathing",
+          "id": "spell_PHB_fa46a229e7ca41f0e1f9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water walk",
+          "source": "PHB",
+          "displayText": "water walk",
+          "id": "spell_PHB_1e0399301dea266473ac",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "charm monster",
+          "source": "XGE",
+          "displayText": "charm monster",
+          "id": "spell_XGE_85d35c4961182525ccb0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "frostbite",
+          "source": "XGE",
+          "displayText": "frostbite",
+          "id": "spell_XGE_ad64c96fa8b1e2e0fe49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "maelstrom",
+          "source": "XGE",
+          "displayText": "maelstrom",
+          "id": "spell_XGE_88ba92d73b8ed52bff55",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shape water",
+          "source": "XGE",
+          "displayText": "shape water",
+          "id": "spell_XGE_a8504c34b6ace61a5a8b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunderclap",
+          "source": "XGE",
+          "displayText": "thunderclap",
+          "id": "spell_XGE_d0bcbc39d88e2db9ab1c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "tidal wave",
+          "source": "XGE",
+          "displayText": "tidal wave",
+          "id": "spell_XGE_68c6b0ef21ec7c19a9c2",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "watery sphere",
+          "source": "XGE",
+          "displayText": "watery sphere",
+          "id": "spell_XGE_efb402274fee67e0ae4e",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Acrobatics",
+          "source": null,
+          "displayText": "Acrobatics"
+        },
+        {
+          "kind": "skill",
+          "name": "Athletics",
+          "source": null,
+          "displayText": "Athletics"
+        },
+        {
+          "kind": "item",
+          "name": "Wave",
+          "source": "DMG",
+          "displayText": "Wave"
+        },
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": null,
+          "displayText": "concentration"
+        },
+        {
+          "kind": "creature",
+          "name": "drowned blade",
+          "source": "GoS",
+          "displayText": "drowned blades"
+        },
+        {
+          "kind": "condition",
+          "name": "grappled",
+          "source": null,
+          "displayText": "grappled"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6 + 3",
+          "displayText": "2d6 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 6",
+          "displayText": "1d6 + 6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 6",
+          "displayText": "1d8 + 6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "shoalar-quanderil-lr",
+      "name": "Shoalar Quanderil",
+      "source": "lr",
+      "sourceCode": "LR",
+      "schemaVersion": "2.0.0",
+      "page": 23,
+      "hp": {
+        "average": 75,
+        "formula": "10d8 + 30",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 11,
+          "from": [],
+          "condition": null,
+          "text": "11"
+        },
+        {
+          "condition": "with mage armor",
+          "braces": true,
+          "value": 14,
+          "from": [],
+          "text": "14 with mage armor"
+        }
+      ],
+      "acText": "11; 14 with mage armor",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 30,
+        "hover": false,
+        "text": "walk 30 ft., swim 30 ft.",
+        "options": {
+          "walk": 30,
+          "swim": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 12,
+        "con": 16,
+        "int": 14,
+        "wis": 10,
+        "cha": 18
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (Water genasi)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          {
+            "tag": "genasi",
+            "prefix": "Water"
+          }
+        ]
+      },
+      "cr": "4",
+      "crDetails": "4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Aquan",
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+6",
+        "deception": "+8",
+        "insight": "+4",
+        "persuasion": "+8"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Shoalar's innate spellcasting ability is Constitution (spell save DC 14, +6 to hit with spell attacks). He can innately cast the following spells:"
+          ],
+          "will": [
+            "shape water"
+          ],
+          "daily": {
+            "1": [
+              "create or destroy water"
+            ]
+          },
+          "ability": "con"
+        },
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Shoalar is a 7th-level spellcaster. His spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He knows the following sorcerer spells:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "acid splash",
+                "chill touch",
+                "light",
+                "prestidigitation",
+                "ray of frost"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "disguise self",
+                "mage armor",
+                "shield"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "hold person",
+                "misty step"
+              ]
+            },
+            "3": {
+              "slots": 2,
+              "spells": [
+                "lightning bolt",
+                "tidal wave"
+              ]
+            },
+            "4": {
+              "slots": 1,
+              "spells": [
+                "watery sphere"
+              ]
+            }
+          },
+          "ability": "cha"
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nShoalar's innate spellcasting ability is Constitution (spell save DC 14, +6 to hit with spell attacks). He can innately cast the following spells:\n\nAt will: shape water\n\n1/day: create or destroy water\n\nSpellcasting\n\nShoalar is a 7th-level spellcaster. His spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He knows the following sorcerer spells:\n\nCantrips (at will): acid splash, chill touch, light, prestidigitation, ray of frost\n\nLevel 1 (4 slots): disguise self, mage armor, shield\n\nLevel 2 (3 slots): hold person, misty step\n\nLevel 3 (2 slots): lightning bolt, tidal wave\n\nLevel 4 (1 slot): watery sphere",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LR/Shoalar Quanderil.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "Shoalar can breathe air and water."
+          ],
+          "entryBlocks": [
+            "Shoalar can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or ranged 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or ranged 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "acid",
+          "lightning",
+          "thunder"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "acid; lightning; thunder"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Shoalar Quanderil",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LR",
+        "page": 23,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            {
+              "tag": "genasi",
+              "prefix": "Water"
+            }
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          11,
+          {
+            "ac": 14,
+            "condition": "with mage armor",
+            "braces": true
+          }
+        ],
+        "hp": {
+          "average": 75,
+          "formula": "10d8 + 30"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "str": 12,
+        "dex": 12,
+        "con": 16,
+        "int": 14,
+        "wis": 10,
+        "cha": 18,
+        "skill": {
+          "arcana": "+6",
+          "deception": "+8",
+          "insight": "+4",
+          "persuasion": "+8"
+        },
+        "passive": 10,
+        "resist": [
+          "acid",
+          "lightning",
+          "thunder"
+        ],
+        "languages": [
+          "Aquan",
+          "Common"
+        ],
+        "cr": "4",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Shoalar's innate spellcasting ability is Constitution (spell save DC 14, +6 to hit with spell attacks). He can innately cast the following spells:"
+            ],
+            "will": [
+              "shape water"
+            ],
+            "daily": {
+              "1": [
+                "create or destroy water"
+              ]
+            },
+            "ability": "con"
+          },
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Shoalar is a 7th-level spellcaster. His spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He knows the following sorcerer spells:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "acid splash",
+                  "chill touch",
+                  "light",
+                  "prestidigitation",
+                  "ray of frost"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "disguise self",
+                  "mage armor",
+                  "shield"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "hold person",
+                  "misty step"
+                ]
+              },
+              "3": {
+                "slots": 2,
+                "spells": [
+                  "lightning bolt",
+                  "tidal wave"
+                ]
+              },
+              "4": {
+                "slots": 1,
+                "spells": [
+                  "watery sphere"
+                ]
+              }
+            },
+            "ability": "cha"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "Shoalar can breathe air and water."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or ranged 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "dagger|phb"
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "languageTags": [
+          "AQ",
+          "C"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "damageTagsSpell": [
+          "A",
+          "B",
+          "C",
+          "L",
+          "N"
+        ],
+        "spellcastingTags": [
+          "CS",
+          "I"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "strength",
+          "wisdom"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Shoalar Quanderil\n\nMedium humanoid (Water genasi), Lawful Evil\n\nAC: 11; 14 with mage armor\n\nHP: 75 (10d8 + 30)\n\nSpeed: walk 30 ft., swim 30 ft.\n\nSTR: 12 | DEX: 12 | CON: 16 | INT: 14 | WIS: 10 | CHA: 18\n\nSkills: arcana +6, deception +8, insight +4, persuasion +8\n\nDamage Resistances: acid; lightning; thunder\n\nPassive Perception: 10\n\nLanguages: Aquan, Common\n\nChallenge: 4\n\nSpellcasting\n\nInnate Spellcasting\n\nShoalar's innate spellcasting ability is Constitution (spell save DC 14, +6 to hit with spell attacks). He can innately cast the following spells:\n\nAt will: shape water\n\n1/day: create or destroy water\n\nSpellcasting\n\nShoalar is a 7th-level spellcaster. His spellcasting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). He knows the following sorcerer spells:\n\nCantrips (at will): acid splash, chill touch, light, prestidigitation, ray of frost\n\nLevel 1 (4 slots): disguise self, mage armor, shield\n\nLevel 2 (3 slots): hold person, misty step\n\nLevel 3 (2 slots): lightning bolt, tidal wave\n\nLevel 4 (1 slot): watery sphere\n\nTraits\n\nAmphibious\nShoalar can breathe air and water.\n\nActions\n\nDagger\nMelee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or ranged 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "acid splash",
+          "source": "PHB",
+          "displayText": "acid splash",
+          "id": "spell_PHB_82b646e5262447edd192",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "chill touch",
+          "source": "PHB",
+          "displayText": "chill touch",
+          "id": "spell_PHB_95499542b9f2ea6f3f88",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "create or destroy water",
+          "source": "PHB",
+          "displayText": "create or destroy water",
+          "id": "spell_PHB_fec09b0526d83024fc9f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "disguise self",
+          "source": "PHB",
+          "displayText": "disguise self",
+          "id": "spell_PHB_e87476371cfd69ed455b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "hold person",
+          "source": "PHB",
+          "displayText": "hold person",
+          "id": "spell_PHB_867db572aeff804d8b76",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lightning bolt",
+          "source": "PHB",
+          "displayText": "lightning bolt",
+          "id": "spell_PHB_9cb9caa233b2cf31253d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "misty step",
+          "source": "PHB",
+          "displayText": "misty step",
+          "id": "spell_PHB_fdc77db007a65362a8a5",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "displayText": "prestidigitation",
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "ray of frost",
+          "source": "PHB",
+          "displayText": "ray of frost",
+          "id": "spell_PHB_cc556f4121a528fbb1ee",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "displayText": "shield",
+          "id": "spell_PHB_efd55160101b73db0f5f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shape water",
+          "source": "XGE",
+          "displayText": "shape water",
+          "id": "spell_XGE_a8504c34b6ace61a5a8b",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "tidal wave",
+          "source": "XGE",
+          "displayText": "tidal wave",
+          "id": "spell_XGE_68c6b0ef21ec7c19a9c2",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "watery sphere",
+          "source": "XGE",
+          "displayText": "watery sphere",
+          "id": "spell_XGE_efb402274fee67e0ae4e",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "whymsee-lr",
+      "name": "Whymsee",
+      "source": "lr",
+      "sourceCode": "LR",
+      "schemaVersion": "2.0.0",
+      "page": 20,
+      "hp": {
+        "average": 75,
+        "formula": "10d8 + 30",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (natural armor)"
+        }
+      ],
+      "acText": "17 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 30,
+        "hover": false,
+        "text": "walk 30 ft., swim 30 ft.",
+        "options": {
+          "walk": 30,
+          "swim": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 10,
+        "con": 16,
+        "int": 10,
+        "wis": 15,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 15,
+      "passiveText": "15",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Aquan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+5"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Whymsee's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
+          ],
+          "will": [
+            "command",
+            "create or destroy water"
+          ],
+          "daily": {
+            "3e": [
+              "control water",
+              "darkness",
+              "water breathing",
+              "water walk"
+            ],
+            "1e": [
+              "Evard's black tentacles",
+              "lightning bolt"
+            ]
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nWhymsee's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: command, create or destroy water\n\n3/day each: control water, darkness, water breathing, water walk\n\n1/day each: Evard's black tentacles, lightning bolt",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LR/Whymsee.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "Whymsee can breathe air and water."
+          ],
+          "entryBlocks": [
+            "Whymsee can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Thunderous Touch",
+          "entries": [
+            "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage."
+          ],
+          "entryBlocks": [
+            "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage."
+          ]
+        },
+        {
+          "name": "Ink Cloud",
+          "entries": [
+            "While underwater, Whymsee can expel an ink cloud in a 20-foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than kraken priests or a kraken. Each creature other than a kraken priest or a kraken that ends its turn there must succeed on a DC 14 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. A strong current disperses the cloud, which otherwise disappears at the end of Whymsee's next turn."
+          ],
+          "entryBlocks": [
+            "While underwater, Whymsee can expel an ink cloud in a 20-foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than kraken priests or a kraken. Each creature other than a kraken priest or a kraken that ends its turn there must succeed on a DC 14 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. A strong current disperses the cloud, which otherwise disappears at the end of Whymsee's next turn."
+          ]
+        },
+        {
+          "name": "Shell Defense",
+          "entries": [
+            "Whymsee withdraws into her shell. Until she emerges, she gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in her shell, Whymsee is prone, her speed is 0 and can't increase, she has disadvantage on Dexterity saving throws, it can't take reactions, and the only action she can take is a bonus action to emerge."
+          ],
+          "entryBlocks": [
+            "Whymsee withdraws into her shell. Until she emerges, she gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in her shell, Whymsee is prone, her speed is 0 and can't increase, she has disadvantage on Dexterity saving throws, it can't take reactions, and the only action she can take is a bonus action to emerge."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "bludgeoning; piercing; slashing from nonmagical attacks"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Whymsee",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "LR",
+        "page": 20,
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "languages": [
+          "Common",
+          "Aquan"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "AQ",
+          "C"
+        ],
+        "damageTags": [
+          "I",
+          "T"
+        ],
+        "miscTags": [
+          "AOE"
+        ],
+        "hasToken": true,
+        "size": [
+          "M"
+        ],
+        "hp": {
+          "average": 75,
+          "formula": "10d8 + 30"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "str": 12,
+        "dex": 10,
+        "con": 16,
+        "int": 10,
+        "wis": 15,
+        "cha": 14,
+        "skill": {
+          "perception": "+5"
+        },
+        "passive": 15,
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "cr": "5",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Whymsee's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
+            ],
+            "will": [
+              "command",
+              "create or destroy water"
+            ],
+            "daily": {
+              "3e": [
+                "control water",
+                "darkness",
+                "water breathing",
+                "water walk"
+              ],
+              "1e": [
+                "Evard's black tentacles",
+                "lightning bolt"
+              ]
+            },
+            "ability": "wis"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "Whymsee can breathe air and water."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Thunderous Touch",
+            "entries": [
+              "Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage."
+            ]
+          },
+          {
+            "name": "Ink Cloud",
+            "entries": [
+              "While underwater, Whymsee can expel an ink cloud in a 20-foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than kraken priests or a kraken. Each creature other than a kraken priest or a kraken that ends its turn there must succeed on a DC 14 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. A strong current disperses the cloud, which otherwise disappears at the end of Whymsee's next turn."
+            ]
+          },
+          {
+            "name": "Shell Defense",
+            "entries": [
+              "Whymsee withdraws into her shell. Until she emerges, she gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in her shell, Whymsee is prone, her speed is 0 and can't increase, she has disadvantage on Dexterity saving throws, it can't take reactions, and the only action she can take is a bonus action to emerge."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "damageTagsSpell": [
+          "B",
+          "L"
+        ],
+        "spellcastingTags": [
+          "I"
+        ],
+        "conditionInflict": [
+          "frightened"
+        ],
+        "conditionInflictSpell": [
+          "prone",
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "charisma"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "strength",
+          "wisdom"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Whymsee\n\nMedium humanoid (human), Neutral Evil\n\nAC: 17 (natural armor)\n\nHP: 75 (10d8 + 30)\n\nSpeed: walk 30 ft., swim 30 ft.\n\nSTR: 12 | DEX: 10 | CON: 16 | INT: 10 | WIS: 15 | CHA: 14\n\nSkills: perception +5\n\nDamage Resistances: bludgeoning; piercing; slashing from nonmagical attacks\n\nPassive Perception: 15\n\nLanguages: Common, Aquan\n\nChallenge: 5\n\nSpellcasting\n\nInnate Spellcasting\n\nWhymsee's spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: command, create or destroy water\n\n3/day each: control water, darkness, water breathing, water walk\n\n1/day each: Evard's black tentacles, lightning bolt\n\nTraits\n\nAmphibious\nWhymsee can breathe air and water.\n\nActions\n\nThunderous Touch\nMelee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: 27 (5d10) thunder damage.\n\nInk Cloud\nWhile underwater, Whymsee can expel an ink cloud in a 20-foot radius. The cloud spreads around corners, and that area is heavily obscured to creatures other than kraken priests or a kraken. Each creature other than a kraken priest or a kraken that ends its turn there must succeed on a DC 14 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. A strong current disperses the cloud, which otherwise disappears at the end of Whymsee's next turn.\n\nShell Defense\nWhymsee withdraws into her shell. Until she emerges, she gains a +4 bonus to AC and has advantage on Strength and Constitution saving throws. While in her shell, Whymsee is prone, her speed is 0 and can't increase, she has disadvantage on Dexterity saving throws, it can't take reactions, and the only action she can take is a bonus action to emerge.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "command",
+          "source": "PHB",
+          "displayText": "command",
+          "id": "spell_PHB_1ab9febd85bdcde80a6c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "control water",
+          "source": "PHB",
+          "displayText": "control water",
+          "id": "spell_PHB_012b7d3372c8300a0469",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "create or destroy water",
+          "source": "PHB",
+          "displayText": "create or destroy water",
+          "id": "spell_PHB_fec09b0526d83024fc9f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "darkness",
+          "source": "PHB",
+          "displayText": "darkness",
+          "id": "spell_PHB_b71ac77979343410cbdc",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "Evard's black tentacles",
+          "source": "PHB",
+          "displayText": "Evard's black tentacles",
+          "id": "spell_PHB_46f65904476cc61a5530",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lightning bolt",
+          "source": "PHB",
+          "displayText": "lightning bolt",
+          "id": "spell_PHB_9cb9caa233b2cf31253d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water breathing",
+          "source": "PHB",
+          "displayText": "water breathing",
+          "id": "spell_PHB_fa46a229e7ca41f0e1f9",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "water walk",
+          "source": "PHB",
+          "displayText": "water walk",
+          "id": "spell_PHB_1e0399301dea266473ac",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": null,
+          "displayText": "prone"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "5d10",
+          "displayText": "5d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d8",
+          "displayText": "2d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "young-kraken-lr",
+      "name": "Young Kraken",
+      "source": "lr",
+      "sourceCode": "LR",
+      "schemaVersion": "2.0.0",
+      "page": 21,
+      "hp": {
+        "average": 207,
+        "formula": "18d12 + 90",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (natural armor)"
+        }
+      ],
+      "acText": "16 (natural armor)",
+      "speed": {
+        "walk": 20,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 50,
+        "hover": false,
+        "text": "walk 20 ft., swim 50 ft.",
+        "options": {
+          "walk": 20,
+          "swim": 50
+        }
+      },
+      "abilityScores": {
+        "str": 24,
+        "dex": 11,
+        "con": 20,
+        "int": 19,
+        "wis": 15,
+        "cha": 17
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "monstrosity",
+      "typeText": "monstrosity (titan)",
+      "typeDetails": {
+        "type": "monstrosity",
+        "tags": [
+          "titan"
+        ]
+      },
+      "cr": "14",
+      "crDetails": "14",
+      "proficiencyBonus": 5,
+      "proficiencyNote": "",
+      "passive": 14,
+      "passiveText": "14",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "truesight 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Abyssal",
+          "Celestial",
+          "Infernal",
+          "Primordial",
+          "telepathy 60 ft. but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "str": "+12",
+        "dex": "+5",
+        "con": "+10",
+        "int": "+9",
+        "wis": "+7"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LR/Young Kraken.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LR/Young Kraken.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LR/Young Kraken.webp"
+          },
+          "credit": "Joachim Barrum",
+          "width": 914,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The kraken can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The kraken can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The kraken makes two tentacle attacks, each of which it can replace with one use of Fling."
+          ],
+          "entryBlocks": [
+            "The kraken makes two tentacle attacks, each of which it can replace with one use of Fling."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) piercing damage.\n\nIf the target is a Medium or smaller creature grappled by the kraken, that creature is swallowed and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 21 (6d6) acid damage at the start of each of the kraken's turns. One Medium or two smaller creatures can be swallowed at the same time.\n\nIf the kraken takes 35 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 23 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in spaces within 10 feet of the kraken. If the kraken dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 10 feet of movement, exiting prone."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) piercing damage.",
+            "If the target is a Medium or smaller creature grappled by the kraken, that creature is swallowed and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 21 (6d6) acid damage at the start of each of the kraken's turns. One Medium or two smaller creatures can be swallowed at the same time.",
+            "If the kraken takes 35 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 23 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in spaces within 10 feet of the kraken. If the kraken dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 10 feet of movement, exiting prone."
+          ]
+        },
+        {
+          "name": "Tentacle",
+          "entries": [
+            "Melee Weapon Attack: +12 to hit, reach 20 ft., one target. Hit: 17 (3d6 + 7) bludgeoning damage, and the target is grappled (escape DC 20). Until the grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +12 to hit, reach 20 ft., one target. Hit: 17 (3d6 + 7) bludgeoning damage, and the target is grappled (escape DC 20). Until the grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target."
+          ]
+        },
+        {
+          "name": "Fling",
+          "entries": [
+            "One Medium or smaller object held or creature grappled by the kraken is thrown up to 40 feet in a random direction and knocked prone. If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone."
+          ],
+          "entryBlocks": [
+            "One Medium or smaller object held or creature grappled by the kraken is thrown up to 40 feet in a random direction and knocked prone. If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone."
+          ]
+        },
+        {
+          "name": "Lightning Strike",
+          "entries": [
+            "The kraken magically create a bolt of lightning, which can strike a target the kraken can see within 90 feet of it. The target must make a DC 18 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "The kraken magically create a bolt of lightning, which can strike a target the kraken can see within 90 feet of it. The target must make a DC 18 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "lightning",
+          {
+            "immune": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "frightened",
+          "paralyzed"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "lightning; bludgeoning; piercing; slashing from nonmagical attacks"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "frightened; paralyzed"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Young Kraken",
+        "source": "LR",
+        "page": 21,
+        "size": [
+          "H"
+        ],
+        "type": {
+          "type": "monstrosity",
+          "tags": [
+            "titan"
+          ]
+        },
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 207,
+          "formula": "18d12 + 90"
+        },
+        "speed": {
+          "walk": 20,
+          "swim": 50
+        },
+        "str": 24,
+        "dex": 11,
+        "con": 20,
+        "int": 19,
+        "wis": 15,
+        "cha": 17,
+        "save": {
+          "str": "+12",
+          "dex": "+5",
+          "con": "+10",
+          "int": "+9",
+          "wis": "+7"
+        },
+        "senses": [
+          "truesight 120 ft."
+        ],
+        "passive": 14,
+        "immune": [
+          "lightning",
+          {
+            "immune": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "conditionImmune": [
+          "frightened",
+          "paralyzed"
+        ],
+        "languages": [
+          "Abyssal",
+          "Celestial",
+          "Infernal",
+          "Primordial",
+          "telepathy 60 ft. but can't speak"
+        ],
+        "cr": "14",
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The kraken can breathe air and water."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The kraken makes two tentacle attacks, each of which it can replace with one use of Fling."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) piercing damage.",
+              "If the target is a Medium or smaller creature grappled by the kraken, that creature is swallowed and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 21 (6d6) acid damage at the start of each of the kraken's turns. One Medium or two smaller creatures can be swallowed at the same time.",
+              "If the kraken takes 35 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 23 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in spaces within 10 feet of the kraken. If the kraken dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 10 feet of movement, exiting prone."
+            ]
+          },
+          {
+            "name": "Tentacle",
+            "entries": [
+              "Melee Weapon Attack: +12 to hit, reach 20 ft., one target. Hit: 17 (3d6 + 7) bludgeoning damage, and the target is grappled (escape DC 20). Until the grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target."
+            ]
+          },
+          {
+            "name": "Fling",
+            "entries": [
+              "One Medium or smaller object held or creature grappled by the kraken is thrown up to 40 feet in a random direction and knocked prone. If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone."
+            ]
+          },
+          {
+            "name": "Lightning Strike",
+            "entries": [
+              "The kraken magically create a bolt of lightning, which can strike a target the kraken can see within 90 feet of it. The target must make a DC 18 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "actionTags": [
+          "Multiattack",
+          "Swallow",
+          "Tentacles"
+        ],
+        "languageTags": [
+          "AB",
+          "CE",
+          "CS",
+          "I",
+          "P",
+          "TP"
+        ],
+        "damageTags": [
+          "A",
+          "B",
+          "L",
+          "P"
+        ],
+        "miscTags": [
+          "MW",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "blinded",
+          "grappled",
+          "prone",
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "constitution",
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Young Kraken\n\nHuge monstrosity (titan), Chaotic Evil\n\nAC: 16 (natural armor)\n\nHP: 207 (18d12 + 90)\n\nSpeed: walk 20 ft., swim 50 ft.\n\nSTR: 24 | DEX: 11 | CON: 20 | INT: 19 | WIS: 15 | CHA: 17\n\nSaving Throws: str +12, dex +5, con +10, int +9, wis +7\n\nDamage Immunities: lightning; bludgeoning; piercing; slashing from nonmagical attacks\n\nCondition Immunities: frightened; paralyzed\n\nSenses: truesight 120 ft.\n\nPassive Perception: 14\n\nLanguages: Abyssal, Celestial, Infernal, Primordial, telepathy 60 ft. but can't speak\n\nChallenge: 14\n\nTraits\n\nAmphibious\nThe kraken can breathe air and water.\n\nActions\n\nMultiattack\nThe kraken makes two tentacle attacks, each of which it can replace with one use of Fling.\n\nBite\nMelee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) piercing damage.\n\nIf the target is a Medium or smaller creature grappled by the kraken, that creature is swallowed and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the kraken, and it takes 21 (6d6) acid damage at the start of each of the kraken's turns. One Medium or two smaller creatures can be swallowed at the same time.\n\nIf the kraken takes 35 damage or more on a single turn from a creature inside it, the kraken must succeed on a DC 23 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in spaces within 10 feet of the kraken. If the kraken dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 10 feet of movement, exiting prone.\n\nTentacle\nMelee Weapon Attack: +12 to hit, reach 20 ft., one target. Hit: 17 (3d6 + 7) bludgeoning damage, and the target is grappled (escape DC 20). Until the grapple ends, the target is restrained. The kraken has ten tentacles, each of which can grapple one target.\n\nFling\nOne Medium or smaller object held or creature grappled by the kraken is thrown up to 40 feet in a random direction and knocked prone. If a thrown target strikes a solid surface, the target takes 3 (1d6) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a DC 13 Dexterity saving throw or take the same damage and be knocked prone.\n\nLightning Strike\nThe kraken magically create a bolt of lightning, which can strike a target the kraken can see within 90 feet of it. The target must make a DC 18 Dexterity saving throw, taking 22 (4d10) lightning damage on a failed save, or half as much damage on a successful one.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "blinded",
+          "source": null,
+          "displayText": "blinded"
+        },
+        {
+          "kind": "condition",
+          "name": "grappled",
+          "source": null,
+          "displayText": "grappled"
+        },
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": null,
+          "displayText": "prone"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d8 + 7",
+          "displayText": "3d8 + 7",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "6d6",
+          "displayText": "6d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d6 + 7",
+          "displayText": "3d6 + 7",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d10",
+          "displayText": "4d10",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

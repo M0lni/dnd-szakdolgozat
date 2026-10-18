@@ -1,0 +1,29 @@
+{
+  "source": "RoT",
+  "items": [
+    {
+      "id": "item_RoT_6538501c1226d2b862df",
+      "name": "Draakhorn",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoT_138bb1fcba728ee342e9",
+      "name": "Dragontooth Dagger",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_RoT_05b4e2dec98b022dd302",
+      "name": "Mask of the Dragon Queen",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

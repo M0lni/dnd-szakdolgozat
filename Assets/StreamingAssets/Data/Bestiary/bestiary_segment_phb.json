@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "phb",
+  "sourceCode": "PHB",
+  "monsterCount": 5,
+  "monsters": [
+    {
+      "id": "animated-object-huge-phb",
+      "name": "Animated Object (Huge)",
+      "source": "phb",
+      "sourceCode": "PHB",
+      "schemaVersion": "2.0.0",
+      "page": 213,
+      "hp": {
+        "average": 80,
+        "formula": null,
+        "special": "80"
+      },
+      "ac": {
+        "value": 10,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 10,
+          "condition": null,
+          "text": "10 (natural armor)"
+        }
+      ],
+      "acText": "10 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 6,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 6,
+      "passiveText": "6",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PHB/Animated Object (Huge).webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Animated",
+          "entries": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ],
+          "entryBlocks": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+            "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+            "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d12 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d12 + 4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Animated Object (Huge)",
+        "source": "PHB",
+        "page": 213,
+        "reprintedAs": [
+          "Animated Object|XPHB"
+        ],
+        "size": [
+          "H"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 10,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "special": "80"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 18,
+        "dex": 6,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1,
+        "senses": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ],
+        "passive": 6,
+        "trait": [
+          {
+            "name": "Animated",
+            "entries": [
+              "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+              "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+              "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d12 + 4) bludgeoning damage."
+            ]
+          }
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Animated Object (Huge)\n\nHuge construct, Unaligned\n\nAC: 10 (natural armor)\n\nHP: 80\n\nSpeed: walk 30 ft.\n\nSTR: 18 | DEX: 6 | CON: 10 | INT: 3 | WIS: 3 | CHA: 1\n\nSenses: blindsight 30 ft. (blind beyond this radius)\n\nPassive Perception: 6\n\nTraits\n\nAnimated\nIf the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form.\n\nActions\n\nSlam\nMelee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 16 (2d12 + 4) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d12 + 4",
+          "displayText": "2d12 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "animated-object-large-phb",
+      "name": "Animated Object (Large)",
+      "source": "phb",
+      "sourceCode": "PHB",
+      "schemaVersion": "2.0.0",
+      "page": 213,
+      "hp": {
+        "average": 50,
+        "formula": null,
+        "special": "50"
+      },
+      "ac": {
+        "value": 10,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 10,
+          "condition": null,
+          "text": "10 (natural armor)"
+        }
+      ],
+      "acText": "10 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 10,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 6,
+      "passiveText": "6",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PHB/Animated Object (Large).webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Animated",
+          "entries": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ],
+          "entryBlocks": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+            "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+            "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d10 + 2) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d10 + 2) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Animated Object (Large)",
+        "source": "PHB",
+        "page": 213,
+        "reprintedAs": [
+          "Animated Object|XPHB"
+        ],
+        "size": [
+          "L"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 10,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "special": "50"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 14,
+        "dex": 10,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1,
+        "senses": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ],
+        "passive": 6,
+        "trait": [
+          {
+            "name": "Animated",
+            "entries": [
+              "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+              "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+              "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d10 + 2) bludgeoning damage."
+            ]
+          }
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Animated Object (Large)\n\nLarge construct, Unaligned\n\nAC: 10 (natural armor)\n\nHP: 50\n\nSpeed: walk 30 ft.\n\nSTR: 14 | DEX: 10 | CON: 10 | INT: 3 | WIS: 3 | CHA: 1\n\nSenses: blindsight 30 ft. (blind beyond this radius)\n\nPassive Perception: 6\n\nTraits\n\nAnimated\nIf the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form.\n\nActions\n\nSlam\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d10 + 2) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d10 + 2",
+          "displayText": "2d10 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "animated-object-medium-phb",
+      "name": "Animated Object (Medium)",
+      "source": "phb",
+      "sourceCode": "PHB",
+      "schemaVersion": "2.0.0",
+      "page": 213,
+      "hp": {
+        "average": 40,
+        "formula": null,
+        "special": "40"
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 13,
+          "condition": null,
+          "text": "13 (natural armor)"
+        }
+      ],
+      "acText": "13 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 12,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 6,
+      "passiveText": "6",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PHB/Animated Object (Medium).webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Animated",
+          "entries": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ],
+          "entryBlocks": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+            "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+            "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (2d6 + 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (2d6 + 1) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Animated Object (Medium)",
+        "source": "PHB",
+        "page": 213,
+        "reprintedAs": [
+          "Animated Object|XPHB"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 13,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "special": "40"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 12,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1,
+        "senses": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ],
+        "passive": 6,
+        "trait": [
+          {
+            "name": "Animated",
+            "entries": [
+              "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+              "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+              "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (2d6 + 1) bludgeoning damage."
+            ]
+          }
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Animated Object (Medium)\n\nMedium construct, Unaligned\n\nAC: 13 (natural armor)\n\nHP: 40\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 12 | CON: 10 | INT: 3 | WIS: 3 | CHA: 1\n\nSenses: blindsight 30 ft. (blind beyond this radius)\n\nPassive Perception: 6\n\nTraits\n\nAnimated\nIf the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form.\n\nActions\n\nSlam\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (2d6 + 1) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6 + 1",
+          "displayText": "2d6 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "animated-object-small-phb",
+      "name": "Animated Object (Small)",
+      "source": "phb",
+      "sourceCode": "PHB",
+      "schemaVersion": "2.0.0",
+      "page": 213,
+      "hp": {
+        "average": 25,
+        "formula": null,
+        "special": "25"
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (natural armor)"
+        }
+      ],
+      "acText": "16 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 6,
+        "dex": 14,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 6,
+      "passiveText": "6",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PHB/Animated Object (Small).webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Animated",
+          "entries": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ],
+          "entryBlocks": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+            "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+            "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Animated Object (Small)",
+        "source": "PHB",
+        "page": 213,
+        "reprintedAs": [
+          "Animated Object|XPHB"
+        ],
+        "size": [
+          "S"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "special": "25"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 6,
+        "dex": 14,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1,
+        "senses": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ],
+        "passive": 6,
+        "trait": [
+          {
+            "name": "Animated",
+            "entries": [
+              "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+              "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+              "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage."
+            ]
+          }
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Animated Object (Small)\n\nSmall construct, Unaligned\n\nAC: 16 (natural armor)\n\nHP: 25\n\nSpeed: walk 30 ft.\n\nSTR: 6 | DEX: 14 | CON: 10 | INT: 3 | WIS: 3 | CHA: 1\n\nSenses: blindsight 30 ft. (blind beyond this radius)\n\nPassive Perception: 6\n\nTraits\n\nAnimated\nIf the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form.\n\nActions\n\nSlam\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "animated-object-tiny-phb",
+      "name": "Animated Object (Tiny)",
+      "source": "phb",
+      "sourceCode": "PHB",
+      "schemaVersion": "2.0.0",
+      "page": 213,
+      "hp": {
+        "average": 20,
+        "formula": null,
+        "special": "20"
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (natural armor)"
+        }
+      ],
+      "acText": "18 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 4,
+        "dex": 18,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1
+      },
+      "size": [
+        "T"
+      ],
+      "sizeText": "Tiny",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 6,
+      "passiveText": "6",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PHB/Animated Object (Tiny).webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Animated",
+          "entries": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ],
+          "entryBlocks": [
+            "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+            "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+            "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Animated Object (Tiny)",
+        "source": "PHB",
+        "page": 213,
+        "referenceSources": [
+          "WDMM"
+        ],
+        "reprintedAs": [
+          "Animated Object|XPHB"
+        ],
+        "size": [
+          "T"
+        ],
+        "type": "construct",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "special": "20"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 4,
+        "dex": 18,
+        "con": 10,
+        "int": 3,
+        "wis": 3,
+        "cha": 1,
+        "senses": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ],
+        "passive": 6,
+        "trait": [
+          {
+            "name": "Animated",
+            "entries": [
+              "If the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.",
+              "When the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.",
+              "The DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage."
+            ]
+          }
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Animated Object (Tiny)\n\nTiny construct, Unaligned\n\nAC: 18 (natural armor)\n\nHP: 20\n\nSpeed: walk 30 ft.\n\nSTR: 4 | DEX: 18 | CON: 10 | INT: 3 | WIS: 3 | CHA: 1\n\nSenses: blindsight 30 ft. (blind beyond this radius)\n\nPassive Perception: 6\n\nTraits\n\nAnimated\nIf the object lacks legs or other appendages it can use for locomotion, it instead has a flying speed of 30 feet and can hover. If the object is securely attached to a surface or larger object, such as a chain bolted to a wall, its speed is 0.\n\nWhen the animated object drops to 0 hit points, it reverts to its original object form, and any remaining damage carries over to its original object form.\n\nThe DM might rule that a specific objects slam attack inflicts slashing or piercing damage based on its form.\n\nActions\n\nSlam\nMelee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 4",
+          "displayText": "1d4 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

@@ -1,0 +1,1869 @@
+{
+  "source": "BMT",
+  "items": [
+    {
+      "id": "item_BMT_32c7af4cc5c52d090ccb",
+      "name": "+1 Fate Dealer's Deck",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f3bcdcb4cfd09b89ba95",
+      "name": "+1 Wraps of Unarmed Prowess",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_1d485bb7a91aec9e97f1",
+      "name": "+2 Fate Dealer's Deck",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_c6824d18f431f9c28f08",
+      "name": "+2 Wraps of Unarmed Prowess",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_de529e8bfe29a770d293",
+      "name": "+3 Fate Dealer's Deck",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e414f180c6e7aff4d09e",
+      "name": "+3 Wraps of Unarmed Prowess",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_1cae4a9c56566d856507",
+      "name": "Antimagic Breastplate",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_4f65ebf95d380951abd9",
+      "name": "Antimagic Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b46b31bfadac128292a1",
+      "name": "Antimagic Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f61eca230a9f410f93b7",
+      "name": "Antimagic Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_4a6ab0a2ba3fdcef3e83",
+      "name": "Antimagic Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f6cb1ac0d5186c1d8d83",
+      "name": "Antimagic Leather Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_fe234f5468b79a97b63d",
+      "name": "Antimagic Padded Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d5058f41d98d95f24fb3",
+      "name": "Antimagic Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_010e5887d35e47dd2f9e",
+      "name": "Antimagic Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_849c537059dd7728674a",
+      "name": "Antimagic Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_9a205a11b1fd1757b002",
+      "name": "Antimagic Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_7b6ba5c337d6e13df5d1",
+      "name": "Antimagic Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_7c2c48ca8ec3b8f994be",
+      "name": "Antimagic Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5cb1cee4e9c0550c589b",
+      "name": "Antimatter Rifle of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f9da2c0c914f915b5e5a",
+      "name": "Automatic Pistol of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f89b4dc3b63aca937d90",
+      "name": "Automatic Rifle of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5e450769f5eb31f2385c",
+      "name": "Balance Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f01b74c58862ea852f92",
+      "name": "Baleful Talon",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_c220313b04a1a2279a43",
+      "name": "Battleaxe of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_90e7548a3c2f8073d9fd",
+      "name": "Blasted Goggles",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5996e3f15e38b4ca8f5f",
+      "name": "Bloodrage Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_89b271c1ab445ac9d60a",
+      "name": "Bloodseeker Arrow",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_9b932c4174abad730e37",
+      "name": "Bloodseeker Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a8c3fd4c8c7711ba7879",
+      "name": "Bloodseeker Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_97c58ab06217d08fc8e6",
+      "name": "Bloodseeker Energy Cell",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b4a54edc2aa379a9b33a",
+      "name": "Bloodseeker Modern Bullet",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f279e7850d9744b46cda",
+      "name": "Bloodseeker Renaissance Bullet",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e4ebddb15dc2d38c8844",
+      "name": "Bloodseeker Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f3aef223dbd250f8e9cd",
+      "name": "Blowgun of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_2c8a3408de60671be196",
+      "name": "Boomerang Shield",
+      "type": "Shield",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_ef2e67b6f89ed3f367e3",
+      "name": "Breastplate of Balance",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_9ee322fb041cef7a88c8",
+      "name": "Breastplate of Fungal Spores",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e54ed5f2d72762f0a215",
+      "name": "Breastplate of the Fallen",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_74e8c4d8947f827ab087",
+      "name": "Breastplate of Weightlessness",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_1256b13090f50aee9e73",
+      "name": "Card Sharp's Deck",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_37d29f864226d28f2715",
+      "name": "Chain Mail of the Fallen",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_2fde5b320e9c53197186",
+      "name": "Chain Mail of Weightlessness",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_69082953797d34c3caff",
+      "name": "Chain Shirt of Fungal Spores",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_ed7d6bec42579c570e98",
+      "name": "Chain Shirt of the Fallen",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f4296a76423b8d4a4716",
+      "name": "Chain Shirt of Weightlessness",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_eef6076a976dcf6f93e5",
+      "name": "Clockwork Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_c03d5297e9192e05f59a",
+      "name": "Clockwork Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_fcbdaf293aa705bfefb9",
+      "name": "Clockwork Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_57f8e4a15826acf97ed6",
+      "name": "Clockwork Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_697349fe39950eef7a42",
+      "name": "Comet Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_cbb1c7e120d475ae24fd",
+      "name": "Crown of Whirling Comets",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_338cda531c8a3a29dee0",
+      "name": "Deck of Dimensions",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b0c694882f3e618737d1",
+      "name": "Deck of Many More Things",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f4565d1827b62ea50cbe",
+      "name": "Deck of Many Things",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b8d90f8d1e5c3db7570b",
+      "name": "Deck of Miscellany",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5a52b8c67bdbe4ddcac3",
+      "name": "Deck of Oracles",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_bcf03d0f0ef036ea94d4",
+      "name": "Deck of Wild Cards",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e3edb8f1a8873cf04ee4",
+      "name": "Deck of Wonder",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_982e1e3bb5e6ec316d13",
+      "name": "Donjon Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_7828e2ca2c01ad71f535",
+      "name": "Donjon's Sundering Sphere",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0c1f0c2f1ce2f82c2631",
+      "name": "Double-Bladed Scimitar of the Planes",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_40b4a935b23bb00c4f7f",
+      "name": "Double-Bladed Scimitar of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d9b95af4e8a0a75a1803",
+      "name": "Dried Leech Arrow",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e46d1aae6dc20fe688f2",
+      "name": "Dried Leech Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f046cb6d745420c3d31d",
+      "name": "Dried Leech Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6481b496fc2c93ad4fbd",
+      "name": "Dried Leech Modern Bullet",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_896f1ccb60a3ce881bd3",
+      "name": "Dried Leech Renaissance Bullet",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_2a9bbb3e7985979b7274",
+      "name": "Dried Leech Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d08277b64b4d92bbe40d",
+      "name": "Euryale Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a1e30367a3044cc43caa",
+      "name": "Euryale's Aegis",
+      "type": "Shield",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6f2fb132422e38d1fc06",
+      "name": "Fabulist Gem",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_37c30acaa68ef79b0702",
+      "name": "Fate Cutter Shears",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_9f321d9f02a156543276",
+      "name": "Fates Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_30a2a5f7126ad0f744b5",
+      "name": "Feywrought Breastplate",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_48eea4e8b0810a2f07c4",
+      "name": "Feywrought Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_09e59cbf94a82883eab3",
+      "name": "Feywrought Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_782f8a0dac28bdc8d51b",
+      "name": "Feywrought Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_67931937158b49621b0e",
+      "name": "Feywrought Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_bcc743541b7d1504837f",
+      "name": "Feywrought Leather Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f36c3190a72a4eb4459e",
+      "name": "Feywrought Padded Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_490ed2eac4306dfa4af0",
+      "name": "Feywrought Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_637b24f215ece3c066a0",
+      "name": "Feywrought Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f73d81509ccc435fc699",
+      "name": "Feywrought Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d67badce53194575a30b",
+      "name": "Feywrought Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5dc2744fe6fbf6dd3051",
+      "name": "Feywrought Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_1866100ae05e1c90c49e",
+      "name": "Feywrought Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5a66f1b2728edfddddc9",
+      "name": "Flail of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_2d386ba633cd944c030b",
+      "name": "Flames Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_73448c1dd72ca5b0a34f",
+      "name": "Fool Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_49967dd25d0b08400ce3",
+      "name": "Fool's Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6afe2e75d7eaf5c9eed1",
+      "name": "Fool's Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e09ae50a9b3370a39147",
+      "name": "Fool's Longsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_ba9d59c8282667332d4d",
+      "name": "Fool's Rapier",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_4c48132e23a2302b0c34",
+      "name": "Fool's Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d14f78439551e3b2452e",
+      "name": "Fool's Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_631513301c11fa954015",
+      "name": "Forcebreaker Club",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_03734b4de32f056e66fc",
+      "name": "Forcebreaker Flail",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_2f9ad7cbad6bb8f537f9",
+      "name": "Forcebreaker Greatclub",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a365fd712c7838edb509",
+      "name": "Forcebreaker Light Hammer",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_aab6114cddea85c35594",
+      "name": "Forcebreaker Mace",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_aa8dbd1e4fd1c8b185b2",
+      "name": "Forcebreaker Maul",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_80376843626a86ff2d74",
+      "name": "Forcebreaker Quarterstaff",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_595f4c014ad9edcd2d06",
+      "name": "Forcebreaker Sling",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_84bb8d71b3eadfa864c0",
+      "name": "Forcebreaker Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f6b068a294de223bddcf",
+      "name": "Forcebreaker Warhammer",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_dc7846794e49f8e29391",
+      "name": "Forcebreaker Wooden Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a8d0cdc1878bc61c8a5e",
+      "name": "Gem Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_3e6c89856cdb5bfc212b",
+      "name": "Glaive of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f434eeda941327a60bc7",
+      "name": "Glimmering Moon Longbow",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_52a79758e03352fb82f1",
+      "name": "Glimmering Moon Shortbow",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f47a0da09d59e03029d1",
+      "name": "Gloomwrought Breastplate",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_7a0f3d22ac76f0ee32c0",
+      "name": "Gloomwrought Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_616a6641bfef2655a2c4",
+      "name": "Gloomwrought Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_34171f5d2c9cd549d1e3",
+      "name": "Gloomwrought Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a732a919ce2a853f2870",
+      "name": "Gloomwrought Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_50c4fced6d9751a1010b",
+      "name": "Gloomwrought Leather Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_385d1a38f784139eeb54",
+      "name": "Gloomwrought Padded Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_db17a71b721ddc70f3a1",
+      "name": "Gloomwrought Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_883fa547c05700baa89c",
+      "name": "Gloomwrought Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0ff9a92b0bab54b5a5fe",
+      "name": "Gloomwrought Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_8f1f527f44f7ab1cfabb",
+      "name": "Gloomwrought Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d91c37e3c17aec29f452",
+      "name": "Gloomwrought Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_fecc98632bd216eb2919",
+      "name": "Gloomwrought Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_157218d81bbb03ea1eed",
+      "name": "Grasping Whip",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0fcea0e2c610ed42d7e9",
+      "name": "Greataxe of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_bcd1a992323aba3f78ca",
+      "name": "Greatsword of the Planes",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_ee2c715a882ca293162d",
+      "name": "Greatsword of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_c348d7992eff18939663",
+      "name": "Halberd of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_9520555084ab9c781e1b",
+      "name": "Half Plate Armor of Fungal Spores",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_bb91a5f102541bda5945",
+      "name": "Half Plate Armor of the Fallen",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_526aed34c9e5ab7a84f3",
+      "name": "Half Plate Armor of Weightlessness",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a7ed90cd5b9f5e4da3fb",
+      "name": "Hammer of Runic Focus",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_7d7a878cdc601d41af27",
+      "name": "Hand Crossbow of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_8ee4896590d23b88672b",
+      "name": "Heavy Crossbow of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_50d5052650a1464a6ec5",
+      "name": "Hide Armor of Fungal Spores",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_4f5273a4d8d333904b09",
+      "name": "Hide Armor of the Fallen",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a6e3afd39d0b5f279a1c",
+      "name": "Hide Armor of Weightlessness",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_83ecb39586e64352327f",
+      "name": "Hooked Shortspear of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a49a6699435121464110",
+      "name": "Hoopak of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_962ab0acf90e916d5e04",
+      "name": "House of Cards",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5917b9784d71efb4a136",
+      "name": "Hunting Rifle of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_10e643641701f675c039",
+      "name": "Jester Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6fa7a43dfe1c71174514",
+      "name": "Jester's Mask",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_9f9035cda0faab92e219",
+      "name": "Key Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_89dde541b145d222faff",
+      "name": "Knight Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_38846b753b67fc920fed",
+      "name": "Lance of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_86d2ca2c7a815c5f1b90",
+      "name": "Laser Pistol of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_635246db6b12ee90433b",
+      "name": "Laser Rifle of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a5ad4b85d64f2db1cefc",
+      "name": "Leather Armor of Weightlessness",
+      "type": "Light Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a35b493c306a49aef010",
+      "name": "Longbow of Conflagration",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_3bd1de17ecda7491a20f",
+      "name": "Longbow of Melodies",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_c4f902205c22fe20de75",
+      "name": "Longbow of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_cefc38eba043fb26c1f2",
+      "name": "Longsword of the Planes",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_ba92f9c3bd2b1eadd910",
+      "name": "Longsword of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_3c4fc379df2bc1a563c8",
+      "name": "Maul of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_65cf92539481716efc35",
+      "name": "Moon Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_037498a35ea545817653",
+      "name": "Morningstar of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d6ecd2b0e02cbc7380f9",
+      "name": "Musket of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d17d5b9a376025995488",
+      "name": "Net of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_94523de00fd0384600aa",
+      "name": "Padded Armor of Weightlessness",
+      "type": "Light Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_7e00431013062b2ad1f2",
+      "name": "Pike of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b15b1cf75810ffcc421a",
+      "name": "Pistol of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a67a2021d96f3dd01726",
+      "name": "Plate Armor of the Fallen",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b35c631a30fb355a6f52",
+      "name": "Plate Armor of Weightlessness",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0addc9ca8f07fb5c33e9",
+      "name": "Plate of Knight's Fellowship",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_413294aed8525f9541c5",
+      "name": "Puzzle Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_bf023eee57241333caa3",
+      "name": "Rapier of the Planes",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_904b75f4000b8337b188",
+      "name": "Rapier of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_74506fec44f2607f256d",
+      "name": "Revolver of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_277597c846ea4e3073f7",
+      "name": "Ring Mail of the Fallen",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_58ca66871277ddf6b41b",
+      "name": "Ring Mail of Weightlessness",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_aa1ef6ad2194bfedd5d6",
+      "name": "Ring of Puzzler's Wit",
+      "type": "Ring",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_99d149b2669ebcd048bb",
+      "name": "Rod of Hellish Flames",
+      "type": "Rod",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_565e16c2f81db5ac97b7",
+      "name": "Rogue Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6734f9b960f2dbdb151a",
+      "name": "Rogue's Mantle",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_448ec57fab2e43196d85",
+      "name": "Ruin Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_ac37858e7a0cd110ba58",
+      "name": "Ruinous Flail",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_572a697e244910816b50",
+      "name": "Sage Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0da76b62d6e30fffec30",
+      "name": "Sage's Signet (Bear)",
+      "type": "Ring",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_28039bad76b32fb07986",
+      "name": "Sage's Signet (Hart)",
+      "type": "Ring",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b75a309dd09f6096decf",
+      "name": "Sage's Signet (Lion)",
+      "type": "Ring",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e56df646f71bb1075a70",
+      "name": "Sage's Signet (Serpent)",
+      "type": "Ring",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e6b3a4c571c3644f7fce",
+      "name": "Sage's Signet (Songbird)",
+      "type": "Ring",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a57dfbabc7079beaed88",
+      "name": "Sage's Signet (Wolf)",
+      "type": "Ring",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_038e586a02c1b6348c4e",
+      "name": "Scale Mail of Fungal Spores",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0359f40458e73f1fb35c",
+      "name": "Scale Mail of the Fallen",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_3e1e73e81cb69f64a96e",
+      "name": "Scale Mail of Weightlessness",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_2742f4c7cc89ca1cc3c4",
+      "name": "Scimitar of the Planes",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_cbbf341f38227f655731",
+      "name": "Scimitar of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f1f9c781882fc18415ea",
+      "name": "Secondhand Steal Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_57724f2caa2cc475fe83",
+      "name": "Shield of the Tortoise",
+      "type": "Shield",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b322ef6cfa6cdf61fdd8",
+      "name": "Shortbow of Conflagration",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_67f5bf38ca174a41ae3d",
+      "name": "Shortbow of Melodies",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_78e74dc1d690129f8cdf",
+      "name": "Shortsword of the Planes",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_280697a45d35fce7b786",
+      "name": "Shortsword of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_aa4a5b4c0ba5ff5bbb8f",
+      "name": "Shotgun of Throne's Command",
+      "type": "Ranged Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_383855434603f556bf99",
+      "name": "Shrieking Greaves",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e243c8a286eb308369f2",
+      "name": "Skull Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_fa5147a3987493b79153",
+      "name": "Skull Helm",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_989b6dd33f440ed71d46",
+      "name": "Sling of Giant Felling",
+      "type": "Ranged Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5ffa0006175d2a661665",
+      "name": "Spiked Armor of Fungal Spores",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_04e21b05b64f55de2423",
+      "name": "Spiked Armor of the Fallen",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_4ed02d757c6c55afb477",
+      "name": "Spiked Armor of Weightlessness",
+      "type": "Medium Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b18ec889ab8f72de8d4d",
+      "name": "Spindle of Fate",
+      "type": "Wand",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_12354ed91181ed554b5a",
+      "name": "Splint Armor of the Fallen",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_12fb7f114e3e768a5cee",
+      "name": "Splint Armor of Weightlessness",
+      "type": "Heavy Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5c5c5abab114cc13e137",
+      "name": "Star Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_a859c605b80caa41fe3c",
+      "name": "Starshot Hand Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6d3a7d007fd7b9881338",
+      "name": "Starshot Heavy Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5ce5ea7652b7073630ee",
+      "name": "Starshot Light Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e9191d80490e7e194e0a",
+      "name": "Starshot Light Repeating Crossbow",
+      "type": "Ranged Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_521be6e9eaaeb5b652ad",
+      "name": "Stonemaker War Pick",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b4867ff5e5f8a257a1f5",
+      "name": "Studded Leather Armor of Weightlessness",
+      "type": "Light Armor",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_44e62f129cba3f14055b",
+      "name": "Sun Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_60c42fcba143dc0f2d71",
+      "name": "Sun Staff",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_b0e92bde5f065fc6400e",
+      "name": "Talons Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_5cea30c8f743aa62f0f5",
+      "name": "Telescopic Transporter",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6941d7fc1bf01f068c74",
+      "name": "Throne Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_74f0b0d8000db33fb41c",
+      "name": "Tidecaller Trident",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f5c048fd6571fe8febf0",
+      "name": "Trident of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f342a7709bd0b740899d",
+      "name": "Void Card",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_d026aa70856580ef96c2",
+      "name": "Voidwalker Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_88931cb34a0078ea4529",
+      "name": "War Pick of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_3a55f14b1381889c4a0f",
+      "name": "Warhammer of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_f989f9e8f02b3d5343fa",
+      "name": "Warrior's Passkey",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_95a3192f9746b86a2c24",
+      "name": "Whip of Throne's Command",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_cef9236f702161574f55",
+      "name": "Winged Arrow",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_e5d584f07656f0a75cb1",
+      "name": "Winged Blowgun Needle",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0abcd387d1bd45142ac0",
+      "name": "Winged Crossbow Bolt",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_6fe414bd3d15ae29939e",
+      "name": "Winged Modern Bullet",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_0cd97dfb47101ec3d34b",
+      "name": "Winged Renaissance Bullet",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_BMT_54fe5ec4354f458e50dd",
+      "name": "Winged Sling Bullet",
+      "type": "Ammunition",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

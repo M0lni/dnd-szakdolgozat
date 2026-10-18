@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 6d2e22c42e77b3d4d98fbb91403af151
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1094211135570374376
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_0
+  - first:
+      213: 1219893143264267395
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_1
+  - first:
+      213: 8813578201976930057
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_2
+  - first:
+      213: -4420014974451285358
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_3
+  - first:
+      213: 6680331256806991265
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_4
+  - first:
+      213: 4417945295850096590
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_5
+  - first:
+      213: -4536111802788696245
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_6
+  - first:
+      213: 5031262540379116809
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_7
+  - first:
+      213: 7870619284185326186
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_8
+  - first:
+      213: 5925414115974419865
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_9
+  - first:
+      213: 583381046514412117
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_10
+  - first:
+      213: -3882180651013494246
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_11
+  - first:
+      213: -5616265103430273947
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_12
+  - first:
+      213: -8098173531515775032
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_13
+  - first:
+      213: -7064171384945138475
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_14
+  - first:
+      213: 3067098488406847944
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_15
+  - first:
+      213: 6085175558890265834
+    second: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 940
+        width: 179
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eee2fcfa3b6f2f00800000000000000
+      internalID: 1094211135570374376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_1
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 929
+        width: 101
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c833cb95eede010800000000000000
+      internalID: 1219893143264267395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_2
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 940
+        width: 253
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ff5f8adae105a70800000000000000
+      internalID: 8813578201976930057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_3
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 929
+        width: 79
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2928ce98cc3f8a2c0800000000000000
+      internalID: -4420014974451285358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_4
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 695
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a56be752ed45bc50800000000000000
+      internalID: 6680331256806991265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 707
+        width: 265
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7c04cd6d1bf4d30800000000000000
+      internalID: 4417945295850096590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_6
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 603
+        width: 350
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fa255495e7c01c0800000000000000
+      internalID: -4536111802788696245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 473
+        width: 183
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905d60baf92a2d540800000000000000
+      internalID: 5031262540379116809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_8
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 227
+        width: 536
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62a434e98e0a3d60800000000000000
+      internalID: 7870619284185326186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_9
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 462
+        width: 79
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9959db98ebc4b3250800000000000000
+      internalID: 5925414115974419865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 228
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55aef2e88f5981800800000000000000
+      internalID: 583381046514412117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_11
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 228
+        width: 100
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a227e3449bf1ac0800000000000000
+      internalID: -3882180651013494246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_12
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 240
+        width: 247
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564bd9905a40f02b0800000000000000
+      internalID: -5616265103430273947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 183
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7188c34128d9f80800000000000000
+      internalID: -8098173531515775032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_14
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 0
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4addf8d8507fd90800000000000000
+      internalID: -7064171384945138475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 6
+        width: 265
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1b0a433d5809a20800000000000000
+      internalID: 3067098488406847944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_16
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 0
+        width: 79
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec1b8f1ee2e27450800000000000000
+      internalID: 6085175558890265834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_0: 1094211135570374376
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_1: 1219893143264267395
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_10: 583381046514412117
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_11: -3882180651013494246
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_12: -5616265103430273947
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_13: -8098173531515775032
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_14: -7064171384945138475
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_15: 3067098488406847944
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_16: 6085175558890265834
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_2: 8813578201976930057
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_3: -4420014974451285358
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_4: 6680331256806991265
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_5: 4417945295850096590
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_6: -4536111802788696245
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_7: 5031262540379116809
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_8: 7870619284185326186
+      3d-magic-wand-enchanted-spellcasting-icon-png-3250989023_9: 5925414115974419865
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

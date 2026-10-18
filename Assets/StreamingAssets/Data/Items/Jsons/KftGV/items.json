@@ -1,0 +1,713 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "KftGV",
+  "items": [
+    {
+      "id": "item_KftGV_1b686f6481d6472d31d5",
+      "name": "Book of Vile Darkness (Variant)",
+      "source": "KftGV",
+      "page": 207,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "artifact",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "weight": 5,
+        "ability": {
+          "choose": [
+            {
+              "from": [
+                "str",
+                "dex",
+                "con",
+                "int",
+                "wis",
+                "cha"
+              ],
+              "count": 1,
+              "amount": 2
+            }
+          ]
+        },
+        "attachedSpells": {
+          "daily": {
+            "1": [
+              "dominate monster"
+            ]
+          }
+        }
+      },
+      "rulesText": "The contents of this foul manuscript of ineffable wickedness are the meat and drink of those in evil's thrall. No mortal was meant to know the secrets it contains, knowledge so horrid that to even glimpse the scrawled pages invites madness.\n\nMost believe the lich-god Vecna authored the Book of Vile Darkness. He recorded in its pages every diseased idea, every unhinged thought, and every example of blackest magic he came across or devised. Vecna covered every vile topic he could, making the book a gruesome catalog of all mortal wrongs.\n\nOther practitioners of evil have held the book and added their own input to its catalog of vile knowledge. Their additions are clear, for the writers of later works stitched whatever they were writing into the tome or, in some cases, made notations and additions to existing text. There are places where pages are missing, torn. or covered so completely with ink, blood, and scratches that the original text can't be divined.\n\nNature can't abide the book's presence. Ordinary plants wither in its presence, animals are unwilling to approach it, and the book gradually destroys whatever it touches. Even stone cracks and turns to powder if the book rests on it long enough.\n\nA creature attuned to the book must spend 80 hours reading and studying it to digest its contents and reap its benefits. The creature can then freely modify the book's contents, provided that those modifications advance evil and expand the lore already contained within.\n\nWhenever a non-evil creature attunes to the Book of Vile Darkness, that creature must make a DC 17 Charisma saving throw. On a failed save, the creature's alignment changes to neutral evil.\n\nThe Book of Vile Darkness remains with you only as long as you strive to work evil in the world. If you fail to perform at least one evil act within the span of 10 days, or if you willingly perform a good act, the book disappears. If you die while attuned to the book, an entity of great evil claims your soul. You can't be restored to life by any means while your soul remains imprisoned.\n\nThe Book of Vile Darkness has the following properties:\n\n- Circle of Death\n  While attuned to the book, you can cast circle of death (save DC 20) from it as an action. After you cast the spell, roll a d6. On a roll of 1-5, you can't use this property again until the next dawn.\n- Condition Immunities\n  While attuned to the book, you can't be charmed or frightened.\n- Evil Presence\n  The book houses an evil spirit that is hostile toward you. When you become attuned to the book, the spirit tries to leave the book and enter your body. If you fail a DC 20 Charisma saving throw, it succeeds, and you become an NPC under the DM's control until the intruding spirit is banished using magic such as the dispel evil and good spell. The banished spirit returns to the book.\n\nAdjusted Ability Scores\nAfter you spend the requisite amount of time reading and studying the book, one ability score of your choice increases by 2, to a maximum of 24. Another ability score of your choice decreases by 2, to a minimum of 3. The book can't adjust your ability scores again.\n\nMark of Darkness\nAfter you spend the requisite amount of time reading and studying the book, you acquire a physical disfigurement as a hideous sign of your devotion to vile darkness. An evil rune might appear on your face, your eyes might become glossy black, or horns might sprout from your forehead. Or you might become wizened and hideous, lose all facial features, gain a forked tongue, or some other feature the DM chooses. The mark of darkness grants you advantage on Charisma (Persuasion) checks made to interact with evil creatures and Charisma (Intimidation) checks made to interact with non-evil creatures.\n\nCommand Evil\nWhile you are attuned to the book and holding it, you can use an action to cast the dominate monster spell on an evil target (save DC 18). You can't use this property again until the next dawn.\n\nDark Lore\nYou can reference the Book of Vile Darkness whenever you make an Intelligence check to recall information about some aspect of evil, such as lore about demons. When you do so, double your proficiency bonus on that check.\n\nDark Speech\nWhile you carry the Book of Vile Darkness and are attuned to it, you can use an action to recite words from its pages in a foul language known as Dark Speech. Each time you do so, you take 1d12 psychic damage, and each non-evil creature within 15 feet of you takes 3d6 psychic damage.\n\nDestroying the Book\nThe Book of Vile Darkness allows pages to be torn from it, but any evil lore contained on those pages finds its way back into the book eventually, usually when a new author adds pages to the tome.\n\nIf a solar tears the book in two, the book is destroyed for 1d100 years, after which it reforms in some dark corner of the multiverse.\n\nA creature attuned to the book for one hundred years can unearth a phrase hidden in the original text that, when translated to Celestial and spoken aloud, destroys both the speaker and the book in a blinding flash of radiance. However, as long as evil exists in the multiverse, the book reforms 1d10 × 100 years later.\n\nIf all evil in the multiverse is wiped out, the book turns to dust and is forever destroyed.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/DMG/Book of Vile Darkness.webp",
+          "kind": "internal",
+          "width": 760,
+          "height": 1000,
+          "credit": "Conceptopolis"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "charmed",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "solar",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Intimidation",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Persuasion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "circle of death",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "dispel evil and good",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "dominate monster",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Book of Vile Darkness (Variant)\nType: Wondrous Item\nRarity: artifact\nRequires attunement\nWeight: 5 lb.\n\nThe contents of this foul manuscript of ineffable wickedness are the meat and drink of those in evil's thrall. No mortal was meant to know the secrets it contains, knowledge so horrid that to even glimpse the scrawled pages invites madness.\n\nMost believe the lich-god Vecna authored the Book of Vile Darkness. He recorded in its pages every diseased idea, every unhinged thought, and every example of blackest magic he came across or devised. Vecna covered every vile topic he could, making the book a gruesome catalog of all mortal wrongs.\n\nOther practitioners of evil have held the book and added their own input to its catalog of vile knowledge. Their additions are clear, for the writers of later works stitched whatever they were writing into the tome or, in some cases, made notations and additions to existing text. There are places where pages are missing, torn. or covered so completely with ink, blood, and scratches that the original text can't be divined.\n\nNature can't abide the book's presence. Ordinary plants wither in its presence, animals are unwilling to approach it, and the book gradually destroys whatever it touches. Even stone cracks and turns to powder if the book rests on it long enough.\n\nA creature attuned to the book must spend 80 hours reading and studying it to digest its contents and reap its benefits. The creature can then freely modify the book's contents, provided that those modifications advance evil and expand the lore already contained within.\n\nWhenever a non-evil creature attunes to the Book of Vile Darkness, that creature must make a DC 17 Charisma saving throw. On a failed save, the creature's alignment changes to neutral evil.\n\nThe Book of Vile Darkness remains with you only as long as you strive to work evil in the world. If you fail to perform at least one evil act within the span of 10 days, or if you willingly perform a good act, the book disappears. If you die while attuned to the book, an entity of great evil claims your soul. You can't be restored to life by any means while your soul remains imprisoned.\n\nThe Book of Vile Darkness has the following properties:\n\n- Circle of Death\n  While attuned to the book, you can cast circle of death (save DC 20) from it as an action. After you cast the spell, roll a d6. On a roll of 1-5, you can't use this property again until the next dawn.\n- Condition Immunities\n  While attuned to the book, you can't be charmed or frightened.\n- Evil Presence\n  The book houses an evil spirit that is hostile toward you. When you become attuned to the book, the spirit tries to leave the book and enter your body. If you fail a DC 20 Charisma saving throw, it succeeds, and you become an NPC under the DM's control until the intruding spirit is banished using magic such as the dispel evil and good spell. The banished spirit returns to the book.\n\nAdjusted Ability Scores\nAfter you spend the requisite amount of time reading and studying the book, one ability score of your choice increases by 2, to a maximum of 24. Another ability score of your choice decreases by 2, to a minimum of 3. The book can't adjust your ability scores again.\n\nMark of Darkness\nAfter you spend the requisite amount of time reading and studying the book, you acquire a physical disfigurement as a hideous sign of your devotion to vile darkness. An evil rune might appear on your face, your eyes might become glossy black, or horns might sprout from your forehead. Or you might become wizened and hideous, lose all facial features, gain a forked tongue, or some other feature the DM chooses. The mark of darkness grants you advantage on Charisma (Persuasion) checks made to interact with evil creatures and Charisma (Intimidation) checks made to interact with non-evil creatures.\n\nCommand Evil\nWhile you are attuned to the book and holding it, you can use an action to cast the dominate monster spell on an evil target (save DC 18). You can't use this property again until the next dawn.\n\nDark Lore\nYou can reference the Book of Vile Darkness whenever you make an Intelligence check to recall information about some aspect of evil, such as lore about demons. When you do so, double your proficiency bonus on that check.\n\nDark Speech\nWhile you carry the Book of Vile Darkness and are attuned to it, you can use an action to recite words from its pages in a foul language known as Dark Speech. Each time you do so, you take 1d12 psychic damage, and each non-evil creature within 15 feet of you takes 3d6 psychic damage.\n\nDestroying the Book\nThe Book of Vile Darkness allows pages to be torn from it, but any evil lore contained on those pages finds its way back into the book eventually, usually when a new author adds pages to the tome.\n\nIf a solar tears the book in two, the book is destroyed for 1d100 years, after which it reforms in some dark corner of the multiverse.\n\nA creature attuned to the book for one hundred years can unearth a phrase hidden in the original text that, when translated to Celestial and spoken aloud, destroys both the speaker and the book in a blinding flash of radiance. However, as long as evil exists in the multiverse, the book reforms 1d10 × 100 years later.\n\nIf all evil in the multiverse is wiped out, the book turns to dust and is forever destroyed.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_dd15e6a9ac73468f7e81",
+      "name": "Constantori's Portrait",
+      "source": "KftGV",
+      "page": 101,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "sentient": true,
+        "weight": 15,
+        "recharge": "dawn",
+        "rechargeAmount": 3,
+        "charges": 3,
+        "attachedSpells": [
+          "magic missile"
+        ]
+      },
+      "rulesText": "This painting by famed artist Dkesii Kwan depicts Constantori, a beautiful courtier, who was paid a staggering sum to be Dkesii's model. Whether Constantori's actual appearance matches the painting remains a subject of debate. The portrait is one of several paintings commissioned by the late Daiyani Grysthorn, a crime lord who frequently gave magical paintings as gifts to her most esteemed associates.\n\nSentience\nConstantori's Portrait is a sentient, lawful evil item with an Intelligence score of 14, a Wisdom score of 12, and a Charisma score of 8. It can hear within a range of 120 feet and has darkvision within a range of 60 feet, but it can't see anything behind itself.\n\nThe painting can converse in Common, Draconic, and Elvish as if it were a living person, though Constantori's mouth doesn't move. Whenever conversation occurs within the portrait's auditory range, the painting eagerly gathers secrets, the names of secret tellers, significant events, or any political conversations.\n\nPersonality\nConstantori's Portrait is demanding, condescending, and vain. It doesn't like being covered or placed out of sight, and it loudly condemns anyone who tries to remove it from its gold-leaf frame.\n\nWealth of Information\nThe painting's primary purpose is to observe and recall conversations. Over the past few decades, Constantori's Portrait has quietly observed countless conversations and now possesses an unquantifiable amount of lore—everything from criminal conspiracies to secret passwords. The DM decides what the painting knows and what it doesn't.\n\nWhile attuned to the painting, you can take an action to telepathically contact it over any distance, provided you and the painting are on the same plane of existence. The painting can't telepathically contact you, however. Maintaining telepathic contact with the painting requires your concentration (as if concentrating on a spell).\n\nGuardian Portrait\nWhile you are attuned to the painting, you can command it to guard its location against one or more creatures you identify as the painting's enemies. The painting performs this function until you command it to stop or until your attunement to the painting ends.\n\nThe painting has 3 charges. When a creature the painting identifies as its enemy starts its turn in a space the painting can see, the painting expends 1 of its charges to cast magic missile (3 missiles), targeting that creature. The painting regains all expended charges daily at dawn.\n\nThe painting is a Small object with AC 12, 20 hit points, and immunity to poison damage. In its gold-leaf frame, the painting weighs 15 pounds. If the painting has at least 1 hit point and is targeted by a mending spell, it regains 2d6 hit points.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Constantoris Portrait.webp",
+          "kind": "internal",
+          "width": 788,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mending",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Constantori's Portrait\nType: Wondrous Item\nRarity: very rare\nRequires attunement\nWeight: 15 lb.\nCharges: 3\nRecharge: 3 (dawn)\n\nThis painting by famed artist Dkesii Kwan depicts Constantori, a beautiful courtier, who was paid a staggering sum to be Dkesii's model. Whether Constantori's actual appearance matches the painting remains a subject of debate. The portrait is one of several paintings commissioned by the late Daiyani Grysthorn, a crime lord who frequently gave magical paintings as gifts to her most esteemed associates.\n\nSentience\nConstantori's Portrait is a sentient, lawful evil item with an Intelligence score of 14, a Wisdom score of 12, and a Charisma score of 8. It can hear within a range of 120 feet and has darkvision within a range of 60 feet, but it can't see anything behind itself.\n\nThe painting can converse in Common, Draconic, and Elvish as if it were a living person, though Constantori's mouth doesn't move. Whenever conversation occurs within the portrait's auditory range, the painting eagerly gathers secrets, the names of secret tellers, significant events, or any political conversations.\n\nPersonality\nConstantori's Portrait is demanding, condescending, and vain. It doesn't like being covered or placed out of sight, and it loudly condemns anyone who tries to remove it from its gold-leaf frame.\n\nWealth of Information\nThe painting's primary purpose is to observe and recall conversations. Over the past few decades, Constantori's Portrait has quietly observed countless conversations and now possesses an unquantifiable amount of lore—everything from criminal conspiracies to secret passwords. The DM decides what the painting knows and what it doesn't.\n\nWhile attuned to the painting, you can take an action to telepathically contact it over any distance, provided you and the painting are on the same plane of existence. The painting can't telepathically contact you, however. Maintaining telepathic contact with the painting requires your concentration (as if concentrating on a spell).\n\nGuardian Portrait\nWhile you are attuned to the painting, you can command it to guard its location against one or more creatures you identify as the painting's enemies. The painting performs this function until you command it to stop or until your attunement to the painting ends.\n\nThe painting has 3 charges. When a creature the painting identifies as its enemy starts its turn in a space the painting can see, the painting expends 1 of its charges to cast magic missile (3 missiles), targeting that creature. The painting regains all expended charges daily at dawn.\n\nThe painting is a Small object with AC 12, 20 hit points, and immunity to poison damage. In its gold-leaf frame, the painting weighs 15 pounds. If the painting has at least 1 hit point and is targeted by a mending spell, it regains 2d6 hit points.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_3566e2427a8626396f0c",
+      "name": "Shard of Xeluan",
+      "source": "KftGV",
+      "page": 134,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "curse": true,
+        "ability": {
+          "str": 4
+        },
+        "bonusSpellAttack": "+1"
+      },
+      "rulesText": "This 1-foot-long shard of obsidian has veins of silver and gold beneath its cold surface.\n\nEmpowered Magic\nWhile holding the shard, you can use it as a spellcasting focus, and it gives you a +1 bonus to your spell attack rolls.\n\nEnhanced Strength\nYour Strength score increases by 4 while the shard is on your person. The shard can't raise your Strength score above 22.\n\nCurse\nAttuning to this item extends its curse to you. You remain cursed until you are targeted by a remove curse spell or similar magic, or until the shard is reattached to Xeluan's petrified heart.\n\nThe shard's curse causes misfortune to befall you. When you roll a 1 on an attack roll, an ability check, or a saving throw, roll on the Shard Misfortunes table to determine the misfortune. For as long as this misfortune lasts, no other shard misfortunes befall you.\n\nd6 | Misfortune\n1 | You accidentally cut yourself with the shard and are poisoned until the next dawn.\n2 | You experience a vision of an ancient calamity—a beautiful city threatened by crumbling mountains and erupting volcanoes—and are stunned until the end of your next turn.\n3 | For a few seconds, the ground shakes under you. You and each creature within 10 feet of you must succeed on a DC 16 Dexterity saving throw or be knocked prone.\n4 | The shard releases three glowing darts of magical force that target one random creature within 30 feet of you. If no such target exists, you become the target. Each dart hits automatically and deals 3 (1d4 + 1) force damage to the target.\n5 | Until the next dawn, Beasts with an Intelligence score of 3 or lower are hostile to you.\n6 | Nothing seems to go your way. Until the next dawn, you have disadvantage on ability checks.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Shard of Xeluan.webp",
+          "kind": "internal",
+          "width": 730,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "poisoned",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "stunned",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shard of Xeluan\nType: Wondrous Item\nRarity: rare\nRequires attunement\nSpell attack bonus: +1\n\nThis 1-foot-long shard of obsidian has veins of silver and gold beneath its cold surface.\n\nEmpowered Magic\nWhile holding the shard, you can use it as a spellcasting focus, and it gives you a +1 bonus to your spell attack rolls.\n\nEnhanced Strength\nYour Strength score increases by 4 while the shard is on your person. The shard can't raise your Strength score above 22.\n\nCurse\nAttuning to this item extends its curse to you. You remain cursed until you are targeted by a remove curse spell or similar magic, or until the shard is reattached to Xeluan's petrified heart.\n\nThe shard's curse causes misfortune to befall you. When you roll a 1 on an attack roll, an ability check, or a saving throw, roll on the Shard Misfortunes table to determine the misfortune. For as long as this misfortune lasts, no other shard misfortunes befall you.\n\nd6 | Misfortune\n1 | You accidentally cut yourself with the shard and are poisoned until the next dawn.\n2 | You experience a vision of an ancient calamity—a beautiful city threatened by crumbling mountains and erupting volcanoes—and are stunned until the end of your next turn.\n3 | For a few seconds, the ground shakes under you. You and each creature within 10 feet of you must succeed on a DC 16 Dexterity saving throw or be knocked prone.\n4 | The shard releases three glowing darts of magical force that target one random creature within 30 feet of you. If no such target exists, you become the target. Each dart hits automatically and deals 3 (1d4 + 1) force damage to the target.\n5 | Until the next dawn, Beasts with an Intelligence score of 3 or lower are hostile to you.\n6 | Nothing seems to go your way. Until the next dawn, you have disadvantage on ability checks.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_21bbc5f2405cbdfdc89a",
+      "name": "Shard Solitaire (Black Sapphire)",
+      "source": "KftGV",
+      "page": 193,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d6",
+        "charges": 6,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mirror image"
+            ],
+            "3": [
+              "banishment",
+              "blight"
+            ],
+            "6": [
+              "finger of death"
+            ]
+          }
+        }
+      },
+      "rulesText": "This gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The black sapphire shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), blight (3 charges), finger of death (6 charges).",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Shard Solitaire.webp",
+          "kind": "internal",
+          "width": 714,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "blight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "finger of death",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shard Solitaire (Black Sapphire)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nCharges: 6\nRecharge: 1d6 (dawn)\n\nThis gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The black sapphire shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), blight (3 charges), finger of death (6 charges).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_db0de5adebd333610f1a",
+      "name": "Shard Solitaire (Diamond)",
+      "source": "KftGV",
+      "page": 193,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d6",
+        "charges": 6,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mirror image"
+            ],
+            "3": [
+              "banishment",
+              "ice storm"
+            ],
+            "6": [
+              "simulacrum"
+            ]
+          }
+        }
+      },
+      "rulesText": "This gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The diamond shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), ice storm (3 charges), simulacrum (6 charges; the duplicate created by the spell has the same number of hit points as the creature it imitates).",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Shard Solitaire.webp",
+          "kind": "internal",
+          "width": 714,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "ice storm",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "simulacrum",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shard Solitaire (Diamond)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nCharges: 6\nRecharge: 1d6 (dawn)\n\nThis gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The diamond shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), ice storm (3 charges), simulacrum (6 charges; the duplicate created by the spell has the same number of hit points as the creature it imitates).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_c805356b4a87f5e9eb18",
+      "name": "Shard Solitaire (Jacinth)",
+      "source": "KftGV",
+      "page": 193,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d6",
+        "charges": 6,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mirror image"
+            ],
+            "2": [
+              "fireball"
+            ],
+            "3": [
+              "banishment"
+            ],
+            "6": [
+              "fire storm"
+            ]
+          }
+        }
+      },
+      "rulesText": "This gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The jacinth shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), fireball (2 charges), fire storm (6 charges).",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Shard Solitaire.webp",
+          "kind": "internal",
+          "width": 714,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "fire storm",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "fireball",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shard Solitaire (Jacinth)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nCharges: 6\nRecharge: 1d6 (dawn)\n\nThis gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The jacinth shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), fireball (2 charges), fire storm (6 charges).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_ab092c3be0c29d14b308",
+      "name": "Shard Solitaire (Rainbow Pearl)",
+      "source": "KftGV",
+      "page": 193,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d6",
+        "charges": 6,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mirror image"
+            ],
+            "2": [
+              "water breathing"
+            ],
+            "3": [
+              "banishment"
+            ],
+            "6": [
+              "prismatic spray"
+            ]
+          }
+        }
+      },
+      "rulesText": "This gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The rainbow pearl shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), prismatic spray (6 charges), water breathing (2 charges).",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Shard Solitaire.webp",
+          "kind": "internal",
+          "width": 714,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "prismatic spray",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "water breathing",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shard Solitaire (Rainbow Pearl)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nCharges: 6\nRecharge: 1d6 (dawn)\n\nThis gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The rainbow pearl shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), prismatic spray (6 charges), water breathing (2 charges).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_KftGV_0ee24bb02540f2ecce55",
+      "name": "Shard Solitaire (Ruby)",
+      "source": "KftGV",
+      "page": 193,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d6",
+        "charges": 6,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mirror image"
+            ],
+            "2": [
+              "fly"
+            ],
+            "3": [
+              "banishment"
+            ],
+            "6": [
+              "teleport"
+            ]
+          }
+        }
+      },
+      "rulesText": "This gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The ruby shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), fly (2 charges), teleport (6 charges).",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/KftGV/Shard Solitaire.webp",
+          "kind": "internal",
+          "width": 714,
+          "height": 1000,
+          "credit": "Nikki Dawes"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "fly",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "teleport",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shard Solitaire (Ruby)\nType: Wondrous Item\nRarity: legendary\nRequires attunement\nCharges: 6\nRecharge: 1d6 (dawn)\n\nThis gemstone contains an unstable extradimensional rift. Its facets are ribboned with iridescent veins that seem to move of their own accord. Five types of shard solitaire are known to exist, each one a different type of gemstone, as shown in the Shard Solitaire Types table.\n\nRift Step\nAs a bonus action, while wearing or holding the shard solitaire, you can teleport yourself, along with anything you're wearing or carrying, to an unoccupied space you can see within 30 feet of yourself.\n\nWhen you use this property, you can tap into the unstable power of the stone's extradimensional rift to increase the teleport distance by up to 30 feet, but if you teleport more than 30 feet using Rift Step, you must succeed on a DC 16 Constitution saving throw or take 3d10 force damage immediately after you teleport.\n\nSpellcasting\nThe stone has 6 charges and regains 1d6 expended charges daily at dawn. As an action, you can cast one of the stone's spells by expending the requisite number of charges, requiring no material components (save DC 16). The ruby shard solitaire can be used to cast the following spells: banishment (3 charges; the target is banished to the stone's extradimensional space for the spell's duration), mirror image (1 charge), fly (2 charges), teleport (6 charges).",
+      "textFullyResolved": true
+    }
+  ]
+}

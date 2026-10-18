@@ -1,0 +1,2181 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "dip",
+  "sourceCode": "DIP",
+  "monsterCount": 6,
+  "monsters": [
+    {
+      "id": "anchorite-of-talos-dip",
+      "name": "Anchorite of Talos",
+      "source": "dip",
+      "sourceCode": "DIP",
+      "schemaVersion": "2.0.0",
+      "page": 51,
+      "hp": {
+        "average": 58,
+        "formula": "9d8 + 18",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "hide armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "hide armor"
+          ],
+          "value": 13,
+          "condition": null,
+          "text": "13 (hide armor)"
+        }
+      ],
+      "acText": "13 (hide armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 13,
+        "con": 14,
+        "int": 9,
+        "wis": 15,
+        "cha": 12
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (half-orc, shapechanger)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "half-orc",
+          "shapechanger"
+        ]
+      },
+      "cr": "3",
+      "crDetails": "3",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Orc"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "nature": "+1",
+        "stealth": "+3",
+        "survival": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The anchorite's innate spellcasting ability is Wisdom (spell save DC 12). It can innately cast the following spells, requiring no material components:"
+          ],
+          "daily": {
+            "3": [
+              "thunderwave (2d8 damage)"
+            ],
+            "1e": [
+              "augury",
+              "bless",
+              "lightning bolt (8d6 damage)",
+              "revivify"
+            ]
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nThe anchorite's innate spellcasting ability is Wisdom (spell save DC 12). It can innately cast the following spells, requiring no material components:\n\n3/day: thunderwave (2d8 damage)\n\n1/day each: augury, bless, lightning bolt (8d6 damage), revivify",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "These religious recluses are granted spellcasting power by Talos, the god of storms. Their human ancestors bred with orcs, and now all anchorites of Talos are half-orcs.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "These religious recluses are granted spellcasting power by Talos, the god of storms. Their human ancestors bred with orcs, and now all anchorites of Talos are half-orcs."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DIP/Anchorite of Talos.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DIP/Anchorite of Talos.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DIP/Anchorite of Talos.webp"
+          },
+          "credit": "Claudio Pozas",
+          "width": 1027,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Shapechanger",
+          "entries": [
+            "The anchorite can use its action to polymorph into a boar or back into its true form, which is humanoid. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+          ],
+          "entryBlocks": [
+            "The anchorite can use its action to polymorph into a boar or back into its true form, which is humanoid. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Clawed Gauntlet (Humanoid Form Only)",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) slashing damage."
+          ]
+        },
+        {
+          "name": "Tusk (Boar Form Only)",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Anchorite of Talos",
+        "source": "DIP",
+        "page": 51,
+        "referenceSources": [
+          "DC",
+          "SDW"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "half-orc",
+            "shapechanger"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 13,
+            "from": [
+              "hide armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 58,
+          "formula": "9d8 + 18"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 16,
+        "dex": 13,
+        "con": 14,
+        "int": 9,
+        "wis": 15,
+        "cha": 12,
+        "skill": {
+          "nature": "+1",
+          "stealth": "+3",
+          "survival": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 12,
+        "languages": [
+          "Common",
+          "Orc"
+        ],
+        "cr": "3",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The anchorite's innate spellcasting ability is Wisdom (spell save DC 12). It can innately cast the following spells, requiring no material components:"
+            ],
+            "daily": {
+              "3": [
+                "thunderwave (2d8 damage)"
+              ],
+              "1e": [
+                "augury",
+                "bless",
+                "lightning bolt (8d6 damage)",
+                "revivify"
+              ]
+            },
+            "ability": "wis"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Shapechanger",
+            "entries": [
+              "The anchorite can use its action to polymorph into a boar or back into its true form, which is humanoid. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Clawed Gauntlet (Humanoid Form Only)",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) slashing damage."
+            ]
+          },
+          {
+            "name": "Tusk (Boar Form Only)",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Shapechanger"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "O"
+        ],
+        "damageTags": [
+          "S"
+        ],
+        "damageTagsSpell": [
+          "L",
+          "T"
+        ],
+        "spellcastingTags": [
+          "I"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution",
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Anchorite of Talos\n\nMedium humanoid (half-orc, shapechanger), Neutral Evil\n\nAC: 13 (hide armor)\n\nHP: 58 (9d8 + 18)\n\nSpeed: walk 30 ft.\n\nSTR: 16 | DEX: 13 | CON: 14 | INT: 9 | WIS: 15 | CHA: 12\n\nSkills: nature +1, stealth +3, survival +4\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 12\n\nLanguages: Common, Orc\n\nChallenge: 3\n\nSpellcasting\n\nInnate Spellcasting\n\nThe anchorite's innate spellcasting ability is Wisdom (spell save DC 12). It can innately cast the following spells, requiring no material components:\n\n3/day: thunderwave (2d8 damage)\n\n1/day each: augury, bless, lightning bolt (8d6 damage), revivify\n\nTraits\n\nShapechanger\nThe anchorite can use its action to polymorph into a boar or back into its true form, which is humanoid. Its statistics are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.\n\nActions\n\nClawed Gauntlet (Humanoid Form Only)\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) slashing damage.\n\nTusk (Boar Form Only)\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.\n\nBackground\n\nThese religious recluses are granted spellcasting power by Talos, the god of storms. Their human ancestors bred with orcs, and now all anchorites of Talos are half-orcs.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "augury",
+          "source": "PHB",
+          "displayText": "augury",
+          "id": "spell_PHB_5384de1ac6690fbb4968",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "bless",
+          "source": "PHB",
+          "displayText": "bless",
+          "id": "spell_PHB_a7ba43ca630689c7cdae",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lightning bolt",
+          "source": "PHB",
+          "displayText": "lightning bolt",
+          "id": "spell_PHB_9cb9caa233b2cf31253d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "revivify",
+          "source": "PHB",
+          "displayText": "revivify",
+          "id": "spell_PHB_8b08fe03d6e0c2d02bd7",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunderwave",
+          "source": "PHB",
+          "displayText": "thunderwave",
+          "id": "spell_PHB_89065ff1f2aa30c3f4cf",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "hide armor",
+          "source": "phb",
+          "displayText": "hide armor"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d8",
+          "displayText": "2d8",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "8d6",
+          "displayText": "8d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4 + 3",
+          "displayText": "1d4 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 3",
+          "displayText": "1d6 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "don-jon-raskin-dip",
+      "name": "Don-Jon Raskin",
+      "source": "dip",
+      "sourceCode": "DIP",
+      "schemaVersion": "2.0.0",
+      "page": 56,
+      "hp": {
+        "average": 44,
+        "formula": "8d8 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 11,
+        "dex": 10,
+        "con": 13,
+        "int": 12,
+        "wis": 10,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral",
+      "alignmentOptions": [
+        "N"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "1/2",
+      "crDetails": "1/2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Dwarvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "deception": "+4",
+        "persuasion": "+4"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+2",
+        "con": "+3"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Adventurers who undertake the Mountain's Toe Quest meet Don-Jon Raskin, a fearless troubleshooter who has experienced more than his fair share of adventures.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Adventurers who undertake the Mountain's Toe Quest meet Don-Jon Raskin, a fearless troubleshooter who has experienced more than his fair share of adventures."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DIP/Don-Jon Raskin.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DIP/Don-Jon Raskin.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DIP/Don-Jon Raskin.webp"
+          },
+          "credit": "Olga Drebas",
+          "width": 800,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Brave",
+          "entries": [
+            "Don-Jon has advantage on saving throws against being frightened."
+          ],
+          "entryBlocks": [
+            "Don-Jon has advantage on saving throws against being frightened."
+          ]
+        },
+        {
+          "name": "Not Dead Yet (Recharges after a Long Rest)",
+          "entries": [
+            "If damage reduces Don-Jon to 0 hit points, he drops to 1 hit point instead and gains advantage on attack rolls until the end of his next turn."
+          ],
+          "entryBlocks": [
+            "If damage reduces Don-Jon to 0 hit points, he drops to 1 hit point instead and gains advantage on attack rolls until the end of his next turn."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Don-Jon makes three melee attacks."
+          ],
+          "entryBlocks": [
+            "Don-Jon makes three melee attacks."
+          ]
+        },
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 2 (1d4) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 2 (1d4) piercing damage."
+          ]
+        },
+        {
+          "name": "Sling",
+          "entries": [
+            "Ranged Weapon Attack: +2 to hit, range 30/120 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +2 to hit, range 30/120 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Don-Jon Raskin",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "DIP",
+        "page": 56,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "N"
+        ],
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 44,
+          "formula": "8d8 + 8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 11,
+        "dex": 10,
+        "con": 13,
+        "int": 12,
+        "wis": 10,
+        "cha": 14,
+        "save": {
+          "dex": "+2",
+          "con": "+3"
+        },
+        "skill": {
+          "deception": "+4",
+          "persuasion": "+4"
+        },
+        "passive": 10,
+        "languages": [
+          "Common",
+          "Dwarvish"
+        ],
+        "cr": "1/2",
+        "trait": [
+          {
+            "name": "Brave",
+            "entries": [
+              "Don-Jon has advantage on saving throws against being frightened."
+            ]
+          },
+          {
+            "name": "Not Dead Yet (Recharges after a Long Rest)",
+            "entries": [
+              "If damage reduces Don-Jon to 0 hit points, he drops to 1 hit point instead and gains advantage on attack rolls until the end of his next turn."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Don-Jon makes three melee attacks."
+            ]
+          },
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 2 (1d4) piercing damage."
+            ]
+          },
+          {
+            "name": "Sling",
+            "entries": [
+              "Ranged Weapon Attack: +2 to hit, range 30/120 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb",
+          "sling|phb"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "D"
+        ],
+        "damageTags": [
+          "B",
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW",
+          "THW"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Don-Jon Raskin\n\nMedium humanoid (human), Neutral\n\nAC: 10\n\nHP: 44 (8d8 + 8)\n\nSpeed: walk 30 ft.\n\nSTR: 11 | DEX: 10 | CON: 13 | INT: 12 | WIS: 10 | CHA: 14\n\nSaving Throws: dex +2, con +3\n\nSkills: deception +4, persuasion +4\n\nPassive Perception: 10\n\nLanguages: Common, Dwarvish\n\nChallenge: 1/2\n\nTraits\n\nBrave\nDon-Jon has advantage on saving throws against being frightened.\n\nNot Dead Yet (Recharges after a Long Rest)\nIf damage reduces Don-Jon to 0 hit points, he drops to 1 hit point instead and gains advantage on attack rolls until the end of his next turn.\n\nActions\n\nMultiattack\nDon-Jon makes three melee attacks.\n\nDagger\nMelee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 2 (1d4) piercing damage.\n\nSling\nRanged Weapon Attack: +2 to hit, range 30/120 ft., one target. Hit: 2 (1d4) bludgeoning damage.\n\nBackground\n\nAdventurers who undertake the Mountain's Toe Quest meet Don-Jon Raskin, a fearless troubleshooter who has experienced more than his fair share of adventures.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": null,
+          "displayText": "frightened"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "falcon-the-hunter-dip",
+      "name": "Falcon the Hunter",
+      "source": "dip",
+      "sourceCode": "DIP",
+      "schemaVersion": "2.0.0",
+      "page": 56,
+      "hp": {
+        "average": 112,
+        "formula": "15d8 + 45",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "studded leather"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "studded leather"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (studded leather)"
+        }
+      ],
+      "acText": "14 (studded leather)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 15,
+        "con": 16,
+        "int": 11,
+        "wis": 16,
+        "cha": 15
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Good",
+      "alignmentOptions": [
+        "N",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "4",
+      "crDetails": "4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 17,
+      "passiveText": "17",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+4",
+        "perception": "+7",
+        "survival": "+5"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+4",
+        "wis": "+5"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Adventurers encounter Falcon the Hunter if they visit his hunting lodge in Neverwinter Wood.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Adventurers encounter Falcon the Hunter if they visit his hunting lodge in Neverwinter Wood."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DIP/Falcon the Hunter.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DIP/Falcon the Hunter.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DIP/Falcon the Hunter.webp"
+          },
+          "credit": "Claudio Pozas",
+          "width": 935,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Archer",
+          "entries": [
+            "A longbow or shortbow deals one extra die of its damage when Falcon hits with it (included in his longbow attack)."
+          ],
+          "entryBlocks": [
+            "A longbow or shortbow deals one extra die of its damage when Falcon hits with it (included in his longbow attack)."
+          ]
+        },
+        {
+          "name": "Sharpshooter",
+          "entries": [
+            "Falcon's ranged weapon attacks ignore half cover and three-quarters cover."
+          ],
+          "entryBlocks": [
+            "Falcon's ranged weapon attacks ignore half cover and three-quarters cover."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Falcon makes three melee attacks or two ranged attacks."
+          ],
+          "entryBlocks": [
+            "Falcon makes three melee attacks or two ranged attacks."
+          ]
+        },
+        {
+          "name": "Longsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+          ]
+        },
+        {
+          "name": "Longbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 11 (2d8 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 11 (2d8 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Falcon the Hunter",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "DIP",
+        "page": 56,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "N",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "studded leather"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 112,
+          "formula": "15d8 + 45"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 14,
+        "dex": 15,
+        "con": 16,
+        "int": 11,
+        "wis": 16,
+        "cha": 15,
+        "save": {
+          "dex": "+4",
+          "wis": "+5"
+        },
+        "skill": {
+          "athletics": "+4",
+          "perception": "+7",
+          "survival": "+5"
+        },
+        "passive": 17,
+        "languages": [
+          "Common"
+        ],
+        "cr": "4",
+        "trait": [
+          {
+            "name": "Archer",
+            "entries": [
+              "A longbow or shortbow deals one extra die of its damage when Falcon hits with it (included in his longbow attack)."
+            ]
+          },
+          {
+            "name": "Sharpshooter",
+            "entries": [
+              "Falcon's ranged weapon attacks ignore half cover and three-quarters cover."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Falcon makes three melee attacks or two ranged attacks."
+            ]
+          },
+          {
+            "name": "Longsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+            ]
+          },
+          {
+            "name": "Longbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 11 (2d8 + 2) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "longbow|phb",
+          "longsword|phb"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Falcon the Hunter\n\nMedium humanoid (human), Neutral Good\n\nAC: 14 (studded leather)\n\nHP: 112 (15d8 + 45)\n\nSpeed: walk 30 ft.\n\nSTR: 14 | DEX: 15 | CON: 16 | INT: 11 | WIS: 16 | CHA: 15\n\nSaving Throws: dex +4, wis +5\n\nSkills: athletics +4, perception +7, survival +5\n\nPassive Perception: 17\n\nLanguages: Common\n\nChallenge: 4\n\nTraits\n\nArcher\nA longbow or shortbow deals one extra die of its damage when Falcon hits with it (included in his longbow attack).\n\nSharpshooter\nFalcon's ranged weapon attacks ignore half cover and three-quarters cover.\n\nActions\n\nMultiattack\nFalcon makes three melee attacks or two ranged attacks.\n\nLongsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands.\n\nLongbow\nRanged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 11 (2d8 + 2) piercing damage.\n\nBackground\n\nAdventurers encounter Falcon the Hunter if they visit his hunting lodge in Neverwinter Wood.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "studded leather armor",
+          "source": "phb",
+          "displayText": "studded leather"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 2",
+          "displayText": "1d10 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d8 + 2",
+          "displayText": "2d8 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "gorthok-the-thunder-boar-dip",
+      "name": "Gorthok the Thunder Boar",
+      "source": "dip",
+      "sourceCode": "DIP",
+      "schemaVersion": "2.0.0",
+      "page": 58,
+      "hp": {
+        "average": 73,
+        "formula": "7d12 + 28",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (natural armor)"
+        }
+      ],
+      "acText": "15 (natural armor)",
+      "speed": {
+        "walk": 50,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 50 ft.",
+        "options": {
+          "walk": 50
+        }
+      },
+      "abilityScores": {
+        "str": 20,
+        "dex": 11,
+        "con": 19,
+        "int": 6,
+        "wis": 10,
+        "cha": 14
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "monstrosity",
+      "typeText": "monstrosity",
+      "typeDetails": "monstrosity",
+      "cr": "6",
+      "crDetails": "6",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Gorthok is a primal nature spirit that takes the form of a boar as big as an elephant, with lightning that dances along its tusks. Gorthok serves the will of Talos, god of storms, and can be summoned during stormy weather to do the bidding of Talos's evil followers. Like its patron deity, Gorthok revels in destruction.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Gorthok is a primal nature spirit that takes the form of a boar as big as an elephant, with lightning that dances along its tusks. Gorthok serves the will of Talos, god of storms, and can be summoned during stormy weather to do the bidding of Talos's evil followers. Like its patron deity, Gorthok revels in destruction."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DIP/Gorthok the Thunder Boar.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DIP/Gorthok the Thunder Boar.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DIP/Gorthok the Thunder Boar.webp"
+          },
+          "credit": "Claudio Pozas",
+          "width": 956,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Relentless (Recharges after a Short or Long Rest)",
+          "entries": [
+            "If Gorthok takes 27 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+          ],
+          "entryBlocks": [
+            "If Gorthok takes 27 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Gorthok makes two melee attacks: one with its lightning tusks and one with its thunder hooves."
+          ],
+          "entryBlocks": [
+            "Gorthok makes two melee attacks: one with its lightning tusks and one with its thunder hooves."
+          ]
+        },
+        {
+          "name": "Lightning Tusks",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) slashing damage plus 7 (2d6) lightning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) slashing damage plus 7 (2d6) lightning damage."
+          ]
+        },
+        {
+          "name": "Thunder Hooves",
+          "entries": [
+            "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 7 (2d6) thunder damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 7 (2d6) thunder damage."
+          ]
+        },
+        {
+          "name": "Lightning Bolt (Recharge 6)",
+          "entries": [
+            "Gorthok shoots a bolt of lightning at one creature it can see within 120 feet of it. The target must make a DC 15 Dexterity saving throw, taking 18 (4d8) lightning damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "Gorthok shoots a bolt of lightning at one creature it can see within 120 feet of it. The target must make a DC 15 Dexterity saving throw, taking 18 (4d8) lightning damage on a failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "lightning",
+          "thunder"
+        ],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "bludgeoning; piercing; slashing from nonmagical attacks"
+      ],
+      "immune": [
+        "lightning; thunder"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Gorthok the Thunder Boar",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "DIP",
+        "page": 58,
+        "size": [
+          "H"
+        ],
+        "type": "monstrosity",
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 73,
+          "formula": "7d12 + 28"
+        },
+        "speed": {
+          "walk": 50
+        },
+        "str": 20,
+        "dex": 11,
+        "con": 19,
+        "int": 6,
+        "wis": 10,
+        "cha": 14,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 10,
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "from nonmagical attacks",
+            "cond": true
+          }
+        ],
+        "immune": [
+          "lightning",
+          "thunder"
+        ],
+        "cr": "6",
+        "trait": [
+          {
+            "name": "Relentless (Recharges after a Short or Long Rest)",
+            "entries": [
+              "If Gorthok takes 27 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Gorthok makes two melee attacks: one with its lightning tusks and one with its thunder hooves."
+            ]
+          },
+          {
+            "name": "Lightning Tusks",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) slashing damage plus 7 (2d6) lightning damage."
+            ]
+          },
+          {
+            "name": "Thunder Hooves",
+            "entries": [
+              "Melee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 7 (2d6) thunder damage."
+            ]
+          },
+          {
+            "name": "Lightning Bolt (Recharge 6)",
+            "entries": [
+              "Gorthok shoots a bolt of lightning at one creature it can see within 120 feet of it. The target must make a DC 15 Dexterity saving throw, taking 18 (4d8) lightning damage on a failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "damageTags": [
+          "B",
+          "L",
+          "S",
+          "T"
+        ],
+        "miscTags": [
+          "MW",
+          "RCH"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Gorthok the Thunder Boar\n\nHuge monstrosity, Chaotic Evil\n\nAC: 15 (natural armor)\n\nHP: 73 (7d12 + 28)\n\nSpeed: walk 50 ft.\n\nSTR: 20 | DEX: 11 | CON: 19 | INT: 6 | WIS: 10 | CHA: 14\n\nDamage Resistances: bludgeoning; piercing; slashing from nonmagical attacks\n\nDamage Immunities: lightning; thunder\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nChallenge: 6\n\nTraits\n\nRelentless (Recharges after a Short or Long Rest)\nIf Gorthok takes 27 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.\n\nActions\n\nMultiattack\nGorthok makes two melee attacks: one with its lightning tusks and one with its thunder hooves.\n\nLightning Tusks\nMelee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) slashing damage plus 7 (2d6) lightning damage.\n\nThunder Hooves\nMelee Weapon Attack: +8 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage plus 7 (2d6) thunder damage.\n\nLightning Bolt (Recharge 6)\nGorthok shoots a bolt of lightning at one creature it can see within 120 feet of it. The target must make a DC 15 Dexterity saving throw, taking 18 (4d8) lightning damage on a failed save, or half as much damage on a successful one.\n\nBackground\n\nGorthok is a primal nature spirit that takes the form of a boar as big as an elephant, with lightning that dances along its tusks. Gorthok serves the will of Talos, god of storms, and can be summoned during stormy weather to do the bidding of Talos's evil followers. Like its patron deity, Gorthok revels in destruction.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6 + 5",
+          "displayText": "2d6 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d8",
+          "displayText": "4d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "rock-gnome-recluse-dip",
+      "name": "Rock Gnome Recluse",
+      "source": "dip",
+      "sourceCode": "DIP",
+      "schemaVersion": "2.0.0",
+      "page": 62,
+      "hp": {
+        "average": 7,
+        "formula": "2d6",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        },
+        {
+          "condition": "with mage armor",
+          "braces": true,
+          "value": 13,
+          "from": [],
+          "text": "13 with mage armor"
+        }
+      ],
+      "acText": "10; 13 with mage armor",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft.",
+        "options": {
+          "walk": 25
+        }
+      },
+      "abilityScores": {
+        "str": 6,
+        "dex": 11,
+        "con": 10,
+        "int": 15,
+        "wis": 10,
+        "cha": 13
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Chaotic Neutral",
+      "alignmentOptions": [
+        "C",
+        "N"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (gnome)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "gnome"
+        ]
+      },
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Gnomish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+4",
+        "history": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The gnome is a 2nd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). It has the following wizard spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "mage hand",
+                "prestidigitation",
+                "ray of frost (see \"Actions\" below)"
+              ]
+            },
+            "1": {
+              "slots": 3,
+              "spells": [
+                "detect magic",
+                "mage armor",
+                "magic missile (see \"Actions\" below)",
+                "shield"
+              ]
+            }
+          },
+          "ability": "int"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nThe gnome is a 2nd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). It has the following wizard spells prepared:\n\nCantrips (at will): mage hand, prestidigitation, ray of frost (see \"Actions\" below)\n\nLevel 1 (3 slots): detect magic, mage armor, magic missile (see \"Actions\" below), shield",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Rock gnome recluses are skilled in the arcane arts. They use their magical talents to create all kinds of wondrous inventions, very few of which work as intended.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Rock gnome recluses are skilled in the arcane arts. They use their magical talents to create all kinds of wondrous inventions, very few of which work as intended."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DIP/Rock Gnome Recluse.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DIP/Rock Gnome Recluse.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DIP/Rock Gnome Recluse.webp"
+          },
+          "credit": "Olga Drebas",
+          "width": 909,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Gnome Cunning",
+          "entries": [
+            "The gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic."
+          ],
+          "entryBlocks": [
+            "The gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Magic Missile (Expends a 1st-Level Spell Slot)",
+          "entries": [
+            "The gnome creates three magical darts. Each dart hits a creature the gnome chooses within 120 feet of it and deals 3 (1d4 + 1) force damage."
+          ],
+          "entryBlocks": [
+            "The gnome creates three magical darts. Each dart hits a creature the gnome chooses within 120 feet of it and deals 3 (1d4 + 1) force damage."
+          ]
+        },
+        {
+          "name": "Ray of Frost",
+          "entries": [
+            "Ranged Spell Attack: +4 to hit, range 60 ft., one creature. Hit: 4 (1d8) cold damage, and the target's speed is reduced by 10 feet until the start of the gnome's next turn."
+          ],
+          "entryBlocks": [
+            "Ranged Spell Attack: +4 to hit, range 60 ft., one creature. Hit: 4 (1d8) cold damage, and the target's speed is reduced by 10 feet until the start of the gnome's next turn."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Rock Gnome Recluse",
+        "source": "DIP",
+        "page": 62,
+        "size": [
+          "S"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "gnome"
+          ]
+        },
+        "alignment": [
+          "C",
+          "N"
+        ],
+        "ac": [
+          10,
+          {
+            "ac": 13,
+            "condition": "with mage armor",
+            "braces": true
+          }
+        ],
+        "hp": {
+          "average": 7,
+          "formula": "2d6"
+        },
+        "speed": {
+          "walk": 25
+        },
+        "str": 6,
+        "dex": 11,
+        "con": 10,
+        "int": 15,
+        "wis": 10,
+        "cha": 13,
+        "skill": {
+          "arcana": "+4",
+          "history": "+4"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 10,
+        "languages": [
+          "Common",
+          "Gnomish"
+        ],
+        "cr": "1/4",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The gnome is a 2nd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). It has the following wizard spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "mage hand",
+                  "prestidigitation",
+                  "ray of frost (see \"Actions\" below)"
+                ]
+              },
+              "1": {
+                "slots": 3,
+                "spells": [
+                  "detect magic",
+                  "mage armor",
+                  "magic missile (see \"Actions\" below)",
+                  "shield"
+                ]
+              }
+            },
+            "ability": "int"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Gnome Cunning",
+            "entries": [
+              "The gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Magic Missile (Expends a 1st-Level Spell Slot)",
+            "entries": [
+              "The gnome creates three magical darts. Each dart hits a creature the gnome chooses within 120 feet of it and deals 3 (1d4 + 1) force damage."
+            ]
+          },
+          {
+            "name": "Ray of Frost",
+            "entries": [
+              "Ranged Spell Attack: +4 to hit, range 60 ft., one creature. Hit: 4 (1d8) cold damage, and the target's speed is reduced by 10 feet until the start of the gnome's next turn."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "G"
+        ],
+        "damageTags": [
+          "C",
+          "O"
+        ],
+        "damageTagsSpell": [
+          "C",
+          "O"
+        ],
+        "spellcastingTags": [
+          "CW"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Rock Gnome Recluse\n\nSmall humanoid (gnome), Chaotic Neutral\n\nAC: 10; 13 with mage armor\n\nHP: 7 (2d6)\n\nSpeed: walk 25 ft.\n\nSTR: 6 | DEX: 11 | CON: 10 | INT: 15 | WIS: 10 | CHA: 13\n\nSkills: arcana +4, history +4\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Common, Gnomish\n\nChallenge: 1/4\n\nSpellcasting\n\nSpellcasting\n\nThe gnome is a 2nd-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 12, +4 to hit with spell attacks). It has the following wizard spells prepared:\n\nCantrips (at will): mage hand, prestidigitation, ray of frost (see \"Actions\" below)\n\nLevel 1 (3 slots): detect magic, mage armor, magic missile (see \"Actions\" below), shield\n\nTraits\n\nGnome Cunning\nThe gnome has advantage on Intelligence, Wisdom, and Charisma saving throws against magic.\n\nActions\n\nMagic Missile (Expends a 1st-Level Spell Slot)\nThe gnome creates three magical darts. Each dart hits a creature the gnome chooses within 120 feet of it and deals 3 (1d4 + 1) force damage.\n\nRay of Frost\nRanged Spell Attack: +4 to hit, range 60 ft., one creature. Hit: 4 (1d8) cold damage, and the target's speed is reduced by 10 feet until the start of the gnome's next turn.\n\nBackground\n\nRock gnome recluses are skilled in the arcane arts. They use their magical talents to create all kinds of wondrous inventions, very few of which work as intended.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "detect magic",
+          "source": "PHB",
+          "displayText": "detect magic",
+          "id": "spell_PHB_4046bb44110d037c3642",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "displayText": "magic missile",
+          "id": "spell_PHB_04206bc38986a56ded49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "displayText": "prestidigitation",
+          "id": "spell_PHB_dce33fde14edbf0ec70d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "ray of frost",
+          "source": "PHB",
+          "displayText": "ray of frost",
+          "id": "spell_PHB_cc556f4121a528fbb1ee",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "displayText": "shield",
+          "id": "spell_PHB_efd55160101b73db0f5f",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8",
+          "displayText": "1d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "skeletal-riding-horse-dip",
+      "name": "Skeletal Riding Horse",
+      "source": "dip",
+      "sourceCode": "DIP",
+      "schemaVersion": "2.0.0",
+      "page": 21,
+      "hp": {
+        "average": 13,
+        "formula": "2d10 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 60,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 60 ft.",
+        "options": {
+          "walk": 60
+        }
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 10,
+        "con": 12,
+        "int": 2,
+        "wis": 11,
+        "cha": 7
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DIP/Skeletal Riding Horse.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DIP/Skeletal Riding Horse.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DIP/Skeletal Riding Horse.webp"
+          },
+          "credit": "Brynn Metheney",
+          "width": 1592,
+          "height": 1280
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Hooves",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Skeletal Riding Horse",
+        "source": "DIP",
+        "page": 21,
+        "type": "undead",
+        "hasToken": true,
+        "hasFluffImages": true,
+        "size": [
+          "L"
+        ],
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 13,
+          "formula": "2d10 + 2"
+        },
+        "speed": {
+          "walk": 60
+        },
+        "str": 16,
+        "dex": 10,
+        "con": 12,
+        "int": 2,
+        "wis": 11,
+        "cha": 7,
+        "passive": 10,
+        "cr": "1/4",
+        "action": [
+          {
+            "name": "Hooves",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage."
+            ]
+          }
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Skeletal Riding Horse\n\nLarge undead, Unaligned\n\nAC: 10\n\nHP: 13 (2d10 + 2)\n\nSpeed: walk 60 ft.\n\nSTR: 16 | DEX: 10 | CON: 12 | INT: 2 | WIS: 11 | CHA: 7\n\nPassive Perception: 10\n\nChallenge: 1/4\n\nActions\n\nHooves\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d4 + 3",
+          "displayText": "2d4 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

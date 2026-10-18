@@ -1,0 +1,7186 @@
+{
+  "schemaVersion": "1.0.0",
+  "spellCount": 525,
+  "spells": [
+    {
+      "id": "spell_XGE_025f19d56a1f6655acce",
+      "name": "Abi-Dalzim's Horrid Wilting",
+      "source": "XGE",
+      "level": 8,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_f55ad6332c63ae6a4567",
+      "name": "Absorb Elements",
+      "source": "XGE",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_82b646e5262447edd192",
+      "name": "Acid Splash",
+      "source": "PHB",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_0028723931e035461c72",
+      "name": "Aganazzar's Scorcher",
+      "source": "XGE",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c7d6bdaede56f3d33eca",
+      "name": "Aid",
+      "source": "PHB",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_AAG_5734e47fbab6e7fd7090",
+      "name": "Air Bubble",
+      "source": "AAG",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_20de48f1188fa13da2d2",
+      "name": "Alarm",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_2024a6db2cab682ab09c",
+      "name": "Alter Self",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4b08d4b6a8c7c1fced65",
+      "name": "Animal Friendship",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_7e7656647d05851394e7",
+      "name": "Animal Messenger",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_91a75ead4ed1e0fe1c98",
+      "name": "Animal Shapes",
+      "source": "PHB",
+      "level": 8,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e35cb2c5141643304aca",
+      "name": "Animate Dead",
+      "source": "PHB",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_22718a659c260bc38690",
+      "name": "Animate Objects",
+      "source": "PHB",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_BMT_84ab33d014c815f98fc5",
+      "name": "Antagonize",
+      "source": "BMT",
+      "level": 3,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_50764f3a3873d50fb5a6",
+      "name": "Antilife Shell",
+      "source": "PHB",
+      "level": 5,
+      "school": "Abjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e2d975ca8f5a5dd73606",
+      "name": "Antimagic Field",
+      "source": "PHB",
+      "level": 8,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7426cfc00662c707d591",
+      "name": "Antipathy/Sympathy",
+      "source": "PHB",
+      "level": 8,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e9a32d80b8ddffe08583",
+      "name": "Arcane Eye",
+      "source": "PHB",
+      "level": 4,
+      "school": "Divination",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_060efed4c827ab7bb713",
+      "name": "Arcane Gate",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_9fe239bcf6d569e2a444",
+      "name": "Arcane Lock",
+      "source": "PHB",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3a5c938ac6a87abb20ff",
+      "name": "Armor of Agathys",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f7347cbea621c088033a",
+      "name": "Arms of Hadar",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_FTD_07aaf67bbdd27980b16d",
+      "name": "Ashardalon's Stride",
+      "source": "FTD",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_eebf23d9eba059bc366c",
+      "name": "Astral Projection",
+      "source": "PHB",
+      "level": 9,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Monk",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5384de1ac6690fbb4968",
+      "name": "Augury",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d3207d85e8a9f74470bd",
+      "name": "Aura of Life",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_73252950640cad926d7e",
+      "name": "Aura of Purity",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_53e59a80032ff2e9aae0",
+      "name": "Aura of Vitality",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4216c1addda72c856103",
+      "name": "Awaken",
+      "source": "PHB",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_82b94e8dfae4ad90e91b",
+      "name": "Bane",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_25564ace0fb481d63818",
+      "name": "Banishing Smite",
+      "source": "PHB",
+      "level": 5,
+      "school": "Abjuration",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_3a815d4c5d2fc9284275",
+      "name": "Banishment",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4d4e2a04a19c1487d525",
+      "name": "Barkskin",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_873b691908fab794ec32",
+      "name": "Beacon of Hope",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_d3cd9eb0dc49dc2ce963",
+      "name": "Beast Bond",
+      "source": "XGE",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f977a529c7bee0d6e306",
+      "name": "Beast Sense",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_dae0a9c730b3e4aae53f",
+      "name": "Bestow Curse",
+      "source": "PHB",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_47dabd94c29239b840f7",
+      "name": "Bigby's Hand",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_24c5cb3136931bfd896b",
+      "name": "Blade Barrier",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_1fa80ea93cded31ef34e",
+      "name": "Blade of Disaster",
+      "source": "TCE",
+      "level": 9,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e4aa3a4a47cea280f99b",
+      "name": "Blade Ward",
+      "source": "PHB",
+      "level": 0,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_a7ba43ca630689c7cdae",
+      "name": "Bless",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_dcc154702e9d5f21dfde",
+      "name": "Blight",
+      "source": "PHB",
+      "level": 4,
+      "school": "Necromancy",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_29a3dd71202ef3b31763",
+      "name": "Blinding Smite",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_0d01e5b2f3e024abb1ce",
+      "name": "Blindness/Deafness",
+      "source": "PHB",
+      "level": 2,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_8d3406bfc973c8079ce1",
+      "name": "Blink",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5adcb000feddcb15d556",
+      "name": "Blur",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_fb48dc47a897a9f7afdb",
+      "name": "Bones of the Earth",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_3453f19e39e01a1bb6c0",
+      "name": "Booming Blade",
+      "source": "TCE",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_SCC_b117297c28ee89e253f2",
+      "name": "Borrowed Knowledge",
+      "source": "SCC",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e2102602a6b7464aca9b",
+      "name": "Branding Smite",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_a9ad1f785377a4bdd00b",
+      "name": "Burning Hands",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_bb69ba781907d96d6021",
+      "name": "Call Lightning",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_cc7ec794166e961efef8",
+      "name": "Calm Emotions",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_778031aed0d2ccc679f4",
+      "name": "Catapult",
+      "source": "XGE",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_801a00d87c0eec99a901",
+      "name": "Catnap",
+      "source": "XGE",
+      "level": 3,
+      "school": "Enchantment",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_a0e8a406effef53b3460",
+      "name": "Cause Fear",
+      "source": "XGE",
+      "level": 1,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_472b782fa2415e87841e",
+      "name": "Ceremony",
+      "source": "XGE",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ef7b5ef2aa924ca245be",
+      "name": "Chain Lightning",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_7c6ab78b5d0f26814c28",
+      "name": "Chaos Bolt",
+      "source": "XGE",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_85d35c4961182525ccb0",
+      "name": "Charm Monster",
+      "source": "XGE",
+      "level": 4,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_8572ec6051ab60a2d040",
+      "name": "Charm Person",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_95499542b9f2ea6f3f88",
+      "name": "Chill Touch",
+      "source": "PHB",
+      "level": 0,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ab6aadcda03498ced349",
+      "name": "Chromatic Orb",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5011583891cd1e366050",
+      "name": "Circle of Death",
+      "source": "PHB",
+      "level": 6,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_6a99a366bd13b8ee49ef",
+      "name": "Circle of Power",
+      "source": "PHB",
+      "level": 5,
+      "school": "Abjuration",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f484449900932b5d7ffd",
+      "name": "Clairvoyance",
+      "source": "PHB",
+      "level": 3,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4b27b0c38d338f3f70f3",
+      "name": "Clone",
+      "source": "PHB",
+      "level": 8,
+      "school": "Necromancy",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_980c7cd5894c4e7786d0",
+      "name": "Cloud of Daggers",
+      "source": "PHB",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c6477f0c2760cd72189e",
+      "name": "Cloudkill",
+      "source": "PHB",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_47dfbc464f7130cba554",
+      "name": "Color Spray",
+      "source": "PHB",
+      "level": 1,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1ab9febd85bdcde80a6c",
+      "name": "Command",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_8f515de9b8f24cb0030c",
+      "name": "Commune",
+      "source": "PHB",
+      "level": 5,
+      "school": "Divination",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_004c99f80d64c0604aed",
+      "name": "Commune with Nature",
+      "source": "PHB",
+      "level": 5,
+      "school": "Divination",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_dbb0189b079adb8e12a6",
+      "name": "Compelled Duel",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_995c64d7a1c60f18ea3b",
+      "name": "Comprehend Languages",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3ab5780b808fa688cef3",
+      "name": "Compulsion",
+      "source": "PHB",
+      "level": 4,
+      "school": "Enchantment",
+      "classes": [
+        "Bard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_130c5aa5eb23a7a2ad69",
+      "name": "Cone of Cold",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d595fb898e8646f89bb4",
+      "name": "Confusion",
+      "source": "PHB",
+      "level": 4,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_332c262c3e740166a9f0",
+      "name": "Conjure Animals",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e6b5e826fe09818a7f11",
+      "name": "Conjure Barrage",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_24c54cd2441c9ca32b13",
+      "name": "Conjure Celestial",
+      "source": "PHB",
+      "level": 7,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f83424d69b9ac05da20c",
+      "name": "Conjure Elemental",
+      "source": "PHB",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5e6a92e69b1c5126af30",
+      "name": "Conjure Fey",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_3c6461044e4be5bb6c52",
+      "name": "Conjure Minor Elementals",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7860e42433d83f0a46a3",
+      "name": "Conjure Volley",
+      "source": "PHB",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_10d81b746b70d2fdb6de",
+      "name": "Conjure Woodland Beings",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_dcc0a31f21805c8c1485",
+      "name": "Contact Other Plane",
+      "source": "PHB",
+      "level": 5,
+      "school": "Divination",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c3a94d93a148ba56b052",
+      "name": "Contagion",
+      "source": "PHB",
+      "level": 5,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3119b5aa0e84a097692c",
+      "name": "Contingency",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b2242df051006f9a9ee1",
+      "name": "Continual Flame",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_ed29b4182155f3ae7f36",
+      "name": "Control Flames",
+      "source": "XGE",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_012b7d3372c8300a0469",
+      "name": "Control Water",
+      "source": "PHB",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4c7c3b68fbea3644ec56",
+      "name": "Control Weather",
+      "source": "PHB",
+      "level": 8,
+      "school": "Transmutation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_f8474c34f1c1031ce4eb",
+      "name": "Control Winds",
+      "source": "XGE",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e5b4ec12f49519d95858",
+      "name": "Cordon of Arrows",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_00c6d0117fb670abad77",
+      "name": "Counterspell",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_fafdffe202bb1240b0bf",
+      "name": "Create Bonfire",
+      "source": "XGE",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4aad2619f5b575f19dc3",
+      "name": "Create Food and Water",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_6cdaae31671c0b024607",
+      "name": "Create Homunculus",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_IDRotF_f257a2193ebdd3924b78",
+      "name": "Create Magen",
+      "source": "IDRotF",
+      "level": 7,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_fec09b0526d83024fc9f",
+      "name": "Create or Destroy Water",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_AAG_e164d3d02ccd801c87c3",
+      "name": "Create Spelljamming Helm",
+      "source": "AAG",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_55220a7463005d875475",
+      "name": "Create Undead",
+      "source": "PHB",
+      "level": 6,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_cf1f5cc2c769814a16c9",
+      "name": "Creation",
+      "source": "PHB",
+      "level": 5,
+      "school": "Illusion",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_56f6263d34c988e846b5",
+      "name": "Crown of Madness",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_0c0262288028ef0e8242",
+      "name": "Crown of Stars",
+      "source": "XGE",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_7f8c0580cf0acc98ca9b",
+      "name": "Crusader's Mantle",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_dcecce33361b8f3b6704",
+      "name": "Cure Wounds",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_cdf04862621a481f9a4a",
+      "name": "Dancing Lights",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_de4bde9acb4a1bdebdde",
+      "name": "Danse Macabre",
+      "source": "XGE",
+      "level": 5,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_d6a137baddfd3becbd90",
+      "name": "Dark Star",
+      "source": "EGW",
+      "level": 8,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_b71ac77979343410cbdc",
+      "name": "Darkness",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_edded9af512409ae1b9b",
+      "name": "Darkvision",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_02638c4986d4b2973887",
+      "name": "Dawn",
+      "source": "XGE",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_3128b113539f4561936f",
+      "name": "Daylight",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c2b9b3a0cf651b05e418",
+      "name": "Death Ward",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_062da1ba48d9272a372d",
+      "name": "Delayed Blast Fireball",
+      "source": "PHB",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5bc3bad2cd3476f2dd84",
+      "name": "Demiplane",
+      "source": "PHB",
+      "level": 8,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_44a36c7c2e56c1574db9",
+      "name": "Destructive Wave",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_6813ce54c3e062fb7c33",
+      "name": "Detect Evil and Good",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4046bb44110d037c3642",
+      "name": "Detect Magic",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_b9f82533bfaa2011da10",
+      "name": "Detect Poison and Disease",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_6a90cc59097864245518",
+      "name": "Detect Thoughts",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_b463f46b0bde15ff88bb",
+      "name": "Dimension Door",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e87476371cfd69ed455b",
+      "name": "Disguise Self",
+      "source": "PHB",
+      "level": 1,
+      "school": "Illusion",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_efae16015bc58133835e",
+      "name": "Disintegrate",
+      "source": "PHB",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4594ea22f7834efe2dec",
+      "name": "Dispel Evil and Good",
+      "source": "PHB",
+      "level": 5,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_be7c2066c6857ac47c67",
+      "name": "Dispel Magic",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ca21ad9f0e5e59f31627",
+      "name": "Dissonant Whispers",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_AI_f82faccbab657bdce423",
+      "name": "Distort Value",
+      "source": "AI",
+      "level": 1,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_609c6c09919225d3e6e8",
+      "name": "Divination",
+      "source": "PHB",
+      "level": 4,
+      "school": "Divination",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f46d0e5df9bf5b27a8cb",
+      "name": "Divine Favor",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_ab04e5cda6a1cffac844",
+      "name": "Divine Word",
+      "source": "PHB",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_6b4ad01cbe8ed93e95c4",
+      "name": "Dominate Beast",
+      "source": "PHB",
+      "level": 4,
+      "school": "Enchantment",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_3a08ff01f758c227802e",
+      "name": "Dominate Monster",
+      "source": "PHB",
+      "level": 8,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2486c8e28f8051db315e",
+      "name": "Dominate Person",
+      "source": "PHB",
+      "level": 5,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_FTD_8512a8a6325c241c2e8e",
+      "name": "Draconic Transformation",
+      "source": "FTD",
+      "level": 7,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_4bd4ec705b6911eef142",
+      "name": "Dragon's Breath",
+      "source": "XGE",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4166fb8d23ff9fec5d7e",
+      "name": "Drawmij's Instant Summons",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_2329cef18e45525a7826",
+      "name": "Dream",
+      "source": "PHB",
+      "level": 5,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_3e06f1932135ddbf7524",
+      "name": "Dream of the Blue Veil",
+      "source": "TCE",
+      "level": 7,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_46b8fe1e030200bfdb5b",
+      "name": "Druid Grove",
+      "source": "XGE",
+      "level": 6,
+      "school": "Abjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_7f95bf958ca0225028d9",
+      "name": "Druidcraft",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_4a427830096cebfca01e",
+      "name": "Dust Devil",
+      "source": "XGE",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_927c4f157871b2aa722e",
+      "name": "Earth Tremor",
+      "source": "XGE",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_7f0abbf98ae620ea6dd7",
+      "name": "Earthbind",
+      "source": "XGE",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4439fe6c1d2697c2ec04",
+      "name": "Earthquake",
+      "source": "PHB",
+      "level": 8,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_0f06b9a6205ded2d3409",
+      "name": "Eldritch Blast",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_5d012f1c43d98b7ef87a",
+      "name": "Elemental Bane",
+      "source": "XGE",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_fa1e5428f2fbd832a116",
+      "name": "Elemental Weapon",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_GGR_b5a7afc54c16858a0512",
+      "name": "Encode Thoughts",
+      "source": "GGR",
+      "level": 0,
+      "school": "Enchantment",
+      "classes": [],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_bc05982fc588199de0e7",
+      "name": "Enemies Abound",
+      "source": "XGE",
+      "level": 3,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_19daf9f52195f5b49ba3",
+      "name": "Enervation",
+      "source": "XGE",
+      "level": 5,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_6c354e13e7d27944babe",
+      "name": "Enhance Ability",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4b4d23bcc53b7a9a3501",
+      "name": "Enlarge/Reduce",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_fa4e2ba7f59d772546b5",
+      "name": "Ensnaring Strike",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_40b587aa6cc8993cb706",
+      "name": "Entangle",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_da1146845c4358777061",
+      "name": "Enthrall",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_4e3299a5bc2dbbbc1872",
+      "name": "Erupting Earth",
+      "source": "XGE",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f54790fc91c2c175b5f3",
+      "name": "Etherealness",
+      "source": "PHB",
+      "level": 7,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_46f65904476cc61a5530",
+      "name": "Evard's Black Tentacles",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7913605d28378645f190",
+      "name": "Expeditious Retreat",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_51cd2a54c675ffe5b33a",
+      "name": "Eyebite",
+      "source": "PHB",
+      "level": 6,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_3b6a486adb24558edbbe",
+      "name": "Fabricate",
+      "source": "PHB",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b577c028ed5589f3b90e",
+      "name": "Faerie Fire",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_fc5a7a1a0a88423dd8d1",
+      "name": "False Life",
+      "source": "PHB",
+      "level": 1,
+      "school": "Necromancy",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_12069feb2879c2d755e0",
+      "name": "Far Step",
+      "source": "XGE",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_AI_76c13895f5616db11d4d",
+      "name": "Fast Friends",
+      "source": "AI",
+      "level": 3,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5a74ced1114674ba609c",
+      "name": "Fear",
+      "source": "PHB",
+      "level": 3,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2a828b6c22d00e436902",
+      "name": "Feather Fall",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1bc04feccf076df136a0",
+      "name": "Feeblemind",
+      "source": "PHB",
+      "level": 8,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_43d25bcfa47955e32b42",
+      "name": "Feign Death",
+      "source": "PHB",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_baa2ae676ed6c2b5ea17",
+      "name": "Find Familiar",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_8a98e9f344c5e5f28d37",
+      "name": "Find Greater Steed",
+      "source": "XGE",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_a97cd853e38f54774175",
+      "name": "Find Steed",
+      "source": "PHB",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c19307f77a734cbe63f4",
+      "name": "Find the Path",
+      "source": "PHB",
+      "level": 6,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c9d46a6746d3d90530cf",
+      "name": "Find Traps",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b42d32404a717e13fe5a",
+      "name": "Finger of Death",
+      "source": "PHB",
+      "level": 7,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_47e89fb4e631a7e0fe15",
+      "name": "Fire Bolt",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e7a909c5e79e362b893f",
+      "name": "Fire Shield",
+      "source": "PHB",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_8edc060cc1cac720996e",
+      "name": "Fire Storm",
+      "source": "PHB",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3cff605e505032d4fbeb",
+      "name": "Fireball",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_FTD_28a84369ce679857686e",
+      "name": "Fizban's Platinum Shield",
+      "source": "FTD",
+      "level": 6,
+      "school": "Abjuration",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_8bddabddf9376aaea4aa",
+      "name": "Flame Arrows",
+      "source": "XGE",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_075482a90fcceb85583e",
+      "name": "Flame Blade",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c53f48d56166b2a00533",
+      "name": "Flame Strike",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4d7af8e1053ebabff76b",
+      "name": "Flaming Sphere",
+      "source": "PHB",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5c99b762d744460808b9",
+      "name": "Flesh to Stone",
+      "source": "PHB",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_LLK_23495d07610b21a01905",
+      "name": "Flock of Familiars",
+      "source": "LLK",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c68f8709becf3ee8281e",
+      "name": "Fly",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d7592e09091c75dd14b6",
+      "name": "Fog Cloud",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_dd42e6de8cbbe42aa1a0",
+      "name": "Forbiddance",
+      "source": "PHB",
+      "level": 6,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c11bd1d1fc4524f24f31",
+      "name": "Forcecage",
+      "source": "PHB",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_740e4a483e0bb6344e83",
+      "name": "Foresight",
+      "source": "PHB",
+      "level": 9,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_d5993aad98ee87ef23e9",
+      "name": "Fortune's Favor",
+      "source": "EGW",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3613d094fb1462f5b4e9",
+      "name": "Freedom of Movement",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4a700254d2a4fd41c5dd",
+      "name": "Friends",
+      "source": "PHB",
+      "level": 0,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_IDRotF_aa7e4ff3dc904e838bcf",
+      "name": "Frost Fingers",
+      "source": "IDRotF",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_ad64c96fa8b1e2e0fe49",
+      "name": "Frostbite",
+      "source": "XGE",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_LLK_3973121149f4b55706ca",
+      "name": "Galder's Speedy Courier",
+      "source": "LLK",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_LLK_983c4d5617e3669f3f50",
+      "name": "Galder's Tower",
+      "source": "LLK",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f95301493b38c1dc8507",
+      "name": "Gaseous Form",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d5d4d4dd6bad71563a53",
+      "name": "Gate",
+      "source": "PHB",
+      "level": 9,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_SatO_8ee329d1a2b899847a81",
+      "name": "Gate Seal",
+      "source": "SatO",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ddc4d92e93127bb3c60a",
+      "name": "Geas",
+      "source": "PHB",
+      "level": 5,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1e8964d5cb2c2b970bde",
+      "name": "Gentle Repose",
+      "source": "PHB",
+      "level": 2,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4dfd7aadc5a8b6660203",
+      "name": "Giant Insect",
+      "source": "PHB",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_9bd41a2d30d393c985bc",
+      "name": "Gift of Alacrity",
+      "source": "EGW",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_AI_6caac47226ca39435331",
+      "name": "Gift of Gab",
+      "source": "AI",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f7a1442f9058e14dfdf2",
+      "name": "Glibness",
+      "source": "PHB",
+      "level": 8,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_096e63e3c9415347b231",
+      "name": "Globe of Invulnerability",
+      "source": "PHB",
+      "level": 6,
+      "school": "Abjuration",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7f3eff92956aa458a603",
+      "name": "Glyph of Warding",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4dd61ec6134edc178b0a",
+      "name": "Goodberry",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_dc5a97a30677dc903293",
+      "name": "Grasping Vine",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_44d44367cf88bfef386d",
+      "name": "Gravity Fissure",
+      "source": "EGW",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_f695d3256b73c4a86992",
+      "name": "Gravity Sinkhole",
+      "source": "EGW",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_caf1e0cbf86678faadf4",
+      "name": "Grease",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_2d4c85d9de5e6e6eb115",
+      "name": "Greater Invisibility",
+      "source": "PHB",
+      "level": 4,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f77f660b9f98842e40db",
+      "name": "Greater Restoration",
+      "source": "PHB",
+      "level": 5,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_0c4b27db2dbd6f1a1567",
+      "name": "Green-Flame Blade",
+      "source": "TCE",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b3ca6ddc5b41e4d5285f",
+      "name": "Guardian of Faith",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_7f250f8390992c2277aa",
+      "name": "Guardian of Nature",
+      "source": "XGE",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_0b38ecd9e81dd7c6bd5c",
+      "name": "Guards and Wards",
+      "source": "PHB",
+      "level": 6,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_88d47dd347f9f6564fcd",
+      "name": "Guidance",
+      "source": "PHB",
+      "level": 0,
+      "school": "Divination",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_94e184fdab0e722ae216",
+      "name": "Guiding Bolt",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_72acc91000c6263a8a9e",
+      "name": "Gust",
+      "source": "XGE",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1567b0a6a38723f609aa",
+      "name": "Gust of Wind",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f438e3f339955527616d",
+      "name": "Hail of Thorns",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_1033860492fa31ede14d",
+      "name": "Hallow",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_a53e8bc2e964a2abb10d",
+      "name": "Hallucinatory Terrain",
+      "source": "PHB",
+      "level": 4,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b8bc798a52aafce8ff02",
+      "name": "Harm",
+      "source": "PHB",
+      "level": 6,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_30e53bf1dec4b207fa8a",
+      "name": "Haste",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_17ebc6e56df2103ddb26",
+      "name": "Heal",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_30607d508dbaa6911b61",
+      "name": "Healing Spirit",
+      "source": "XGE",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_6ea701bacd578d069e23",
+      "name": "Healing Word",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_767d9a174fbc4059404a",
+      "name": "Heat Metal",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_46ba05a0cd79c324c793",
+      "name": "Hellish Rebuke",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_76cae9e2a14bda96d1e7",
+      "name": "Heroes' Feast",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0c7bc2a46a0e60db5bb7",
+      "name": "Heroism",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4d8276d252b94c176286",
+      "name": "Hex",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d088d11863f9eed00b64",
+      "name": "Hold Monster",
+      "source": "PHB",
+      "level": 5,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_867db572aeff804d8b76",
+      "name": "Hold Person",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_bec764aa5137c5169863",
+      "name": "Holy Aura",
+      "source": "PHB",
+      "level": 8,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_9680d1c6d1c43d40d6c9",
+      "name": "Holy Weapon",
+      "source": "XGE",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_6fe93e3ac08c06888d3c",
+      "name": "Hunger of Hadar",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5a80b42bbe42e26584b8",
+      "name": "Hunter's Mark",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c6d5e11aeebe379d39d0",
+      "name": "Hypnotic Pattern",
+      "source": "PHB",
+      "level": 3,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_8dab3921b621e8a0e836",
+      "name": "Ice Knife",
+      "source": "XGE",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_037e0d503e6fe69d0548",
+      "name": "Ice Storm",
+      "source": "PHB",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_acd0939d8dbe8379bfd2",
+      "name": "Identify",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_0da6b61ff3e083dbd3cf",
+      "name": "Illusory Dragon",
+      "source": "XGE",
+      "level": 8,
+      "school": "Illusion",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_75e39928b36ac7a35f1d",
+      "name": "Illusory Script",
+      "source": "PHB",
+      "level": 1,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_f246e76dc2eaf37c1dfc",
+      "name": "Immolation",
+      "source": "XGE",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_9676e9a2a083bd7f41cb",
+      "name": "Immovable Object",
+      "source": "EGW",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_269a8185d5f1b0ce383c",
+      "name": "Imprisonment",
+      "source": "PHB",
+      "level": 9,
+      "school": "Abjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_de5cf919ac667eb23a45",
+      "name": "Incendiary Cloud",
+      "source": "PHB",
+      "level": 8,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_AI_e8598105c8e2c416d2ca",
+      "name": "Incite Greed",
+      "source": "AI",
+      "level": 3,
+      "school": "Enchantment",
+      "classes": [
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_953abbd45449a23762be",
+      "name": "Infernal Calling",
+      "source": "XGE",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_d435b43ef192d6c83226",
+      "name": "Infestation",
+      "source": "XGE",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0d108437ad31d072135d",
+      "name": "Inflict Wounds",
+      "source": "PHB",
+      "level": 1,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_66d10357d30c3bf19eac",
+      "name": "Insect Plague",
+      "source": "PHB",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_b48ad0a8bd747ce83109",
+      "name": "Intellect Fortress",
+      "source": "TCE",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_595dba433b4887f28f76",
+      "name": "Investiture of Flame",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_24c7f272f4c1ed0de945",
+      "name": "Investiture of Ice",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_094738a18bc40854bb92",
+      "name": "Investiture of Stone",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_cb0ba3025cbcc14aaf08",
+      "name": "Investiture of Wind",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_a3c9e78efa98aa243e08",
+      "name": "Invisibility",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_c409c8958341e0c09316",
+      "name": "Invulnerability",
+      "source": "XGE",
+      "level": 9,
+      "school": "Abjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_AI_64e8e384601896a1438a",
+      "name": "Jim's Glowing Coin",
+      "source": "AI",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_AI_701d816a49246b48f5a4",
+      "name": "Jim's Magic Missile",
+      "source": "AI",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_47a9ef2c3b8a2fd2f84c",
+      "name": "Jump",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_SCC_ff2c0b07701d5a72021a",
+      "name": "Kinetic Jaunt",
+      "source": "SCC",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_187df5339b9c3279dd5e",
+      "name": "Knock",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_930ad2f6f6fc410bfddd",
+      "name": "Legend Lore",
+      "source": "PHB",
+      "level": 5,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1693e87b5511d2bccccb",
+      "name": "Leomund's Secret Chest",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b51f3e774550b78f92ee",
+      "name": "Leomund's Tiny Hut",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3d77d05b3c43ac73f14d",
+      "name": "Lesser Restoration",
+      "source": "PHB",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_da5f250772ed5e7e188a",
+      "name": "Levitate",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_74fa49a9ebbde241ef75",
+      "name": "Life Transference",
+      "source": "XGE",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3583068fc66d9c2d1914",
+      "name": "Light",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e29eca13b612841d8cb4",
+      "name": "Lightning Arrow",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_9cb9caa233b2cf31253d",
+      "name": "Lightning Bolt",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_fae1e0f6dcc8dbe134ab",
+      "name": "Lightning Lure",
+      "source": "TCE",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_AitFR-AVT_82373051abc4eef8b081",
+      "name": "Linked Glyphs",
+      "source": "AitFR-AVT",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1acc66a39951fd4f1857",
+      "name": "Locate Animals or Plants",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f3638e5ab3d95d624e78",
+      "name": "Locate Creature",
+      "source": "PHB",
+      "level": 4,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_a4c68d6adfa689986585",
+      "name": "Locate Object",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4d96e65998c228dbfa78",
+      "name": "Longstrider",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_c61c82445bb2d28c83fa",
+      "name": "Maddening Darkness",
+      "source": "XGE",
+      "level": 8,
+      "school": "Evocation",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_88ba92d73b8ed52bff55",
+      "name": "Maelstrom",
+      "source": "XGE",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_187923c0f363e52b6489",
+      "name": "Mage Armor",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b93b7655b4227620a07a",
+      "name": "Mage Hand",
+      "source": "PHB",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_08e50ead937a5fc7095c",
+      "name": "Magic Circle",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_734bd953fcd21238f88e",
+      "name": "Magic Jar",
+      "source": "PHB",
+      "level": 6,
+      "school": "Necromancy",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_04206bc38986a56ded49",
+      "name": "Magic Missile",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0e864ac57ab8cb2c2e66",
+      "name": "Magic Mouth",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_54004ff1660a4070bbfe",
+      "name": "Magic Stone",
+      "source": "XGE",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1578357099275f59456b",
+      "name": "Magic Weapon",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Paladin",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_8241e036d495fc7a2616",
+      "name": "Magnify Gravity",
+      "source": "EGW",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ed725c5359216b58c929",
+      "name": "Major Image",
+      "source": "PHB",
+      "level": 3,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_73ad26c21ed903cba834",
+      "name": "Mass Cure Wounds",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_19cafc734d21eab56e78",
+      "name": "Mass Heal",
+      "source": "PHB",
+      "level": 9,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_153476e666ef586d3694",
+      "name": "Mass Healing Word",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_e739a26508fd55de017d",
+      "name": "Mass Polymorph",
+      "source": "XGE",
+      "level": 9,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2ab8cf07c762aec0a52c",
+      "name": "Mass Suggestion",
+      "source": "PHB",
+      "level": 6,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_ca6244ba18464f97ce9d",
+      "name": "Maximilian's Earthen Grasp",
+      "source": "XGE",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_9377a006fee68f3ecb02",
+      "name": "Maze",
+      "source": "PHB",
+      "level": 8,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7896a7b765390204e5ba",
+      "name": "Meld into Stone",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_657a7fe6a909df43545e",
+      "name": "Melf's Acid Arrow",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_d5aa7bc5cf9c63797741",
+      "name": "Melf's Minute Meteors",
+      "source": "XGE",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2c6b831adfd474212d92",
+      "name": "Mending",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_0fcaf77ed5f8212e1a24",
+      "name": "Mental Prison",
+      "source": "XGE",
+      "level": 6,
+      "school": "Illusion",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d2570651f9f8d85c80ca",
+      "name": "Message",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3de19a2b4327a686b8cd",
+      "name": "Meteor Swarm",
+      "source": "PHB",
+      "level": 9,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_219736c626b830e81ba4",
+      "name": "Mighty Fortress",
+      "source": "XGE",
+      "level": 8,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d11a8c0e322cd2f35cd9",
+      "name": "Mind Blank",
+      "source": "PHB",
+      "level": 8,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_dbf4697fddf70ef5fced",
+      "name": "Mind Sliver",
+      "source": "TCE",
+      "level": 0,
+      "school": "Enchantment",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_c265c4da63bd844f3355",
+      "name": "Mind Spike",
+      "source": "XGE",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_197eed434c01178e0c48",
+      "name": "Minor Illusion",
+      "source": "PHB",
+      "level": 0,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d2861d8d9cad38ff33e9",
+      "name": "Mirage Arcane",
+      "source": "PHB",
+      "level": 7,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_204ec34f5fd00b5b6136",
+      "name": "Mirror Image",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5a4c612f256271f90fdc",
+      "name": "Mislead",
+      "source": "PHB",
+      "level": 5,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_fdc77db007a65362a8a5",
+      "name": "Misty Step",
+      "source": "PHB",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ceee3e0c580923dc5beb",
+      "name": "Modify Memory",
+      "source": "PHB",
+      "level": 5,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_e3604f42497a0d4c5c66",
+      "name": "Mold Earth",
+      "source": "XGE",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_8fb15960b4a4565c7241",
+      "name": "Moonbeam",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_334fc1727a3ec14d4d58",
+      "name": "Mordenkainen's Faithful Hound",
+      "source": "PHB",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_27c3444be37d38419dcc",
+      "name": "Mordenkainen's Magnificent Mansion",
+      "source": "PHB",
+      "level": 7,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_8b0783e7d67e9b46d785",
+      "name": "Mordenkainen's Private Sanctum",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5de23435ed2edb1c3ba0",
+      "name": "Mordenkainen's Sword",
+      "source": "PHB",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_AI_b8248630f312619d886a",
+      "name": "Motivational Speech",
+      "source": "AI",
+      "level": 3,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d96742283c597f32de1d",
+      "name": "Move Earth",
+      "source": "PHB",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_FTD_dfd23966bb3a87da8d97",
+      "name": "Nathair's Mischief",
+      "source": "FTD",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_8588255a8ec43124b79b",
+      "name": "Negative Energy Flood",
+      "source": "XGE",
+      "level": 5,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_7c95ce70bf1170c8875f",
+      "name": "Nondetection",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d6fe606158453af5df76",
+      "name": "Nystul's Magic Aura",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_dbe0e6c8cd301c90707b",
+      "name": "Otiluke's Freezing Sphere",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_aef0fa6a20c3f121d51c",
+      "name": "Otiluke's Resilient Sphere",
+      "source": "PHB",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d74e45cb27e0e82d0608",
+      "name": "Otto's Irresistible Dance",
+      "source": "PHB",
+      "level": 6,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_08332858c5660dc86fd0",
+      "name": "Pass without Trace",
+      "source": "PHB",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f3738da8e3067e042bf0",
+      "name": "Passwall",
+      "source": "PHB",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_a80096e73f8743137e07",
+      "name": "Phantasmal Force",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_1a3267fff2d52b9288f2",
+      "name": "Phantasmal Killer",
+      "source": "PHB",
+      "level": 4,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_0cee9b8c90882975775d",
+      "name": "Phantom Steed",
+      "source": "PHB",
+      "level": 3,
+      "school": "Illusion",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0f4a89eff946705bcb25",
+      "name": "Planar Ally",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_059865065b8627156f16",
+      "name": "Planar Binding",
+      "source": "PHB",
+      "level": 5,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c1d467cca86409ffee97",
+      "name": "Plane Shift",
+      "source": "PHB",
+      "level": 7,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_912208be5634fa3d3c9c",
+      "name": "Plant Growth",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_18c4df674dfcae952ad5",
+      "name": "Poison Spray",
+      "source": "PHB",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_44b4945d37156a7f74ad",
+      "name": "Polymorph",
+      "source": "PHB",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7757ea3717498ec62983",
+      "name": "Power Word Heal",
+      "source": "PHB",
+      "level": 9,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_7089702d51652ff5faa3",
+      "name": "Power Word Kill",
+      "source": "PHB",
+      "level": 9,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_6cc5ee59c2e5168eb298",
+      "name": "Power Word Pain",
+      "source": "XGE",
+      "level": 7,
+      "school": "Enchantment",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_aba98b96fa3cbe680b07",
+      "name": "Power Word Stun",
+      "source": "PHB",
+      "level": 8,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_18929ccc119622c706a8",
+      "name": "Prayer of Healing",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_dce33fde14edbf0ec70d",
+      "name": "Prestidigitation",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_14f4b3cfb8f022c42a98",
+      "name": "Primal Savagery",
+      "source": "XGE",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_e8b2a7eec3e68a6a0013",
+      "name": "Primordial Ward",
+      "source": "XGE",
+      "level": 6,
+      "school": "Abjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_f249c455da9c9ed22558",
+      "name": "Prismatic Spray",
+      "source": "PHB",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d83d345f40206b2c5a52",
+      "name": "Prismatic Wall",
+      "source": "PHB",
+      "level": 9,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_63e5b725f7c790587c42",
+      "name": "Produce Flame",
+      "source": "PHB",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_209cba764de363352611",
+      "name": "Programmed Illusion",
+      "source": "PHB",
+      "level": 6,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_fc1876503f2c45c15e52",
+      "name": "Project Image",
+      "source": "PHB",
+      "level": 7,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_51997cb73a3c7ddaf182",
+      "name": "Protection from Energy",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2ee316ca4f717a77f604",
+      "name": "Protection from Evil and Good",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_ef10af6156e43450313a",
+      "name": "Protection from Poison",
+      "source": "PHB",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_c8edef92ced958f1dd96",
+      "name": "Psychic Scream",
+      "source": "XGE",
+      "level": 9,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_1ff37bf17bf77263377b",
+      "name": "Pulse Wave",
+      "source": "EGW",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0034fa9e2fc681941b37",
+      "name": "Purify Food and Drink",
+      "source": "PHB",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Paladin"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_442d126f3e6ed7c896d5",
+      "name": "Pyrotechnics",
+      "source": "XGE",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ea66709bfdee5c33e20a",
+      "name": "Raise Dead",
+      "source": "PHB",
+      "level": 5,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_85e1095d0f5de654df20",
+      "name": "Rary's Telepathic Bond",
+      "source": "PHB",
+      "level": 5,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_FTD_c4e3b34e1a52427aaee8",
+      "name": "Raulothim's Psychic Lance",
+      "source": "FTD",
+      "level": 4,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_e9e8c4d22eb6c949c3e5",
+      "name": "Ravenous Void",
+      "source": "EGW",
+      "level": 9,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_9e2b01d2981ced4cd9fa",
+      "name": "Ray of Enfeeblement",
+      "source": "PHB",
+      "level": 2,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_cc556f4121a528fbb1ee",
+      "name": "Ray of Frost",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_9603262327649ae1b4c7",
+      "name": "Ray of Sickness",
+      "source": "PHB",
+      "level": 1,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_117191225d52c8598e78",
+      "name": "Reality Break",
+      "source": "EGW",
+      "level": 8,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_ef1601aa3f6881315237",
+      "name": "Regenerate",
+      "source": "PHB",
+      "level": 7,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_672f45dd25e0f052450e",
+      "name": "Reincarnate",
+      "source": "PHB",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5b71827208250571e8c4",
+      "name": "Remove Curse",
+      "source": "PHB",
+      "level": 3,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_a4620dd3c66de2fbb6cb",
+      "name": "Resistance",
+      "source": "PHB",
+      "level": 0,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d76979cd41c2bedd68a7",
+      "name": "Resurrection",
+      "source": "PHB",
+      "level": 7,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_99bec81a483814be9dc8",
+      "name": "Reverse Gravity",
+      "source": "PHB",
+      "level": 7,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_8b08fe03d6e0c2d02bd7",
+      "name": "Revivify",
+      "source": "PHB",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_FTD_ec4a093c156b02ed0449",
+      "name": "Rime's Binding Ice",
+      "source": "FTD",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e447df865f007f2e7051",
+      "name": "Rope Trick",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4b10327887f2c92d41e6",
+      "name": "Sacred Flame",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_40644340813bd64017f4",
+      "name": "Sanctuary",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_83d585777e85a4c24585",
+      "name": "Sapping Sting",
+      "source": "EGW",
+      "level": 0,
+      "school": "Necromancy",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_acfef8e3387c6227df79",
+      "name": "Scatter",
+      "source": "XGE",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4ae2dcf85760f2bdbe11",
+      "name": "Scorching Ray",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c07b5a925014237ede55",
+      "name": "Scrying",
+      "source": "PHB",
+      "level": 5,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_b0b97f25686e5ca5292e",
+      "name": "Searing Smite",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Paladin",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e45764c0fc1d50865f65",
+      "name": "See Invisibility",
+      "source": "PHB",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_03602b76b1a64c32478a",
+      "name": "Seeming",
+      "source": "PHB",
+      "level": 5,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_f2c10f6b3e84bd07199c",
+      "name": "Sending",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0dc9533fcd8bef7817c9",
+      "name": "Sequester",
+      "source": "PHB",
+      "level": 7,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_b4749eff6500d365292b",
+      "name": "Shadow Blade",
+      "source": "XGE",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_529fda8cef4c8ee357df",
+      "name": "Shadow of Moil",
+      "source": "XGE",
+      "level": 4,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_a8504c34b6ace61a5a8b",
+      "name": "Shape Water",
+      "source": "XGE",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_231ea432c67f910223c1",
+      "name": "Shapechange",
+      "source": "PHB",
+      "level": 9,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_61984c91a6f179a4b7b8",
+      "name": "Shatter",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_efd55160101b73db0f5f",
+      "name": "Shield",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_b7d55ac23d71752d48a1",
+      "name": "Shield of Faith",
+      "source": "PHB",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_dc88a870821e2113b7aa",
+      "name": "Shillelagh",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_848ab0ab4cfbce06fcb1",
+      "name": "Shocking Grasp",
+      "source": "PHB",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_0dfebb977ef9ac76eb31",
+      "name": "Sickening Radiance",
+      "source": "XGE",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_baa5aa2a7f43d6d88d64",
+      "name": "Silence",
+      "source": "PHB",
+      "level": 2,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_aa5c8216d779d1f31cd4",
+      "name": "Silent Image",
+      "source": "PHB",
+      "level": 1,
+      "school": "Illusion",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_SCC_122547c91cd9a7dcec1b",
+      "name": "Silvery Barbs",
+      "source": "SCC",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_af7378ff4318f83e95f8",
+      "name": "Simulacrum",
+      "source": "PHB",
+      "level": 7,
+      "school": "Illusion",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_498b7081d0a4288a8119",
+      "name": "Skill Empowerment",
+      "source": "XGE",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_a4d961689e85ef1ef759",
+      "name": "Skywrite",
+      "source": "XGE",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c3fa367b67938e816472",
+      "name": "Sleep",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_6ac7b5874e91376d55d3",
+      "name": "Sleet Storm",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_a10837185e0aa3242a4a",
+      "name": "Slow",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_76b1dae7249fb58154f6",
+      "name": "Snare",
+      "source": "XGE",
+      "level": 1,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_f0f380ea32f6a62bfafd",
+      "name": "Snilloc's Snowball Swarm",
+      "source": "XGE",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_c2f0e4595f3f032199c6",
+      "name": "Soul Cage",
+      "source": "XGE",
+      "level": 6,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_739e06c53fda88cb8480",
+      "name": "Spare the Dying",
+      "source": "PHB",
+      "level": 0,
+      "school": "Necromancy",
+      "classes": [
+        "Artificer",
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_0b0c926f868dbb156c76",
+      "name": "Speak with Animals",
+      "source": "PHB",
+      "level": 1,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_3fec3de397b4fbdc5e31",
+      "name": "Speak with Dead",
+      "source": "PHB",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_367e753af383528111c1",
+      "name": "Speak with Plants",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_78e37745f3ff6b5c087f",
+      "name": "Spider Climb",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_a65ee0972a3bff5a545f",
+      "name": "Spike Growth",
+      "source": "PHB",
+      "level": 2,
+      "school": "Transmutation",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5dea7decad8a14aecc56",
+      "name": "Spirit Guardians",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_BMT_82729adefb46c57d84b4",
+      "name": "Spirit of Death",
+      "source": "BMT",
+      "level": 4,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_1d2bd46ca514bcab78f3",
+      "name": "Spirit Shroud",
+      "source": "TCE",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Paladin",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d09a8bbc46f87177d494",
+      "name": "Spiritual Weapon",
+      "source": "PHB",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_BMT_79d8fe456656090d3e57",
+      "name": "Spray of Cards",
+      "source": "BMT",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_e420242833a9d3a4f1d2",
+      "name": "Staggering Smite",
+      "source": "PHB",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_70ba76703a84fa595bad",
+      "name": "Steel Wind Strike",
+      "source": "XGE",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_834c3a7bef8a57726807",
+      "name": "Stinking Cloud",
+      "source": "PHB",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_6903c34495b8b230bd55",
+      "name": "Stone Shape",
+      "source": "PHB",
+      "level": 4,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_52f996f835ee824abac1",
+      "name": "Stoneskin",
+      "source": "PHB",
+      "level": 4,
+      "school": "Abjuration",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_61dc206252de0954211d",
+      "name": "Storm of Vengeance",
+      "source": "PHB",
+      "level": 9,
+      "school": "Conjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_6b4aa75492d8d9bbb2b7",
+      "name": "Storm Sphere",
+      "source": "XGE",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_e4bb0b808ba2b22fc311",
+      "name": "Suggestion",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_887c0beadd30f17c09e9",
+      "name": "Summon Aberration",
+      "source": "TCE",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_dcb20670fcef1d405400",
+      "name": "Summon Beast",
+      "source": "TCE",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_69af51034948fc7842c2",
+      "name": "Summon Celestial",
+      "source": "TCE",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_49624900f96378ecf4d0",
+      "name": "Summon Construct",
+      "source": "TCE",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_FTD_0b8d66ef2652561483e8",
+      "name": "Summon Draconic Spirit",
+      "source": "FTD",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_aa0f9f683916c5b7a8c2",
+      "name": "Summon Elemental",
+      "source": "TCE",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_b74c7001dcb99a001148",
+      "name": "Summon Fey",
+      "source": "TCE",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_5b4092a036439e53720f",
+      "name": "Summon Fiend",
+      "source": "TCE",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_35d8ace0e0193749aa35",
+      "name": "Summon Greater Demon",
+      "source": "XGE",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_b3c319010de24bae6413",
+      "name": "Summon Lesser Demons",
+      "source": "XGE",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_1533794782867f45415c",
+      "name": "Summon Shadowspawn",
+      "source": "TCE",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_68af0320cfb21b0a373b",
+      "name": "Summon Undead",
+      "source": "TCE",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_b71f7d048e63749c94b5",
+      "name": "Sunbeam",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_66f48d1dcedb8fbf8ddf",
+      "name": "Sunburst",
+      "source": "PHB",
+      "level": 8,
+      "school": "Evocation",
+      "classes": [
+        "Cleric",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_484dae2ff73586449edb",
+      "name": "Swift Quiver",
+      "source": "PHB",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_4fad5f6ef51c2073a791",
+      "name": "Sword Burst",
+      "source": "TCE",
+      "level": 0,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_2ec598161d54dd6d681c",
+      "name": "Symbol",
+      "source": "PHB",
+      "level": 7,
+      "school": "Abjuration",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_eae2d200fe6dcbe0a090",
+      "name": "Synaptic Static",
+      "source": "XGE",
+      "level": 5,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_04f1c99a669f887fe564",
+      "name": "Tasha's Caustic Brew",
+      "source": "TCE",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_bbb1520e33d0033e28cb",
+      "name": "Tasha's Hideous Laughter",
+      "source": "PHB",
+      "level": 1,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_TCE_b71c164d3d13221c8647",
+      "name": "Tasha's Mind Whip",
+      "source": "TCE",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_TCE_60ff12090f92e8817a47",
+      "name": "Tasha's Otherworldly Guise",
+      "source": "TCE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2aa90191fccc53a29190",
+      "name": "Telekinesis",
+      "source": "PHB",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_4062e2cf02f7f6e3c1c2",
+      "name": "Telepathy",
+      "source": "PHB",
+      "level": 8,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_87a40feb0a0d41b0f4d9",
+      "name": "Teleport",
+      "source": "PHB",
+      "level": 7,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_9a340de70f80876e614b",
+      "name": "Teleportation Circle",
+      "source": "PHB",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_990193d0e1cbb1c25dca",
+      "name": "Temple of the Gods",
+      "source": "XGE",
+      "level": 7,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_5fbdebd47529717f2d1c",
+      "name": "Temporal Shunt",
+      "source": "EGW",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_c32738aea04562c71cd8",
+      "name": "Tenser's Floating Disk",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_a322d36ad3c726ec13c2",
+      "name": "Tenser's Transformation",
+      "source": "XGE",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_e34c623ec585edc4b323",
+      "name": "Tether Essence",
+      "source": "EGW",
+      "level": 7,
+      "school": "Necromancy",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_647150a84c19ee45feb8",
+      "name": "Thaumaturgy",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4c6d6bdf61a4048b02e5",
+      "name": "Thorn Whip",
+      "source": "PHB",
+      "level": 0,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_759374f89437054eabe4",
+      "name": "Thunder Step",
+      "source": "XGE",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_d0bcbc39d88e2db9ab1c",
+      "name": "Thunderclap",
+      "source": "XGE",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_9a223b131e4ccc71e338",
+      "name": "Thunderous Smite",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_89065ff1f2aa30c3f4cf",
+      "name": "Thunderwave",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_68c6b0ef21ec7c19a9c2",
+      "name": "Tidal Wave",
+      "source": "XGE",
+      "level": 3,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_EGW_52af8129ed8fc592010c",
+      "name": "Time Ravage",
+      "source": "EGW",
+      "level": 9,
+      "school": "Necromancy",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_4cb555cc52ec9ac08fda",
+      "name": "Time Stop",
+      "source": "PHB",
+      "level": 9,
+      "school": "Transmutation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_5be627ef4ef39a727222",
+      "name": "Tiny Servant",
+      "source": "XGE",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_b78666715c9a09d1296d",
+      "name": "Toll the Dead",
+      "source": "XGE",
+      "level": 0,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_defab36e7d8182f0e8e3",
+      "name": "Tongues",
+      "source": "PHB",
+      "level": 3,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_f1d8b46cc312df815581",
+      "name": "Transmute Rock",
+      "source": "XGE",
+      "level": 5,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d001020d29af9b34c9de",
+      "name": "Transport via Plants",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_00c1f15943f3bb9808fd",
+      "name": "Tree Stride",
+      "source": "PHB",
+      "level": 5,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_c2c48dbca9bcb6347aed",
+      "name": "True Polymorph",
+      "source": "PHB",
+      "level": 9,
+      "school": "Transmutation",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2666e792d824d14d1c7c",
+      "name": "True Resurrection",
+      "source": "PHB",
+      "level": 9,
+      "school": "Necromancy",
+      "classes": [
+        "Cleric",
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ca71f093cca92df9ca00",
+      "name": "True Seeing",
+      "source": "PHB",
+      "level": 6,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_ecd4bd37d14172f60965",
+      "name": "True Strike",
+      "source": "PHB",
+      "level": 0,
+      "school": "Divination",
+      "classes": [
+        "Bard",
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_39b8a1ddcac7b2692681",
+      "name": "Tsunami",
+      "source": "PHB",
+      "level": 8,
+      "school": "Conjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_2d4b14ae7d7fd822bb1f",
+      "name": "Unseen Servant",
+      "source": "PHB",
+      "level": 1,
+      "school": "Conjuration",
+      "classes": [
+        "Bard",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_51eaae6cbacc9756f138",
+      "name": "Vampiric Touch",
+      "source": "PHB",
+      "level": 3,
+      "school": "Necromancy",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_275cfe88bb1b4ca66531",
+      "name": "Vicious Mockery",
+      "source": "PHB",
+      "level": 0,
+      "school": "Enchantment",
+      "classes": [
+        "Bard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_f7f2aeca82467d05f80b",
+      "name": "Vitriolic Sphere",
+      "source": "XGE",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_SCC_d0dd785a4b96dae87646",
+      "name": "Vortex Warp",
+      "source": "SCC",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_732f321b2d97ae0df0d6",
+      "name": "Wall of Fire",
+      "source": "PHB",
+      "level": 4,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5be8f391a63bf698ed79",
+      "name": "Wall of Force",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_b49d6800dac15420ad04",
+      "name": "Wall of Ice",
+      "source": "PHB",
+      "level": 6,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_97807136f92e5a65f336",
+      "name": "Wall of Light",
+      "source": "XGE",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_6c27f524e871e6c76f12",
+      "name": "Wall of Sand",
+      "source": "XGE",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_3d668e662de111fc287a",
+      "name": "Wall of Stone",
+      "source": "PHB",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_456ec9a9b33ff98551e6",
+      "name": "Wall of Thorns",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_e310fcfcb2d9716a7081",
+      "name": "Wall of Water",
+      "source": "XGE",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_d6ebae0f610741ed1e05",
+      "name": "Warding Bond",
+      "source": "PHB",
+      "level": 2,
+      "school": "Abjuration",
+      "classes": [
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_ca0ed229acfa9dfca12f",
+      "name": "Warding Wind",
+      "source": "XGE",
+      "level": 2,
+      "school": "Evocation",
+      "classes": [
+        "Bard",
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_SatO_8b477a63a271b497a61a",
+      "name": "Warp Sense",
+      "source": "SatO",
+      "level": 2,
+      "school": "Divination",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_fa46a229e7ca41f0e1f9",
+      "name": "Water Breathing",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Druid",
+        "Ranger",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_1e0399301dea266473ac",
+      "name": "Water Walk",
+      "source": "PHB",
+      "level": 3,
+      "school": "Transmutation",
+      "classes": [
+        "Artificer",
+        "Cleric",
+        "Druid",
+        "Ranger",
+        "Sorcerer"
+      ],
+      "ritual": true,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_efb402274fee67e0ae4e",
+      "name": "Watery Sphere",
+      "source": "XGE",
+      "level": 4,
+      "school": "Conjuration",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_ca3a5cef202a692797a5",
+      "name": "Web",
+      "source": "PHB",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Artificer",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_80bd4611fa95753817f8",
+      "name": "Weird",
+      "source": "PHB",
+      "level": 9,
+      "school": "Illusion",
+      "classes": [
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_2820622448d742355eb6",
+      "name": "Whirlwind",
+      "source": "XGE",
+      "level": 7,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_fc97dcd4f71538fe491f",
+      "name": "Wind Walk",
+      "source": "PHB",
+      "level": 6,
+      "school": "Transmutation",
+      "classes": [
+        "Druid"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d9437800ff95d831633c",
+      "name": "Wind Wall",
+      "source": "PHB",
+      "level": 3,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7b5447ef70ce170ade9f",
+      "name": "Wish",
+      "source": "PHB",
+      "level": 9,
+      "school": "Conjuration",
+      "classes": [
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_5446f09c159539ffd25c",
+      "name": "Witch Bolt",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Sorcerer",
+        "Warlock",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_SCC_02a6e82859d57de249c6",
+      "name": "Wither and Bloom",
+      "source": "SCC",
+      "level": 2,
+      "school": "Necromancy",
+      "classes": [
+        "Druid",
+        "Sorcerer",
+        "Wizard"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_321526ab5f473a8a72db",
+      "name": "Word of Radiance",
+      "source": "XGE",
+      "level": 0,
+      "school": "Evocation",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_PHB_d4c2dc64b70196f0cf3a",
+      "name": "Word of Recall",
+      "source": "PHB",
+      "level": 6,
+      "school": "Conjuration",
+      "classes": [
+        "Cleric"
+      ],
+      "ritual": false,
+      "concentration": false
+    },
+    {
+      "id": "spell_XGE_4206d90cfcf88c729e1f",
+      "name": "Wrath of Nature",
+      "source": "XGE",
+      "level": 5,
+      "school": "Evocation",
+      "classes": [
+        "Druid",
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_5b03f94ff1ffd22648b6",
+      "name": "Wrathful Smite",
+      "source": "PHB",
+      "level": 1,
+      "school": "Evocation",
+      "classes": [
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_EGW_138a629c5082eb9eb4ca",
+      "name": "Wristpocket",
+      "source": "EGW",
+      "level": 2,
+      "school": "Conjuration",
+      "classes": [
+        "Wizard"
+      ],
+      "ritual": true,
+      "concentration": true
+    },
+    {
+      "id": "spell_XGE_75dd709da1b58611ad2e",
+      "name": "Zephyr Strike",
+      "source": "XGE",
+      "level": 1,
+      "school": "Transmutation",
+      "classes": [
+        "Ranger"
+      ],
+      "ritual": false,
+      "concentration": true
+    },
+    {
+      "id": "spell_PHB_7face48a30dc71024fbd",
+      "name": "Zone of Truth",
+      "source": "PHB",
+      "level": 2,
+      "school": "Enchantment",
+      "classes": [
+        "Bard",
+        "Cleric",
+        "Paladin"
+      ],
+      "ritual": false,
+      "concentration": false
+    }
+  ]
+}

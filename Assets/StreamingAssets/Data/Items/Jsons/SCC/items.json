@@ -1,0 +1,975 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "SCC",
+  "items": [
+    {
+      "id": "item_SCC_f8e4e27aa870b2462fee",
+      "name": "Alchemist's Doom",
+      "source": "SCC",
+      "page": 179,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 1,
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "This sticky, adhesive fluid ignites when exposed to air. As an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's doom as an improvised weapon. On a hit, the target takes 7 (2d6) fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Alchemist's Doom\nType: Adventuring Gear\nRarity: unknown\nWeight: 1 lb.\n\nThis sticky, adhesive fluid ignites when exposed to air. As an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's doom as an improvised weapon. On a hit, the target takes 7 (2d6) fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_68004dd07b66145f4577",
+      "name": "Bottle of Boundless Coffee",
+      "source": "SCC",
+      "page": 38,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This metal bottle carries delicious, warm coffee. The bottle comes with a stopper, which is attached to the bottle by a little chain. Even when open, the bottle won't accept any liquid other than the coffee it produces. The coffee inside is always comfortably warm, and none of the heat can be felt through the bottle.\n\nEach time you drink the coffee, roll a d20. On a 1, the bottle refuses to dispense coffee for the next hour. If you pour coffee from the bottle, rather than drinking from it, the coffee vanishes the moment it leaves the bottle.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Bottle of Boundless Coffee\nType: Wondrous Item\nRarity: common\n\nThis metal bottle carries delicious, warm coffee. The bottle comes with a stopper, which is attached to the bottle by a little chain. Even when open, the bottle won't accept any liquid other than the coffee it produces. The coffee inside is always comfortably warm, and none of the heat can be felt through the bottle.\n\nEach time you drink the coffee, roll a d20. On a 1, the bottle refuses to dispense coffee for the next hour. If you pour coffee from the bottle, rather than drinking from it, the coffee vanishes the moment it leaves the bottle.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_9d6b5599defa67687568",
+      "name": "Catapult Munition",
+      "source": "SCC",
+      "page": 174,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {},
+      "rulesText": "A catapult munition roughly the size and weight of a cannonball.\n\nThe munition can be thrown up to 30 feet and explodes on impact. Any creature within a 15-foot-radius sphere centered on the point of impact must make a DC 14 Dexterity saving throw, taking 35 (10d6) fire damage on a failed save, or half as much damage on a successful one. In addition, each object in that area that isn't being worn or carried takes 35 (10d6) fire damage.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Catapult Munition\nType: Adventuring Gear\nRarity: unknown\n\nA catapult munition roughly the size and weight of a cannonball.\n\nThe munition can be thrown up to 30 feet and explodes on impact. Any creature within a 15-foot-radius sphere centered on the point of impact must make a DC 14 Dexterity saving throw, taking 35 (10d6) fire damage on a failed save, or half as much damage on a successful one. In addition, each object in that area that isn't being worn or carried takes 35 (10d6) fire damage.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_661b5ce4abad2a719216",
+      "name": "Cuddly Strixhaven Mascot",
+      "source": "SCC",
+      "page": 38,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "Representing one of the mascots of Strixhaven, this soft, Tiny, magic toy is perfect for cuddling. If you press it to your arm, shoulder, or leg as an action, the toy stays attached there for 1 hour or until you use an action to remove it.\n\nThe toy can also be used to fight off fear. When you make a saving throw to avoid or end the frightened condition on yourself, you can give yourself advantage on the roll if the toy is on your person. You must decide to do so before rolling the d20. If the save succeeds, you can't use the toy in this way until you finish a long rest.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Cuddly Strixhaven Mascot\nType: Wondrous Item\nRarity: common\n\nRepresenting one of the mascots of Strixhaven, this soft, Tiny, magic toy is perfect for cuddling. If you press it to your arm, shoulder, or leg as an action, the toy stays attached there for 1 hour or until you use an action to remove it.\n\nThe toy can also be used to fight off fear. When you make a saving throw to avoid or end the frightened condition on yourself, you can give yourself advantage on the roll if the toy is on your person. You must decide to do so before rolling the d20. If the save succeeds, you can't use the toy in this way until you finish a long rest.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_7f5ddca8b5f350ec7ed4",
+      "name": "Lorehold Primer",
+      "source": "SCC",
+      "page": 39,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d3",
+        "charges": 3
+      },
+      "rulesText": "The Lorehold Primer is a magic textbook created at Strixhaven's Lorehold College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make an Intelligence (History) or Intelligence (Religion) check while holding the primer, you can expend 1 charge to give yourself 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the cleric or wizard spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "History",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Religion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Lorehold Primer\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a spellcaster\nCharges: 3\nRecharge: 1d3 (dawn)\n\nThe Lorehold Primer is a magic textbook created at Strixhaven's Lorehold College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make an Intelligence (History) or Intelligence (Religion) check while holding the primer, you can expend 1 charge to give yourself 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the cleric or wizard spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_d693360181e4a766784d",
+      "name": "Lorehold Trinket",
+      "source": "SCC",
+      "page": 31,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "When you make your character, you may roll once on the Lorehold Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nLorehold Trinkets\nd6 | Trinket\n1 | A map made of concentric circles that can be rotated around the page\n2 | A puzzle box bedecked with amber\n3 | A dented brass compass with a red needle\n4 | The head of a broken statue that houses the consciousness of a snarky sage\n5 | A sheet of parchment embossed with tactile lettering, glowing red\n6 | A broken dagger with a wavy blade and a serpentine hilt",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_28881201e9e195a6bc0b",
+          "name": "Trinket",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero"
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Player's Handbook",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "archmage",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "sprite",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Lorehold Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you may roll once on the Lorehold Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nLorehold Trinkets\nd6 | Trinket\n1 | A map made of concentric circles that can be rotated around the page\n2 | A puzzle box bedecked with amber\n3 | A dented brass compass with a red needle\n4 | The head of a broken statue that houses the consciousness of a snarky sage\n5 | A sheet of parchment embossed with tactile lettering, glowing red\n6 | A broken dagger with a wavy blade and a serpentine hilt\n\nReferenced item rules\n\nTrinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_ecae111d2caa12914441",
+      "name": "Masque Charm",
+      "source": "SCC",
+      "page": 127,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "disguise self"
+            ]
+          }
+        }
+      },
+      "rulesText": "A masque charm is a small silver pin. While wearing this charm, you can use an action to cast the disguise self spell (DC 13 to discern the disguise). Once the spell is cast, it can't be cast from the charm again until the next sunset. When casting the spell, you can have the spell last for its normal 1 hour duration or for 6 hours. If you choose the 6-hour duration, the charm becomes nonmagical when the spell ends. In either case, the spell ends if the charm is removed from you.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "disguise self",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Masque Charm\nType: Wondrous Item\nRarity: common\n\nA masque charm is a small silver pin. While wearing this charm, you can use an action to cast the disguise self spell (DC 13 to discern the disguise). Once the spell is cast, it can't be cast from the charm again until the next sunset. When casting the spell, you can have the spell last for its normal 1 hour duration or for 6 hours. If you choose the 6-hour duration, the charm becomes nonmagical when the spell ends. In either case, the spell ends if the charm is removed from you.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_70ccec09562be4d0e0eb",
+      "name": "Murgaxor's Elixir of Life",
+      "source": "SCC",
+      "page": 179,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "unknown",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {},
+      "rulesText": "Whoever drinks this concoction gains advantage on death saving throws for 24 hours.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Murgaxor's Elixir of Life\nType: Adventuring Gear\nRarity: unknown\n\nWhoever drinks this concoction gains advantage on death saving throws for 24 hours.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_7c292482d5112c44e47d",
+      "name": "Murgaxor's Orb",
+      "source": "SCC",
+      "page": 126,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "curse": true,
+        "sentient": true,
+        "attachedSpells": {
+          "will": [
+            "suggestion"
+          ]
+        }
+      },
+      "rulesText": "Roiling green mist fills this glass orb, which the exiled Strixhaven mage Murgaxor once used in foul magical experiments. Murgaxor's spirit has infused the orb, which he uses to spread a terrible curse among Strixhaven's students.\n\nSentience\nMurgaxor's orb is a sentient, chaotic evil magic item with the following properties:\n\n- The orb has an Intelligence of 20, a Wisdom of 16, and a Charisma of 16, as well as hearing and darkvision out to a range of 30 feet.\n- The orb can speak, read, and understand Common, and it can communicate telepathically with any creature touching it.\n- At any time during your turn, the orb can cast the suggestion spell (save DC 17), targeting you or one other creature that touched the orb within the last 24 hours. This isn't a power of the orb that you control.\n\nCurse\nAny Humanoid you touch while holding the orb must succeed on a DC 10 Wisdom saving throw or become cursed. Each creature cursed by the orb bears an echo of Murgaxor's hateful thoughts, and that creature suffers from headaches that are persistent but not debilitating until the curse ends. On your turn, the orb can use an action to produce one of the following effects, targeting one or more creatures it has cursed:\n\nUnconsciousness\nThe cursed creature falls unconscious for 1 hour. The creature is roused if it takes damage or someone uses an action to shake or slap it awake.\n\nVisions of Terror\nThe cursed creature sees terrifying visions, causing it to view all creatures that aren't also cursed as dangerous monsters for 10 minutes. The cursed creature must use its action each round to make one attack against the nearest non-cursed creature. If the cursed creature has multiple possible targets, it attacks one at random. This effect ends if the cursed creature is incapacitated.\n\nAfter either of these effects ends, the affected creature is no longer cursed. The curse can also be removed from a creature with a remove curse spell or similar magic. All cases of the curse end if Murgaxor's orb is destroyed.\n\nMagical Signature\nAs a side effect of the orb's curse, the spell detect magic reveals an aura of enchantment surrounding creatures bearing the curse. This aura is distinctive, but in a way detect magic offers no further details about.\n\nDestroying the Orb\nMurgaxor's orb has AC 18; 20 hit points; immunity to necrotic, poison, and psychic damage; and resistance to all other types of damage. If reduced to 0 hit points, the orb shatters.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "unconscious",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "Murgaxor",
+          "source": "SCC",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect magic",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "suggestion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Murgaxor's Orb\nType: Wondrous Item\nRarity: legendary\nRequires attunement\n\nRoiling green mist fills this glass orb, which the exiled Strixhaven mage Murgaxor once used in foul magical experiments. Murgaxor's spirit has infused the orb, which he uses to spread a terrible curse among Strixhaven's students.\n\nSentience\nMurgaxor's orb is a sentient, chaotic evil magic item with the following properties:\n\n- The orb has an Intelligence of 20, a Wisdom of 16, and a Charisma of 16, as well as hearing and darkvision out to a range of 30 feet.\n- The orb can speak, read, and understand Common, and it can communicate telepathically with any creature touching it.\n- At any time during your turn, the orb can cast the suggestion spell (save DC 17), targeting you or one other creature that touched the orb within the last 24 hours. This isn't a power of the orb that you control.\n\nCurse\nAny Humanoid you touch while holding the orb must succeed on a DC 10 Wisdom saving throw or become cursed. Each creature cursed by the orb bears an echo of Murgaxor's hateful thoughts, and that creature suffers from headaches that are persistent but not debilitating until the curse ends. On your turn, the orb can use an action to produce one of the following effects, targeting one or more creatures it has cursed:\n\nUnconsciousness\nThe cursed creature falls unconscious for 1 hour. The creature is roused if it takes damage or someone uses an action to shake or slap it awake.\n\nVisions of Terror\nThe cursed creature sees terrifying visions, causing it to view all creatures that aren't also cursed as dangerous monsters for 10 minutes. The cursed creature must use its action each round to make one attack against the nearest non-cursed creature. If the cursed creature has multiple possible targets, it attacks one at random. This effect ends if the cursed creature is incapacitated.\n\nAfter either of these effects ends, the affected creature is no longer cursed. The curse can also be removed from a creature with a remove curse spell or similar magic. All cases of the curse end if Murgaxor's orb is destroyed.\n\nMagical Signature\nAs a side effect of the orb's curse, the spell detect magic reveals an aura of enchantment surrounding creatures bearing the curse. This aura is distinctive, but in a way detect magic offers no further details about.\n\nDestroying the Orb\nMurgaxor's orb has AC 18; 20 hit points; immunity to necrotic, poison, and psychic damage; and resistance to all other types of damage. If reduced to 0 hit points, the orb shatters.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_3c19b2afd48824c5025f",
+      "name": "Prismari Primer",
+      "source": "SCC",
+      "page": 39,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d3",
+        "charges": 3
+      },
+      "rulesText": "The Prismari Primer is a magic textbook created at Strixhaven's Prismari College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make a Dexterity (Acrobatics) or a Charisma (Performance) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the bard or sorcerer spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Acrobatics",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Performance",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Prismari Primer\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a spellcaster\nCharges: 3\nRecharge: 1d3 (dawn)\n\nThe Prismari Primer is a magic textbook created at Strixhaven's Prismari College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make a Dexterity (Acrobatics) or a Charisma (Performance) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the bard or sorcerer spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_b31813f160cb87b94e61",
+      "name": "Prismari Trinket",
+      "source": "SCC",
+      "page": 32,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "When you make your character, you may roll once on the Prismari Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nPrismari Trinkets\nd6 | Trinket\n1 | A pair of rose-tinted glasses with glittery frames\n2 | A stoppered glass bottle that, when opened, plays a brassy orchestral piece\n3 | A quartet of hovering water motes in a vial\n4 | A bandolier of watercolor paints\n5 | A tiara capped with a crystal that crackles with harmless lightning\n6 | An iridescent quill",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_28881201e9e195a6bc0b",
+          "name": "Trinket",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero"
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Player's Handbook",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "archmage",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "sprite",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Prismari Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you may roll once on the Prismari Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nPrismari Trinkets\nd6 | Trinket\n1 | A pair of rose-tinted glasses with glittery frames\n2 | A stoppered glass bottle that, when opened, plays a brassy orchestral piece\n3 | A quartet of hovering water motes in a vial\n4 | A bandolier of watercolor paints\n5 | A tiara capped with a crystal that crackles with harmless lightning\n6 | An iridescent quill\n\nReferenced item rules\n\nTrinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_ab9f5dca34b19329e213",
+      "name": "Quandrix Primer",
+      "source": "SCC",
+      "page": 39,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d3",
+        "charges": 3
+      },
+      "rulesText": "The Quandrix Primer is a magic textbook created at Strixhaven's Quandrix College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make an Intelligence (Arcana) or an Intelligence (Nature) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the druid or wizard spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Arcana",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Nature",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Quandrix Primer\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a spellcaster\nCharges: 3\nRecharge: 1d3 (dawn)\n\nThe Quandrix Primer is a magic textbook created at Strixhaven's Quandrix College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make an Intelligence (Arcana) or an Intelligence (Nature) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the druid or wizard spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_d5e315c853991c0f37d6",
+      "name": "Quandrix Trinket",
+      "source": "SCC",
+      "page": 33,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "When you make your character, you may roll once on the Quandrix Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nQuandrix Trinkets\nd6 | Trinket\n1 | A small succulent in a dodecahedral clay pot\n2 | A blue knit hat that looks a bit like a bottle folding in on itself\n3 | A model hypercube carved from green crystal, showcasing the fourth dimension\n4 | A crumpled test on the theory of gravity manipulation, with a failing grade on the front and the name of a famous Quandrix professor\n5 | A blue tetrahedron that, when tapped twice, projects a recording of an old mathematics lecture\n6 | A round bread roll cut so that someone could spread butter on both halves without ever lifting the knife",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_28881201e9e195a6bc0b",
+          "name": "Trinket",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero"
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Player's Handbook",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "archmage",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "sprite",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Quandrix Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you may roll once on the Quandrix Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nQuandrix Trinkets\nd6 | Trinket\n1 | A small succulent in a dodecahedral clay pot\n2 | A blue knit hat that looks a bit like a bottle folding in on itself\n3 | A model hypercube carved from green crystal, showcasing the fourth dimension\n4 | A crumpled test on the theory of gravity manipulation, with a failing grade on the front and the name of a famous Quandrix professor\n5 | A blue tetrahedron that, when tapped twice, projects a recording of an old mathematics lecture\n6 | A round bread roll cut so that someone could spread butter on both halves without ever lifting the knife\n\nReferenced item rules\n\nTrinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_0deba909522844510e24",
+      "name": "Silverquill Primer",
+      "source": "SCC",
+      "page": 39,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d3",
+        "charges": 3
+      },
+      "rulesText": "The Silverquill Primer is a magic textbook created at Strixhaven's Silverquill College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make a Charisma (Intimidation) or a Charisma (Persuasion) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the bard or cleric spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Intimidation",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Persuasion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Silverquill Primer\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a spellcaster\nCharges: 3\nRecharge: 1d3 (dawn)\n\nThe Silverquill Primer is a magic textbook created at Strixhaven's Silverquill College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make a Charisma (Intimidation) or a Charisma (Persuasion) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the bard or cleric spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_c227371ae10613d85260",
+      "name": "Silverquill Trinket",
+      "source": "SCC",
+      "page": 35,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "When you make your character, you may roll once on the Silverquill Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nSilverquill Trinkets\nd6 | Trinket\n1 | A black leather notebook filled with half-finished poems\n2 | A set of flashcards detailing different colloquialisms and their meanings\n3 | A canteen that makes any liquid drunk from it taste sweet\n4 | A forged permission slip granting access to the special archives of Strixhaven's libraries\n5 | A stylish silver pin that references a famous series of novels about warlocks\n6 | A stack of small pieces of parchment, each enchanted to stick to whatever surface it's pressed against and peel off easily",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_28881201e9e195a6bc0b",
+          "name": "Trinket",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero"
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Player's Handbook",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "archmage",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "sprite",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Silverquill Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you may roll once on the Silverquill Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nSilverquill Trinkets\nd6 | Trinket\n1 | A black leather notebook filled with half-finished poems\n2 | A set of flashcards detailing different colloquialisms and their meanings\n3 | A canteen that makes any liquid drunk from it taste sweet\n4 | A forged permission slip granting access to the special archives of Strixhaven's libraries\n5 | A stylish silver pin that references a famous series of novels about warlocks\n6 | A stack of small pieces of parchment, each enchanted to stick to whatever surface it's pressed against and peel off easily\n\nReferenced item rules\n\nTrinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_83d16d91149b871cc6c2",
+      "name": "Strixhaven Pennant",
+      "source": "SCC",
+      "page": 39,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 10,
+            "dim": 20
+          }
+        ]
+      },
+      "rulesText": "This magic pennant bears the symbol of Strixhaven or one of its colleges: Lorehold, Prismari, Quandrix, Silverquill, or Witherbloom. While you wave the pennant, the symbol on it glitters, and the pennant sheds bright light in a 10-foot-radius and dim light for an additional 10 feet.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Strixhaven Pennant\nType: Wondrous Item\nRarity: common\n\nThis magic pennant bears the symbol of Strixhaven or one of its colleges: Lorehold, Prismari, Quandrix, Silverquill, or Witherbloom. While you wave the pennant, the symbol on it glitters, and the pennant sheds bright light in a 10-foot-radius and dim light for an additional 10 feet.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_7151e8ad35e7136bcc9b",
+      "name": "Witherbloom Primer",
+      "source": "SCC",
+      "page": 39,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d3",
+        "charges": 3
+      },
+      "rulesText": "The Witherbloom Primer is a magic textbook created at Strixhaven's Witherbloom College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make an Intelligence (Nature) or Wisdom (Survival) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the druid or wizard spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Nature",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Survival",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Witherbloom Primer\nType: Wondrous Item\nRarity: uncommon\nRequires attunement by a spellcaster\nCharges: 3\nRecharge: 1d3 (dawn)\n\nThe Witherbloom Primer is a magic textbook created at Strixhaven's Witherbloom College. The primer has 3 charges, and it regains 1d3 expended charges daily at dawn. If you make an Intelligence (Nature) or Wisdom (Survival) check while holding the primer, you can expend 1 charge to give yourself a 1d4 bonus to the check, immediately after you roll the d20.\n\nIn addition, if you study the primer at the end of a long rest, you can choose one 1st-level spell from the druid or wizard spell list. Before you finish your next long rest, you can cast the chosen spell once without a spell slot if you are holding the primer. Your spellcasting ability for this spell is your choice of Intelligence, Wisdom, or Charisma.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCC_5cc24c6432e7297a7fca",
+      "name": "Witherbloom Trinket",
+      "source": "SCC",
+      "page": 36,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "TT"
+        ]
+      },
+      "rulesText": "When you make your character, you may roll once on the Witherbloom Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nWitherbloom Trinkets\nd6 | Trinket\n1 | A black bird-shaped mask, trimmed with glowing green thread\n2 | A set of rabbit bones\n3 | A pair of thick knee-high waders, stained with muck and moss\n4 | A slimy green tentacle, which occasionally wriggles\n5 | A notebook containing waterproof paper\n6 | A necklace of five small vials, each filled with luminescent white liquid",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_28881201e9e195a6bc0b",
+          "name": "Trinket",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero"
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Player's Handbook",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "archmage",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "sprite",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Witherbloom Trinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you may roll once on the Witherbloom Trinkets table, instead of on the Trinkets table in the Player's Handbook, for your starting trinket.\n\nWitherbloom Trinkets\nd6 | Trinket\n1 | A black bird-shaped mask, trimmed with glowing green thread\n2 | A set of rabbit bones\n3 | A pair of thick knee-high waders, stained with muck and moss\n4 | A slimy green tentacle, which occasionally wriggles\n5 | A notebook containing waterproof paper\n6 | A necklace of five small vials, each filled with luminescent white liquid\n\nReferenced item rules\n\nTrinket\nType: Adventuring Gear\nRarity: none\n\nWhen you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.\n\nPlayer's Handbook Trinket Table\nd100 | Trinket\n01 | A mummified goblin hand\n02 | A piece of crystal that faintly glows in the moonlight\n03 | A gold coin minted in an unknown land\n04 | A diary written in a language you don't know\n05 | A brass ring that never tarnishes\n06 | An old chess piece made from glass\n07 | A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips\n08 | A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it\n09 | A rope necklace from which dangles four mummified elf fingers\n10 | The deed for a parcel of land in a realm unknown to you\n11 | A 1-ounce block made from an unknown material\n12 | A small cloth doll skewered with needles\n13 | A tooth from an unknown beast\n14 | An enormous scale, perhaps from a dragon\n15 | A bright green feather\n16 | An old divination card bearing your likeness\n17 | A glass orb filled with moving smoke\n18 | A 1-pound egg with a bright red shell\n19 | A pipe that blows bubbles\n20 | A glass jar containing a weird bit of flesh floating in pickling fluid\n21 | A tiny gnome-crafted music box that plays a song you dimly remember from your childhood\n22 | A small wooden statuette of a smug halfling\n23 | A brass orb etched with strange runes\n24 | A multicolored stone disk\n25 | A tiny silver icon of a raven\n26 | A bag containing forty-seven humanoid teeth, one of which is rotten\n27 | A shard of obsidian that always feels warm to the touch\n28 | A dragon's bony talon hanging from a plain leather necklace\n29 | A pair of old socks\n30 | A blank book whose pages refuse to hold ink, chalk, graphite, or any other substance or marking\n31 | A silver badge in the shape of a five-pointed star\n32 | A knife that belonged to a relative\n33 | A glass vial filled with nail clippings\n34 | A rectangular metal device with two tiny metal cups on one end that throws sparks when wet\n35 | A white, sequined glove sized for a human\n36 | A vest with one hundred tiny pockets\n37 | A small, weightless stone block\n38 | A tiny sketch portrait of a goblin\n39 | An empty glass vial that smells of perfume when opened\n40 | A gemstone that looks like a lump of coal when examined by anyone but you\n41 | A scrap of cloth from an old banner\n42 | A rank insignia from a lost legionnaire\n43 | A tiny silver bell without a clapper\n44 | A mechanical canary inside a gnomish lamp\n45 | A tiny chest carved to look like it has numerous feet on the bottom\n46 | A dead sprite inside a clear glass bottle\n47 | A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)\n48 | A glass orb filled with water, in which swims a clockwork goldfish\n49 | A silver spoon with an 'M' engraved on the handle\n50 | A whistle made from gold-colored wood\n51 | A dead scarab beetle the size of your hand\n52 | Two toy soldiers, one with a missing head\n53 | A small box filled with different-sized buttons\n54 | A candle that can't be lit\n55 | A tiny cage with no door\n56 | An old key\n57 | An indecipherable treasure map\n58 | A hilt from a broken sword\n59 | A rabbit's foot\n60 | A glass eye\n61 | A cameo carved in the likeness of a hideous person\n62 | A silver skull the size of a coin\n63 | An alabaster mask\n64 | A pyramid of sticky black incense that smells very bad\n65 | A nightcap that, when worn, gives you pleasant dreams\n66 | A single caltrop made from bone\n67 | A gold monocle frame without the lens\n68 | A 1-inch cube, each side painted a different color\n69 | A crystal knob from a door\n70 | A small packet filled with pink dust\n71 | A fragment of a beautiful song, written as musical notes on two pieces of parchment\n72 | A silver teardrop earring made from a real teardrop\n73 | The shell of an egg painted with scenes of human misery in disturbing detail\n74 | A fan that, when unfolded, shows a sleeping cat\n75 | A set of bone pipes\n76 | A four-leaf clover pressed inside a book discussing manners and etiquette\n77 | A sheet of parchment upon which is drawn a complex mechanical contraption\n78 | An ornate scabbard that fits no blade you have found so far\n79 | An invitation to a party where a murder happened\n80 | A bronze pentacle with an etching of a rat's head in its center\n81 | A purple handkerchief embroidered with the name of a powerful archmage\n82 | Half of a floorplan for a temple, castle, or some other structure\n83 | A bit of folded cloth that, when unfolded, turns into a stylish cap\n84 | A receipt of deposit at a bank in a far-flung city\n85 | A diary with seven missing pages\n86 | An empty silver snuffbox bearing an inscription on the surface that says \"dreams\"\n87 | An iron holy symbol devoted to an unknown god\n88 | A book that tells the story of a legendary hero's rise and fall, with the last chapter missing\n89 | A vial of dragon blood\n90 | An ancient arrow of elven design\n91 | A needle that never bends\n92 | An ornate brooch of dwarven design\n93 | An empty wine bottle bearing a pretty label that says, \"The Wizard of Wines Winery, Red Dragon Crush, 331422-W\"\n94 | A mosaic tile with a multicolored, glazed surface\n95 | A petrified mouse\n96 | A black pirate flag adorned with a dragon's skull and crossbones\n97 | A tiny mechanical crab or spider that moves about when it's not being observed\n98 | A glass jar containing lard with a label that reads, \"Griffon Grease\"\n99 | A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body\n100 | A metal urn containing the ashes of a hero",
+      "textFullyResolved": true
+    }
+  ]
+}

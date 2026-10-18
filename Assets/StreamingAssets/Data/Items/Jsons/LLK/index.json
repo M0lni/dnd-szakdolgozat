@@ -1,0 +1,253 @@
+{
+  "source": "LLK",
+  "items": [
+    {
+      "id": "item_LLK_cf5b2f861132f4395b88",
+      "name": "Barrier Peaks Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_6316f81095a3d4131365",
+      "name": "Deck of Several Things",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_ffa1d3ea42f260e15bbe",
+      "name": "Double-Bladed Scimitar of the Medusa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_5932fd4ab04803495857",
+      "name": "Enchanted Three-Dragon Ante Set",
+      "type": "Gaming Set",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_21dcc3c88e085d204d94",
+      "name": "Galder's Bubble Pipe",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_88009dfb7dc89f49f945",
+      "name": "Gambler's Blade Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_2a56a5df5f92d3c85b28",
+      "name": "Gambler's Blade Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_eda424e4ac5ea95a9e91",
+      "name": "Gambler's Blade Longsword",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_36e469ee686ba5e956a7",
+      "name": "Gambler's Blade Rapier",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_ec64d602b1f78fde1e45",
+      "name": "Gambler's Blade Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_73c7357c43da12286f8b",
+      "name": "Gambler's Blade Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_fb2792540e9ac350b3db",
+      "name": "Greatsword of the Medusa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_c3bb7cfa914dd858f6e8",
+      "name": "Heward's Hireling Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_2ad32630764616c7dc8a",
+      "name": "Ioun Stone, Historical Knowledge",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_90ae898845f6642c5332",
+      "name": "Ioun Stone, Language Knowledge",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_9dc037b705186277f875",
+      "name": "Ioun Stone, Natural Knowledge",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_450dec419b800f828209",
+      "name": "Ioun Stone, Religious Knowledge",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_f4e90fa24ae25a0e038d",
+      "name": "Ioun Stone, Self-Preservation",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_c185b33a3764203f7457",
+      "name": "Ioun Stone, Supreme Intellect",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_22ec3260708caa7cba63",
+      "name": "Leather Golem Armor",
+      "type": "Light Armor",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_9b40cbf03da469a0c9b4",
+      "name": "Longsword of the Medusa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_c478584d381b82cada40",
+      "name": "Polymorph Blade Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_f68ec5960fa9a116f517",
+      "name": "Polymorph Blade Greatsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_c92f675b543e314e5daa",
+      "name": "Polymorph Blade Longsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_515ea78c0aff77db198a",
+      "name": "Polymorph Blade Rapier",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_be1252b079e5d32c3387",
+      "name": "Polymorph Blade Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_598b4093f000a812be7c",
+      "name": "Polymorph Blade Shortsword",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_8315824837bf89818e97",
+      "name": "Powered Armor",
+      "type": "Heavy Armor",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_b149a1ebe3da7a5a85ec",
+      "name": "Rapier of the Medusa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_4eeaa208685d81d0db24",
+      "name": "Scimitar of the Medusa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LLK_25ec9f5e18d3e688afc7",
+      "name": "Shortsword of the Medusa",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "HAT-LMI",
+  "items": [
+    {
+      "id": "item_HAT-LMI_f011975b7b15d20c2b67",
+      "name": "Helm of Disjunction",
+      "source": "HAT-LMI",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a sorcerer"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "class": "sorcerer"
+          }
+        ],
+        "wondrous": true
+      },
+      "rulesText": "The wizard Mordenkainen crafted this sleek, golden helmet. If he created other helms of disjunction, they have yet to be found.\n\nAs an action while wearing this helm, you can use it to emit an antimagic pulse in a 300-foot-radius sphere centered on yourself. The pulse has the following effects:\n\nMagic Item Disjunction\nPotions and scrolls in the area are destroyed. All other magic items in the area have their magical properties suppressed for 1 minute. Artifacts are unaffected by this property, as are magic items on your person.\n\nSpell Disjunction\nAny ongoing spell ends if the creature, object, or area affected by it is even partly in the pulse's area.\n\nWave of Force\nThe antimagic pulse is strong enough to knock down creatures close to you. Each creature within 30 feet of you must succeed on a DC 15 Strength saving throw or have the prone condition.\n\nOnce you use the helm's property, it can't be used again until 1d4 days have passed.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/HAT-LMI/Helm of Disjunction.webp",
+          "kind": "internal",
+          "width": 722,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "class",
+          "name": "sorcerer",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Helm of Disjunction\nType: Wondrous Item\nRarity: legendary\nRequires attunement by a sorcerer\n\nThe wizard Mordenkainen crafted this sleek, golden helmet. If he created other helms of disjunction, they have yet to be found.\n\nAs an action while wearing this helm, you can use it to emit an antimagic pulse in a 300-foot-radius sphere centered on yourself. The pulse has the following effects:\n\nMagic Item Disjunction\nPotions and scrolls in the area are destroyed. All other magic items in the area have their magical properties suppressed for 1 minute. Artifacts are unaffected by this property, as are magic items on your person.\n\nSpell Disjunction\nAny ongoing spell ends if the creature, object, or area affected by it is even partly in the pulse's area.\n\nWave of Force\nThe antimagic pulse is strong enough to knock down creatures close to you. Each creature within 30 feet of you must succeed on a DC 15 Strength saving throw or have the prone condition.\n\nOnce you use the helm's property, it can't be used again until 1d4 days have passed.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HAT-LMI_c5ad7d7f66b90f1db2d0",
+      "name": "Hither-Thither Staff",
+      "source": "HAT-LMI",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "recharge": "dawn",
+        "rechargeAmount": "1d4",
+        "charges": 4,
+        "staff": true
+      },
+      "rulesText": "This walking stick has a brilliant gemstone fitted at the top. This staff has 4 charges and regains 1d4 expended charges daily at dawn.\n\nAs an action, you can expend 1 charge from the staff to create two linked teleportation portals, each one appearing on a flat surface of your choice that you can see within 1,500 feet of yourself. Alternatively, you can expend 1 charge as an action to relocate one or both portals, subject to the same limitation. The surface on which a portal appears must be big enough to accommodate it. Each portal is a two-dimensional, glowing oval ring, and together they create an open doorway up to 6 feet high and 4 feet wide. Any creature or object entering one portal exits from the other as if the two portals were a single opening that connects their locations.\n\nA portal can appear on a moving surface, but the effect ends when the two portals move more than 1 mile apart. As a bonus action while holding the staff, you can close both portals (ending the effect) or suppress one portal, causing it to disappear until you relocate it (see above), during which time the remaining portal can't be used. The portals otherwise last for 24 hours.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/HAT-LMI/Hither-Thither Staff.webp",
+          "kind": "internal",
+          "width": 758,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Hither-Thither Staff\nType: Melee Weapon\nRarity: legendary\nWeight: 4 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 4\nRecharge: 1d4 (dawn)\n\nThis walking stick has a brilliant gemstone fitted at the top. This staff has 4 charges and regains 1d4 expended charges daily at dawn.\n\nAs an action, you can expend 1 charge from the staff to create two linked teleportation portals, each one appearing on a flat surface of your choice that you can see within 1,500 feet of yourself. Alternatively, you can expend 1 charge as an action to relocate one or both portals, subject to the same limitation. The surface on which a portal appears must be big enough to accommodate it. Each portal is a two-dimensional, glowing oval ring, and together they create an open doorway up to 6 feet high and 4 feet wide. Any creature or object entering one portal exits from the other as if the two portals were a single opening that connects their locations.\n\nA portal can appear on a moving surface, but the effect ends when the two portals move more than 1 mile apart. As a bonus action while holding the staff, you can close both portals (ending the effect) or suppress one portal, causing it to disappear until you relocate it (see above), during which time the remaining portal can't be used. The portals otherwise last for 24 hours.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HAT-LMI_54bbba5520f147eb5329",
+      "name": "Horn of Beckoning Death",
+      "source": "HAT-LMI",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Instrument",
+        "source": "PHB",
+        "description": "Instrument\nIf you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\nProficiency with a musical instrument indicates you are familiar with the techniques used to play it. You also have knowledge of some songs commonly performed with that instrument.\n\nHistory\nYour expertise aids you in recalling lore related to your instrument.\n\nPerformance\nYour ability to put on a good show is improved when you incorporate an instrument into your act.\n\nCompose a Tune\nAs part of a long rest, you can compose a new tune and lyrics for your instrument. You might use this ability to impress a noble or spread scandalous rumors with a catchy tune.\n\nMusical Instrument\nActivity | DC\nIdentify a tune | 10\nImprovise a tune | 20",
+        "code": "INS"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a sorcerer, warlock, or wizard"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_b8920fe0978831be5de6",
+        "name": "Horn",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "class": "sorcerer"
+          },
+          {
+            "class": "warlock"
+          },
+          {
+            "class": "wizard"
+          }
+        ],
+        "wondrous": true,
+        "weight": 2
+      },
+      "rulesText": "Resembling a small dragon's horn, this arcane device glows with a hellish internal light when held. As an action while holding this horn, you can invoke a necromantic effect called the Beckoning Death.\n\nThe Beckoning Death arrives at the start of your next turn and manifests as a crimson cloud of smoke that fills a 30-foot-radius sphere centered on the horn. The sphere doesn't move with the horn. At the start of each of your turns, the sphere's radius increases by 30 feet. The cloud disappears after 10 minutes or when your concentration on the effect ends. Any creature (including you) that has 9 or fewer hit points when it ends its turn in the cloud is slain by the Beckoning Death. A Humanoid killed in this way instantly transforms into a zombie (see the Monster Manual). The zombie obeys the commands of the horn's creator, the lich Szass Tam.\n\nOnce you use the horn's property, it can't be used again for 1 year.\n\nItem type rules\nInstrument\nIf you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\nProficiency with a musical instrument indicates you are familiar with the techniques used to play it. You also have knowledge of some songs commonly performed with that instrument.\n\nHistory\nYour expertise aids you in recalling lore related to your instrument.\n\nPerformance\nYour ability to put on a good show is improved when you incorporate an instrument into your act.\n\nCompose a Tune\nAs part of a long rest, you can compose a new tune and lyrics for your instrument. You might use this ability to impress a noble or spread scandalous rumors with a catchy tune.\n\nMusical Instrument\nActivity | DC\nIdentify a tune | 10\nImprovise a tune | 20",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/HAT-LMI/Horn of Beckoning Death.webp",
+          "kind": "internal",
+          "width": 860,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "class",
+          "name": "sorcerer",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "warlock",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "wizard",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "zombie",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Horn of Beckoning Death\nType: Instrument\nRarity: legendary\nRequires attunement by a sorcerer, warlock, or wizard\nWeight: 2 lb.\n\nResembling a small dragon's horn, this arcane device glows with a hellish internal light when held. As an action while holding this horn, you can invoke a necromantic effect called the Beckoning Death.\n\nThe Beckoning Death arrives at the start of your next turn and manifests as a crimson cloud of smoke that fills a 30-foot-radius sphere centered on the horn. The sphere doesn't move with the horn. At the start of each of your turns, the sphere's radius increases by 30 feet. The cloud disappears after 10 minutes or when your concentration on the effect ends. Any creature (including you) that has 9 or fewer hit points when it ends its turn in the cloud is slain by the Beckoning Death. A Humanoid killed in this way instantly transforms into a zombie (see the Monster Manual). The zombie obeys the commands of the horn's creator, the lich Szass Tam.\n\nOnce you use the horn's property, it can't be used again for 1 year.\n\nItem type rules\nInstrument\nIf you have proficiency with a given musical instrument, you can add your proficiency bonus to any ability checks you make to play music with the instrument. A bard can use a musical instrument as a spellcasting focus. Each type of musical instrument requires a separate proficiency.\n\nProficiency with a musical instrument indicates you are familiar with the techniques used to play it. You also have knowledge of some songs commonly performed with that instrument.\n\nHistory\nYour expertise aids you in recalling lore related to your instrument.\n\nPerformance\nYour ability to put on a good show is improved when you incorporate an instrument into your act.\n\nCompose a Tune\nAs part of a long rest, you can compose a new tune and lyrics for your instrument. You might use this ability to impress a noble or spread scandalous rumors with a catchy tune.\n\nMusical Instrument\nActivity | DC\nIdentify a tune | 10\nImprovise a tune | 20",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HAT-LMI_4af64519b587dd3f13aa",
+      "name": "Red Wizard Blade",
+      "source": "HAT-LMI",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Finesse",
+          "source": "PHB",
+          "description": "Finesse\nWhen making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.",
+          "code": "F",
+          "displayName": "finesse"
+        },
+        {
+          "name": "Light",
+          "source": "PHB",
+          "description": "Light\nA light weapon is small and easy to handle, making it ideal for use when fighting with two weapons.",
+          "code": "L",
+          "displayName": "light"
+        },
+        {
+          "name": "Thrown",
+          "source": "PHB",
+          "description": "Thrown\nIf a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property.",
+          "code": "T",
+          "displayName": "thrown (20/60 ft.)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_b6a065aca42fea93ba27",
+        "name": "Dagger",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 1,
+        "weaponCategory": "simple",
+        "range": "20/60",
+        "dmg1": "1d4",
+        "dmgType": "piercing",
+        "weapon": true
+      },
+      "rulesText": "Forged by Red Wizards using a secret process known only to them, this grim steel dagger draws its power from the Negative Plane. When you hit a creature with a melee attack using this magic dagger, the target takes an extra 3d12 necrotic damage.\n\nA creature reduced to 0 hit points by this weapon dies and can't be raised from the dead except by a deity or by a creature using a tablet of reawakening to cast the true resurrection spell.\n\nFinesse\nWhen making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n\nLight\nA light weapon is small and easy to handle, making it ideal for use when fighting with two weapons.\n\nThrown\nIf a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/HAT-LMI/Red Wizard Blade.webp",
+          "kind": "internal",
+          "width": 700,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [
+        {
+          "id": "item_HAT-LMI_39f95e892fe0a2cc5108",
+          "name": "Tablet of Reawakening",
+          "source": "HAT-LMI",
+          "recordKind": "item",
+          "description": "Tablet of Reawakening\nType: Wondrous Item\nRarity: legendary\n\nWitches of Rashemen created this Tiny stone tablet to counter the necromancy of the Red Wizards. As an action, you can cast true resurrection from the tablet. Once used in this way, the tablet turns to dust and is destroyed."
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "true resurrection",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Red Wizard Blade\nType: Melee Weapon\nRarity: legendary\nWeight: 1 lb.\nDamage: 1d4 piercing\nWeapon category: simple\nProperties: finesse, light, thrown (20/60 ft.)\nRange: 20/60 ft.\n\nForged by Red Wizards using a secret process known only to them, this grim steel dagger draws its power from the Negative Plane. When you hit a creature with a melee attack using this magic dagger, the target takes an extra 3d12 necrotic damage.\n\nA creature reduced to 0 hit points by this weapon dies and can't be raised from the dead except by a deity or by a creature using a tablet of reawakening to cast the true resurrection spell.\n\nFinesse\nWhen making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n\nLight\nA light weapon is small and easy to handle, making it ideal for use when fighting with two weapons.\n\nThrown\nIf a weapon has the thrown property, you can throw the weapon to make a ranged attack. If the weapon is a melee weapon, you use the same ability modifier for that attack roll and damage roll that you would use for a melee attack with the weapon. For example, if you throw a handaxe, you use your Strength, but if you throw a dagger, you can use either your Strength or your Dexterity, since the dagger has the finesse property.\n\nReferenced item rules\n\nTablet of Reawakening\nType: Wondrous Item\nRarity: legendary\n\nWitches of Rashemen created this Tiny stone tablet to counter the necromancy of the Red Wizards. As an action, you can cast true resurrection from the tablet. Once used in this way, the tablet turns to dust and is destroyed.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_HAT-LMI_39f95e892fe0a2cc5108",
+      "name": "Tablet of Reawakening",
+      "source": "HAT-LMI",
+      "page": null,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "attachedSpells": [
+          "true resurrection"
+        ],
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "Witches of Rashemen created this Tiny stone tablet to counter the necromancy of the Red Wizards. As an action, you can cast true resurrection from the tablet. Once used in this way, the tablet turns to dust and is destroyed.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/HAT-LMI/Tablet of Reawakening.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "true resurrection",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Tablet of Reawakening\nType: Wondrous Item\nRarity: legendary\n\nWitches of Rashemen created this Tiny stone tablet to counter the necromancy of the Red Wizards. As an action, you can cast true resurrection from the tablet. Once used in this way, the tablet turns to dust and is destroyed.",
+      "textFullyResolved": true
+    }
+  ]
+}

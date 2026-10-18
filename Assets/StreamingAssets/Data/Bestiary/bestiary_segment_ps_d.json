@@ -1,0 +1,614 @@
+{
+  "monsters": [
+    {
+      "id": "homarid-ps-d",
+      "name": "Homarid",
+      "source": "ps-d",
+      "hp": {
+        "average": 44,
+        "formula": "8d8 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 20,
+        "fly": null,
+        "swim": 30,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 20 ft., swim 30 ft."
+      },
+      "abilityScores": {
+        "str": 13,
+        "dex": 8,
+        "con": 13,
+        "int": 9,
+        "wis": 14,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "C, E",
+      "type": "monstrosity",
+      "cr": "1",
+      "passive": 14,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Homarid"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The homarid can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The homarid makes two claw attacks."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit to hit, reach 5 ft., one target. 5 (1d8 + 1) slashing damage, and the target is grappled (escape DC 11). The homarid has two claws, each of which can grapple only one target."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+4",
+        "stealth": "+3"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The merfolk of Vodalia have waged bitter war for generations against the cryptic, cold-loving crustacean race of homarid. The surface ocean waters have become too warm for the homarids in recent times, but in the years following the Brothers' War, as a global ice age settled over Dominaria, the homarids swarmed to the surface and nearly unraveled the fabric of the first Vodalian Empire. Even now, these creatures teem in the deep, frigid trenches to the west of the Voda Sea.\n\n<b>Genocidal Foe</b>\nHomarids don't seem to understand any language other than Homarid—and might have only the barest suspicion that the sounds made by other creatures can communicate meaning at all. In their minds, they are the most advanced species on Dominaria, and all others are effectively animals. In the Homarid Wars that coincided with the start of the ice age, the homarids treated their merfolk enemies like cattle, to be slain and then tossed into spawning beds to provide food for homarid hatchlings. However, later historical revision tried to portray the expansionist homarids as victims of the merfolk Empress Galina's aggression.\n\n<b>Offshoots</b>\nA variety of homarid more suited to warm water, called viscerids, lives in less frigid seas, particularly around Yavimaya.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Homarid.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Homarid.webp",
+      "environment": [],
+      "group": [],
+      "page": 15,
+      "otherSources": []
+    },
+    {
+      "id": "kavu-predator-ps-d",
+      "name": "Kavu Predator",
+      "source": "ps-d",
+      "hp": {
+        "average": 75,
+        "formula": "10d10 + 20",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": null,
+        "swim": null,
+        "climb": 30,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft., climb 30 ft."
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 12,
+        "con": 15,
+        "int": 6,
+        "wis": 14,
+        "cha": 8
+      },
+      "size": [
+        "L"
+      ],
+      "alignment": "U",
+      "type": "beast",
+      "cr": "2",
+      "passive": 14,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Elvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Pounce",
+          "entries": [
+            "If the kavu moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the kavu can make one bite attack against it as a bonus action."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The kavu makes two claw attacks."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit to hit, reach 5 ft., one target. 9 (1d10 + 4) piercing damage."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit to hit, reach 5 ft., one target. 7 (1d6 + 4) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+4",
+        "stealth": "+5"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Kavu</b>\nKavu are reptilian creatures that are either very ancient or a relatively recent creation on Dominaria. Either awakening from a millennia-long hibernation or springing fully formed into being, they emerged from the ground to defend against the Phyrexian Invasion. The Llanowar elves now breed the kavu to fill a variety of roles, believing that these creatures were the goddess Gaea's means of intervening in Dominaria's defense. The close relationship between elves and kavu is a constant reminder of Gaea's beneficence. Every Kelfae bonds with an arboreal kavu companion, and some Kelfae and Basiphem warriors ride them into battle.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Kavu Predator.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Kavu Predator.webp",
+      "environment": [],
+      "group": [],
+      "page": 24,
+      "otherSources": []
+    },
+    {
+      "id": "lyra-ps-d",
+      "name": "Lyra",
+      "source": "ps-d",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The most visible and recognized symbols of the Church of Serra are her angels—both those that were personally created by Serra and those that appeared spontaneously in the Cathedral at Sursi. Some angels live contemplative lives within the cathedrals, but most are active defenders of the faith, protecting Serra's people across the world. Powerful angels often take responsibility for large regions of the world. Lyra, for example, stands as the protector of Benalia, and Shalai plays a similar role in Llanowar. Serra's angels are believed to hear prayers addressed to Serra, and they have an uncanny tendency to arrive exactly when they are needed.\n\nAny of the angels in the Monster Manual can serve as serra angel. The deva represents the most common angels, while the planetar and solar are appropriate for powerful angels such as lyra and shalai.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Lyra.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Serra Angel.webp",
+      "environment": [],
+      "group": [],
+      "page": 9,
+      "otherSources": []
+    },
+    {
+      "id": "serra-angel-ps-d",
+      "name": "Serra Angel",
+      "source": "ps-d",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The most visible and recognized symbols of the Church of Serra are her angels—both those that were personally created by Serra and those that appeared spontaneously in the Cathedral at Sursi. Some angels live contemplative lives within the cathedrals, but most are active defenders of the faith, protecting Serra's people across the world. Powerful angels often take responsibility for large regions of the world. Lyra, for example, stands as the protector of Benalia, and Shalai plays a similar role in Llanowar. Serra's angels are believed to hear prayers addressed to Serra, and they have an uncanny tendency to arrive exactly when they are needed.\n\nAny of the angels in the Monster Manual can serve as serra angel. The deva represents the most common angels, while the planetar and solar are appropriate for powerful angels such as lyra and shalai.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Serra Angel.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Serra Angel.webp",
+      "environment": [],
+      "group": [],
+      "page": 9,
+      "otherSources": []
+    },
+    {
+      "id": "shalai-ps-d",
+      "name": "Shalai",
+      "source": "ps-d",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The most visible and recognized symbols of the Church of Serra are her angels—both those that were personally created by Serra and those that appeared spontaneously in the Cathedral at Sursi. Some angels live contemplative lives within the cathedrals, but most are active defenders of the faith, protecting Serra's people across the world. Powerful angels often take responsibility for large regions of the world. Lyra, for example, stands as the protector of Benalia, and Shalai plays a similar role in Llanowar. Serra's angels are believed to hear prayers addressed to Serra, and they have an uncanny tendency to arrive exactly when they are needed.\n\nAny of the angels in the Monster Manual can serve as serra angel. The deva represents the most common angels, while the planetar and solar are appropriate for powerful angels such as lyra and shalai.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Shalai.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Serra Angel.webp",
+      "environment": [],
+      "group": [],
+      "page": 9,
+      "otherSources": []
+    },
+    {
+      "id": "steel-leaf-kavu-ps-d",
+      "name": "Steel Leaf Kavu",
+      "source": "ps-d",
+      "hp": {
+        "average": 142,
+        "formula": "15d10 + 60",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 40,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 40 ft."
+      },
+      "abilityScores": {
+        "str": 20,
+        "dex": 12,
+        "con": 18,
+        "int": 6,
+        "wis": 14,
+        "cha": 8
+      },
+      "size": [
+        "L"
+      ],
+      "alignment": "U",
+      "type": "beast",
+      "cr": "4",
+      "passive": 14,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Elvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [
+        {
+          "name": "Raking Charge",
+          "entries": [
+            "If the kavu moves at least 20 feet straight toward a creature and then hits it with a bite attack on the same turn, that target must succeed on a DC 15 Strength saving throw or be knocked prone. If the target is prone, the kavu can make one rend attack against it as a bonus action."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit to hit, reach 5 ft., one target. 14 (2d8 + 5) piercing damage."
+          ]
+        },
+        {
+          "name": "Rend",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit to hit, reach 5 ft., one prone creature. 23 (4d8 + 5) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "perception": "+4"
+      },
+      "save": {},
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "<b>Kavu</b>\nKavu are reptilian creatures that are either very ancient or a relatively recent creation on Dominaria. Either awakening from a millennia-long hibernation or springing fully formed into being, they emerged from the ground to defend against the Phyrexian Invasion. The Llanowar elves now breed the kavu to fill a variety of roles, believing that these creatures were the goddess Gaea's means of intervening in Dominaria's defense. The close relationship between elves and kavu is a constant reminder of Gaea's beneficence. Every Kelfae bonds with an arboreal kavu companion, and some Kelfae and Basiphem warriors ride them into battle.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Steel Leaf Kavu.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Steel Leaf Kavu.webp",
+      "environment": [],
+      "group": [],
+      "page": 24,
+      "otherSources": []
+    },
+    {
+      "id": "zombie-horse-ps-d",
+      "name": "Zombie Horse",
+      "source": "ps-d",
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": null,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": ""
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "size": [
+        "L"
+      ],
+      "alignment": null,
+      "type": null,
+      "cr": null,
+      "passive": null,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": null,
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {},
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/PSD/Zombie Horse.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/PSD/Zombie Horse.webp",
+      "environment": [],
+      "group": [],
+      "page": 17,
+      "otherSources": []
+    }
+  ]
+}

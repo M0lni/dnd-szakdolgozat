@@ -1,0 +1,594 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "dod",
+  "sourceCode": "DoD",
+  "monsterCount": 1,
+  "monsters": [
+    {
+      "id": "yarnspinner-dod",
+      "name": "Yarnspinner",
+      "source": "dod",
+      "sourceCode": "DoD",
+      "schemaVersion": "2.0.0",
+      "page": 22,
+      "hp": {
+        "average": 138,
+        "formula": "12d12 + 60",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (natural armor)"
+        }
+      ],
+      "acText": "16 (natural armor)",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": 40,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft., climb 40 ft.",
+        "options": {
+          "walk": 40,
+          "climb": 40
+        }
+      },
+      "abilityScores": {
+        "str": 24,
+        "dex": 16,
+        "con": 21,
+        "int": 18,
+        "wis": 21,
+        "cha": 19
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Lawful Good",
+      "alignmentOptions": [
+        "L",
+        "G"
+      ],
+      "type": "fey",
+      "typeText": "fey (archfey)",
+      "typeDetails": {
+        "type": "fey",
+        "tags": [
+          "archfey"
+        ]
+      },
+      "cr": "10",
+      "crDetails": "10",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 23,
+      "passiveText": "23",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "truesight 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Druidic",
+          "Sylvan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+13",
+        "stealth": "+7"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+9",
+        "wis": "+9",
+        "cha": "+8"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Yarnspinner casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 17):"
+          ],
+          "will": [
+            "faerie fire",
+            "speak with animals"
+          ],
+          "daily": {
+            "2e": [
+              "animal friendship",
+              "create food and water",
+              "revivify"
+            ],
+            "1e": [
+              "awaken (as an action)",
+              "pass without trace"
+            ]
+          },
+          "ability": "wis",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nYarnspinner casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 17):\n\nAt will: faerie fire, speak with animals\n\n2/day each: animal friendship, create food and water, revivify\n\n1/day each: awaken (as an action), pass without trace",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Yarnspinner\nYarnspinner has a monstrous form resembling that of an enormous spider. However, he has a benevolent personality and is obsessed with stories. In fact, he has amassed quite a collection of storybooks, which he keeps in silk sacks for easy transport. When Yarnspinner dreams, he projects a harmless, ghost-like version of himself that wanders his domain. In this form, he can talk to strangers and steer them one direction or another without fear of being harmed. If a visitor needs a safe haven, Yarnspinner is more than happy to fashion a hut made of spider silk for his guest to inhabit. The visitor is free to remain there as long as they wish, provided they do no harm to the other denizens of Fablerise.\n\nYarnspinner's favorite activity is to read stories aloud to the animals that occupy his domain, all of which benefit from having had awaken spells cast on them. The archfey's stories attract quite a gathering and are the talk of Fablerise's awakened animal kingdom.\n\nFablerise\nFablerise is a vast thicket of thick roots, thorny vines, and sinuous creepers that weave together to form long tunnels, grand hallways, and enormous domes. It's a gloomy realm. A mushroom circle in the heart of the domain serves as a fey crossing, and one can travel more quickly through the thicket by whistling a tune while walking backward.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "name": "Yarnspinner",
+          "entries": [
+            "Yarnspinner has a monstrous form resembling that of an enormous spider. However, he has a benevolent personality and is obsessed with stories. In fact, he has amassed quite a collection of storybooks, which he keeps in silk sacks for easy transport. When Yarnspinner dreams, he projects a harmless, ghost-like version of himself that wanders his domain. In this form, he can talk to strangers and steer them one direction or another without fear of being harmed. If a visitor needs a safe haven, Yarnspinner is more than happy to fashion a hut made of spider silk for his guest to inhabit. The visitor is free to remain there as long as they wish, provided they do no harm to the other denizens of Fablerise.",
+            "Yarnspinner's favorite activity is to read stories aloud to the animals that occupy his domain, all of which benefit from having had awaken spells cast on them. The archfey's stories attract quite a gathering and are the talk of Fablerise's awakened animal kingdom."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Fablerise",
+          "entries": [
+            "Fablerise is a vast thicket of thick roots, thorny vines, and sinuous creepers that weave together to form long tunnels, grand hallways, and enormous domes. It's a gloomy realm. A mushroom circle in the heart of the domain serves as a fey crossing, and one can travel more quickly through the thicket by whistling a tune while walking backward."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DoD/Yarnspinner.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DoD/Yarnspinner.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DoD/Yarnspinner.webp"
+          },
+          "title": "Yarnspinner is an archfey who loves to tell stories.",
+          "credit": "Magali Villeneuve",
+          "width": 1240,
+          "height": 1637
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Fey Rebirth",
+          "entries": [
+            "If Yarnspinner dies in his Domain of Delight, he revives with all his hit points 1d4 days later in a safe location in that domain."
+          ],
+          "entryBlocks": [
+            "If Yarnspinner dies in his Domain of Delight, he revives with all his hit points 1d4 days later in a safe location in that domain."
+          ]
+        },
+        {
+          "name": "Legendary Resistance (3/Day)",
+          "entries": [
+            "If Yarnspinner fails a saving throw, he can choose to succeed instead."
+          ],
+          "entryBlocks": [
+            "If Yarnspinner fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Spider Climb",
+          "entries": [
+            "Yarnspinner can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+          ],
+          "entryBlocks": [
+            "Yarnspinner can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+          ]
+        },
+        {
+          "name": "Web Walker",
+          "entries": [
+            "Yarnspinner ignores movement restrictions caused by webbing."
+          ],
+          "entryBlocks": [
+            "Yarnspinner ignores movement restrictions caused by webbing."
+          ]
+        },
+        {
+          "name": "Web Weaver (3/Day)",
+          "entries": [
+            "Yarnspinner can take 1 minute to craft one of the following structures out of webbing:\n\n• A 3-inch-thick, opaque wall of webbing consisting of up to three 10-foot-square sections, each of which must be anchored on at least two sides by other walls or surfaces. Each section has AC 12; 20 hit points; vulnerability to fire damage; and immunity to bludgeoning, poison, and psychic damage.\n• A hut small enough to fit in a 10-foot cube. The hut comes with a closable door and a comfortable bed made of webbing, sized for a Tiny, Small, or Medium creature.\n• A message consisting of no more than twenty-five characters, anchored at various points so it hangs in the air."
+          ],
+          "entryBlocks": [
+            "Yarnspinner can take 1 minute to craft one of the following structures out of webbing:",
+            {
+              "type": "list",
+              "items": [
+                "A 3-inch-thick, opaque wall of webbing consisting of up to three 10-foot-square sections, each of which must be anchored on at least two sides by other walls or surfaces. Each section has AC 12; 20 hit points; vulnerability to fire damage; and immunity to bludgeoning, poison, and psychic damage.",
+                "A hut small enough to fit in a 10-foot cube. The hut comes with a closable door and a comfortable bed made of webbing, sized for a Tiny, Small, or Medium creature.",
+                "A message consisting of no more than twenty-five characters, anchored at various points so it hangs in the air."
+              ]
+            }
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Yarnspinner makes two Bite attacks and uses Spellcasting or Web once."
+          ],
+          "entryBlocks": [
+            "Yarnspinner makes two Bite attacks and uses Spellcasting or Web once."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 17 (3d6 + 7) piercing damage plus 11 (2d10) poison damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 17 (3d6 + 7) piercing damage plus 11 (2d10) poison damage."
+          ]
+        },
+        {
+          "name": "Web",
+          "entries": [
+            "Yarnspinner shoots webbing at one creature he can see within 120 feet of himself. The target must succeed on a DC 17 Strength saving throw or be restrained for 1 hour. The target can repeat the save at the end of each of its turns, ending the effect on itself on a success."
+          ],
+          "entryBlocks": [
+            "Yarnspinner shoots webbing at one creature he can see within 120 feet of himself. The target must succeed on a DC 17 Strength saving throw or be restrained for 1 hour. The target can repeat the save at the end of each of its turns, ending the effect on itself on a success."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "frightened"
+        ]
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; frightened"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Yarnspinner",
+        "isNamedCreature": true,
+        "source": "DoD",
+        "page": 22,
+        "referenceSources": [
+          "WBtW"
+        ],
+        "size": [
+          "H"
+        ],
+        "type": {
+          "type": "fey",
+          "tags": [
+            "archfey"
+          ]
+        },
+        "alignment": [
+          "L",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 138,
+          "formula": "12d12 + 60"
+        },
+        "speed": {
+          "walk": 40,
+          "climb": 40
+        },
+        "str": 24,
+        "dex": 16,
+        "con": 21,
+        "int": 18,
+        "wis": 21,
+        "cha": 19,
+        "save": {
+          "con": "+9",
+          "wis": "+9",
+          "cha": "+8"
+        },
+        "skill": {
+          "perception": "+13",
+          "stealth": "+7"
+        },
+        "senses": [
+          "truesight 120 ft."
+        ],
+        "passive": 23,
+        "conditionImmune": [
+          "charmed",
+          "frightened"
+        ],
+        "languages": [
+          "Common",
+          "Druidic",
+          "Sylvan"
+        ],
+        "cr": "10",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Yarnspinner casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 17):"
+            ],
+            "will": [
+              "faerie fire",
+              "speak with animals"
+            ],
+            "daily": {
+              "2e": [
+                "animal friendship",
+                "create food and water",
+                "revivify"
+              ],
+              "1e": [
+                "awaken (as an action)",
+                "pass without trace"
+              ]
+            },
+            "ability": "wis",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Fey Rebirth",
+            "entries": [
+              "If Yarnspinner dies in his Domain of Delight, he revives with all his hit points 1d4 days later in a safe location in that domain."
+            ]
+          },
+          {
+            "name": "Legendary Resistance (3/Day)",
+            "entries": [
+              "If Yarnspinner fails a saving throw, he can choose to succeed instead."
+            ]
+          },
+          {
+            "name": "Spider Climb",
+            "entries": [
+              "Yarnspinner can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+            ]
+          },
+          {
+            "name": "Web Walker",
+            "entries": [
+              "Yarnspinner ignores movement restrictions caused by webbing."
+            ]
+          },
+          {
+            "name": "Web Weaver (3/Day)",
+            "entries": [
+              "Yarnspinner can take 1 minute to craft one of the following structures out of webbing:",
+              {
+                "type": "list",
+                "items": [
+                  "A 3-inch-thick, opaque wall of webbing consisting of up to three 10-foot-square sections, each of which must be anchored on at least two sides by other walls or surfaces. Each section has AC 12; 20 hit points; vulnerability to fire damage; and immunity to bludgeoning, poison, and psychic damage.",
+                  "A hut small enough to fit in a 10-foot cube. The hut comes with a closable door and a comfortable bed made of webbing, sized for a Tiny, Small, or Medium creature.",
+                  "A message consisting of no more than twenty-five characters, anchored at various points so it hangs in the air."
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Yarnspinner makes two Bite attacks and uses Spellcasting or Web once."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 17 (3d6 + 7) piercing damage plus 11 (2d10) poison damage."
+            ]
+          },
+          {
+            "name": "Web",
+            "entries": [
+              "Yarnspinner shoots webbing at one creature he can see within 120 feet of himself. The target must succeed on a DC 17 Strength saving throw or be restrained for 1 hour. The target can repeat the save at the end of each of its turns, ending the effect on itself on a success."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Legendary Resistances",
+          "Spider Climb",
+          "Web Walker"
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "DU",
+          "S"
+        ],
+        "damageTags": [
+          "I",
+          "P"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "AOE",
+          "MW",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "restrained"
+        ],
+        "conditionInflictSpell": [
+          "charmed"
+        ],
+        "savingThrowForced": [
+          "strength"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Yarnspinner\n\nHuge fey (archfey), Lawful Good\n\nAC: 16 (natural armor)\n\nHP: 138 (12d12 + 60)\n\nSpeed: walk 40 ft., climb 40 ft.\n\nSTR: 24 | DEX: 16 | CON: 21 | INT: 18 | WIS: 21 | CHA: 19\n\nSaving Throws: con +9, wis +9, cha +8\n\nSkills: perception +13, stealth +7\n\nCondition Immunities: charmed; frightened\n\nSenses: truesight 120 ft.\n\nPassive Perception: 23\n\nLanguages: Common, Druidic, Sylvan\n\nChallenge: 10\n\nSpellcasting\n\nSpellcasting\n\nYarnspinner casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save DC 17):\n\nAt will: faerie fire, speak with animals\n\n2/day each: animal friendship, create food and water, revivify\n\n1/day each: awaken (as an action), pass without trace\n\nTraits\n\nFey Rebirth\nIf Yarnspinner dies in his Domain of Delight, he revives with all his hit points 1d4 days later in a safe location in that domain.\n\nLegendary Resistance (3/Day)\nIf Yarnspinner fails a saving throw, he can choose to succeed instead.\n\nSpider Climb\nYarnspinner can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.\n\nWeb Walker\nYarnspinner ignores movement restrictions caused by webbing.\n\nWeb Weaver (3/Day)\nYarnspinner can take 1 minute to craft one of the following structures out of webbing:\n\n• A 3-inch-thick, opaque wall of webbing consisting of up to three 10-foot-square sections, each of which must be anchored on at least two sides by other walls or surfaces. Each section has AC 12; 20 hit points; vulnerability to fire damage; and immunity to bludgeoning, poison, and psychic damage.\n• A hut small enough to fit in a 10-foot cube. The hut comes with a closable door and a comfortable bed made of webbing, sized for a Tiny, Small, or Medium creature.\n• A message consisting of no more than twenty-five characters, anchored at various points so it hangs in the air.\n\nActions\n\nMultiattack\nYarnspinner makes two Bite attacks and uses Spellcasting or Web once.\n\nBite\nMelee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 17 (3d6 + 7) piercing damage plus 11 (2d10) poison damage.\n\nWeb\nYarnspinner shoots webbing at one creature he can see within 120 feet of himself. The target must succeed on a DC 17 Strength saving throw or be restrained for 1 hour. The target can repeat the save at the end of each of its turns, ending the effect on itself on a success.\n\nBackground\n\nYarnspinner\nYarnspinner has a monstrous form resembling that of an enormous spider. However, he has a benevolent personality and is obsessed with stories. In fact, he has amassed quite a collection of storybooks, which he keeps in silk sacks for easy transport. When Yarnspinner dreams, he projects a harmless, ghost-like version of himself that wanders his domain. In this form, he can talk to strangers and steer them one direction or another without fear of being harmed. If a visitor needs a safe haven, Yarnspinner is more than happy to fashion a hut made of spider silk for his guest to inhabit. The visitor is free to remain there as long as they wish, provided they do no harm to the other denizens of Fablerise.\n\nYarnspinner's favorite activity is to read stories aloud to the animals that occupy his domain, all of which benefit from having had awaken spells cast on them. The archfey's stories attract quite a gathering and are the talk of Fablerise's awakened animal kingdom.\n\nFablerise\nFablerise is a vast thicket of thick roots, thorny vines, and sinuous creepers that weave together to form long tunnels, grand hallways, and enormous domes. It's a gloomy realm. A mushroom circle in the heart of the domain serves as a fey crossing, and one can travel more quickly through the thicket by whistling a tune while walking backward.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "animal friendship",
+          "source": "PHB",
+          "displayText": "animal friendship",
+          "id": "spell_PHB_4b08d4b6a8c7c1fced65",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "awaken",
+          "source": "PHB",
+          "displayText": "awaken",
+          "id": "spell_PHB_4216c1addda72c856103",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "create food and water",
+          "source": "PHB",
+          "displayText": "create food and water",
+          "id": "spell_PHB_4aad2619f5b575f19dc3",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "faerie fire",
+          "source": "PHB",
+          "displayText": "faerie fire",
+          "id": "spell_PHB_b577c028ed5589f3b90e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "pass without trace",
+          "source": "PHB",
+          "displayText": "pass without trace",
+          "id": "spell_PHB_08332858c5660dc86fd0",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "revivify",
+          "source": "PHB",
+          "displayText": "revivify",
+          "id": "spell_PHB_8b08fe03d6e0c2d02bd7",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "speak with animals",
+          "source": "PHB",
+          "displayText": "speak with animals",
+          "id": "spell_PHB_0b0c926f868dbb156c76",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "dice",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d6 + 7",
+          "displayText": "3d6 + 7",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d10",
+          "displayText": "2d10",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

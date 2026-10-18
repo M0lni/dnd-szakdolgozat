@@ -1,0 +1,861 @@
+{
+  "source": "ERLW",
+  "items": [
+    {
+      "id": "item_ERLW_be3f23e37435dd4529f2",
+      "name": "Aerenal Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_d9ca6d768f2436f24efd",
+      "name": "Arcane Propulsion Arm",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_7782c6065be03d3b1144",
+      "name": "Argonnessen Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_4066d5577936b3a7121e",
+      "name": "Battleaxe Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_06a42970efb4acfe0921",
+      "name": "Belashyrra's Beholder Crown",
+      "type": "Wondrous Item",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_c66fafc6b2a89a110733",
+      "name": "Cleansing Stone",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_ee45c1e80c455bd70901",
+      "name": "Club Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e2ef85d9b5a79cc44b12",
+      "name": "Common Glamerweave",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_2a95d7f9e7bf8b2644f5",
+      "name": "Dagger Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_a47dfdd9183e42397d31",
+      "name": "Docent",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_5a1b847ab42631bda4f3",
+      "name": "Double-Bladed Scimitar",
+      "type": "Melee Weapon",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_29d6f1441ffc14ca5941",
+      "name": "Dragon's Blood",
+      "type": "Other",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_50690c11e3293a188884",
+      "name": "Dreamlily",
+      "type": "Other",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_85bf4148d668add6b923",
+      "name": "Dyrrn's Tentacle Whip",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_f3828492ecf5c1517cba",
+      "name": "Earworm",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_6b8230d80c36d45a2f86",
+      "name": "Everbright Lantern",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_4f7497fa7e8c1c40bcd9",
+      "name": "Feather Token",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_3b928e96f2f03c73f90d",
+      "name": "Fernian Ash Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_2946b98bfa4419e81260",
+      "name": "Fernian Ash Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_6f447421fc09c38bcdb7",
+      "name": "Fernian Ash Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_0769e53b01f7e15acea8",
+      "name": "Fernian Basalt Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_ba9d41b6bc68a8223b91",
+      "name": "Fernian Basalt Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_b1d1dea23f6c586aac50",
+      "name": "Finder's Goggles",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_b5d8a18fa887f0c0d02b",
+      "name": "Flail Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_538e23daed3e6619a325",
+      "name": "Frostfell and Everice Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_f5473bacdba9b6a67e86",
+      "name": "Handaxe Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_0ad3b38482980bfa79e6",
+      "name": "Hooked Shortspear Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_5afd748f7d53c5a20c9e",
+      "name": "Irian Quartz Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_5f124c6ab4dd3e00ef5c",
+      "name": "Irian Quartz Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_3ec378c2a4b2c813a4b9",
+      "name": "Irian Rosewood Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_f0eb9ffbc0039286e336",
+      "name": "Irian Rosewood Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_f9dcc7c6b0ef30a8a73e",
+      "name": "Irian Rosewood Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_b3b72da1b4797786cbb1",
+      "name": "Javelin Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e5c88675036fd826da10",
+      "name": "Keycharm",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e8275e9758ab3008a0bc",
+      "name": "Khyber Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_a5793943cefe8be3ff50",
+      "name": "Kyrzin's Ooze",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e9a7e1a8de65b3f51aee",
+      "name": "Kythrian Manchineel Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_754426bf93d1d5f4afba",
+      "name": "Kythrian Manchineel Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_6bd8e0a458fbbb559d5d",
+      "name": "Kythrian Manchineel Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_c502670bbbb6fee413b4",
+      "name": "Kythrian Skarn Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e97e3f4e68ef427372d1",
+      "name": "Kythrian Skarn Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_a58585bfc9f3af17bd03",
+      "name": "Lamannian Flint Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_4aef8994ef85b18e67f2",
+      "name": "Lamannian Flint Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_df9a6b5fff44aba50f22",
+      "name": "Lamannian Oak Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e43ca3b37c5080f94a9b",
+      "name": "Lamannian Oak Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_c36300039513d881f23c",
+      "name": "Lamannian Oak Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e8bfc73c0881e8f62c73",
+      "name": "Lance Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_df643885b586c2d3d81a",
+      "name": "Light Hammer Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_038590217b0c16cd066a",
+      "name": "Living Breastplate",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_022df1f6201bad73f2ad",
+      "name": "Living Chain Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_1bfa8c083c9a43175477",
+      "name": "Living Chain Shirt",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_6906d2d2b62144c1205e",
+      "name": "Living Gloves",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_422b111a0197d52f85e1",
+      "name": "Living Half Plate Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_0c2542e6650e7577e629",
+      "name": "Living Hide Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_9975a664459d1954a70a",
+      "name": "Living Leather Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_b2362b71408e9659635f",
+      "name": "Living Padded Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_980fab3776f21c5f69c6",
+      "name": "Living Plate Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_ac56276a91e02859ab0e",
+      "name": "Living Ring Mail",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_c74d98bb334feb27fed9",
+      "name": "Living Scale Mail",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_c528082801908dee30e7",
+      "name": "Living Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e1c9092e752e1f1fbb1d",
+      "name": "Living Splint Armor",
+      "type": "Heavy Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_6ca185799637463296ac",
+      "name": "Living Studded Leather Armor",
+      "type": "Light Armor",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_3080bda38006b3d554a8",
+      "name": "Longsword Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_7d549f801fd32420791b",
+      "name": "Mabaran Ebony Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_eb145e207a862e5661b0",
+      "name": "Mabaran Ebony Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_780797c517e47f0bdd77",
+      "name": "Mabaran Ebony Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_8df136349f334c667d71",
+      "name": "Mabaran Obsidian Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_16e37ae57898e8ed0cbf",
+      "name": "Mabaran Obsidian Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_29811ee74fe7ffa510bd",
+      "name": "Mace Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_eadb8a28f820b76fdf83",
+      "name": "Morningstar Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_39f790dcb5f2ebe7351c",
+      "name": "Mournland Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_f2bec5fb15c27b8fbdf1",
+      "name": "Quarterstaff Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_d4de9cff3b6b8705f704",
+      "name": "Rapier Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_ed2a77767a8c77b0cd4b",
+      "name": "Risian Pine Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_b5003121f6d07a0dc3c6",
+      "name": "Risian Pine Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_0fe0a18224dd0207117d",
+      "name": "Risian Pine Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_974a0cb22051175ab2e3",
+      "name": "Risian Shale Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_a53cd7404d34d1077f74",
+      "name": "Risian Shale Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_becbda9ae7a1396a6f29",
+      "name": "Sarlona Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_1ba0b3ee715381758fe3",
+      "name": "Scimitar Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_157136ded1e36a84a9a0",
+      "name": "Scribe's Pen",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_d3a9fe500be5fba2fda2",
+      "name": "Shavarran Birch Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_8ac2646dab16b170fbd5",
+      "name": "Shavarran Birch Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_919b19ee4013753a4600",
+      "name": "Shavarran Birch Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_1d122f2ac050db016e98",
+      "name": "Shavarran Chert Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_f0ebc3d23e11327785c9",
+      "name": "Shavarran Chert Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_e391a09081b1c34697b2",
+      "name": "Shiftweave",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_01fb5a124db90860f0be",
+      "name": "Shortsword Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_3f61199819dd5707d49b",
+      "name": "Sickle Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_4472d0f96a0d14d30b19",
+      "name": "Speaking Stone",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_012c9ba56c7d1623686f",
+      "name": "Spear Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_4d7a6b23939d36ff9505",
+      "name": "Spellshard",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_037b8e3fc85983445b8d",
+      "name": "Trident Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_da6d1258bab5e3a882f9",
+      "name": "Uncommon Glamerweave",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_de82f945191e20308f1a",
+      "name": "Ventilating Lungs",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_315551b4887fbfbcaa62",
+      "name": "Wand Sheath",
+      "type": "Wondrous Item",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_5d35d97a986d1ee57cc0",
+      "name": "War Pick Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_b34b5427663879c62dae",
+      "name": "Warhammer Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_5d2fe94069801d094dd6",
+      "name": "Wheel of Wind and Water",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_3ba9dc6d4f50f658b055",
+      "name": "Whip Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_4737ed20fda35c3a044e",
+      "name": "Xen'drik Trinket",
+      "type": "Adventuring Gear",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_a0abf2f3a8941dd2551d",
+      "name": "Xorian Marble Crystal",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_44848d75f5ee50e8dee8",
+      "name": "Xorian Marble Orb",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_409794d2961af7b76683",
+      "name": "Xorian Wenge Rod",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_86989c60baecffd97391",
+      "name": "Xorian Wenge Staff",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_2eb0154b85569c8c2995",
+      "name": "Xorian Wenge Wand",
+      "type": "Spellcasting Focus",
+      "rarity": "common",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_ERLW_87f2d099834c7659ae33",
+      "name": "Yklwa Armblade",
+      "type": "Melee Weapon",
+      "rarity": "common",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

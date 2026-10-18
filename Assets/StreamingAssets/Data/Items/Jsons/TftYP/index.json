@@ -1,0 +1,189 @@
+{
+  "source": "TftYP",
+  "items": [
+    {
+      "id": "item_TftYP_60fd28b1c243a97b2e3c",
+      "name": "Amulet of Protection from Turning",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_7717b0a50be5b28e4763",
+      "name": "Balance of Harmony",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_1279b1137bc67a09556e",
+      "name": "Bracelet of Rock Magic",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_835aade7e14fe8b72b49",
+      "name": "Eagle Whistle",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_73abff1fdbb13d25e680",
+      "name": "Flame Tongue Shortsword of Greed",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_eafe7b62fcb114293c15",
+      "name": "Hell Hound Cloak",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_27effdf350b8535786aa",
+      "name": "Javelin of Backbiting",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_2e045e741e880f58f66e",
+      "name": "Junky +1 Dagger",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_2783a90b3ad0a6ba96f5",
+      "name": "Loadstone",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_aa459f2cb55f4109af6a",
+      "name": "Macuahuitl",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_39a5b9f8b593f2ed4800",
+      "name": "Mirror of the Past",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_097b99ba75fcb52ade4d",
+      "name": "Night Caller",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_b02125302d38df3432f5",
+      "name": "Potion of Mind Control (beast)",
+      "type": "Potion",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_9c0129683f128d2aebae",
+      "name": "Potion of Mind Control (humanoid)",
+      "type": "Potion",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_2fbd5642228e4c65a541",
+      "name": "Potion of Mind Control (monster)",
+      "type": "Potion",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_b48120b8bdf7a564c620",
+      "name": "Robe of Summer",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_092e8ea89d18335b0a57",
+      "name": "Shatterspike",
+      "type": "Melee Weapon",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_aceca2056cca2a92ea4b",
+      "name": "Spear of Backbiting",
+      "type": "Melee Weapon",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_f4793c0caec97f0a6074",
+      "name": "Stone of Ill Luck",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_5a577c749f070946dbfd",
+      "name": "Tloques' Berserker Battleaxe",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_0d79c424df3b16817993",
+      "name": "Wand of Entangle",
+      "type": "Wand",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_1e414bcdb096e390b512",
+      "name": "Waythe",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_TftYP_dd0dfeefcb56b98269ee",
+      "name": "White Dragon Cape",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

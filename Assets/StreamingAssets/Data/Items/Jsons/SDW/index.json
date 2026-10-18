@@ -1,0 +1,13 @@
+{
+  "source": "SDW",
+  "items": [
+    {
+      "id": "item_SDW_6208faa01f31942c99e9",
+      "name": "Bonecounter",
+      "type": "Melee Weapon",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

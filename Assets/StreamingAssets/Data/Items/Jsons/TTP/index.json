@@ -1,0 +1,13 @@
+{
+  "source": "TTP",
+  "items": [
+    {
+      "id": "item_TTP_4e95e98b6777ab95547c",
+      "name": "Conch of Safe Rest",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

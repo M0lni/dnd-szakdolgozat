@@ -1,0 +1,5757 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "oow",
+  "sourceCode": "OoW",
+  "monsterCount": 17,
+  "monsters": [
+    {
+      "id": "clockwork-behir-oow",
+      "name": "Clockwork Behir",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 173,
+      "hp": {
+        "average": 168,
+        "formula": "16d12 + 64",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (natural armor)"
+        }
+      ],
+      "acText": "17 (natural armor)",
+      "speed": {
+        "walk": 50,
+        "burrow": null,
+        "climb": 40,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 50 ft., climb 40 ft.",
+        "options": {
+          "walk": 50,
+          "climb": 40
+        }
+      },
+      "abilityScores": {
+        "str": 23,
+        "dex": 16,
+        "con": 18,
+        "int": 7,
+        "wis": 14,
+        "cha": 12
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "11",
+      "crDetails": "11",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 16,
+      "passiveText": "16",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 90 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Draconic"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+6",
+        "stealth": "+7"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Clockwork Behir.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/OoW/Clockwork Behir.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/OoW/Clockwork Behir.webp"
+          },
+          "width": 1000,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The behir makes two attacks: one with its bite and one to constrict."
+          ],
+          "entryBlocks": [
+            "The behir makes two attacks: one with its bite and one to constrict."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 22 (3d10 + 6) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 22 (3d10 + 6) piercing damage."
+          ]
+        },
+        {
+          "name": "Constrict",
+          "entries": [
+            "Melee Weapon Attack: +10 to hit, reach 5 ft., one Large or smaller creature. Hit: 17 (2d10 + 6) bludgeoning damage plus 17 (2d10 + 6) slashing damage. The target is grappled (escape DC 16) if the behir isn't already constricting a creature, and the target is restrained until this grapple ends."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +10 to hit, reach 5 ft., one Large or smaller creature. Hit: 17 (2d10 + 6) bludgeoning damage plus 17 (2d10 + 6) slashing damage. The target is grappled (escape DC 16) if the behir isn't already constricting a creature, and the target is restrained until this grapple ends."
+          ]
+        },
+        {
+          "name": "Lightning Breath (Recharge 5–6)",
+          "entries": [
+            "The behir exhales a line of lightning that is 20 feet long and 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "The behir exhales a line of lightning that is 20 feet long and 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one."
+          ]
+        },
+        {
+          "name": "Swallow",
+          "entries": [
+            "The behir makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the behir, and it takes 21 (6d6) acid damage at the start of each of the behir's turns. A behir can have only one creature swallowed at a time.\n\nIf the behir takes 30 damage or more on a single turn from the swallowed creature, the behir must succeed on a DC 14 Constitution saving throw at the end of that turn or regurgitate the creature, which falls prone in a space within 10 feet of the behir. If the behir dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 15 feet of movement, exiting prone."
+          ],
+          "entryBlocks": [
+            "The behir makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the behir, and it takes 21 (6d6) acid damage at the start of each of the behir's turns. A behir can have only one creature swallowed at a time.",
+            "If the behir takes 30 damage or more on a single turn from the swallowed creature, the behir must succeed on a DC 14 Constitution saving throw at the end of that turn or regurgitate the creature, which falls prone in a space within 10 feet of the behir. If the behir dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 15 feet of movement, exiting prone."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison; psychic"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; exhaustion; frightened; paralyzed; petrified; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Clockwork Behir",
+        "source": "OoW",
+        "page": 173,
+        "type": "construct",
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true,
+        "size": [
+          "H"
+        ],
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 168,
+          "formula": "16d12 + 64"
+        },
+        "speed": {
+          "walk": 50,
+          "climb": 40
+        },
+        "str": 23,
+        "dex": 16,
+        "con": 18,
+        "int": 7,
+        "wis": 14,
+        "cha": 12,
+        "skill": {
+          "perception": "+6",
+          "stealth": "+7"
+        },
+        "senses": [
+          "darkvision 90 ft."
+        ],
+        "passive": 16,
+        "languages": [
+          "Draconic"
+        ],
+        "cr": "11",
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The behir makes two attacks: one with its bite and one to constrict."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 22 (3d10 + 6) piercing damage."
+            ]
+          },
+          {
+            "name": "Constrict",
+            "entries": [
+              "Melee Weapon Attack: +10 to hit, reach 5 ft., one Large or smaller creature. Hit: 17 (2d10 + 6) bludgeoning damage plus 17 (2d10 + 6) slashing damage. The target is grappled (escape DC 16) if the behir isn't already constricting a creature, and the target is restrained until this grapple ends."
+            ]
+          },
+          {
+            "name": "Lightning Breath (Recharge 5–6)",
+            "entries": [
+              "The behir exhales a line of lightning that is 20 feet long and 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one."
+            ]
+          },
+          {
+            "name": "Swallow",
+            "entries": [
+              "The behir makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the behir, and it takes 21 (6d6) acid damage at the start of each of the behir's turns. A behir can have only one creature swallowed at a time.",
+              "If the behir takes 30 damage or more on a single turn from the swallowed creature, the behir must succeed on a DC 14 Constitution saving throw at the end of that turn or regurgitate the creature, which falls prone in a space within 10 feet of the behir. If the behir dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 15 feet of movement, exiting prone."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Breath Weapon",
+          "Multiattack",
+          "Swallow"
+        ],
+        "languageTags": [
+          "DR"
+        ],
+        "damageTags": [
+          "A",
+          "B",
+          "L",
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "MW",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "blinded",
+          "grappled",
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "constitution",
+          "dexterity"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Clockwork Behir\n\nHuge construct, Neutral Evil\n\nAC: 17 (natural armor)\n\nHP: 168 (16d12 + 64)\n\nSpeed: walk 50 ft., climb 40 ft.\n\nSTR: 23 | DEX: 16 | CON: 18 | INT: 7 | WIS: 14 | CHA: 12\n\nSkills: perception +6, stealth +7\n\nDamage Immunities: poison; psychic\n\nCondition Immunities: charmed; exhaustion; frightened; paralyzed; petrified; poisoned\n\nSenses: darkvision 90 ft.\n\nPassive Perception: 16\n\nLanguages: Draconic\n\nChallenge: 11\n\nActions\n\nMultiattack\nThe behir makes two attacks: one with its bite and one to constrict.\n\nBite\nMelee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 22 (3d10 + 6) piercing damage.\n\nConstrict\nMelee Weapon Attack: +10 to hit, reach 5 ft., one Large or smaller creature. Hit: 17 (2d10 + 6) bludgeoning damage plus 17 (2d10 + 6) slashing damage. The target is grappled (escape DC 16) if the behir isn't already constricting a creature, and the target is restrained until this grapple ends.\n\nLightning Breath (Recharge 5–6)\nThe behir exhales a line of lightning that is 20 feet long and 5 feet wide. Each creature in that line must make a DC 16 Dexterity saving throw, taking 66 (12d10) lightning damage on a failed save, or half as much damage on a successful one.\n\nSwallow\nThe behir makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is also swallowed, and the grapple ends. While swallowed, the target is blinded and restrained, it has total cover against attacks and other effects outside the behir, and it takes 21 (6d6) acid damage at the start of each of the behir's turns. A behir can have only one creature swallowed at a time.\n\nIf the behir takes 30 damage or more on a single turn from the swallowed creature, the behir must succeed on a DC 14 Constitution saving throw at the end of that turn or regurgitate the creature, which falls prone in a space within 10 feet of the behir. If the behir dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 15 feet of movement, exiting prone.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "blinded",
+          "source": null,
+          "displayText": "blinded"
+        },
+        {
+          "kind": "condition",
+          "name": "grappled",
+          "source": null,
+          "displayText": "grappled"
+        },
+        {
+          "kind": "condition",
+          "name": "prone",
+          "source": null,
+          "displayText": "prone"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d10 + 6",
+          "displayText": "3d10 + 6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d10 + 6",
+          "displayText": "2d10 + 6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "12d10",
+          "displayText": "12d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "6d6",
+          "displayText": "6d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "dagdra-deepforge-oow",
+      "name": "Dagdra Deepforge",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 145,
+      "hp": {
+        "average": 27,
+        "formula": "5d8 + 5",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "half plate armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "half plate armor"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (half plate armor)"
+        }
+      ],
+      "acText": "15 (half plate armor)",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft.",
+        "options": {
+          "walk": 25
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 12,
+        "int": 13,
+        "wis": 16,
+        "cha": 13
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Good",
+      "alignmentOptions": [
+        "N",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (Mountain dwarf)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          {
+            "tag": "dwarf",
+            "prefix": "Mountain",
+            "prefixHidden": true
+          }
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "any two languages",
+          "Dwarvish"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "medicine": "+7",
+        "persuasion": "+3",
+        "religion": "+5"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Dagdra is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). Dagdra has the following cleric spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "light",
+                "sacred flame",
+                "thaumaturgy"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "cure wounds",
+                "guiding bolt",
+                "sanctuary"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "lesser restoration",
+                "spiritual weapon"
+              ]
+            },
+            "3": {
+              "slots": 2,
+              "spells": [
+                "dispel magic",
+                "spirit guardians"
+              ]
+            }
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nDagdra is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). Dagdra has the following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n\nLevel 1 (4 slots): cure wounds, guiding bolt, sanctuary\n\nLevel 2 (3 slots): lesser restoration, spiritual weapon\n\nLevel 3 (2 slots): dispel magic, spirit guardians",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Priests bring the teachings of their gods to the common folk. They are the spiritual leaders of temples and shrines and often hold positions of influence in their communities. Evil priests might work openly under a tyrant, or they might be the leaders of religious sects hidden in the shadows of good society, overseeing depraved rites. A priest typically has one or more acolytes to help with religious ceremonies and other sacred duties.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Priests bring the teachings of their gods to the common folk. They are the spiritual leaders of temples and shrines and often hold positions of influence in their communities. Evil priests might work openly under a tyrant, or they might be the leaders of religious sects hidden in the shadows of good society, overseeing depraved rites. A priest typically has one or more acolytes to help with religious ceremonies and other sacred duties."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Dagdra Deepforge.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/AI/Dagdra Deepforge.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/AI/Dagdra Deepforge.webp"
+          },
+          "width": 1222,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Divine Eminence",
+          "entries": [
+            "As a bonus action, Dagdra can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If Dagdra expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st."
+          ],
+          "entryBlocks": [
+            "As a bonus action, Dagdra can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If Dagdra expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st."
+          ]
+        },
+        {
+          "name": "Dwarven Resilience",
+          "entries": [
+            "Dagdra has advantage on saving throws against poison, and has resistance against poison damage."
+          ],
+          "entryBlocks": [
+            "Dagdra has advantage on saving throws against poison, and has resistance against poison damage."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Mace",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Scroll Service (1/Day)",
+          "entries": [
+            "As an action, Dagdra draws a spell scroll from her documancy satchel. The scroll contains a spell of up to 3rd level of Dagdra's choice. Only Dagdra can use the scroll, which vanishes after 1 minute."
+          ],
+          "entryBlocks": [
+            "As an action, Dagdra draws a spell scroll from her documancy satchel. The scroll contains a spell of up to 3rd level of Dagdra's choice. Only Dagdra can use the scroll, which vanishes after 1 minute."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "poison"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "poison"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Dagdra Deepforge",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 145,
+        "alignment": [
+          "N",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "half plate armor"
+            ]
+          }
+        ],
+        "languageTags": [
+          "D",
+          "X"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            {
+              "tag": "dwarf",
+              "prefix": "Mountain",
+              "prefixHidden": true
+            }
+          ]
+        },
+        "hp": {
+          "average": 27,
+          "formula": "5d8 + 5"
+        },
+        "speed": {
+          "walk": 25
+        },
+        "str": 10,
+        "dex": 10,
+        "con": 12,
+        "int": 13,
+        "wis": 16,
+        "cha": 13,
+        "skill": {
+          "medicine": "+7",
+          "persuasion": "+3",
+          "religion": "+5"
+        },
+        "passive": 13,
+        "languages": [
+          "any two languages",
+          "Dwarvish"
+        ],
+        "cr": "2",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Dagdra is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). Dagdra has the following cleric spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "light",
+                  "sacred flame",
+                  "thaumaturgy"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "cure wounds",
+                  "guiding bolt",
+                  "sanctuary"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "lesser restoration",
+                  "spiritual weapon"
+                ]
+              },
+              "3": {
+                "slots": 2,
+                "spells": [
+                  "dispel magic",
+                  "spirit guardians"
+                ]
+              }
+            },
+            "ability": "wis"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Divine Eminence",
+            "entries": [
+              "As a bonus action, Dagdra can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If Dagdra expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st."
+            ]
+          },
+          {
+            "name": "Dwarven Resilience",
+            "entries": [
+              "Dagdra has advantage on saving throws against poison, and has resistance against poison damage."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Mace",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Scroll Service (1/Day)",
+            "entries": [
+              "As an action, Dagdra draws a spell scroll from her documancy satchel. The scroll contains a spell of up to 3rd level of Dagdra's choice. Only Dagdra can use the scroll, which vanishes after 1 minute."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "mace|phb"
+        ],
+        "damageTags": [
+          "B",
+          "R"
+        ],
+        "damageTagsSpell": [
+          "N",
+          "O",
+          "R"
+        ],
+        "spellcastingTags": [
+          "CC"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "resist": [
+          "poison"
+        ],
+        "senses": [
+          "darkvision 60 ft."
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Dagdra Deepforge\n\nMedium humanoid (Mountain dwarf), Neutral Good\n\nAC: 15 (half plate armor)\n\nHP: 27 (5d8 + 5)\n\nSpeed: walk 25 ft.\n\nSTR: 10 | DEX: 10 | CON: 12 | INT: 13 | WIS: 16 | CHA: 13\n\nSkills: medicine +7, persuasion +3, religion +5\n\nDamage Resistances: poison\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 13\n\nLanguages: any two languages, Dwarvish\n\nChallenge: 2\n\nSpellcasting\n\nSpellcasting\n\nDagdra is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). Dagdra has the following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n\nLevel 1 (4 slots): cure wounds, guiding bolt, sanctuary\n\nLevel 2 (3 slots): lesser restoration, spiritual weapon\n\nLevel 3 (2 slots): dispel magic, spirit guardians\n\nTraits\n\nDivine Eminence\nAs a bonus action, Dagdra can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If Dagdra expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st.\n\nDwarven Resilience\nDagdra has advantage on saving throws against poison, and has resistance against poison damage.\n\nActions\n\nMace\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage.\n\nScroll Service (1/Day)\nAs an action, Dagdra draws a spell scroll from her documancy satchel. The scroll contains a spell of up to 3rd level of Dagdra's choice. Only Dagdra can use the scroll, which vanishes after 1 minute.\n\nBackground\n\nPriests bring the teachings of their gods to the common folk. They are the spiritual leaders of temples and shrines and often hold positions of influence in their communities. Evil priests might work openly under a tyrant, or they might be the leaders of religious sects hidden in the shadows of good society, overseeing depraved rites. A priest typically has one or more acolytes to help with religious ceremonies and other sacred duties.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dispel magic",
+          "source": "PHB",
+          "displayText": "dispel magic",
+          "id": "spell_PHB_be7c2066c6857ac47c67",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "guiding bolt",
+          "source": "PHB",
+          "displayText": "guiding bolt",
+          "id": "spell_PHB_94e184fdab0e722ae216",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lesser restoration",
+          "source": "PHB",
+          "displayText": "lesser restoration",
+          "id": "spell_PHB_3d77d05b3c43ac73f14d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sacred flame",
+          "source": "PHB",
+          "displayText": "sacred flame",
+          "id": "spell_PHB_4b10327887f2c92d41e6",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sanctuary",
+          "source": "PHB",
+          "displayText": "sanctuary",
+          "id": "spell_PHB_40644340813bd64017f4",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "spirit guardians",
+          "source": "PHB",
+          "displayText": "spirit guardians",
+          "id": "spell_PHB_5dea7decad8a14aecc56",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "spiritual weapon",
+          "source": "PHB",
+          "displayText": "spiritual weapon",
+          "id": "spell_PHB_d09a8bbc46f87177d494",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thaumaturgy",
+          "source": "PHB",
+          "displayText": "thaumaturgy",
+          "id": "spell_PHB_647150a84c19ee45feb8",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "documancy satchel",
+          "source": "AI",
+          "displayText": "documancy satchel"
+        },
+        {
+          "kind": "item",
+          "name": "half plate armor",
+          "source": "phb",
+          "displayText": "half plate armor"
+        },
+        {
+          "kind": "item",
+          "name": "spell scroll",
+          "source": "DMG",
+          "displayText": "spell scroll"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d6",
+          "displayText": "3d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "devil-dog-oow",
+      "name": "Devil Dog",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 85,
+      "hp": {
+        "average": 9,
+        "formula": "2d8",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 14,
+        "cha": 11
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (tiefling)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "tiefling"
+        ]
+      },
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "any one language (usually Common)",
+          "Infernal"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "medicine": "+4",
+        "religion": "+2"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Devil Dog is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Devil Dog has following cleric spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "light",
+                "sacred flame",
+                "thaumaturgy"
+              ]
+            },
+            "1": {
+              "slots": 3,
+              "spells": [
+                "bless",
+                "cure wounds",
+                "sanctuary"
+              ]
+            }
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nDevil Dog is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Devil Dog has following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n\nLevel 1 (3 slots): bless, cure wounds, sanctuary",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Devil Dog.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Club",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "fire"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "fire"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Devil Dog",
+        "shortName": true,
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 85,
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C",
+          "I",
+          "X"
+        ],
+        "damageTagsSpell": [
+          "F",
+          "R"
+        ],
+        "spellcastingTags": [
+          "CC"
+        ],
+        "hasToken": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "tiefling"
+          ]
+        },
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 9,
+          "formula": "2d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 14,
+        "cha": 11,
+        "skill": {
+          "medicine": "+4",
+          "religion": "+2"
+        },
+        "passive": 12,
+        "languages": [
+          "any one language (usually Common)",
+          "Infernal"
+        ],
+        "cr": "1/4",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Devil Dog is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Devil Dog has following cleric spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "light",
+                  "sacred flame",
+                  "thaumaturgy"
+                ]
+              },
+              "1": {
+                "slots": 3,
+                "spells": [
+                  "bless",
+                  "cure wounds",
+                  "sanctuary"
+                ]
+              }
+            },
+            "ability": "wis"
+          }
+        ],
+        "action": [
+          {
+            "name": "Club",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "club|phb"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "resist": [
+          "fire"
+        ],
+        "senses": [
+          "darkvision 60 ft."
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Devil Dog\n\nMedium humanoid (tiefling), Chaotic Evil\n\nAC: 10\n\nHP: 9 (2d8)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 10 | CON: 10 | INT: 10 | WIS: 14 | CHA: 11\n\nSkills: medicine +4, religion +2\n\nDamage Resistances: fire\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 12\n\nLanguages: any one language (usually Common), Infernal\n\nChallenge: 1/4\n\nSpellcasting\n\nSpellcasting\n\nDevil Dog is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Devil Dog has following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n\nLevel 1 (3 slots): bless, cure wounds, sanctuary\n\nActions\n\nClub\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "bless",
+          "source": "PHB",
+          "displayText": "bless",
+          "id": "spell_PHB_a7ba43ca630689c7cdae",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sacred flame",
+          "source": "PHB",
+          "displayText": "sacred flame",
+          "id": "spell_PHB_4b10327887f2c92d41e6",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sanctuary",
+          "source": "PHB",
+          "displayText": "sanctuary",
+          "id": "spell_PHB_40644340813bd64017f4",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thaumaturgy",
+          "source": "PHB",
+          "displayText": "thaumaturgy",
+          "id": "spell_PHB_647150a84c19ee45feb8",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "enormous-tentacle-oow",
+      "name": "Enormous Tentacle",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 94,
+      "hp": {
+        "average": 60,
+        "formula": "8d12 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 30,
+        "hover": false,
+        "text": "walk 30 ft., swim 30 ft.",
+        "options": {
+          "walk": 30,
+          "swim": 30
+        }
+      },
+      "abilityScores": {
+        "str": 19,
+        "dex": 14,
+        "con": 12,
+        "int": 1,
+        "wis": 10,
+        "cha": 3
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "beast",
+      "typeText": "beast",
+      "typeDetails": "beast",
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 10 ft."
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+2"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Enormous Tentacle.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/AI/Enormous Tentacle.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/AI/Enormous Tentacle.webp"
+          },
+          "width": 792,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Reach",
+          "entries": [
+            "The tentacle can reach anywhere in the room."
+          ],
+          "entryBlocks": [
+            "The tentacle can reach anywhere in the room."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Constrict",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 35 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the tentacle can't constrict another target."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 35 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the tentacle can't constrict another target."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Enormous Tentacle",
+        "source": "OoW",
+        "page": 94,
+        "trait": [
+          {
+            "name": "Reach",
+            "entries": [
+              "The tentacle can reach anywhere in the room."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Constrict",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 35 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the tentacle can't constrict another target."
+            ]
+          }
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "conditionInflict": [
+          "grappled",
+          "restrained"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true,
+        "size": [
+          "H"
+        ],
+        "type": "beast",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 60,
+          "formula": "8d12 + 8"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "str": 19,
+        "dex": 14,
+        "con": 12,
+        "int": 1,
+        "wis": 10,
+        "cha": 3,
+        "skill": {
+          "perception": "+2"
+        },
+        "senses": [
+          "blindsight 10 ft."
+        ],
+        "passive": 12,
+        "cr": "2",
+        "senseTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW",
+          "RCH"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Enormous Tentacle\n\nHuge beast, Unaligned\n\nAC: 12\n\nHP: 60 (8d12 + 8)\n\nSpeed: walk 30 ft., swim 30 ft.\n\nSTR: 19 | DEX: 14 | CON: 12 | INT: 1 | WIS: 10 | CHA: 3\n\nSkills: perception +2\n\nSenses: blindsight 10 ft.\n\nPassive Perception: 12\n\nChallenge: 2\n\nTraits\n\nReach\nThe tentacle can reach anywhere in the room.\n\nActions\n\nConstrict\nMelee Weapon Attack: +6 to hit, reach 35 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the tentacle can't constrict another target.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "grappled",
+          "source": null,
+          "displayText": "grappled"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d8 + 4",
+          "displayText": "2d8 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "gildha-duhn-oow",
+      "name": "Gildha Duhn",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 110,
+      "hp": {
+        "average": 9,
+        "formula": "2d8",
+        "special": null
+      },
+      "ac": {
+        "value": 10,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 10,
+          "from": [],
+          "condition": null,
+          "text": "10"
+        }
+      ],
+      "acText": "10",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 14,
+        "cha": 11
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Any alignment",
+      "alignmentOptions": [
+        "A"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (half-orc)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "half-orc"
+        ]
+      },
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "any one language (usually Common)",
+          "Orc"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "medicine": "+4",
+        "religion": "+2",
+        "intimidation": "+2"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Gildha is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Gildha has following cleric spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "light",
+                "sacred flame",
+                "thaumaturgy"
+              ]
+            },
+            "1": {
+              "slots": 3,
+              "spells": [
+                "bless",
+                "cure wounds",
+                "sanctuary"
+              ]
+            }
+          },
+          "ability": "wis"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nGildha is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Gildha has following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n\nLevel 1 (3 slots): bless, cure wounds, sanctuary",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Gildha Duhn.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/OoW/Gildha Duhn.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/OoW/Gildha Duhn.webp"
+          },
+          "width": 792,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Relentless Endurance",
+          "entries": [
+            "When reduced to 0 hit points, Gildha drops to 1 hit point instead (but can't do this again until they finish a long rest)."
+          ],
+          "entryBlocks": [
+            "When reduced to 0 hit points, Gildha drops to 1 hit point instead (but can't do this again until they finish a long rest)."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Club",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Gildha Duhn",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 110,
+        "languageTags": [
+          "C",
+          "O",
+          "X"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "half-orc"
+          ]
+        },
+        "alignment": [
+          "A"
+        ],
+        "ac": [
+          10
+        ],
+        "hp": {
+          "average": 9,
+          "formula": "2d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 14,
+        "cha": 11,
+        "skill": {
+          "medicine": "+4",
+          "religion": "+2",
+          "intimidation": "+2"
+        },
+        "passive": 12,
+        "languages": [
+          "any one language (usually Common)",
+          "Orc"
+        ],
+        "cr": "1/4",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Gildha is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Gildha has following cleric spells prepared:"
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "light",
+                  "sacred flame",
+                  "thaumaturgy"
+                ]
+              },
+              "1": {
+                "slots": 3,
+                "spells": [
+                  "bless",
+                  "cure wounds",
+                  "sanctuary"
+                ]
+              }
+            },
+            "ability": "wis"
+          }
+        ],
+        "action": [
+          {
+            "name": "Club",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "club|phb"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "damageTagsSpell": [
+          "R"
+        ],
+        "spellcastingTags": [
+          "CC"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "trait": [
+          {
+            "name": "Relentless Endurance",
+            "entries": [
+              "When reduced to 0 hit points, Gildha drops to 1 hit point instead (but can't do this again until they finish a long rest)."
+            ]
+          }
+        ],
+        "senses": [
+          "darkvision 60 ft."
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Gildha Duhn\n\nMedium humanoid (half-orc), Any alignment\n\nAC: 10\n\nHP: 9 (2d8)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 10 | CON: 10 | INT: 10 | WIS: 14 | CHA: 11\n\nSkills: medicine +4, religion +2, intimidation +2\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 12\n\nLanguages: any one language (usually Common), Orc\n\nChallenge: 1/4\n\nSpellcasting\n\nSpellcasting\n\nGildha is a 1st-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). Gildha has following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n\nLevel 1 (3 slots): bless, cure wounds, sanctuary\n\nTraits\n\nRelentless Endurance\nWhen reduced to 0 hit points, Gildha drops to 1 hit point instead (but can't do this again until they finish a long rest).\n\nActions\n\nClub\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "bless",
+          "source": "PHB",
+          "displayText": "bless",
+          "id": "spell_PHB_a7ba43ca630689c7cdae",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "displayText": "cure wounds",
+          "id": "spell_PHB_dcecce33361b8f3b6704",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sacred flame",
+          "source": "PHB",
+          "displayText": "sacred flame",
+          "id": "spell_PHB_4b10327887f2c92d41e6",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "sanctuary",
+          "source": "PHB",
+          "displayText": "sanctuary",
+          "id": "spell_PHB_40644340813bd64017f4",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thaumaturgy",
+          "source": "PHB",
+          "displayText": "thaumaturgy",
+          "id": "spell_PHB_647150a84c19ee45feb8",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "grunka-oow",
+      "name": "Grunka",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 115,
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "chain mail",
+          "shield"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "chain mail",
+            "shield"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (chain mail, shield)"
+        }
+      ],
+      "acText": "18 (chain mail, shield)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 13,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 9
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (goblinoid)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "goblinoid"
+        ]
+      },
+      "cr": "1/2",
+      "crDetails": "1/2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Goblin"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Grunka.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/OoW/Grunka.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/OoW/Grunka.webp"
+          },
+          "width": 818,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Martial Advantage",
+          "entries": [
+            "Once per turn, Grunka can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of Grunka that isn't incapacitated."
+          ],
+          "entryBlocks": [
+            "Once per turn, Grunka can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of Grunka that isn't incapacitated."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Longsword",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands."
+          ]
+        },
+        {
+          "name": "Longbow",
+          "entries": [
+            "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+          ]
+        },
+        {
+          "name": "Acid Spray Gun (Recharge 5–6)",
+          "entries": [
+            "Grunka sprays acid in a 10-foot cone. Each creature in the area must make a DC 10 Dexterity saving throw, taking 7 (2d6) acid damage on a failed save, or half as much damage on a successful one.\n\nThe spray gun has a tank that can be filled with ten standard vials of acid mixed with water, allowing it to be used five times."
+          ],
+          "entryBlocks": [
+            "Grunka sprays acid in a 10-foot cone. Each creature in the area must make a DC 10 Dexterity saving throw, taking 7 (2d6) acid damage on a failed save, or half as much damage on a successful one.",
+            "The spray gun has a tank that can be filled with ten standard vials of acid mixed with water, allowing it to be used five times."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Grunka",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 115,
+        "damageTags": [
+          "A",
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "AOE",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "goblinoid"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "chain mail",
+              "shield"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 11,
+          "formula": "2d8 + 2"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 13,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 9,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 10,
+        "languages": [
+          "Common",
+          "Goblin"
+        ],
+        "cr": "1/2",
+        "trait": [
+          {
+            "name": "Martial Advantage",
+            "entries": [
+              "Once per turn, Grunka can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of Grunka that isn't incapacitated."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Longsword",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands."
+            ]
+          },
+          {
+            "name": "Longbow",
+            "entries": [
+              "Ranged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+            ]
+          },
+          {
+            "name": "Acid Spray Gun (Recharge 5–6)",
+            "entries": [
+              "Grunka sprays acid in a 10-foot cone. Each creature in the area must make a DC 10 Dexterity saving throw, taking 7 (2d6) acid damage on a failed save, or half as much damage on a successful one.",
+              "The spray gun has a tank that can be filled with ten standard vials of acid mixed with water, allowing it to be used five times."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "longbow|phb",
+          "longsword|phb"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "GO"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Grunka\n\nMedium humanoid (goblinoid), Lawful Evil\n\nAC: 18 (chain mail, shield)\n\nHP: 11 (2d8 + 2)\n\nSpeed: walk 30 ft.\n\nSTR: 13 | DEX: 12 | CON: 12 | INT: 10 | WIS: 10 | CHA: 9\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Common, Goblin\n\nChallenge: 1/2\n\nTraits\n\nMartial Advantage\nOnce per turn, Grunka can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of Grunka that isn't incapacitated.\n\nActions\n\nLongsword\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage, or 6 (1d10 + 1) slashing damage if used with two hands.\n\nLongbow\nRanged Weapon Attack: +3 to hit, range 150/600 ft., one target. Hit: 5 (1d8 + 1) piercing damage.\n\nAcid Spray Gun (Recharge 5–6)\nGrunka sprays acid in a 10-foot cone. Each creature in the area must make a DC 10 Dexterity saving throw, taking 7 (2d6) acid damage on a failed save, or half as much damage on a successful one.\n\nThe spray gun has a tank that can be filled with ten standard vials of acid mixed with water, allowing it to be used five times.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "chain mail",
+          "source": "phb",
+          "displayText": "chain mail"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        },
+        {
+          "kind": "item",
+          "name": "shield",
+          "source": "phb",
+          "displayText": "shield"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 1",
+          "displayText": "1d8 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 1",
+          "displayText": "1d10 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "jelayne-oow",
+      "name": "Jelayne",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 84,
+      "hp": {
+        "average": 13,
+        "formula": "2d8 + 4",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "armor scraps"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "armor scraps"
+          ],
+          "value": 13,
+          "condition": null,
+          "text": "13 (armor scraps)"
+        }
+      ],
+      "acText": "13 (armor scraps)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "int": 14,
+        "wis": 8,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 9,
+      "passiveText": "9",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Jelayne.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Shortsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Shortbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [
+          "bludgeoning"
+        ],
+        "conditionImmune": [
+          "exhaustion",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [
+        "bludgeoning"
+      ],
+      "conditionImmune": [
+        "exhaustion; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Jelayne",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 84,
+        "int": 14,
+        "cha": 14,
+        "languages": [
+          "Common"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C"
+        ],
+        "hasToken": true,
+        "size": [
+          "M"
+        ],
+        "type": "undead",
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 13,
+            "from": [
+              "armor scraps"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 13,
+          "formula": "2d8 + 4"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "wis": 8,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 9,
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [
+          "bludgeoning"
+        ],
+        "conditionImmune": [
+          "exhaustion",
+          "poisoned"
+        ],
+        "cr": "1/4",
+        "action": [
+          {
+            "name": "Shortsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Shortbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "shortbow|phb",
+          "shortsword|phb"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Jelayne\n\nMedium undead, Lawful Evil\n\nAC: 13 (armor scraps)\n\nHP: 13 (2d8 + 4)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 14 | CON: 15 | INT: 14 | WIS: 8 | CHA: 14\n\nDamage Immunities: poison\n\nDamage Vulnerabilities: bludgeoning\n\nCondition Immunities: exhaustion; poisoned\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 9\n\nLanguages: Common\n\nChallenge: 1/4\n\nActions\n\nShortsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nShortbow\nRanged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "mechachimera-oow",
+      "name": "Mechachimera",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 134,
+      "hp": {
+        "average": 114,
+        "formula": "12d10 + 48",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 14,
+          "condition": null,
+          "text": "14 (natural armor)"
+        }
+      ],
+      "acText": "14 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": 60,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 60 ft.",
+        "options": {
+          "walk": 30,
+          "fly": 60
+        }
+      },
+      "abilityScores": {
+        "str": 19,
+        "dex": 11,
+        "con": 19,
+        "int": 3,
+        "wis": 14,
+        "cha": 10
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "6",
+      "crDetails": "6",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 18,
+      "passiveText": "18",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Draconic but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+8"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Mechachimera.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The chimera makes three attacks: one with its bite, one with its horns, and one with its claws. When its fire breath is available, it can use the breath in place of its bite or horns."
+          ],
+          "entryBlocks": [
+            "The chimera makes three attacks: one with its bite, one with its horns, and one with its claws. When its fire breath is available, it can use the breath in place of its bite or horns."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage."
+          ]
+        },
+        {
+          "name": "Horns",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Claws",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+          ]
+        },
+        {
+          "name": "Fire Breath (Recharge 5–6)",
+          "entries": [
+            "The dragon head exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 31 (7d8) fire damage on a failed save, or half as much damage on a successful one."
+          ],
+          "entryBlocks": [
+            "The dragon head exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 31 (7d8) fire damage on a failed save, or half as much damage on a successful one."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [
+        "poison; psychic"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Mechachimera",
+        "source": "OoW",
+        "page": 134,
+        "type": "construct",
+        "immune": [
+          "poison",
+          "psychic"
+        ],
+        "tokenCustom": true,
+        "hasToken": true,
+        "size": [
+          "L"
+        ],
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "ac": [
+          {
+            "ac": 14,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 114,
+          "formula": "12d10 + 48"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 60
+        },
+        "str": 19,
+        "dex": 11,
+        "con": 19,
+        "int": 3,
+        "wis": 14,
+        "cha": 10,
+        "skill": {
+          "perception": "+8"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 18,
+        "languages": [
+          "understands Draconic but can't speak"
+        ],
+        "cr": "6",
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The chimera makes three attacks: one with its bite, one with its horns, and one with its claws. When its fire breath is available, it can use the breath in place of its bite or horns."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage."
+            ]
+          },
+          {
+            "name": "Horns",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Claws",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage."
+            ]
+          },
+          {
+            "name": "Fire Breath (Recharge 5–6)",
+            "entries": [
+              "The dragon head exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 31 (7d8) fire damage on a failed save, or half as much damage on a successful one."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Breath Weapon",
+          "Multiattack"
+        ],
+        "languageTags": [
+          "CS",
+          "DR"
+        ],
+        "damageTags": [
+          "B",
+          "F",
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "AOE",
+          "MW"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Mechachimera\n\nLarge construct, Chaotic Evil\n\nAC: 14 (natural armor)\n\nHP: 114 (12d10 + 48)\n\nSpeed: walk 30 ft., fly 60 ft.\n\nSTR: 19 | DEX: 11 | CON: 19 | INT: 3 | WIS: 14 | CHA: 10\n\nSkills: perception +8\n\nDamage Immunities: poison; psychic\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 18\n\nLanguages: understands Draconic but can't speak\n\nChallenge: 6\n\nActions\n\nMultiattack\nThe chimera makes three attacks: one with its bite, one with its horns, and one with its claws. When its fire breath is available, it can use the breath in place of its bite or horns.\n\nBite\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage.\n\nHorns\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 10 (1d12 + 4) bludgeoning damage.\n\nClaws\nMelee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.\n\nFire Breath (Recharge 5–6)\nThe dragon head exhales fire in a 15-foot cone. Each creature in that area must make a DC 15 Dexterity saving throw, taking 31 (7d8) fire damage on a failed save, or half as much damage on a successful one.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6 + 4",
+          "displayText": "2d6 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d12 + 4",
+          "displayText": "1d12 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "7d8",
+          "displayText": "7d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "onyx-oow",
+      "name": "Onyx",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 186,
+      "hp": {
+        "average": 2,
+        "formula": "1d4",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 400,
+        "burrow": null,
+        "climb": 200,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 400 ft., climb 200 ft.",
+        "options": {
+          "walk": 400,
+          "climb": 200
+        }
+      },
+      "abilityScores": {
+        "str": 3,
+        "dex": 15,
+        "con": 10,
+        "int": 3,
+        "wis": 12,
+        "cha": 7
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "beast",
+      "typeText": "beast",
+      "typeDetails": "beast",
+      "cr": "0",
+      "crDetails": "0",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+3",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Onyx is a regular cat, with special traits, and a modified attack, that only apply when used in the Onyx Ascendant encounter.\n\nFurther information can be found within that encounter on how to run it.\n\nWithout the special circumstances from that encounter, Onyx can be considered a standard cat",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Onyx is a regular cat, with special traits, and a modified attack, that only apply when used in the Onyx Ascendant encounter.",
+            "Further information can be found within that encounter on how to run it.",
+            "Without the special circumstances from that encounter, Onyx can be considered a standard cat"
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Onyx.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/AI/Onyx.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/AI/Onyx.webp"
+          },
+          "width": 783,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Keen Smell",
+          "entries": [
+            "The cat has advantage on Wisdom (Perception) checks that rely on smell."
+          ],
+          "entryBlocks": [
+            "The cat has advantage on Wisdom (Perception) checks that rely on smell."
+          ]
+        },
+        {
+          "name": "Relative Size",
+          "entries": [
+            "Any damage Onyx would take is reduced to 0. She has advantage on ability checks and saving throws."
+          ],
+          "entryBlocks": [
+            "Any damage Onyx would take is reduced to 0. She has advantage on ability checks and saving throws."
+          ]
+        },
+        {
+          "name": "Dealing with Onyx",
+          "entries": [
+            "Onyx cannot be overcome or killed by combat. Any weapon attack against her that hits AC 12 makes contact but deals no lasting damage. However, if the attack would deal 10 or more damage, Onyx has disadvantage on attack rolls until the end of her next turn. If Onyx would take 10 or more damage from spells or other effects, it yields the same result. Spells that impose conditions function normally against Onyx, but those conditions end automatically at the end of the cat's next turn."
+          ],
+          "entryBlocks": [
+            "Onyx cannot be overcome or killed by combat. Any weapon attack against her that hits AC 12 makes contact but deals no lasting damage. However, if the attack would deal 10 or more damage, Onyx has disadvantage on attack rolls until the end of her next turn. If Onyx would take 10 or more damage from spells or other effects, it yields the same result. Spells that impose conditions function normally against Onyx, but those conditions end automatically at the end of the cat's next turn."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Claws",
+          "entries": [
+            "Melee Weapon Attack: +7 to hit, reach 20 ft., one target. Hit: 11 (2d10) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +7 to hit, reach 20 ft., one target. Hit: 11 (2d10) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Onyx",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 186,
+        "size": [
+          "H"
+        ],
+        "speed": {
+          "walk": 400,
+          "climb": 200
+        },
+        "action": [
+          {
+            "name": "Claws",
+            "entries": [
+              "Melee Weapon Attack: +7 to hit, reach 20 ft., one target. Hit: 11 (2d10) slashing damage."
+            ]
+          }
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true,
+        "type": "beast",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 2,
+          "formula": "1d4"
+        },
+        "str": 3,
+        "dex": 15,
+        "con": 10,
+        "int": 3,
+        "wis": 12,
+        "cha": 7,
+        "skill": {
+          "perception": "+3",
+          "stealth": "+4"
+        },
+        "passive": 13,
+        "cr": "0",
+        "trait": [
+          {
+            "name": "Keen Smell",
+            "entries": [
+              "The cat has advantage on Wisdom (Perception) checks that rely on smell."
+            ]
+          },
+          {
+            "name": "Relative Size",
+            "entries": [
+              "Any damage Onyx would take is reduced to 0. She has advantage on ability checks and saving throws."
+            ]
+          },
+          {
+            "name": "Dealing with Onyx",
+            "entries": [
+              "Onyx cannot be overcome or killed by combat. Any weapon attack against her that hits AC 12 makes contact but deals no lasting damage. However, if the attack would deal 10 or more damage, Onyx has disadvantage on attack rolls until the end of her next turn. If Onyx would take 10 or more damage from spells or other effects, it yields the same result. Spells that impose conditions function normally against Onyx, but those conditions end automatically at the end of the cat's next turn."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Keen Senses"
+        ],
+        "damageTags": [
+          "S"
+        ],
+        "miscTags": [
+          "MW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Onyx\n\nHuge beast, Unaligned\n\nAC: 12\n\nHP: 2 (1d4)\n\nSpeed: walk 400 ft., climb 200 ft.\n\nSTR: 3 | DEX: 15 | CON: 10 | INT: 3 | WIS: 12 | CHA: 7\n\nSkills: perception +3, stealth +4\n\nPassive Perception: 13\n\nChallenge: 0\n\nTraits\n\nKeen Smell\nThe cat has advantage on Wisdom (Perception) checks that rely on smell.\n\nRelative Size\nAny damage Onyx would take is reduced to 0. She has advantage on ability checks and saving throws.\n\nDealing with Onyx\nOnyx cannot be overcome or killed by combat. Any weapon attack against her that hits AC 12 makes contact but deals no lasting damage. However, if the attack would deal 10 or more damage, Onyx has disadvantage on attack rolls until the end of her next turn. If Onyx would take 10 or more damage from spells or other effects, it yields the same result. Spells that impose conditions function normally against Onyx, but those conditions end automatically at the end of the cat's next turn.\n\nActions\n\nClaws\nMelee Weapon Attack: +7 to hit, reach 20 ft., one target. Hit: 11 (2d10) slashing damage.\n\nBackground\n\nOnyx is a regular cat, with special traits, and a modified attack, that only apply when used in the Onyx Ascendant encounter.\n\nFurther information can be found within that encounter on how to run it.\n\nWithout the special circumstances from that encounter, Onyx can be considered a standard cat",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "adventure",
+          "name": "Onyx Ascendant",
+          "source": "OoW",
+          "displayText": "Onyx Ascendant"
+        },
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d10",
+          "displayText": "2d10",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "replica-duodrone-oow",
+      "name": "Replica Duodrone",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 132,
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (natural armor)"
+        }
+      ],
+      "acText": "15 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 11,
+        "dex": 13,
+        "con": 12,
+        "int": 6,
+        "wis": 10,
+        "cha": 7
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Neutral",
+      "alignmentOptions": [
+        "L",
+        "N"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Replica Duodrone.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [
+        "Modrons"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Axiomatic Mind",
+          "entries": [
+            "The duodrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ],
+          "entryBlocks": [
+            "The duodrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ]
+        },
+        {
+          "name": "Dismantlable",
+          "entries": [
+            "If the replica duodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ],
+          "entryBlocks": [
+            "If the replica duodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The duodrone makes two fist attacks or two javelin attacks."
+          ],
+          "entryBlocks": [
+            "The duodrone makes two fist attacks or two javelin attacks."
+          ]
+        },
+        {
+          "name": "Fist",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Javelin",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Replica Duodrone",
+        "source": "OoW",
+        "page": 132,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "languages": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C",
+          "OTH"
+        ],
+        "hasToken": true,
+        "group": [
+          "Modrons"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "construct",
+        "alignment": [
+          "L",
+          "N"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 11,
+          "formula": "2d8 + 2"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 11,
+        "dex": 13,
+        "con": 12,
+        "int": 6,
+        "wis": 10,
+        "cha": 7,
+        "passive": 10,
+        "cr": "1/4",
+        "trait": [
+          {
+            "name": "Axiomatic Mind",
+            "entries": [
+              "The duodrone can't be compelled to act in a manner contrary to its nature or its instructions."
+            ]
+          },
+          {
+            "name": "Dismantlable",
+            "entries": [
+              "If the replica duodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The duodrone makes two fist attacks or two javelin attacks."
+            ]
+          },
+          {
+            "name": "Fist",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Javelin",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "javelin|phb"
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "damageTags": [
+          "B",
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Replica Duodrone\n\nMedium construct, Lawful Neutral\n\nAC: 15 (natural armor)\n\nHP: 11 (2d8 + 2)\n\nSpeed: walk 30 ft.\n\nSTR: 11 | DEX: 13 | CON: 12 | INT: 6 | WIS: 10 | CHA: 7\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Modron, can understand Common but speaks only preprogrammed responses\n\nChallenge: 1/4\n\nTraits\n\nAxiomatic Mind\nThe duodrone can't be compelled to act in a manner contrary to its nature or its instructions.\n\nDismantlable\nIf the replica duodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying.\n\nActions\n\nMultiattack\nThe duodrone makes two fist attacks or two javelin attacks.\n\nFist\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.\n\nJavelin\nMelee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 1",
+          "displayText": "1d6 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "replica-monodrone-oow",
+      "name": "Replica Monodrone",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 132,
+      "hp": {
+        "average": 5,
+        "formula": "1d8 + 1",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (natural armor)"
+        }
+      ],
+      "acText": "15 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 13,
+        "con": 12,
+        "int": 4,
+        "wis": 10,
+        "cha": 5
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Neutral",
+      "alignmentOptions": [
+        "L",
+        "N"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "1/8",
+      "crDetails": "1/8",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Replica Monodrone.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [
+        "Modrons"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Axiomatic Mind",
+          "entries": [
+            "The monodrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ],
+          "entryBlocks": [
+            "The monodrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ]
+        },
+        {
+          "name": "Dismantlable",
+          "entries": [
+            "If the replica monodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ],
+          "entryBlocks": [
+            "If the replica monodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+          ]
+        },
+        {
+          "name": "Javelin",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 3 (1d6) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 3 (1d6) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Replica Monodrone",
+        "source": "OoW",
+        "page": 132,
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "languages": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C",
+          "OTH"
+        ],
+        "hasToken": true,
+        "group": [
+          "Modrons"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "construct",
+        "alignment": [
+          "L",
+          "N"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 5,
+          "formula": "1d8 + 1"
+        },
+        "str": 10,
+        "dex": 13,
+        "con": 12,
+        "int": 4,
+        "wis": 10,
+        "cha": 5,
+        "passive": 10,
+        "cr": "1/8",
+        "trait": [
+          {
+            "name": "Axiomatic Mind",
+            "entries": [
+              "The monodrone can't be compelled to act in a manner contrary to its nature or its instructions."
+            ]
+          },
+          {
+            "name": "Dismantlable",
+            "entries": [
+              "If the replica monodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage."
+            ]
+          },
+          {
+            "name": "Javelin",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 3 (1d6) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb",
+          "javelin|phb"
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Replica Monodrone\n\nMedium construct, Lawful Neutral\n\nAC: 15 (natural armor)\n\nHP: 5 (1d8 + 1)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 13 | CON: 12 | INT: 4 | WIS: 10 | CHA: 5\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Modron, can understand Common but speaks only preprogrammed responses\n\nChallenge: 1/8\n\nTraits\n\nAxiomatic Mind\nThe monodrone can't be compelled to act in a manner contrary to its nature or its instructions.\n\nDismantlable\nIf the replica monodrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying.\n\nActions\n\nDagger\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) piercing damage.\n\nJavelin\nMelee or Ranged Weapon Attack: +2 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 3 (1d6) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6",
+          "displayText": "1d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "replica-pentadrone-oow",
+      "name": "Replica Pentadrone",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 132,
+      "hp": {
+        "average": 32,
+        "formula": "5d10 + 5",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (natural armor)"
+        }
+      ],
+      "acText": "16 (natural armor)",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft.",
+        "options": {
+          "walk": 40
+        }
+      },
+      "abilityScores": {
+        "str": 15,
+        "dex": 14,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 13
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Lawful Neutral",
+      "alignmentOptions": [
+        "L",
+        "N"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 14,
+      "passiveText": "14",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Replica Pentadrone.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [
+        "Modrons"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Axiomatic Mind",
+          "entries": [
+            "The pentadrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ],
+          "entryBlocks": [
+            "The pentadrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ]
+        },
+        {
+          "name": "Dismantlable",
+          "entries": [
+            "If the replica pentadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ],
+          "entryBlocks": [
+            "If the replica pentadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The pentadrone makes five arm attacks."
+          ],
+          "entryBlocks": [
+            "The pentadrone makes five arm attacks."
+          ]
+        },
+        {
+          "name": "Arm",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Paralysis Gas (Recharge 5–6)",
+          "entries": [
+            "The pentadrone exhales a 30-foot cone of gas. Each creature in that area must succeed on a DC 11 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+          ],
+          "entryBlocks": [
+            "The pentadrone exhales a 30-foot cone of gas. Each creature in that area must succeed on a DC 11 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Replica Pentadrone",
+        "source": "OoW",
+        "page": 132,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "languages": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C",
+          "OTH"
+        ],
+        "hasToken": true,
+        "group": [
+          "Modrons"
+        ],
+        "size": [
+          "L"
+        ],
+        "type": "construct",
+        "alignment": [
+          "L",
+          "N"
+        ],
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 32,
+          "formula": "5d10 + 5"
+        },
+        "speed": {
+          "walk": 40
+        },
+        "str": 15,
+        "dex": 14,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 13,
+        "skill": {
+          "perception": "+4"
+        },
+        "passive": 14,
+        "cr": "2",
+        "trait": [
+          {
+            "name": "Axiomatic Mind",
+            "entries": [
+              "The pentadrone can't be compelled to act in a manner contrary to its nature or its instructions."
+            ]
+          },
+          {
+            "name": "Dismantlable",
+            "entries": [
+              "If the replica pentadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The pentadrone makes five arm attacks."
+            ]
+          },
+          {
+            "name": "Arm",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Paralysis Gas (Recharge 5–6)",
+            "entries": [
+              "The pentadrone exhales a 30-foot cone of gas. Each creature in that area must succeed on a DC 11 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+            ]
+          }
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "AOE",
+          "MW"
+        ],
+        "conditionInflict": [
+          "paralyzed"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Replica Pentadrone\n\nLarge construct, Lawful Neutral\n\nAC: 16 (natural armor)\n\nHP: 32 (5d10 + 5)\n\nSpeed: walk 40 ft.\n\nSTR: 15 | DEX: 14 | CON: 12 | INT: 10 | WIS: 10 | CHA: 13\n\nSkills: perception +4\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 14\n\nLanguages: Modron, can understand Common but speaks only preprogrammed responses\n\nChallenge: 2\n\nTraits\n\nAxiomatic Mind\nThe pentadrone can't be compelled to act in a manner contrary to its nature or its instructions.\n\nDismantlable\nIf the replica pentadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying.\n\nActions\n\nMultiattack\nThe pentadrone makes five arm attacks.\n\nArm\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) bludgeoning damage.\n\nParalysis Gas (Recharge 5–6)\nThe pentadrone exhales a 30-foot cone of gas. Each creature in that area must succeed on a DC 11 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "paralyzed",
+          "source": null,
+          "displayText": "paralyzed"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "replica-quadrone-oow",
+      "name": "Replica Quadrone",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 132,
+      "hp": {
+        "average": 22,
+        "formula": "4d8 + 4",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 16,
+          "condition": null,
+          "text": "16 (natural armor)"
+        }
+      ],
+      "acText": "16 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 14,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 11
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Neutral",
+      "alignmentOptions": [
+        "L",
+        "N"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+2"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Replica Quadrone.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [
+        "Modrons"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Axiomatic Mind",
+          "entries": [
+            "The quadrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ],
+          "entryBlocks": [
+            "The quadrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ]
+        },
+        {
+          "name": "Dismantlable",
+          "entries": [
+            "If the replica quadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ],
+          "entryBlocks": [
+            "If the replica quadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The quadrone makes two fist attacks or four shortbow attacks."
+          ],
+          "entryBlocks": [
+            "The quadrone makes two fist attacks or four shortbow attacks."
+          ]
+        },
+        {
+          "name": "Fist",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Shortbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Replica Quadrone",
+        "source": "OoW",
+        "page": 132,
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "languages": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C",
+          "OTH"
+        ],
+        "hasToken": true,
+        "group": [
+          "Modrons"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "construct",
+        "alignment": [
+          "L",
+          "N"
+        ],
+        "ac": [
+          {
+            "ac": 16,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 22,
+          "formula": "4d8 + 4"
+        },
+        "str": 12,
+        "dex": 14,
+        "con": 12,
+        "int": 10,
+        "wis": 10,
+        "cha": 11,
+        "skill": {
+          "perception": "+2"
+        },
+        "passive": 12,
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Axiomatic Mind",
+            "entries": [
+              "The quadrone can't be compelled to act in a manner contrary to its nature or its instructions."
+            ]
+          },
+          {
+            "name": "Dismantlable",
+            "entries": [
+              "If the replica quadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The quadrone makes two fist attacks or four shortbow attacks."
+            ]
+          },
+          {
+            "name": "Fist",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Shortbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "shortbow|phb"
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "damageTags": [
+          "B",
+          "P"
+        ],
+        "miscTags": [
+          "MW",
+          "RNG",
+          "RW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Replica Quadrone\n\nMedium construct, Lawful Neutral\n\nAC: 16 (natural armor)\n\nHP: 22 (4d8 + 4)\n\nSpeed: walk 30 ft.\n\nSTR: 12 | DEX: 14 | CON: 12 | INT: 10 | WIS: 10 | CHA: 11\n\nSkills: perception +2\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 12\n\nLanguages: Modron, can understand Common but speaks only preprogrammed responses\n\nChallenge: 1\n\nTraits\n\nAxiomatic Mind\nThe quadrone can't be compelled to act in a manner contrary to its nature or its instructions.\n\nDismantlable\nIf the replica quadrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying.\n\nActions\n\nMultiattack\nThe quadrone makes two fist attacks or four shortbow attacks.\n\nFist\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage.\n\nShortbow\nRanged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "replica-tridrone-oow",
+      "name": "Replica Tridrone",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 132,
+      "hp": {
+        "average": 16,
+        "formula": "3d8 + 3",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (natural armor)"
+        }
+      ],
+      "acText": "15 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 13,
+        "con": 12,
+        "int": 9,
+        "wis": 10,
+        "cha": 9
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Neutral",
+      "alignmentOptions": [
+        "L",
+        "N"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "1/2",
+      "crDetails": "1/2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Replica Tridrone.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [
+        "Modrons"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Axiomatic Mind",
+          "entries": [
+            "The tridrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ],
+          "entryBlocks": [
+            "The tridrone can't be compelled to act in a manner contrary to its nature or its instructions."
+          ]
+        },
+        {
+          "name": "Dismantlable",
+          "entries": [
+            "If the replica tridrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ],
+          "entryBlocks": [
+            "If the replica tridrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The tridrone makes three fist attacks or three javelin attacks."
+          ],
+          "entryBlocks": [
+            "The tridrone makes three fist attacks or three javelin attacks."
+          ]
+        },
+        {
+          "name": "Fist",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Javelin",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Replica Tridrone",
+        "source": "OoW",
+        "page": 132,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "languages": [
+          "Modron",
+          "can understand Common but speaks only preprogrammed responses"
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C",
+          "OTH"
+        ],
+        "hasToken": true,
+        "group": [
+          "Modrons"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "construct",
+        "alignment": [
+          "L",
+          "N"
+        ],
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 16,
+          "formula": "3d8 + 3"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 12,
+        "dex": 13,
+        "con": 12,
+        "int": 9,
+        "wis": 10,
+        "cha": 9,
+        "passive": 10,
+        "cr": "1/2",
+        "trait": [
+          {
+            "name": "Axiomatic Mind",
+            "entries": [
+              "The tridrone can't be compelled to act in a manner contrary to its nature or its instructions."
+            ]
+          },
+          {
+            "name": "Dismantlable",
+            "entries": [
+              "If the replica tridrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The tridrone makes three fist attacks or three javelin attacks."
+            ]
+          },
+          {
+            "name": "Fist",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Javelin",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "javelin|phb"
+        ],
+        "senseTags": [
+          "U"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "damageTags": [
+          "B",
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Replica Tridrone\n\nMedium construct, Lawful Neutral\n\nAC: 15 (natural armor)\n\nHP: 16 (3d8 + 3)\n\nSpeed: walk 30 ft.\n\nSTR: 12 | DEX: 13 | CON: 12 | INT: 9 | WIS: 10 | CHA: 9\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Modron, can understand Common but speaks only preprogrammed responses\n\nChallenge: 1/2\n\nTraits\n\nAxiomatic Mind\nThe tridrone can't be compelled to act in a manner contrary to its nature or its instructions.\n\nDismantlable\nIf the replica tridrone dies, its body falls into a pile of parts (gears, plates, screws, and wires), leaving behind its weapons and anything else it was carrying.\n\nActions\n\nMultiattack\nThe tridrone makes three fist attacks or three javelin attacks.\n\nFist\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage.\n\nJavelin\nMelee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 4 (1d6 + 1) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 1",
+          "displayText": "1d6 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "stomping-foot-oow",
+      "name": "Stomping Foot",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 92,
+      "hp": {
+        "average": 2,
+        "formula": "1d4",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 13,
+        "dex": 14,
+        "con": 11,
+        "int": 5,
+        "wis": 10,
+        "cha": 4
+      },
+      "size": [
+        "T"
+      ],
+      "sizeText": "Tiny",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "0",
+      "crDetails": "0",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Common but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Stomping Foot.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Turn Immunity",
+          "entries": [
+            "The foot is immune to effects that turn undead."
+          ],
+          "entryBlocks": [
+            "The foot is immune to effects that turn undead."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Stomp",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "exhaustion",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; exhaustion; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Stomping Foot",
+        "source": "OoW",
+        "page": 92,
+        "speed": {
+          "walk": 30
+        },
+        "action": [
+          {
+            "name": "Stomp",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "damageTags": [
+          "B"
+        ],
+        "hasToken": true,
+        "size": [
+          "T"
+        ],
+        "type": "undead",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 2,
+          "formula": "1d4"
+        },
+        "str": 13,
+        "dex": 14,
+        "con": 11,
+        "int": 5,
+        "wis": 10,
+        "cha": 4,
+        "senses": [
+          "blindsight 30 ft. (blind beyond this radius)"
+        ],
+        "passive": 10,
+        "immune": [
+          "poison"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "exhaustion",
+          "poisoned"
+        ],
+        "languages": [
+          "understands Common but can't speak"
+        ],
+        "cr": "0",
+        "trait": [
+          {
+            "name": "Turn Immunity",
+            "entries": [
+              "The foot is immune to effects that turn undead."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Turn Immunity"
+        ],
+        "senseTags": [
+          "B"
+        ],
+        "languageTags": [
+          "C",
+          "CS"
+        ],
+        "miscTags": [
+          "MW"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Stomping Foot\n\nTiny undead, Neutral Evil\n\nAC: 12\n\nHP: 2 (1d4)\n\nSpeed: walk 30 ft.\n\nSTR: 13 | DEX: 14 | CON: 11 | INT: 5 | WIS: 10 | CHA: 4\n\nDamage Immunities: poison\n\nCondition Immunities: charmed; exhaustion; poisoned\n\nSenses: blindsight 30 ft. (blind beyond this radius)\n\nPassive Perception: 10\n\nLanguages: understands Common but can't speak\n\nChallenge: 0\n\nTraits\n\nTurn Immunity\nThe foot is immune to effects that turn undead.\n\nActions\n\nStomp\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "two-dry-cloaks-oow",
+      "name": "Two Dry Cloaks",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 162,
+      "hp": {
+        "average": 27,
+        "formula": "6d8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 15,
+        "con": 10,
+        "int": 12,
+        "wis": 14,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Any alignment",
+      "alignmentOptions": [
+        "A"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (tabaxi)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "tabaxi"
+        ]
+      },
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 16,
+      "passiveText": "16",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "any two languages"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "deception": "+5",
+        "insight": "+4",
+        "investigation": "+5",
+        "perception": "+6",
+        "persuasion": "+5",
+        "sleight of hand": "+4",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Rulers, nobles, merchants, guildmasters, and other wealthy individuals use spies to gain the upper hand in a world of cutthroat politics. A spy is trained to secretly gather information. Loyal spies would rather die than divulge information that could compromise them or their employers.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Rulers, nobles, merchants, guildmasters, and other wealthy individuals use spies to gain the upper hand in a world of cutthroat politics. A spy is trained to secretly gather information. Loyal spies would rather die than divulge information that could compromise them or their employers."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Two Dry Cloaks.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/AI/Two Dry Cloaks.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/AI/Two Dry Cloaks.webp"
+          },
+          "width": 792,
+          "height": 1000
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Cunning Action",
+          "entries": [
+            "On each of its turns, Two Dry Cloaks can use a bonus action to take the Dash, Disengage, or Hide action."
+          ],
+          "entryBlocks": [
+            "On each of its turns, Two Dry Cloaks can use a bonus action to take the Dash, Disengage, or Hide action."
+          ]
+        },
+        {
+          "name": "Sneak Attack (1/Turn)",
+          "entries": [
+            "Two Dry Cloaks deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Two Dry Cloaks that isn't incapacitated and Two Dry Cloaks doesn't have disadvantage on the attack roll."
+          ],
+          "entryBlocks": [
+            "Two Dry Cloaks deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Two Dry Cloaks that isn't incapacitated and Two Dry Cloaks doesn't have disadvantage on the attack roll."
+          ]
+        },
+        {
+          "name": "Feline Agility",
+          "entries": [
+            "When Two Dry Cloaks moves on its turn in combat, they can double their speed until the end of the turn. Once they uses this ability, Two Dry Cloaks can't use it again until they moves 0 feet on one of their turns."
+          ],
+          "entryBlocks": [
+            "When Two Dry Cloaks moves on its turn in combat, they can double their speed until the end of the turn. Once they uses this ability, Two Dry Cloaks can't use it again until they moves 0 feet on one of their turns."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Two Dry Cloaks makes two melee attacks."
+          ],
+          "entryBlocks": [
+            "Two Dry Cloaks makes two melee attacks."
+          ]
+        },
+        {
+          "name": "Shortsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Hand Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Claws",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) slashing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Two Dry Cloaks",
+        "shortName": true,
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "OoW",
+        "page": 162,
+        "damageTags": [
+          "P",
+          "S"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "tabaxi"
+          ]
+        },
+        "alignment": [
+          "A"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 27,
+          "formula": "6d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 15,
+        "con": 10,
+        "int": 12,
+        "wis": 14,
+        "cha": 16,
+        "skill": {
+          "deception": "+5",
+          "insight": "+4",
+          "investigation": "+5",
+          "perception": "+6",
+          "persuasion": "+5",
+          "sleight of hand": "+4",
+          "stealth": "+4"
+        },
+        "passive": 16,
+        "languages": [
+          "any two languages"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Cunning Action",
+            "entries": [
+              "On each of its turns, Two Dry Cloaks can use a bonus action to take the Dash, Disengage, or Hide action."
+            ]
+          },
+          {
+            "name": "Sneak Attack (1/Turn)",
+            "entries": [
+              "Two Dry Cloaks deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Two Dry Cloaks that isn't incapacitated and Two Dry Cloaks doesn't have disadvantage on the attack roll."
+            ]
+          },
+          {
+            "name": "Feline Agility",
+            "entries": [
+              "When Two Dry Cloaks moves on its turn in combat, they can double their speed until the end of the turn. Once they uses this ability, Two Dry Cloaks can't use it again until they moves 0 feet on one of their turns."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "Two Dry Cloaks makes two melee attacks."
+            ]
+          },
+          {
+            "name": "Shortsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Hand Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Claws",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) slashing damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "hand crossbow|phb",
+          "shortsword|phb"
+        ],
+        "traitTags": [
+          "Sneak Attack"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "X"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "senses": [
+          "darkvision 60 ft."
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Two Dry Cloaks\n\nMedium humanoid (tabaxi), Any alignment\n\nAC: 12\n\nHP: 27 (6d8)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 15 | CON: 10 | INT: 12 | WIS: 14 | CHA: 16\n\nSkills: deception +5, insight +4, investigation +5, perception +6, persuasion +5, sleight of hand +4, stealth +4\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 16\n\nLanguages: any two languages\n\nChallenge: 1\n\nTraits\n\nCunning Action\nOn each of its turns, Two Dry Cloaks can use a bonus action to take the Dash, Disengage, or Hide action.\n\nSneak Attack (1/Turn)\nTwo Dry Cloaks deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of Two Dry Cloaks that isn't incapacitated and Two Dry Cloaks doesn't have disadvantage on the attack roll.\n\nFeline Agility\nWhen Two Dry Cloaks moves on its turn in combat, they can double their speed until the end of the turn. Once they uses this ability, Two Dry Cloaks can't use it again until they moves 0 feet on one of their turns.\n\nActions\n\nMultiattack\nTwo Dry Cloaks makes two melee attacks.\n\nShortsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nHand Crossbow\nRanged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nClaws\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) slashing damage.\n\nBackground\n\nRulers, nobles, merchants, guildmasters, and other wealthy individuals use spies to gain the upper hand in a world of cutthroat politics. A spy is trained to secretly gather information. Loyal spies would rather die than divulge information that could compromise them or their employers.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Dash",
+          "source": null,
+          "displayText": "Dash"
+        },
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": null,
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": null,
+          "displayText": "Hide"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "undead-cockatrice-oow",
+      "name": "Undead Cockatrice",
+      "source": "oow",
+      "sourceCode": "OoW",
+      "schemaVersion": "2.0.0",
+      "page": 114,
+      "hp": {
+        "average": 27,
+        "formula": "6d6 + 6",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 11,
+          "from": [],
+          "condition": null,
+          "text": "11"
+        }
+      ],
+      "acText": "11",
+      "speed": {
+        "walk": 20,
+        "burrow": null,
+        "climb": null,
+        "fly": 40,
+        "swim": null,
+        "hover": false,
+        "text": "walk 20 ft., fly 40 ft.",
+        "options": {
+          "walk": 20,
+          "fly": 40
+        }
+      },
+      "abilityScores": {
+        "str": 6,
+        "dex": 12,
+        "con": 12,
+        "int": 2,
+        "wis": 13,
+        "cha": 5
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "1/2",
+      "crDetails": "1/2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/OoW/Undead Cockatrice.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw against being magically petrified. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified for 24 hours."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw against being magically petrified. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified for 24 hours."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Undead Cockatrice",
+        "source": "OoW",
+        "page": 114,
+        "type": "undead",
+        "immune": [
+          "poison"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "hasToken": true,
+        "size": [
+          "S"
+        ],
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          11
+        ],
+        "hp": {
+          "average": 27,
+          "formula": "6d6 + 6"
+        },
+        "speed": {
+          "walk": 20,
+          "fly": 40
+        },
+        "str": 6,
+        "dex": 12,
+        "con": 12,
+        "int": 2,
+        "wis": 13,
+        "cha": 5,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 11,
+        "cr": "1/2",
+        "action": [
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw against being magically petrified. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified for 24 hours."
+            ]
+          }
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "conditionInflict": [
+          "petrified",
+          "restrained"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ]
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Undead Cockatrice\n\nSmall undead, Unaligned\n\nAC: 11\n\nHP: 27 (6d6 + 6)\n\nSpeed: walk 20 ft., fly 40 ft.\n\nSTR: 6 | DEX: 12 | CON: 12 | INT: 2 | WIS: 13 | CHA: 5\n\nDamage Immunities: poison\n\nCondition Immunities: poisoned\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 11\n\nChallenge: 1/2\n\nActions\n\nBite\nMelee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw against being magically petrified. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified for 24 hours.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "petrified",
+          "source": null,
+          "displayText": "petrified"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

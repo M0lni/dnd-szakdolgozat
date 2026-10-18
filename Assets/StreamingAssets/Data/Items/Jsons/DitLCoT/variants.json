@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "DitLCoT",
+  "variants": [
+    {
+      "id": "variant_DitLCoT_49b21f8c0695dba920f3",
+      "name": "Demon Skin",
+      "source": "DitLCoT",
+      "page": 14,
+      "recordKind": "variantTemplate",
+      "type": {
+        "name": "Generic Variant",
+        "source": "DMG",
+        "description": "",
+        "code": "GV"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "poison"
+        ],
+        "stealth": false
+      },
+      "rulesText": "This magic armor appears as a pot of bubbling black ichor. When you attune to it, the ichor adheres to and contours to your skin, and the pot disappears. The armor can be worn under normal clothes, and it doesn't impede bodily functions. Once you put it on, it can't be removed unless you choose to do so or you die, at which point the pot reappears and the ichor flows back into it.\n\nWhile wearing the armor, you have resistance to poison damage. The armor also doesn't impose disadvantage on Dexterity (Stealth) checks.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/DitLCoT/Demon Skin.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 903
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "applicableItems": [
+        {
+          "id": "item_DitLCoT_b0a1d1a6ba15fe900d31",
+          "name": "Demon Skin Chain Mail",
+          "source": "DitLCoT",
+          "baseItem": {
+            "name": "Chain Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_DitLCoT_c4015bee50e7ad13992a",
+          "name": "Demon Skin Plate Armor",
+          "source": "DitLCoT",
+          "baseItem": {
+            "name": "Plate Armor",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_DitLCoT_c6553aaccc5eb9216aea",
+          "name": "Demon Skin Ring Mail",
+          "source": "DitLCoT",
+          "baseItem": {
+            "name": "Ring Mail",
+            "source": "PHB"
+          }
+        },
+        {
+          "id": "item_DitLCoT_6accf55951e171de59d7",
+          "name": "Demon Skin Splint Armor",
+          "source": "DitLCoT",
+          "baseItem": {
+            "name": "Splint Armor",
+            "source": "PHB"
+          }
+        }
+      ],
+      "description": "Demon Skin\nType: Generic Variant\nRarity: rare\nRequires attunement\nDamage resistance: poison\n\nThis magic armor appears as a pot of bubbling black ichor. When you attune to it, the ichor adheres to and contours to your skin, and the pot disappears. The armor can be worn under normal clothes, and it doesn't impede bodily functions. Once you put it on, it can't be removed unless you choose to do so or you die, at which point the pot reappears and the ichor flows back into it.\n\nWhile wearing the armor, you have resistance to poison damage. The armor also doesn't impose disadvantage on Dexterity (Stealth) checks.",
+      "textFullyResolved": true
+    }
+  ]
+}

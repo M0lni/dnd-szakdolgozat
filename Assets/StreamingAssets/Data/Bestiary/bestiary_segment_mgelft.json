@@ -1,0 +1,2150 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "mgelft",
+  "sourceCode": "MGELFT",
+  "monsterCount": 6,
+  "monsters": [
+    {
+      "id": "dankwood-duergar-mgelft",
+      "name": "Dankwood Duergar",
+      "source": "mgelft",
+      "sourceCode": "MGELFT",
+      "schemaVersion": "2.0.0",
+      "page": 32,
+      "hp": {
+        "average": 26,
+        "formula": "4d8 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [
+          "Plate Mail"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "Plate Mail"
+          ],
+          "value": 18,
+          "condition": null,
+          "text": "18 (Plate Mail)"
+        }
+      ],
+      "acText": "18 (Plate Mail)",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft.",
+        "options": {
+          "walk": 25
+        }
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 11,
+        "con": 14,
+        "int": 11,
+        "wis": 10,
+        "cha": 9
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "lawful grumpy",
+      "alignmentOptions": [
+        {
+          "special": "lawful grumpy"
+        }
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (dwarf)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "dwarf"
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Dwarvish",
+          "Undercommon"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Dankwood duergar live in the deep caves below and are constantly on the search for treasure and magical discoveries they can claim as their own. Like their dwarven relatives, the Dankwood duergar are masters at crafting, but never seem to be happy or satisfied with their creations.\n\nSome say that their constant pouting is what allows them the magical ability to double in size and strength for short moments. Now that's a temper tantrum!",
+      "fluffEntries": [
+        "Dankwood duergar live in the deep caves below and are constantly on the search for treasure and magical discoveries they can claim as their own. Like their dwarven relatives, the Dankwood duergar are masters at crafting, but never seem to be happy or satisfied with their creations.",
+        "Some say that their constant pouting is what allows them the magical ability to double in size and strength for short moments. Now that's a temper tantrum!"
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/MGELFT/Dankwood Duergar.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/MGELFT/Dankwood Duergar.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MGELFT/Dankwood Duergar.webp"
+          },
+          "credit": "Emi Tanji",
+          "expectsLightBackground": true,
+          "width": 539,
+          "height": 249
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Duergar Resilience",
+          "entries": [
+            "The Dankwood duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed."
+          ],
+          "entryBlocks": [
+            "The Dankwood duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed."
+          ]
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "entries": [
+            "While in sunlight, the Dankwood duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+          ],
+          "entryBlocks": [
+            "While in sunlight, the Dankwood duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Verbal Jab",
+          "entries": [
+            "The duergar unleashes a string of insults laced with subtle enchantments at a creature they can see within 60 feet. If the creature can hear them (it doesn't need to understand them), it must succeed on a DC 12 Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn."
+          ],
+          "entryBlocks": [
+            "The duergar unleashes a string of insults laced with subtle enchantments at a creature they can see within 60 feet. If the creature can hear them (it doesn't need to understand them), it must succeed on a DC 12 Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn."
+          ]
+        },
+        {
+          "name": "Haymaker",
+          "entries": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d6 + 6) bludgeoning damage. If the duergar is enlarged, increase their damage to 10 (2d6 + 3) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d6 + 6) bludgeoning damage. If the duergar is enlarged, increase their damage to 10 (2d6 + 3) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "poison"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "poison"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Dankwood Duergar",
+        "source": "MGELFT",
+        "page": 32,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "dwarf"
+          ]
+        },
+        "alignment": [
+          {
+            "special": "lawful grumpy"
+          }
+        ],
+        "ac": [
+          {
+            "ac": 18,
+            "from": [
+              "Plate Mail"
+            ]
+          }
+        ],
+        "hp": {
+          "formula": "4d8 + 8",
+          "average": 26
+        },
+        "speed": {
+          "walk": 25
+        },
+        "str": 16,
+        "dex": 11,
+        "con": 14,
+        "int": 11,
+        "wis": 10,
+        "cha": 9,
+        "senses": [
+          "darkvision 120 ft."
+        ],
+        "passive": 10,
+        "resist": [
+          "poison"
+        ],
+        "languages": [
+          "Dwarvish",
+          "Undercommon"
+        ],
+        "cr": "2",
+        "trait": [
+          {
+            "name": "Duergar Resilience",
+            "entries": [
+              "The Dankwood duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed."
+            ]
+          },
+          {
+            "name": "Sunlight Sensitivity",
+            "entries": [
+              "While in sunlight, the Dankwood duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Verbal Jab",
+            "entries": [
+              "The duergar unleashes a string of insults laced with subtle enchantments at a creature they can see within 60 feet. If the creature can hear them (it doesn't need to understand them), it must succeed on a DC 12 Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn."
+            ]
+          },
+          {
+            "name": "Haymaker",
+            "entries": [
+              "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d6 + 6) bludgeoning damage. If the duergar is enlarged, increase their damage to 10 (2d6 + 3) bludgeoning damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Sunlight Sensitivity"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "languageTags": [
+          "D",
+          "U"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "savingThrowForced": [
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Dankwood Duergar\n\nMedium humanoid (dwarf), lawful grumpy\n\nAC: 18 (Plate Mail)\n\nHP: 26 (4d8 + 8)\n\nSpeed: walk 25 ft.\n\nSTR: 16 | DEX: 11 | CON: 14 | INT: 11 | WIS: 10 | CHA: 9\n\nDamage Resistances: poison\n\nSenses: darkvision 120 ft.\n\nPassive Perception: 10\n\nLanguages: Dwarvish, Undercommon\n\nChallenge: 2\n\nTraits\n\nDuergar Resilience\nThe Dankwood duergar has advantage on saving throws against poison, spells, and illusions, as well as to resist being charmed or paralyzed.\n\nSunlight Sensitivity\nWhile in sunlight, the Dankwood duergar has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.\n\nActions\n\nVerbal Jab\nThe duergar unleashes a string of insults laced with subtle enchantments at a creature they can see within 60 feet. If the creature can hear them (it doesn't need to understand them), it must succeed on a DC 12 Wisdom saving throw or take 1d4 psychic damage and have disadvantage on the next attack roll it makes before the end of its next turn.\n\nHaymaker\nMelee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d6 + 6) bludgeoning damage. If the duergar is enlarged, increase their damage to 10 (2d6 + 3) bludgeoning damage.\n\nBackground\n\nDankwood duergar live in the deep caves below and are constantly on the search for treasure and magical discoveries they can claim as their own. Like their dwarven relatives, the Dankwood duergar are masters at crafting, but never seem to be happy or satisfied with their creations.\n\nSome say that their constant pouting is what allows them the magical ability to double in size and strength for short moments. Now that's a temper tantrum!",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        },
+        {
+          "kind": "condition",
+          "name": "charmed",
+          "source": null,
+          "displayText": "charmed"
+        },
+        {
+          "kind": "condition",
+          "name": "paralyzed",
+          "source": null,
+          "displayText": "paralyzed"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 6",
+          "displayText": "1d6 + 6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6 + 3",
+          "displayText": "2d6 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "dankwood-grung-mgelft",
+      "name": "Dankwood Grung",
+      "source": "mgelft",
+      "sourceCode": "MGELFT",
+      "schemaVersion": "2.0.0",
+      "page": 31,
+      "hp": {
+        "average": 27,
+        "formula": "5d6 + 10",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": 25,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft., climb 25 ft.",
+        "options": {
+          "walk": 25,
+          "climb": 25
+        }
+      },
+      "abilityScores": {
+        "str": 7,
+        "dex": 16,
+        "con": 15,
+        "int": 10,
+        "wis": 11,
+        "cha": 15
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "lawful grumpy",
+      "alignmentOptions": [
+        {
+          "special": "lawful grumpy"
+        }
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (grung)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "grung"
+        ]
+      },
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Grung"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+2",
+        "intimidation": "+4",
+        "perception": "+2",
+        "stealth": "+5"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+5"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Dankwood grungs come in a variety of colors and play different roles in their community:\n\n• Green: Warriors, hunters and workers\n• Blue: Crafters and cooks\n• Purple: Leaders and commanders\n• Red: Scholars and magic users\n• Orange: Super elite warriors\n• Gold: The big boss",
+      "fluffEntries": [
+        "Dankwood grungs come in a variety of colors and play different roles in their community:",
+        {
+          "type": "list",
+          "items": [
+            "Green: Warriors, hunters and workers",
+            "Blue: Crafters and cooks",
+            "Purple: Leaders and commanders",
+            "Red: Scholars and magic users",
+            "Orange: Super elite warriors",
+            "Gold: The big boss"
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/MGELFT/Dankwood Grung.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/MGELFT/Dankwood Grung.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MGELFT/Dankwood Grung.webp"
+          },
+          "credit": "Emi Tanji",
+          "expectsLightBackground": true,
+          "width": 822,
+          "height": 656
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The grung can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The grung can breathe air and water."
+          ]
+        },
+        {
+          "name": "Poisonous Skin",
+          "entries": [
+            "Any creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+          ],
+          "entryBlocks": [
+            "Any creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+          ]
+        },
+        {
+          "name": "Standing Leap",
+          "entries": [
+            "The grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start."
+          ],
+          "entryBlocks": [
+            "The grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Grumpy Grung Growl",
+          "entries": [
+            "A ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn."
+          ],
+          "entryBlocks": [
+            "A ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn."
+          ]
+        },
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Dankwood Grung",
+        "source": "MGELFT",
+        "page": 31,
+        "size": [
+          "S"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "grung"
+          ]
+        },
+        "alignment": [
+          {
+            "special": "lawful grumpy"
+          }
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "formula": "5d6 + 10",
+          "average": 27
+        },
+        "speed": {
+          "walk": 25,
+          "climb": 25
+        },
+        "str": 7,
+        "dex": 16,
+        "con": 15,
+        "int": 10,
+        "wis": 11,
+        "cha": 15,
+        "save": {
+          "dex": "+5"
+        },
+        "skill": {
+          "athletics": "+2",
+          "intimidation": "+4",
+          "perception": "+2",
+          "stealth": "+5"
+        },
+        "passive": 12,
+        "immune": [
+          "poison"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "languages": [
+          "Grung"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The grung can breathe air and water."
+            ]
+          },
+          {
+            "name": "Poisonous Skin",
+            "entries": [
+              "Any creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+            ]
+          },
+          {
+            "name": "Standing Leap",
+            "entries": [
+              "The grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Grumpy Grung Growl",
+            "entries": [
+              "A ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn."
+            ]
+          },
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb"
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "languageTags": [
+          "OTH"
+        ],
+        "damageTags": [
+          "I",
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ],
+        "savingThrowForced": [
+          "charisma",
+          "constitution"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Dankwood Grung\n\nSmall humanoid (grung), lawful grumpy\n\nAC: 13\n\nHP: 27 (5d6 + 10)\n\nSpeed: walk 25 ft., climb 25 ft.\n\nSTR: 7 | DEX: 16 | CON: 15 | INT: 10 | WIS: 11 | CHA: 15\n\nSaving Throws: dex +5\n\nSkills: athletics +2, intimidation +4, perception +2, stealth +5\n\nDamage Immunities: poison\n\nCondition Immunities: poisoned\n\nPassive Perception: 12\n\nLanguages: Grung\n\nChallenge: 1\n\nTraits\n\nAmphibious\nThe grung can breathe air and water.\n\nPoisonous Skin\nAny creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\nStanding Leap\nThe grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start.\n\nActions\n\nGrumpy Grung Growl\nA ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn.\n\nDagger\nMelee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage.\n\nBackground\n\nDankwood grungs come in a variety of colors and play different roles in their community:\n\n• Green: Warriors, hunters and workers\n• Blue: Crafters and cooks\n• Purple: Leaders and commanders\n• Red: Scholars and magic users\n• Orange: Super elite warriors\n• Gold: The big boss",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": null,
+          "displayText": "frightened"
+        },
+        {
+          "kind": "condition",
+          "name": "poisoned",
+          "source": null,
+          "displayText": "poisoned"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d4",
+          "displayText": "2d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "king-robbit-the-slimy-mgelft",
+      "name": "King Robbit the Slimy",
+      "source": "mgelft",
+      "sourceCode": "MGELFT",
+      "schemaVersion": "2.0.0",
+      "page": 32,
+      "hp": {
+        "average": 27,
+        "formula": "5d6 + 10",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 25,
+        "burrow": null,
+        "climb": 25,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 25 ft., climb 25 ft.",
+        "options": {
+          "walk": 25,
+          "climb": 25
+        }
+      },
+      "abilityScores": {
+        "str": 7,
+        "dex": 16,
+        "con": 15,
+        "int": 10,
+        "wis": 11,
+        "cha": 15
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "lawful grumpy",
+      "alignmentOptions": [
+        {
+          "special": "lawful grumpy"
+        }
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (grung)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "grung"
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Grung"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+2",
+        "intimidation": "+4",
+        "perception": "+2",
+        "stealth": "+5"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+5"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "King Robbit has a tiny pet snail whom he adores. Maybe if you bring the snail their favorite snack or toy, King Robbit will be willing to help!",
+      "fluffEntries": [
+        "King Robbit has a tiny pet snail whom he adores. Maybe if you bring the snail their favorite snack or toy, King Robbit will be willing to help!"
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/MGELFT/King Robbit the Slimy.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The grung can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The grung can breathe air and water."
+          ]
+        },
+        {
+          "name": "Poisonous Skin",
+          "entries": [
+            "Any creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+          ],
+          "entryBlocks": [
+            "Any creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+          ]
+        },
+        {
+          "name": "Standing Leap",
+          "entries": [
+            "The grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start."
+          ],
+          "entryBlocks": [
+            "The grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Grumpy Grung Growl",
+          "entries": [
+            "A ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn."
+          ],
+          "entryBlocks": [
+            "A ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn."
+          ]
+        },
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+          ]
+        },
+        {
+          "name": "Shortbow",
+          "entries": [
+            "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 9 (1d6 + 6) piercing damage. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 9 (1d6 + 6) piercing damage. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "King Robbit the Slimy",
+        "source": "MGELFT",
+        "page": 32,
+        "size": [
+          "S"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "grung"
+          ]
+        },
+        "alignment": [
+          {
+            "special": "lawful grumpy"
+          }
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "formula": "5d6 + 10",
+          "average": 27
+        },
+        "speed": {
+          "walk": 25,
+          "climb": 25
+        },
+        "str": 7,
+        "dex": 16,
+        "con": 15,
+        "int": 10,
+        "wis": 11,
+        "cha": 15,
+        "save": {
+          "dex": "+5"
+        },
+        "skill": {
+          "athletics": "+2",
+          "intimidation": "+4",
+          "perception": "+2",
+          "stealth": "+5"
+        },
+        "passive": 12,
+        "immune": [
+          "poison"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "poisoned"
+        ],
+        "languages": [
+          "Grung"
+        ],
+        "cr": "2",
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The grung can breathe air and water."
+            ]
+          },
+          {
+            "name": "Poisonous Skin",
+            "entries": [
+              "Any creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+            ]
+          },
+          {
+            "name": "Standing Leap",
+            "entries": [
+              "The grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Grumpy Grung Growl",
+            "entries": [
+              "A ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn."
+            ]
+          },
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+            ]
+          },
+          {
+            "name": "Shortbow",
+            "entries": [
+              "Ranged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 9 (1d6 + 6) piercing damage. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage."
+            ]
+          }
+        ],
+        "attachedItems": [
+          "dagger|phb",
+          "shortbow|phb"
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "languageTags": [
+          "OTH"
+        ],
+        "damageTags": [
+          "I",
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW",
+          "THW"
+        ],
+        "savingThrowForced": [
+          "charisma",
+          "constitution"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "King Robbit the Slimy\n\nSmall humanoid (grung), lawful grumpy\n\nAC: 13\n\nHP: 27 (5d6 + 10)\n\nSpeed: walk 25 ft., climb 25 ft.\n\nSTR: 7 | DEX: 16 | CON: 15 | INT: 10 | WIS: 11 | CHA: 15\n\nSaving Throws: dex +5\n\nSkills: athletics +2, intimidation +4, perception +2, stealth +5\n\nDamage Immunities: poison\n\nCondition Immunities: charmed; poisoned\n\nPassive Perception: 12\n\nLanguages: Grung\n\nChallenge: 2\n\nTraits\n\nAmphibious\nThe grung can breathe air and water.\n\nPoisonous Skin\nAny creature that grapples the grung or otherwise comes into direct contact with the grung's skin must succeed on a DC 12 Constitution saving throw or become poisoned for 1 minute. A poisoned creature no longer in direct contact with the grung can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\nStanding Leap\nThe grung's long jump is up to 25 feet and its high jump is up to 15 feet, with or without a running start.\n\nActions\n\nGrumpy Grung Growl\nA ferocious gurgling issues from the throat of the Dankwood grung, warning those within 15 feet that they are indeed grumpy. Creatures in that area must succeed at a DC 12 Charisma saving throw or be frightened until the end of their next turn.\n\nDagger\nMelee or Ranged Weapon Attack: +0 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 3 (1d4 + 1) piercing damage in melee, or 3 (1d4 + 1) piercing damage at range. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage.\n\nShortbow\nRanged Weapon Attack: +5 to hit, range 80/320 ft., one target. Hit: 9 (1d6 + 6) piercing damage. Target must succeed on a DC 12 Constitution saving throw or take 5 (2d4) poison damage.\n\nBackground\n\nKing Robbit has a tiny pet snail whom he adores. Maybe if you bring the snail their favorite snack or toy, King Robbit will be willing to help!",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": null,
+          "displayText": "frightened"
+        },
+        {
+          "kind": "condition",
+          "name": "poisoned",
+          "source": null,
+          "displayText": "poisoned"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d4",
+          "displayText": "2d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 6",
+          "displayText": "1d6 + 6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "sludge-hag-mgelft",
+      "name": "Sludge Hag",
+      "source": "mgelft",
+      "sourceCode": "MGELFT",
+      "schemaVersion": "2.0.0",
+      "page": 33,
+      "hp": {
+        "average": 82,
+        "formula": "11d8 + 33",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 17,
+          "condition": null,
+          "text": "17 (natural armor)"
+        }
+      ],
+      "acText": "17 (natural armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 12,
+        "con": 16,
+        "int": 13,
+        "wis": 14,
+        "cha": 14
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "neutral oozy",
+      "alignmentOptions": [
+        {
+          "special": "neutral oozy"
+        }
+      ],
+      "type": "fey",
+      "typeText": "fey",
+      "typeDetails": "fey",
+      "cr": "3",
+      "crDetails": "3",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 14,
+      "passiveText": "14",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic",
+          "Sylvan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+3",
+        "deception": "+4",
+        "perception": "+4",
+        "stealth": "+3"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "will": [
+            "acid splash",
+            "dancing lights",
+            "minor illusion"
+          ],
+          "footerEntries": [
+            "The hag's innate spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells, requiring no material components. "
+          ]
+        }
+      ],
+      "spellcastingText": "Innate Spellcasting\n\nAt will: acid splash, dancing lights, minor illusion\n\nThe hag's innate spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells, requiring no material components. ",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "You can smell a sludge hag long before you see one. A super stinky smell like rotten eggs mixed with old flower water lingers whenever a sludge hag is around. Sludge hags also tend to leave oily, dark trails of goop around the locations they inhabit. Small critters who venture too close will become covered in the oily goop and require the help of another creature to get clean.\n\nThere are rumors that sludge hags were once pristine, fey creatures who became encased in gooey sludge after mistreating their environment. Another rumor is that sludge hags just have really itchy skin and the goop makes them feel relaxed.",
+      "fluffEntries": [
+        "You can smell a sludge hag long before you see one. A super stinky smell like rotten eggs mixed with old flower water lingers whenever a sludge hag is around. Sludge hags also tend to leave oily, dark trails of goop around the locations they inhabit. Small critters who venture too close will become covered in the oily goop and require the help of another creature to get clean.",
+        "There are rumors that sludge hags were once pristine, fey creatures who became encased in gooey sludge after mistreating their environment. Another rumor is that sludge hags just have really itchy skin and the goop makes them feel relaxed."
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/MGELFT/Sludge Hag.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/MGELFT/Sludge Hag.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MGELFT/Sludge Hag.webp"
+          },
+          "credit": "Emi Tanji",
+          "expectsLightBackground": true,
+          "width": 456,
+          "height": 288
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amorphous",
+          "entries": [
+            "The sludge hag can move through a space as narrow as 1 inch wide without squeezing."
+          ],
+          "entryBlocks": [
+            "The sludge hag can move through a space as narrow as 1 inch wide without squeezing."
+          ]
+        },
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The sludge hag can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The sludge hag can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "False Appearance",
+          "entries": [
+            "The sludge hag collapses into a oily pool of sludge. While motionless, the sludge hag is indistinguishable from any other oily pool of oozy drippiness."
+          ],
+          "entryBlocks": [
+            "The sludge hag collapses into a oily pool of sludge. While motionless, the sludge hag is indistinguishable from any other oily pool of oozy drippiness."
+          ]
+        },
+        {
+          "name": "Sludge Slap",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (1d8 + 8) bludgeoning damage, plus 4 (1d8) acid damage. Sludge Slap does both bludgeoning and acid damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (1d8 + 8) bludgeoning damage, plus 4 (1d8) acid damage. Sludge Slap does both bludgeoning and acid damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Sludge Hag",
+        "source": "MGELFT",
+        "page": 33,
+        "size": [
+          "M"
+        ],
+        "type": "fey",
+        "alignment": [
+          {
+            "special": "neutral oozy"
+          }
+        ],
+        "ac": [
+          {
+            "ac": 17,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "formula": "11d8 + 33",
+          "average": 82
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 18,
+        "dex": 12,
+        "con": 16,
+        "int": 13,
+        "wis": 14,
+        "cha": 14,
+        "skill": {
+          "arcana": "+3",
+          "deception": "+4",
+          "perception": "+4",
+          "stealth": "+3"
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 14,
+        "languages": [
+          "Common",
+          "Draconic",
+          "Sylvan"
+        ],
+        "cr": "3",
+        "spellcasting": [
+          {
+            "name": "Innate Spellcasting",
+            "type": "spellcasting",
+            "will": [
+              "acid splash",
+              "dancing lights",
+              "minor illusion"
+            ],
+            "footerEntries": [
+              "The hag's innate spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells, requiring no material components. "
+            ]
+          }
+        ],
+        "trait": [
+          {
+            "name": "Amorphous",
+            "entries": [
+              "The sludge hag can move through a space as narrow as 1 inch wide without squeezing."
+            ]
+          },
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The sludge hag can breathe air and water."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "False Appearance",
+            "entries": [
+              "The sludge hag collapses into a oily pool of sludge. While motionless, the sludge hag is indistinguishable from any other oily pool of oozy drippiness."
+            ]
+          },
+          {
+            "name": "Sludge Slap",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (1d8 + 8) bludgeoning damage, plus 4 (1d8) acid damage. Sludge Slap does both bludgeoning and acid damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Amorphous",
+          "Amphibious"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "DR",
+          "S"
+        ],
+        "damageTags": [
+          "A",
+          "B"
+        ],
+        "spellcastingTags": [
+          "I"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Sludge Hag\n\nMedium fey, neutral oozy\n\nAC: 17 (natural armor)\n\nHP: 82 (11d8 + 33)\n\nSpeed: walk 30 ft.\n\nSTR: 18 | DEX: 12 | CON: 16 | INT: 13 | WIS: 14 | CHA: 14\n\nSkills: arcana +3, deception +4, perception +4, stealth +3\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 14\n\nLanguages: Common, Draconic, Sylvan\n\nChallenge: 3\n\nSpellcasting\n\nInnate Spellcasting\n\nAt will: acid splash, dancing lights, minor illusion\n\nThe hag's innate spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells, requiring no material components. \n\nTraits\n\nAmorphous\nThe sludge hag can move through a space as narrow as 1 inch wide without squeezing.\n\nAmphibious\nThe sludge hag can breathe air and water.\n\nActions\n\nFalse Appearance\nThe sludge hag collapses into a oily pool of sludge. While motionless, the sludge hag is indistinguishable from any other oily pool of oozy drippiness.\n\nSludge Slap\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (1d8 + 8) bludgeoning damage, plus 4 (1d8) acid damage. Sludge Slap does both bludgeoning and acid damage.\n\nBackground\n\nYou can smell a sludge hag long before you see one. A super stinky smell like rotten eggs mixed with old flower water lingers whenever a sludge hag is around. Sludge hags also tend to leave oily, dark trails of goop around the locations they inhabit. Small critters who venture too close will become covered in the oily goop and require the help of another creature to get clean.\n\nThere are rumors that sludge hags were once pristine, fey creatures who became encased in gooey sludge after mistreating their environment. Another rumor is that sludge hags just have really itchy skin and the goop makes them feel relaxed.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "acid splash",
+          "source": "PHB",
+          "displayText": "acid splash",
+          "id": "spell_PHB_82b646e5262447edd192",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "dancing lights",
+          "source": "PHB",
+          "displayText": "dancing lights",
+          "id": "spell_PHB_cdf04862621a481f9a4a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "minor illusion",
+          "source": "PHB",
+          "displayText": "minor illusion",
+          "id": "spell_PHB_197eed434c01178e0c48",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 8",
+          "displayText": "1d8 + 8",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8",
+          "displayText": "1d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "spiderfrog-mgelft",
+      "name": "Spiderfrog",
+      "source": "mgelft",
+      "sourceCode": "MGELFT",
+      "schemaVersion": "2.0.0",
+      "page": 33,
+      "hp": {
+        "average": 13,
+        "formula": "2d8 + 4",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": 30,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft., climb 30 ft.",
+        "options": {
+          "walk": 30,
+          "climb": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 16,
+        "con": 14,
+        "int": 3,
+        "wis": 12,
+        "cha": 4
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "chaotic sticky",
+      "alignmentOptions": [
+        {
+          "special": "chaotic sticky"
+        }
+      ],
+      "type": "beast",
+      "typeText": "beast",
+      "typeDetails": "beast",
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "blindsight 10 ft.",
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+3",
+        "stealth": "+7"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Spiderfrogs are unique to the Dankwood and may or may not have been created by the eccentric gnome wizard, Doonwaggle. Either way, their high-pitched squeaking sounds indicate that they are thriving in large numbers, despite being difficult to catch.\n\nIf you are lucky enough to come across an abandoned spiderfrog egg, raising one kindly will gift you the most helpful house-mate. Spiderfrogs are excellent at getting rid of pests and neatly pack away their webs at night, as they prefer to sleep under the shelter of a big, juicy leaf.",
+      "fluffEntries": [
+        "Spiderfrogs are unique to the Dankwood and may or may not have been created by the eccentric gnome wizard, Doonwaggle. Either way, their high-pitched squeaking sounds indicate that they are thriving in large numbers, despite being difficult to catch.",
+        "If you are lucky enough to come across an abandoned spiderfrog egg, raising one kindly will gift you the most helpful house-mate. Spiderfrogs are excellent at getting rid of pests and neatly pack away their webs at night, as they prefer to sleep under the shelter of a big, juicy leaf."
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/MGELFT/Spiderfrog.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/MGELFT/Spiderfrog.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MGELFT/Spiderfrog.webp"
+          },
+          "credit": "Emi Tanji",
+          "expectsLightBackground": true,
+          "width": 273,
+          "height": 243
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The spiderfrog can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The spiderfrog can breathe air and water."
+          ]
+        },
+        {
+          "name": "Spider Climb",
+          "entries": [
+            "The spiderfrog can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+          ],
+          "entryBlocks": [
+            "The spiderfrog can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+          ]
+        },
+        {
+          "name": "Standing Leap",
+          "entries": [
+            "Spiderfrog's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start."
+          ],
+          "entryBlocks": [
+            "Spiderfrog's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage. Target is grappled (escape DC 11). Until this grapple ends, the target is restrained, and spiderfrog can't bite another target."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage. Target is grappled (escape DC 11). Until this grapple ends, the target is restrained, and spiderfrog can't bite another target."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Spiderfrog",
+        "source": "MGELFT",
+        "page": 33,
+        "size": [
+          "S"
+        ],
+        "type": "beast",
+        "alignment": [
+          {
+            "special": "chaotic sticky"
+          }
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "formula": "2d8 + 4",
+          "average": 13
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "str": 10,
+        "dex": 16,
+        "con": 14,
+        "int": 3,
+        "wis": 12,
+        "cha": 4,
+        "skill": {
+          "perception": "+3",
+          "stealth": "+7"
+        },
+        "senses": [
+          "blindsight 10 ft.",
+          "darkvision 60 ft."
+        ],
+        "passive": 13,
+        "cr": "1/4",
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The spiderfrog can breathe air and water."
+            ]
+          },
+          {
+            "name": "Spider Climb",
+            "entries": [
+              "The spiderfrog can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+            ]
+          },
+          {
+            "name": "Standing Leap",
+            "entries": [
+              "Spiderfrog's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage. Target is grappled (escape DC 11). Until this grapple ends, the target is restrained, and spiderfrog can't bite another target."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Amphibious",
+          "Spider Climb"
+        ],
+        "senseTags": [
+          "B",
+          "D"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "conditionInflict": [
+          "grappled",
+          "restrained"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Spiderfrog\n\nSmall beast, chaotic sticky\n\nAC: 13\n\nHP: 13 (2d8 + 4)\n\nSpeed: walk 30 ft., climb 30 ft.\n\nSTR: 10 | DEX: 16 | CON: 14 | INT: 3 | WIS: 12 | CHA: 4\n\nSkills: perception +3, stealth +7\n\nSenses: blindsight 10 ft., darkvision 60 ft.\n\nPassive Perception: 13\n\nChallenge: 1/4\n\nTraits\n\nAmphibious\nThe spiderfrog can breathe air and water.\n\nSpider Climb\nThe spiderfrog can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.\n\nStanding Leap\nSpiderfrog's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.\n\nActions\n\nBite\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage. Target is grappled (escape DC 11). Until this grapple ends, the target is restrained, and spiderfrog can't bite another target.\n\nBackground\n\nSpiderfrogs are unique to the Dankwood and may or may not have been created by the eccentric gnome wizard, Doonwaggle. Either way, their high-pitched squeaking sounds indicate that they are thriving in large numbers, despite being difficult to catch.\n\nIf you are lucky enough to come across an abandoned spiderfrog egg, raising one kindly will gift you the most helpful house-mate. Spiderfrogs are excellent at getting rid of pests and neatly pack away their webs at night, as they prefer to sleep under the shelter of a big, juicy leaf.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "grappled",
+          "source": null,
+          "displayText": "grappled"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 1",
+          "displayText": "1d6 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "yeti-tyke-mgelft",
+      "name": "Yeti Tyke",
+      "source": "mgelft",
+      "sourceCode": "MGELFT",
+      "schemaVersion": "2.0.0",
+      "page": 34,
+      "hp": {
+        "average": 9,
+        "formula": "2d6 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "natural armor"
+          ],
+          "value": 11,
+          "condition": null,
+          "text": "11 (natural armor)"
+        }
+      ],
+      "acText": "11 (natural armor)",
+      "speed": {
+        "walk": 20,
+        "burrow": null,
+        "climb": 20,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 20 ft., climb 20 ft.",
+        "options": {
+          "walk": 20,
+          "climb": 20
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 11,
+        "con": 12,
+        "int": 6,
+        "wis": 8,
+        "cha": 5
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "chaotic silly",
+      "alignmentOptions": [
+        {
+          "special": "chaotic silly"
+        }
+      ],
+      "type": "monstrosity",
+      "typeText": "monstrosity",
+      "typeDetails": "monstrosity",
+      "cr": "1/8",
+      "crDetails": "1/8",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 9,
+      "passiveText": "9",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Yeti but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "This family of yetis don't normally venture down to the Dankwood. Their home is in the frosty, Snowy Hills up north, where the air is cool and their fluffy-white fur makes for perfect camouflage.\n\nA yeti tyke who has been separated from its family is scared, hungry and looking for a friendly face. Its loud, sorrowful howls will be a sure-fire way to locate where it's currently hiding.\n\nTo coax the scared yeti tyke out, you might try the following:\n\n• Yetis have an amazing sense of smell and a smelly snack might do the trick!\n• You might not speak the same language, but some well-pitched yeti howls and yeti hand motions are sure to show that you mean no harm. (Make sure you show how it's done!)\n• This yeti tyke is missing its family, is there a way to disguise yourself as a long-lost yeti relative?",
+      "fluffEntries": [
+        "This family of yetis don't normally venture down to the Dankwood. Their home is in the frosty, Snowy Hills up north, where the air is cool and their fluffy-white fur makes for perfect camouflage.",
+        "A yeti tyke who has been separated from its family is scared, hungry and looking for a friendly face. Its loud, sorrowful howls will be a sure-fire way to locate where it's currently hiding.",
+        "To coax the scared yeti tyke out, you might try the following:",
+        {
+          "type": "list",
+          "items": [
+            "Yetis have an amazing sense of smell and a smelly snack might do the trick!",
+            "You might not speak the same language, but some well-pitched yeti howls and yeti hand motions are sure to show that you mean no harm. (Make sure you show how it's done!)",
+            "This yeti tyke is missing its family, is there a way to disguise yourself as a long-lost yeti relative?"
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/MGELFT/Yeti Tyke.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/MGELFT/Yeti Tyke.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MGELFT/Yeti Tyke.webp"
+          },
+          "credit": "Emi Tanji",
+          "expectsLightBackground": true,
+          "width": 370,
+          "height": 418
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Keen Smell",
+          "entries": [
+            "The yeti tyke has advantage on Wisdom (Perception) checks that rely on smell."
+          ],
+          "entryBlocks": [
+            "The yeti tyke has advantage on Wisdom (Perception) checks that rely on smell."
+          ]
+        },
+        {
+          "name": "Snow Camouflage",
+          "entries": [
+            "The yeti tyke has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+          ],
+          "entryBlocks": [
+            "The yeti tyke has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) slashing damage, plus 2 (1d4) cold damage. Claw does both slashing and cold damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) slashing damage, plus 2 (1d4) cold damage. Claw does both slashing and cold damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "cold"
+        ],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [
+        "cold"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Yeti Tyke",
+        "source": "MGELFT",
+        "page": 34,
+        "size": [
+          "S"
+        ],
+        "type": "monstrosity",
+        "alignment": [
+          {
+            "special": "chaotic silly"
+          }
+        ],
+        "ac": [
+          {
+            "ac": 11,
+            "from": [
+              "natural armor"
+            ]
+          }
+        ],
+        "hp": {
+          "formula": "2d6 + 2",
+          "average": 9
+        },
+        "speed": {
+          "walk": 20,
+          "climb": 20
+        },
+        "str": 10,
+        "dex": 11,
+        "con": 12,
+        "int": 6,
+        "wis": 8,
+        "cha": 5,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 9,
+        "immune": [
+          "cold"
+        ],
+        "languages": [
+          "understands Yeti but can't speak"
+        ],
+        "cr": "1/8",
+        "trait": [
+          {
+            "name": "Keen Smell",
+            "entries": [
+              "The yeti tyke has advantage on Wisdom (Perception) checks that rely on smell."
+            ]
+          },
+          {
+            "name": "Snow Camouflage",
+            "entries": [
+              "The yeti tyke has advantage on Dexterity (Stealth) checks made to hide in snowy terrain."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Claw",
+            "entries": [
+              "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) slashing damage, plus 2 (1d4) cold damage. Claw does both slashing and cold damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Camouflage",
+          "Keen Senses"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "CS",
+          "OTH"
+        ],
+        "damageTags": [
+          "C",
+          "S"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Yeti Tyke\n\nSmall monstrosity, chaotic silly\n\nAC: 11 (natural armor)\n\nHP: 9 (2d6 + 2)\n\nSpeed: walk 20 ft., climb 20 ft.\n\nSTR: 10 | DEX: 11 | CON: 12 | INT: 6 | WIS: 8 | CHA: 5\n\nDamage Immunities: cold\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 9\n\nLanguages: understands Yeti but can't speak\n\nChallenge: 1/8\n\nTraits\n\nKeen Smell\nThe yeti tyke has advantage on Wisdom (Perception) checks that rely on smell.\n\nSnow Camouflage\nThe yeti tyke has advantage on Dexterity (Stealth) checks made to hide in snowy terrain.\n\nActions\n\nClaw\nMelee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) slashing damage, plus 2 (1d4) cold damage. Claw does both slashing and cold damage.\n\nBackground\n\nThis family of yetis don't normally venture down to the Dankwood. Their home is in the frosty, Snowy Hills up north, where the air is cool and their fluffy-white fur makes for perfect camouflage.\n\nA yeti tyke who has been separated from its family is scared, hungry and looking for a friendly face. Its loud, sorrowful howls will be a sure-fire way to locate where it's currently hiding.\n\nTo coax the scared yeti tyke out, you might try the following:\n\n• Yetis have an amazing sense of smell and a smelly snack might do the trick!\n• You might not speak the same language, but some well-pitched yeti howls and yeti hand motions are sure to show that you mean no harm. (Make sure you show how it's done!)\n• This yeti tyke is missing its family, is there a way to disguise yourself as a long-lost yeti relative?",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        },
+        {
+          "kind": "skill",
+          "name": "Stealth",
+          "source": null,
+          "displayText": "Stealth"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

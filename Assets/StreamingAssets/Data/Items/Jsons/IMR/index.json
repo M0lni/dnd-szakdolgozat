@@ -1,0 +1,93 @@
+{
+  "source": "IMR",
+  "items": [
+    {
+      "id": "item_IMR_5ce3fe89c0f08e4203ef",
+      "name": "Blood of the Lycanthrope",
+      "type": "Unspecified",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_b08a832a70610fe3ce5c",
+      "name": "Blood of the Lycanthrope Antidote",
+      "type": "Potion",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_284f83ff4804fab945ba",
+      "name": "Bridle of Capturing",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_c97178476fcc0656dc41",
+      "name": "Crown of the Forest",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_3325a2d5b46910df2cc7",
+      "name": "Dust of the Mummy",
+      "type": "Unspecified",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_1cb1a452acc631c4b654",
+      "name": "Ioun Stone of Vitality",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_72601d3c4c1029374b22",
+      "name": "Mummy Rot Antidote",
+      "type": "Potion",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_648b57f5935561030579",
+      "name": "Ruinblade",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_f9c6c89abc3798499c14",
+      "name": "The Infernal Machine of Lum the Mad",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_ecdc746131fccf94b4bb",
+      "name": "Thessaltoxin",
+      "type": "Unspecified",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_612f15668d02c36b6203",
+      "name": "Thessaltoxin Antidote",
+      "type": "Potion",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

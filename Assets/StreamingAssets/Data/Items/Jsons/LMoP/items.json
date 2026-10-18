@@ -1,0 +1,287 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "LMoP",
+  "items": [
+    {
+      "id": "item_LMoP_6260b4d3ce0bfa0d5b89",
+      "name": "Dragonguard",
+      "source": "LMoP",
+      "page": 48,
+      "recordKind": "item",
+      "type": {
+        "name": "Medium Armor",
+        "source": "PHB",
+        "description": "",
+        "code": "MA"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 20,
+        "ac": 14,
+        "bonusAc": "+1"
+      },
+      "rulesText": "You have a +1 bonus to AC while wearing this armor.\n\nThis +1 breastplate has a gold dragon motif worked into its design. Created for a human hero of Neverwinter named Tergon, it grants its wearer advantage on saving throws against the breath weapons of creatures that have the dragon type.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Dragonguard\nType: Medium Armor\nRarity: rare\nWeight: 20 lb.\nAC: 14 + Dexterity modifier (maximum 2)\nAC bonus: +1\n\nYou have a +1 bonus to AC while wearing this armor.\n\nThis +1 breastplate has a gold dragon motif worked into its design. Created for a human hero of Neverwinter named Tergon, it grants its wearer advantage on saving throws against the breath weapons of creatures that have the dragon type.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LMoP_63a908634976eb9649f0",
+      "name": "Hew",
+      "source": "LMoP",
+      "page": 33,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d10)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_c6fa406b0fadbaa0f463",
+        "name": "Battleaxe",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "martial",
+        "dmg1": "1d8",
+        "dmgType": "slashing",
+        "dmg2": "1d10",
+        "bonusWeapon": "+1",
+        "weapon": true
+      },
+      "rulesText": "This +1 battleaxe deals maximum damage when the wielder hits a plant creature or an object made of wood. The axe's creator was a dwarf smith who feuded with the dryads of a forest where he cut firewood. Whoever carries the axe feels uneasy whenever he or she travels through a forest.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Hew\nType: Melee Weapon\nRarity: unknown (magic)\nWeight: 4 lb.\nDamage: 1d8 slashing\nWeapon category: martial\nProperties: versatile (1d10)\nWeapon attack and damage bonus: +1\n\nThis +1 battleaxe deals maximum damage when the wielder hits a plant creature or an object made of wood. The axe's creator was a dwarf smith who feuded with the dryads of a forest where he cut firewood. Whoever carries the axe feels uneasy whenever he or she travels through a forest.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LMoP_4561cbd6131ebfbea765",
+      "name": "Lightbringer",
+      "source": "LMoP",
+      "page": 48,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_57e17bc362e16cf8e48e",
+        "name": "Mace",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "bonusWeapon": "+1",
+        "weapon": true
+      },
+      "rulesText": "This +1 mace was made for a cleric of Lathander, the god of dawn. The head of the mace is shaped like a sunburst and made of solid brass. Named Lightbringer, this weapon glows as bright as a torch when its wielder commands. While glowing, the mace deals an extra 1d6 radiant damage to undead creatures.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_814e1e46992a475ec48e",
+          "name": "Torch",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Torch\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 1 cp\n\nA torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage."
+        }
+      ],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lightbringer\nType: Melee Weapon\nRarity: uncommon\nWeight: 4 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nWeapon attack and damage bonus: +1\n\nThis +1 mace was made for a cleric of Lathander, the god of dawn. The head of the mace is shaped like a sunburst and made of solid brass. Named Lightbringer, this weapon glows as bright as a torch when its wielder commands. While glowing, the mace deals an extra 1d6 radiant damage to undead creatures.\n\nReferenced item rules\n\nTorch\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 1 cp\n\nA torch burns for 1 hour, providing bright light in a 20-foot radius and dim light for an additional 20 feet. If you make a melee attack with a burning torch and hit, it deals 1 fire damage.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LMoP_4f2e62ed4c54cba2eb47",
+      "name": "Spider Staff",
+      "source": "LMoP",
+      "page": 53,
+      "recordKind": "item",
+      "type": {
+        "name": "Staff",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 6,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "recharge": "dusk",
+        "rechargeAmount": "1d6 + 4",
+        "charges": 10,
+        "staff": true,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "spider climb"
+            ],
+            "2": [
+              "web"
+            ]
+          }
+        }
+      },
+      "rulesText": "The top of this black, adamantine staff is shaped like a spider. The staff weighs 6 pounds. You must be attuned to the staff to gain its benefits and cast its spells. The staff can be wielded as a quarterstaff. It deals 1d6 extra poison damage on a hit when used to make a weapon attack.\n\nThe staff has 10 charges, which are used to fuel the spells within it. With the staff in hand, you can use your action to cast one of the following spells from the staff if the spell is on your class's spell list: spider climb (1 charge) or web (2 charges, spell save DC 15). No components are required.\n\nThe staff regains 1d6 + 4 expended charges each day at dusk. If you expend the staff's last charge, roll a d20. On a 1, the staff crumbles to dust and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "spider climb",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "web",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Spider Staff\nType: Staff\nRarity: rare\nRequires attunement\nWeight: 6 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 10\nRecharge: 1d6 + 4 (dusk)\n\nThe top of this black, adamantine staff is shaped like a spider. The staff weighs 6 pounds. You must be attuned to the staff to gain its benefits and cast its spells. The staff can be wielded as a quarterstaff. It deals 1d6 extra poison damage on a hit when used to make a weapon attack.\n\nThe staff has 10 charges, which are used to fuel the spells within it. With the staff in hand, you can use your action to cast one of the following spells from the staff if the spell is on your class's spell list: spider climb (1 charge) or web (2 charges, spell save DC 15). No components are required.\n\nThe staff regains 1d6 + 4 expended charges each day at dusk. If you expend the staff's last charge, roll a d20. On a 1, the staff crumbles to dust and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_LMoP_0a0c2f5f696f54d2dee7",
+      "name": "Staff of Defense",
+      "source": "LMoP",
+      "page": 53,
+      "recordKind": "item",
+      "type": {
+        "name": "Staff",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "weight": 3,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "bonusAc": "+1",
+        "recharge": "dawn",
+        "rechargeAmount": "1d6 + 4",
+        "charges": 10,
+        "staff": true,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mage armor"
+            ],
+            "2": [
+              "shield"
+            ]
+          }
+        }
+      },
+      "rulesText": "This slender, hollow staff is made of glass yet is as strong as oak. It weighs 3 pounds. You must be attuned to the staff to gain its benefits and cast its spells.\n\nWhile holding the staff, you have a +1 bonus to your Armor Class.\n\nThe staff has 10 charges, which are used to fuel the spells within it. With the staff in hand, you can use your action to cast one of the following spells from the staff if the spell is on your class's spell list: mage armor (1 charge) or shield (2 charges). No components are required.\n\nThe staff regains 1d6 + 4 expended charges each day at dawn. If you expend the staff's last charge, roll a d20. On a 1, the staff shatters and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Staff of Defense\nType: Staff\nRarity: rare\nRequires attunement\nWeight: 3 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 10\nRecharge: 1d6 + 4 (dawn)\nAC bonus: +1\n\nThis slender, hollow staff is made of glass yet is as strong as oak. It weighs 3 pounds. You must be attuned to the staff to gain its benefits and cast its spells.\n\nWhile holding the staff, you have a +1 bonus to your Armor Class.\n\nThe staff has 10 charges, which are used to fuel the spells within it. With the staff in hand, you can use your action to cast one of the following spells from the staff if the spell is on your class's spell list: mage armor (1 charge) or shield (2 charges). No components are required.\n\nThe staff regains 1d6 + 4 expended charges each day at dawn. If you expend the staff's last charge, roll a d20. On a 1, the staff shatters and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    }
+  ]
+}

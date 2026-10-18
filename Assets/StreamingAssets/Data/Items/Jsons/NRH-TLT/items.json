@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "NRH-TLT",
+  "items": [
+    {
+      "id": "item_NRH-TLT_e0a8020c9db0a484642e",
+      "name": "Amber Runestone",
+      "source": "NRH-TLT",
+      "page": 6,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "light": [
+          {
+            "bright": 15,
+            "dim": 30
+          }
+        ]
+      },
+      "rulesText": "This piece of polished amber is engraved with many tiny runes. As a bonus action, you can mentally command the stone to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light is sunlight. While the light persists, you can also use a bonus action to expand or reduce its radius of bright and dim light by 5 feet each, to a maximum of 30 feet each or a minimum of 10 feet each.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Amber Runestone\nType: Wondrous Item\nRarity: uncommon\n\nThis piece of polished amber is engraved with many tiny runes. As a bonus action, you can mentally command the stone to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light is sunlight. While the light persists, you can also use a bonus action to expand or reduce its radius of bright and dim light by 5 feet each, to a maximum of 30 feet each or a minimum of 10 feet each.",
+      "textFullyResolved": true
+    }
+  ]
+}

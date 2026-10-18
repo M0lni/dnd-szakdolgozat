@@ -1,0 +1,300 @@
+{
+  "monsters": [
+    {
+      "id": "exul-aitfr-isf",
+      "name": "Exul",
+      "source": "aitfr-isf",
+      "hp": {
+        "average": 200,
+        "formula": "16d10 + 112",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [
+          "natural armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 40,
+        "fly": 60,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 40 ft., fly 60 ft."
+      },
+      "abilityScores": {
+        "str": 22,
+        "dex": 12,
+        "con": 24,
+        "int": 16,
+        "wis": 15,
+        "cha": 16
+      },
+      "size": [
+        "L"
+      ],
+      "alignment": "N, E",
+      "type": "elemental",
+      "cr": "11",
+      "passive": 12,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Ignan",
+          "Terran"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [
+        "fire"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [
+        {
+          "name": "Innate Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Exul's innate spellcasting ability is Charisma (spell save DC 15, +7 to hit to hit with spell attacks). He can innately cast the following spells, requiring no material components:"
+          ],
+          "will": [
+            "detect magic"
+          ],
+          "daily": {
+            "3e": [
+              "comprehend languages",
+              "tongues"
+            ],
+            "1e": [
+              "conjure elemental (earth or fire elemental only)",
+              "invisibility",
+              "major image",
+              "plane shift",
+              "wall of fire"
+            ]
+          }
+        }
+      ],
+      "trait": [
+        {
+          "name": "Elemental Demise",
+          "entries": [
+            "If Exul dies, his body disintegrates in a flash of fire and puff of smoke, leaving behind only the equipment he was wearing or carrying."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Exul makes two handaxe attacks or uses his Hurl Flame twice."
+          ]
+        },
+        {
+          "name": "Handaxe",
+          "entries": [
+            "Melee Weapon Attack: +10 to hit to hit, reach 5 ft., one target. 13 (2d6 + 6) slashing damage plus 3 (1d6) fire damage."
+          ]
+        },
+        {
+          "name": "Hurl Flame",
+          "entries": [
+            "Attack: +7 to hit to hit, range 120 ft., one target. 17 (5d6) fire damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {},
+      "save": {
+        "int": "+7",
+        "cha": "+7"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "With his skin aglow like searing coal, a beard like sheafs of burnt paper, and hair billowing like smoke, Exul's physical form does nothing to hide his elemental nature. He was born as a spirit of earth and flame. This physical manifestation is a dalliance of mere decades, he hopes.\n\nExul serves Tyreus not out of loyalty, but due to a geas. Exul bears Tyreus only a little ill will, however, as occasional \"arrangements\" with mortal wizards are no great hassle. Exul resents and avoids the pain of the geas, ideally, but has no intention of dying for Tyreus's petty, mortal ambitions.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/AitFR-ISF/Exul.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/AitFR-ISF/Exul.webp",
+      "environment": [],
+      "group": [],
+      "page": 12,
+      "otherSources": []
+    },
+    {
+      "id": "malivar-aitfr-isf",
+      "name": "Malivar",
+      "source": "aitfr-isf",
+      "hp": {
+        "average": 40,
+        "formula": "9d8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": null,
+        "condition": null,
+        "braces": false
+      },
+      "speed": {
+        "walk": 30,
+        "fly": null,
+        "swim": null,
+        "climb": null,
+        "burrow": null,
+        "hover": false,
+        "text": "walk 30 ft."
+      },
+      "abilityScores": {
+        "str": 9,
+        "dex": 14,
+        "con": 11,
+        "int": 17,
+        "wis": 12,
+        "cha": 17
+      },
+      "size": [
+        "M"
+      ],
+      "alignment": "C, E",
+      "type": "humanoid (human)",
+      "cr": "6",
+      "passive": 11,
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Draconic",
+          "Ignan",
+          "Infernal"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Malivar is a 9th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 14, +6 to hit to hit with spell attacks). He has the following wizard spells prepared:"
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "acid splash",
+                "mage hand",
+                "poison spray",
+                "prestidigitation"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "mage armor",
+                "magic missile",
+                "unseen servant*"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "cloud of daggers*",
+                "misty step*",
+                "web*"
+              ]
+            },
+            "3": {
+              "slots": 3,
+              "spells": [
+                "fireball",
+                "thunder step*"
+              ]
+            },
+            "4": {
+              "slots": 3,
+              "spells": [
+                "evard's black tentacles*",
+                "stoneskin"
+              ]
+            },
+            "5": {
+              "slots": 2,
+              "spells": [
+                "cone of cold*",
+                "conjure elemental*"
+              ]
+            }
+          },
+          "footerEntries": [
+            "*Conjuration spell of 1st level or higher"
+          ],
+          "ability": "int"
+        }
+      ],
+      "trait": [
+        {
+          "name": "Benign Transportation (Recharges after Malivar Casts a Conjuration Spell of 1st Level or Higher)",
+          "entries": [
+            "As a bonus action, Malivar teleports up to 30 feet to an unoccupied space that he can see.",
+            "If he instead chooses a space within range that is occupied by a willing Small or Medium creature, they both teleport, swapping places."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Dagger",
+          "entries": [
+            "Attack: +5 to hit to hit, reach 5 ft. or range 20/60 ft., one target. 4 (1d4 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "skill": {
+        "arcana": "+6",
+        "history": "+6"
+      },
+      "save": {
+        "int": "+6",
+        "wis": "+4"
+      },
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Malivar Kresk is a Red Wizard of Thay, a conjurer, and recent apprentice to the treacherous Red Wizard named Morwena. Young, pale white, plain, and slender, Malivar usually hates his own appearance but hopes his red robes and smooth scalp give him a \"lean and mean\" look.\n\nNow alone on his mission, Malivar doesn't hesitate to use or abuse the trust of others if it means he can get revenge, return to Thay alive, and report on Morwena's betrayal.",
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/AitFR-ISF/Malivar.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/AitFR-ISF/Malivar.webp",
+      "environment": [],
+      "group": [],
+      "page": 12,
+      "otherSources": []
+    }
+  ]
+}

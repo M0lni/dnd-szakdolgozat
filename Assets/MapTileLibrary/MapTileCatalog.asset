@@ -1,0 +1,895 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01aee8959bcae444fa94b6de4a1e65a6, type: 3}
+  m_Name: MapTileCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::MapObjectCatalog
+  entries:
+  - id: 1056013805
+    key: tile:brian2:woodsiding.png
+    displayName: Woodsiding
+    category: Walls
+    sourceName: "Brian MacIntosh \u2022 Assorted 2"
+    sourceUrl: https://opengameart.org/content/seamless-assorted-textures-2
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat woodsiding
+    sprite: {fileID: 21300000, guid: e6000ea00d3d1164696967471cfb64d8, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 77088007
+    key: tile:brian:ceilingstuccolg.png
+    displayName: Ceilingstuccolg
+    category: Walls
+    sourceName: "Brian MacIntosh \u2022 Assorted 1"
+    sourceUrl: https://opengameart.org/content/seamless-assorted-textures
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat ceilingstuccolg
+    sprite: {fileID: 21300000, guid: 5b5bca06613ec21419a7425520fc19b6, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 411384585
+    key: tile:brian:parchmentwallpaper.png
+    displayName: Parchmentwallpaper
+    category: Walls
+    sourceName: "Brian MacIntosh \u2022 Assorted 1"
+    sourceUrl: https://opengameart.org/content/seamless-assorted-textures
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat parchmentwallpaper
+    sprite: {fileID: 21300000, guid: fee8b9a6eafd2434ca610c7fb4d9c991, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 680017511
+    key: tile:kenney_fantasy:png/floor_ground_dirt.png
+    displayName: Ground Dirt
+    category: Ground
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar floor ground dirt
+    sprite: {fileID: 21300000, guid: c761e2b34cbf898448d7c25aab4e6322, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 968379002
+    key: tile:kenney_fantasy:png/floor_ground_grass.png
+    displayName: Ground Grass
+    category: Ground
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar floor ground grass
+    sprite: {fileID: 21300000, guid: 0842bccd81ff2b3459b50a6238ee0e56, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 125512967
+    key: tile:kenney_fantasy:png/floor_ground_sand.png
+    displayName: Ground Sand
+    category: Ground
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar floor ground sand
+    sprite: {fileID: 21300000, guid: 2e453f2d61321ae479bd8b789c16a190, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 528139021
+    key: tile:kenney_fantasy:png/floor_ground_water.png
+    displayName: Ground Water
+    category: Water
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: viz to folyo floor ground water
+    sprite: {fileID: 21300000, guid: e201f2056976f034682e58149c369f2b, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 420038145
+    key: tile:kenney_fantasy:png/floor_ground_water_green.png
+    displayName: Ground Water Green
+    category: Water
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: viz to folyo floor ground water green
+    sprite: {fileID: 21300000, guid: 9cfc8a6d1af289643ba36e99937dee3c, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 776994127
+    key: tile:kenney_fantasy:png/floor_stone.png
+    displayName: Stone
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone
+    sprite: {fileID: 21300000, guid: c8051771268bc254181dc85a976f6221, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 299270040
+    key: tile:kenney_fantasy:png/floor_stone_grate.png
+    displayName: Stone Grate
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone grate
+    sprite: {fileID: 21300000, guid: a1ce516c440fa6d42aeb17f33172efce, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 504961957
+    key: tile:kenney_fantasy:png/floor_stone_pattern.png
+    displayName: Stone Pattern
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone pattern
+    sprite: {fileID: 21300000, guid: 99287a448f7c2cf4fbbc056840223961, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 326984455
+    key: tile:kenney_fantasy:png/floor_stone_pattern_depth.png
+    displayName: Stone Pattern Depth
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone pattern depth
+    sprite: {fileID: 21300000, guid: d9734e247e596ed44bf34a60c9f68a32, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 306614470
+    key: tile:kenney_fantasy:png/floor_stone_pattern_small.png
+    displayName: Stone Pattern Small
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone pattern small
+    sprite: {fileID: 21300000, guid: 561fd9a1d726d1d428b795f0deb9f3ed, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 314734513
+    key: tile:kenney_fantasy:png/floor_stone_pattern_small_depth.png
+    displayName: Stone Pattern Small Depth
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone pattern small depth
+    sprite: {fileID: 21300000, guid: 622139d13dcae034fbd17f06c8b6e801, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 1037254928
+    key: tile:kenney_fantasy:png/floor_stone_sand_grate.png
+    displayName: Stone Sand Grate
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone sand grate
+    sprite: {fileID: 21300000, guid: 57bc23f26446bb0468d8be3db04f382a, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 574129279
+    key: tile:kenney_fantasy:png/floor_stone_sand_inset.png
+    displayName: Stone Sand Inset
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone sand inset
+    sprite: {fileID: 21300000, guid: 6d3324cd05a9e19489baca05e89b124a, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 872826404
+    key: tile:kenney_fantasy:png/floor_stone_sand_random.png
+    displayName: Stone Sand Random
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone sand random
+    sprite: {fileID: 21300000, guid: 76fbf42b62041024992837f7068983cd, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 458738926
+    key: tile:kenney_fantasy:png/floor_stone_sand_random_depth.png
+    displayName: Stone Sand Random Depth
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor stone sand random depth
+    sprite: {fileID: 21300000, guid: d99da4c89dad6744eb7178e5dc20f273, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 27003658
+    key: tile:kenney_fantasy:png/floor_tiles_blue_large.png
+    displayName: Tiles Blue Large
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles blue large
+    sprite: {fileID: 21300000, guid: 65779bef325419d4aa83058df735bf1a, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 70298074
+    key: tile:kenney_fantasy:png/floor_tiles_blue_small.png
+    displayName: Tiles Blue Small
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles blue small
+    sprite: {fileID: 21300000, guid: d94a4a130c4d618428e81d278aec3868, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 900237873
+    key: tile:kenney_fantasy:png/floor_tiles_blue_small_damaged.png
+    displayName: Tiles Blue Small Damaged
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles blue small damaged
+    sprite: {fileID: 21300000, guid: 011cbd155c1d4a74684be85721893e5c, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 96662611
+    key: tile:kenney_fantasy:png/floor_tiles_sand_large.png
+    displayName: Tiles Sand Large
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles sand large
+    sprite: {fileID: 21300000, guid: af67853d5ef87414587fd6e32b12b125, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 431561657
+    key: tile:kenney_fantasy:png/floor_tiles_sand_small.png
+    displayName: Tiles Sand Small
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles sand small
+    sprite: {fileID: 21300000, guid: 88d520390026f2648b41d8d2ea947213, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 321489958
+    key: tile:kenney_fantasy:png/floor_tiles_sand_small_damaged.png
+    displayName: Tiles Sand Small Damaged
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles sand small damaged
+    sprite: {fileID: 21300000, guid: 54f8ac035a18394468789c6765071f4b, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 317621788
+    key: tile:kenney_fantasy:png/floor_tiles_tan_large.png
+    displayName: Tiles Tan Large
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles tan large
+    sprite: {fileID: 21300000, guid: c513e67864c29c44aaee828a556f1aa2, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 1045876698
+    key: tile:kenney_fantasy:png/floor_tiles_tan_small.png
+    displayName: Tiles Tan Small
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles tan small
+    sprite: {fileID: 21300000, guid: 0beb75c493dfceb47b0dbc1ce972b04b, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 1041941070
+    key: tile:kenney_fantasy:png/floor_tiles_tan_small_damaged.png
+    displayName: Tiles Tan Small Damaged
+    category: Stone floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap floor tiles tan small damaged
+    sprite: {fileID: 21300000, guid: 74ab084466407a342b34834669cccf4c, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 908709443
+    key: tile:kenney_fantasy:png/floor_wood_planks.png
+    displayName: Wood Planks
+    category: Wood floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fa padlo deszka floor wood planks
+    sprite: {fileID: 21300000, guid: 9dfd7f17b932fe241924362141b7978f, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 722329584
+    key: tile:kenney_fantasy:png/floor_wood_planks_damaged.png
+    displayName: Wood Planks Damaged
+    category: Wood floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fa padlo deszka floor wood planks damaged
+    sprite: {fileID: 21300000, guid: 6d19b5d1ee83a104db413d7dd061b3e8, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 943408502
+    key: tile:kenney_fantasy:png/floor_wood_planks_depth.png
+    displayName: Wood Planks Depth
+    category: Wood floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fa padlo deszka floor wood planks depth
+    sprite: {fileID: 21300000, guid: 082d44be103b6e84cac05e4ac219e7b8, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 567232923
+    key: tile:kenney_fantasy:png/floor_wood_planks_wide.png
+    displayName: Wood Planks Wide
+    category: Wood floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fa padlo deszka floor wood planks wide
+    sprite: {fileID: 21300000, guid: 54bcbecd82af2ad429c1357bb9167ab1, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 34760741
+    key: tile:kenney_fantasy:png/floor_wood_planks_wide_damaged.png
+    displayName: Wood Planks Wide Damaged
+    category: Wood floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fa padlo deszka floor wood planks wide damaged
+    sprite: {fileID: 21300000, guid: 2e479655a2cda9f418ed443c7ad3fabb, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 627128894
+    key: tile:kenney_fantasy:png/floor_wood_planks_wide_depth.png
+    displayName: Wood Planks Wide Depth
+    category: Wood floors
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fa padlo deszka floor wood planks wide depth
+    sprite: {fileID: 21300000, guid: 5a75077b166691c4db711a4093ec06b7, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 222575448
+    key: tile:kenney_fantasy:png/roof_clay_grey_center.png
+    displayName: Roof Clay Grey Center
+    category: Roofs
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: teto cserep nad roof clay grey center
+    sprite: {fileID: 21300000, guid: 18dd5e4ef7bf43e4dbf5e89ba294b0e7, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 935057218
+    key: tile:kenney_fantasy:png/roof_clay_red_center.png
+    displayName: Roof Clay Red Center
+    category: Roofs
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: teto cserep nad roof clay red center
+    sprite: {fileID: 21300000, guid: 2e1509082f8f70844930b89aaa0df9bc, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 916716890
+    key: tile:kenney_fantasy:png/roof_thatch_center.png
+    displayName: Roof Thatch Center
+    category: Roofs
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: teto cserep nad roof thatch center
+    sprite: {fileID: 21300000, guid: 3051598d69a476340be892f67208d570, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 822086446
+    key: tile:kenney_fantasy:png/timber_square_clay.png
+    displayName: Timber Square Clay
+    category: Walls
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat timber square clay
+    sprite: {fileID: 21300000, guid: 229f93b02f1a19f47b75add56be1dd8b, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 117905549
+    key: tile:kenney_fantasy:png/timber_square_planks.png
+    displayName: Timber Square Planks
+    category: Walls
+    sourceName: "Kenney \u2022 Retro Fantasy"
+    sourceUrl: https://kenney.nl/assets/retro-textures-fantasy
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat timber square planks
+    sprite: {fileID: 21300000, guid: 5bddc2b1910b8b74c945bb39c1f103b5, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 99953916
+    key: tile:west:clover 1.png
+    displayName: Clover 1
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar clover 1
+    sprite: {fileID: 21300000, guid: 89f1cfeb765813f41ac8cf620d39df38, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 909136003
+    key: tile:west:dirt 1.png
+    displayName: Dirt 1
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar dirt 1
+    sprite: {fileID: 21300000, guid: 2afb22eefc6eff74fa9e9e25229746af, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 668531916
+    key: tile:west:grass1.png
+    displayName: Grass1
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar grass1
+    sprite: {fileID: 21300000, guid: 019e6df6346d0fe47907fd92f9cab3f1, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 1053998657
+    key: tile:west:grass2.png
+    displayName: Grass2
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar grass2
+    sprite: {fileID: 21300000, guid: 5d453145a6a9d3d449f9c2d6df9b28dc, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 290021603
+    key: tile:west:leaves 1.png
+    displayName: Leaves 1
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar leaves 1
+    sprite: {fileID: 21300000, guid: 062026b3a8945764988521f191c4dff3, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 43923737
+    key: tile:west:paneling.png
+    displayName: Paneling
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat paneling
+    sprite: {fileID: 21300000, guid: 0363d7186a4c0ac45ad01e09e7ffc321, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 769968586
+    key: tile:west:paving 1.png
+    displayName: Paving 1
+    category: Stone floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap paving 1
+    sprite: {fileID: 21300000, guid: 627ab6a3f4aa00549a2a79a7aac295c2, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 111125174
+    key: tile:west:paving 2.png
+    displayName: Paving 2
+    category: Stone floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap paving 2
+    sprite: {fileID: 21300000, guid: 6b8d08c5535bed04b929a419d427a6fd, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 390421511
+    key: tile:west:paving 3.png
+    displayName: Paving 3
+    category: Stone floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap paving 3
+    sprite: {fileID: 21300000, guid: a0b9c61550d6f2b478d99bb88039b4f3, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 650184341
+    key: tile:west:paving 4.png
+    displayName: Paving 4
+    category: Stone floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap paving 4
+    sprite: {fileID: 21300000, guid: 887aa54c7f2ca424285d0254fcc5e382, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 330588550
+    key: tile:west:paving 5.png
+    displayName: Paving 5
+    category: Stone floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap paving 5
+    sprite: {fileID: 21300000, guid: 68923977531ce134ab50909f031ad9e6, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 797144537
+    key: tile:west:paving 6.png
+    displayName: Paving 6
+    category: Stone floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko padlo burkolat jarolap paving 6
+    sprite: {fileID: 21300000, guid: c2d1e32a04c76c547aa8f5f320d02a36, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 1064279517
+    key: tile:west:planks.png
+    displayName: Planks
+    category: Wood floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fa padlo deszka planks
+    sprite: {fileID: 21300000, guid: e705388eed1639749a99c6107cdfb984, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 724430471
+    key: tile:west:rock 1.png
+    displayName: Rock 1
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla rock 1
+    sprite: {fileID: 21300000, guid: 3ea2bcb4bccd012449a6f4bb239d0787, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 810447846
+    key: tile:west:rock 2.png
+    displayName: Rock 2
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla rock 2
+    sprite: {fileID: 21300000, guid: f151c2420ff46fb4ea7490151a407030, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 512959452
+    key: tile:west:rock 3.png
+    displayName: Rock 3
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla rock 3
+    sprite: {fileID: 21300000, guid: 060d2e586d632254ea42491dd0d472db, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 39113038
+    key: tile:west:rock 4.png
+    displayName: Rock 4
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla rock 4
+    sprite: {fileID: 21300000, guid: a9850a0961ee74841aff15ebb895b335, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 520962267
+    key: tile:west:rock 5.png
+    displayName: Rock 5
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla rock 5
+    sprite: {fileID: 21300000, guid: 9dd99b7fa273caa4eabb458bcda04037, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 613616761
+    key: tile:west:rock 6.png
+    displayName: Rock 6
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla rock 6
+    sprite: {fileID: 21300000, guid: d56ac9a6de0deb3439bd2a93a4d9d087, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 474846130
+    key: tile:west:sand 1.png
+    displayName: Sand 1
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar sand 1
+    sprite: {fileID: 21300000, guid: 280f18989fc66b4419f532a34abcb27b, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 338159848
+    key: tile:west:snow 1.png
+    displayName: Snow 1
+    category: Ground
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: talaj fu fold homok ho avar snow 1
+    sprite: {fileID: 21300000, guid: 79d1532aacd78a048ad64f6442fab649, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 983807522
+    key: tile:west:stone 1.png
+    displayName: Stone 1
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla stone 1
+    sprite: {fileID: 21300000, guid: f1d9e579c63a4be4784b25a193197afd, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 340173507
+    key: tile:west:stone 2.png
+    displayName: Stone 2
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla stone 2
+    sprite: {fileID: 21300000, guid: 590d433ce3af37d419b890bfb27d5520, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 480040035
+    key: tile:west:stone 3.png
+    displayName: Stone 3
+    category: Rock
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: ko szikla stone 3
+    sprite: {fileID: 21300000, guid: 7d1bde95d8fea1f42b2b99c0349b5d6f, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 883751038
+    key: tile:west:stone wall 1.png
+    displayName: Stone Wall 1
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 1
+    sprite: {fileID: 21300000, guid: 41f568f33e0b0f54594c41d1bcd99220, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 396682030
+    key: tile:west:stone wall 10.png
+    displayName: Stone Wall 10
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 10
+    sprite: {fileID: 21300000, guid: af67c826de30c3c498d45bca75eb4a0f, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 354255848
+    key: tile:west:stone wall 11.png
+    displayName: Stone Wall 11
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 11
+    sprite: {fileID: 21300000, guid: 8441c3434dd16974f82ae893a5a31f86, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 509620311
+    key: tile:west:stone wall 2.png
+    displayName: Stone Wall 2
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 2
+    sprite: {fileID: 21300000, guid: 17483a827510bec469f1990f992655f7, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 833368426
+    key: tile:west:stone wall 3.png
+    displayName: Stone Wall 3
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 3
+    sprite: {fileID: 21300000, guid: 0aaabc84673c00149a28a2c739eedb7d, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 241596766
+    key: tile:west:stone wall 4.png
+    displayName: Stone Wall 4
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 4
+    sprite: {fileID: 21300000, guid: 700d05de212e60e45af3ce651b9d1c94, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 872909454
+    key: tile:west:stone wall 5.png
+    displayName: Stone Wall 5
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 5
+    sprite: {fileID: 21300000, guid: a1561c98dd149694fb7a3adecb21c914, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 379311611
+    key: tile:west:stone wall 6.png
+    displayName: Stone Wall 6
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 6
+    sprite: {fileID: 21300000, guid: 66eef7ac59339f04fbcf5fa2260af6cc, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 4587649
+    key: tile:west:stone wall 7.png
+    displayName: Stone Wall 7
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 7
+    sprite: {fileID: 21300000, guid: c4d422bee7eb3664b8e777ee8addcc77, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 72279311
+    key: tile:west:stone wall 8.png
+    displayName: Stone Wall 8
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 8
+    sprite: {fileID: 21300000, guid: 965a9b2ad812a114b97b3f48f1d5bada, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 217577064
+    key: tile:west:stone wall 9.png
+    displayName: Stone Wall 9
+    category: Walls
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fal teglafal kofal vakolat stone wall 9
+    sprite: {fileID: 21300000, guid: 0b96d8542c3666847ba5f307bc5cacc7, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 623312958
+    key: tile:west:thatch 1.png
+    displayName: Thatch 1
+    category: Roofs
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: teto cserep nad thatch 1
+    sprite: {fileID: 21300000, guid: c894cb7be6833ab4eb78add30f9574d7, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 300516498
+    key: tile:west:thatch 2.png
+    displayName: Thatch 2
+    category: Roofs
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: teto cserep nad thatch 2
+    sprite: {fileID: 21300000, guid: e09f45fb37f48944fb8286aed235e0a2, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 376993871
+    key: tile:west:tile roof 1.png
+    displayName: Tile Roof 1
+    category: Roofs
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: teto cserep nad tile roof 1
+    sprite: {fileID: 21300000, guid: 6dbbb262a3a77384595b34f7eeee0639, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 394361433
+    key: tile:west:tile roof 2.png
+    displayName: Tile Roof 2
+    category: Roofs
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: teto cserep nad tile roof 2
+    sprite: {fileID: 21300000, guid: 9e6cea354e5d3714d988c247a8cb3541, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 897092330
+    key: tile:west:wood 3.png
+    displayName: Wood 3
+    category: Wood floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fa padlo deszka wood 3
+    sprite: {fileID: 21300000, guid: ec411a50817ad884ca3657dc92426e0f, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 456826769
+    key: tile:west:wood floor 1.png
+    displayName: Wood Floor 1
+    category: Wood floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fa padlo deszka wood floor 1
+    sprite: {fileID: 21300000, guid: b8bb1446b9b9e2e43b749ba022866649, type: 3}
+    cellsWide: 1
+    cellsHigh: 1
+  - id: 593471052
+    key: tile:west:wood floor 2.png
+    displayName: Wood Floor 2
+    category: Wood floors
+    sourceName: "West \u2022 Natural surfaces"
+    sourceUrl: https://opengameart.org/content/wall-grass-rock-stone-wood-and-dirt-480
+    license: CC0-1.0
+    tags: fa padlo deszka wood floor 2
+    sprite: {fileID: 21300000, guid: 222e595c623f6114ca560e8d2d033d78, type: 3}
+    cellsWide: 1
+    cellsHigh: 1

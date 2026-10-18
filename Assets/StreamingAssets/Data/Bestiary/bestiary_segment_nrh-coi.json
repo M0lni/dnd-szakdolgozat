@@ -1,0 +1,818 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "nrh-coi",
+  "sourceCode": "NRH-CoI",
+  "monsterCount": 3,
+  "monsters": [
+    {
+      "id": "clown-nrh-coi",
+      "name": "Clown",
+      "source": "nrh-coi",
+      "sourceCode": "NRH-CoI",
+      "schemaVersion": "2.0.0",
+      "page": 7,
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "puffy shirt"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "puffy shirt"
+          ],
+          "value": 13,
+          "condition": null,
+          "text": "13 (puffy shirt)"
+        }
+      ],
+      "acText": "13 (puffy shirt)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 13,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Any alignment",
+      "alignmentOptions": [
+        "A"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (any race)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "any race"
+        ]
+      },
+      "cr": "1/8",
+      "crDetails": "1/8",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+2"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-CoI/Clown.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Colorful Club",
+          "entries": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Clown",
+        "source": "NRH-CoI",
+        "page": 7,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "any race"
+          ]
+        },
+        "alignment": [
+          "A"
+        ],
+        "ac": [
+          {
+            "ac": 13,
+            "from": [
+              "puffy shirt"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 11,
+          "formula": "2d8 + 2"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 13,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10,
+        "skill": {
+          "perception": "+2"
+        },
+        "passive": 12,
+        "languages": [
+          "Common"
+        ],
+        "cr": "1/8",
+        "action": [
+          {
+            "name": "Colorful Club",
+            "entries": [
+              "Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Clown\n\nMedium humanoid (any race), Any alignment\n\nAC: 13 (puffy shirt)\n\nHP: 11 (2d8 + 2)\n\nSpeed: walk 30 ft.\n\nSTR: 13 | DEX: 12 | CON: 12 | INT: 10 | WIS: 11 | CHA: 10\n\nSkills: perception +2\n\nPassive Perception: 12\n\nLanguages: Common\n\nChallenge: 1/8\n\nActions\n\nColorful Club\nMelee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 1",
+          "displayText": "1d4 + 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "imelda-nrh-coi",
+      "name": "Imelda",
+      "source": "nrh-coi",
+      "sourceCode": "NRH-CoI",
+      "schemaVersion": "2.0.0",
+      "page": 11,
+      "hp": {
+        "average": 49,
+        "formula": "9d8 + 9",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [
+          "hide armor"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "hide armor"
+          ],
+          "value": 13,
+          "condition": null,
+          "text": "13 (hide armor)"
+        }
+      ],
+      "acText": "13 (hide armor)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Good",
+      "alignmentOptions": [
+        "C",
+        "G"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "2",
+      "crDetails": "2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+6"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-CoI/Imelda.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Reckless",
+          "entries": [
+            "At the start of her turn, Imelda can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+          ],
+          "entryBlocks": [
+            "At the start of her turn, Imelda can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Fist",
+          "entries": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Imelda",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "NRH-CoI",
+        "page": 11,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "C",
+          "G"
+        ],
+        "ac": [
+          {
+            "ac": 13,
+            "from": [
+              "hide armor"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 49,
+          "formula": "9d8 + 9"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 18,
+        "dex": 12,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10,
+        "skill": {
+          "athletics": "+6"
+        },
+        "passive": 10,
+        "languages": [
+          "Common"
+        ],
+        "cr": "2",
+        "trait": [
+          {
+            "name": "Reckless",
+            "entries": [
+              "At the start of her turn, Imelda can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Fist",
+            "entries": [
+              "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "traitTags": [
+          "Reckless"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Imelda\n\nMedium humanoid (human), Chaotic Good\n\nAC: 13 (hide armor)\n\nHP: 49 (9d8 + 9)\n\nSpeed: walk 30 ft.\n\nSTR: 18 | DEX: 12 | CON: 12 | INT: 10 | WIS: 11 | CHA: 10\n\nSkills: athletics +6\n\nPassive Perception: 10\n\nLanguages: Common\n\nChallenge: 2\n\nTraits\n\nReckless\nAt the start of her turn, Imelda can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against her have advantage until the start of her next turn.\n\nActions\n\nFist\nMelee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d4 + 4) bludgeoning damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "hide armor",
+          "source": "PHB",
+          "displayText": "hide armor"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 4",
+          "displayText": "1d4 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "magnifico-nrh-coi",
+      "name": "Magnifico",
+      "source": "nrh-coi",
+      "sourceCode": "NRH-CoI",
+      "schemaVersion": "2.0.0",
+      "page": 9,
+      "hp": {
+        "average": 27,
+        "formula": "6d8",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 15,
+        "con": 10,
+        "int": 12,
+        "wis": 14,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Chaotic Neutral",
+      "alignmentOptions": [
+        "C",
+        "N"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "1/2",
+      "crDetails": "1/2",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 16,
+      "passiveText": "16",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "deception": "+5",
+        "insight": "+4",
+        "investigation": "+3",
+        "perception": "+6",
+        "persuasion": "+5",
+        "sleight of hand": "+6",
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/NRH-CoI/Magnifico.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Cunning Action",
+          "entries": [
+            "On each of his turns, Magnifico can use a bonus action to take the Dash, Disengage, or Hide action."
+          ],
+          "entryBlocks": [
+            "On each of his turns, Magnifico can use a bonus action to take the Dash, Disengage, or Hide action."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Shortsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        },
+        {
+          "name": "Hand Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Magnifico",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "NRH-CoI",
+        "page": 9,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "C",
+          "N"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 27,
+          "formula": "6d8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 15,
+        "con": 10,
+        "int": 12,
+        "wis": 14,
+        "cha": 16,
+        "skill": {
+          "deception": "+5",
+          "insight": "+4",
+          "investigation": "+3",
+          "perception": "+6",
+          "persuasion": "+5",
+          "sleight of hand": "+6",
+          "stealth": "+4"
+        },
+        "passive": 16,
+        "languages": [
+          "Common"
+        ],
+        "cr": "1/2",
+        "trait": [
+          {
+            "name": "Cunning Action",
+            "entries": [
+              "On each of his turns, Magnifico can use a bonus action to take the Dash, Disengage, or Hide action."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Shortsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          },
+          {
+            "name": "Hand Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "hand crossbow|phb",
+          "shortsword|phb"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Magnifico\n\nMedium humanoid (human), Chaotic Neutral\n\nAC: 12\n\nHP: 27 (6d8)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 15 | CON: 10 | INT: 12 | WIS: 14 | CHA: 16\n\nSkills: deception +5, insight +4, investigation +3, perception +6, persuasion +5, sleight of hand +6, stealth +4\n\nPassive Perception: 16\n\nLanguages: Common\n\nChallenge: 1/2\n\nTraits\n\nCunning Action\nOn each of his turns, Magnifico can use a bonus action to take the Dash, Disengage, or Hide action.\n\nActions\n\nShortsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.\n\nHand Crossbow\nRanged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Dash",
+          "source": null,
+          "displayText": "Dash"
+        },
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": null,
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": null,
+          "displayText": "Hide"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 2",
+          "displayText": "1d6 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

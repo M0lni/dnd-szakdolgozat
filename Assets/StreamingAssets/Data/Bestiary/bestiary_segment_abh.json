@@ -1,0 +1,2884 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "abh",
+  "sourceCode": "ABH",
+  "monsterCount": 5,
+  "monsters": [
+    {
+      "id": "fiendish-icon-abh",
+      "name": "Fiendish Icon",
+      "source": "abh",
+      "sourceCode": "ABH",
+      "schemaVersion": "2.0.0",
+      "page": 14,
+      "hp": {
+        "average": 22,
+        "formula": "5d6 + 5",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 15,
+        "dex": 12,
+        "con": 13,
+        "int": 6,
+        "wis": 11,
+        "cha": 6
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "construct",
+      "typeText": "construct",
+      "typeDetails": "construct",
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 60"
+        ]
+      },
+      "languages": {
+        "known": [
+          "understands Common and Infernal but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "stealth": "+5"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Effigy Animated by Hellish Magic\n\nFiendish icons are grotesque, sapient statues depicting fearsome fiends. These creatures gain life as a result of sinister rituals. Fiendish icons can explode with hellfire to roast their foes, and they often pretend to be ordinary statues until they leap up to ambush invaders.\n\nRoll on or choose a result from the Fiendish Icon Appearances table to inspire what a particular fiendish icon resembles.\n\n1d6 | The Fiendish Icon Depicts...\n1 | A muscular, fiendish figure holding a lit candelabra.\n2 | A rotund imp licking a serrated knife.\n3 | A squat, robed figure with a forked tail poking from beneath its garments.\n4 | A cherub with sharp fangs and a hand outstretched in welcome.\n5 | Six crows perched atop each other in a roughly humanoid shape.\n6 | A horned fiend that bears an uncanny resemblance to one of the characters.\n\nThe only thing uglier than these wretched statues are my siblings and I when the servants forget to secure our blackout curtains.\n— Astarion on Fiendish Icons",
+      "fluffEntries": [
+        "Effigy Animated by Hellish Magic",
+        "Fiendish icons are grotesque, sapient statues depicting fearsome fiends. These creatures gain life as a result of sinister rituals. Fiendish icons can explode with hellfire to roast their foes, and they often pretend to be ordinary statues until they leap up to ambush invaders.",
+        "Roll on or choose a result from the Fiendish Icon Appearances table to inspire what a particular fiendish icon resembles.",
+        {
+          "type": "table",
+          "colLabels": [
+            "1d6",
+            "The Fiendish Icon Depicts..."
+          ],
+          "colStyles": [
+            "col-2 text-center",
+            "col-10"
+          ],
+          "rows": [
+            [
+              "1",
+              "A muscular, fiendish figure holding a lit candelabra."
+            ],
+            [
+              "2",
+              "A rotund imp licking a serrated knife."
+            ],
+            [
+              "3",
+              "A squat, robed figure with a forked tail poking from beneath its garments."
+            ],
+            [
+              "4",
+              "A cherub with sharp fangs and a hand outstretched in welcome."
+            ],
+            [
+              "5",
+              "Six crows perched atop each other in a roughly humanoid shape."
+            ],
+            [
+              "6",
+              "A horned fiend that bears an uncanny resemblance to one of the characters."
+            ]
+          ]
+        },
+        {
+          "type": "quote",
+          "entries": [
+            "The only thing uglier than these wretched statues are my siblings and I when the servants forget to secure our blackout curtains."
+          ],
+          "by": "Astarion on Fiendish Icons"
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ABH/Fiendish Icon.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/ABH/Fiendish Icon.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/ABH/Fiendish Icon.webp"
+          },
+          "width": 850,
+          "height": 1035
+        }
+      ],
+      "environment": [
+        "urban"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The icon has Advantage on saving throws against spells and other magical effects."
+          ],
+          "entryBlocks": [
+            "The icon has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The icon makes two Slam attacks and uses Fiery Eruption."
+          ],
+          "entryBlocks": [
+            "The icon makes two Slam attacks and uses Fiery Eruption."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Fiery Eruption",
+          "entries": [
+            "Dexterity Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the icon. Failure: 7 (2d6) Fire damage."
+          ],
+          "entryBlocks": [
+            "Dexterity Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the icon. Failure: 7 (2d6) Fire damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "fire",
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "deafened",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "fire; poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; deafened; exhaustion; frightened; paralyzed; petrified; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Fiendish Icon",
+        "source": "ABH",
+        "page": 14,
+        "size": [
+          "S"
+        ],
+        "type": "construct",
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "average": 22,
+          "formula": "5d6 + 5"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 15,
+        "dex": 12,
+        "con": 13,
+        "int": 6,
+        "wis": 11,
+        "cha": 6,
+        "skill": {
+          "stealth": "+5"
+        },
+        "senses": [
+          "Darkvision 60"
+        ],
+        "passive": 10,
+        "immune": [
+          "fire",
+          "poison"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "deafened",
+          "exhaustion",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned"
+        ],
+        "languages": [
+          "understands Common and Infernal but can't speak"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Magic Resistance",
+            "entries": [
+              "The icon has Advantage on saving throws against spells and other magical effects."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The icon makes two Slam attacks and uses Fiery Eruption."
+            ]
+          },
+          {
+            "name": "Slam",
+            "entries": [
+              "Melee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Fiery Eruption",
+            "entries": [
+              "Dexterity Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the icon. Failure: 7 (2d6) Fire damage."
+            ]
+          }
+        ],
+        "environment": [
+          "urban"
+        ],
+        "traitTags": [
+          "Magic Resistance"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "CS",
+          "I"
+        ],
+        "damageTags": [
+          "B",
+          "F"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Fiendish Icon\n\nSmall construct, Lawful Evil\n\nAC: 13\n\nHP: 22 (5d6 + 5)\n\nSpeed: walk 30 ft.\n\nSTR: 15 | DEX: 12 | CON: 13 | INT: 6 | WIS: 11 | CHA: 6\n\nSkills: stealth +5\n\nDamage Immunities: fire; poison\n\nCondition Immunities: charmed; deafened; exhaustion; frightened; paralyzed; petrified; poisoned\n\nSenses: Darkvision 60\n\nPassive Perception: 10\n\nLanguages: understands Common and Infernal but can't speak\n\nChallenge: 1\n\nTraits\n\nMagic Resistance\nThe icon has Advantage on saving throws against spells and other magical effects.\n\nActions\n\nMultiattack\nThe icon makes two Slam attacks and uses Fiery Eruption.\n\nSlam\nMelee Attack Roll: +4, reach 5 ft. Hit: 4 (1d4 + 2) Bludgeoning damage.\n\nFiery Eruption\nDexterity Saving Throw: DC 11, each creature in a 5-foot Emanation originating from the icon. Failure: 7 (2d6) Fire damage.\n\nBackground\n\nEffigy Animated by Hellish Magic\n\nFiendish icons are grotesque, sapient statues depicting fearsome fiends. These creatures gain life as a result of sinister rituals. Fiendish icons can explode with hellfire to roast their foes, and they often pretend to be ordinary statues until they leap up to ambush invaders.\n\nRoll on or choose a result from the Fiendish Icon Appearances table to inspire what a particular fiendish icon resembles.\n\n1d6 | The Fiendish Icon Depicts...\n1 | A muscular, fiendish figure holding a lit candelabra.\n2 | A rotund imp licking a serrated knife.\n3 | A squat, robed figure with a forked tail poking from beneath its garments.\n4 | A cherub with sharp fangs and a hand outstretched in welcome.\n5 | Six crows perched atop each other in a roughly humanoid shape.\n6 | A horned fiend that bears an uncanny resemblance to one of the characters.\n\nThe only thing uglier than these wretched statues are my siblings and I when the servants forget to secure our blackout curtains.\n— Astarion on Fiendish Icons",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Emanation [Area of Effect]",
+          "source": "XPHB",
+          "displayText": "Emanation"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 2",
+          "displayText": "1d4 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "harvester-devil-abh",
+      "name": "Harvester Devil",
+      "source": "abh",
+      "sourceCode": "ABH",
+      "schemaVersion": "2.0.0",
+      "page": 15,
+      "hp": {
+        "average": 65,
+        "formula": "10d8 + 20",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 14,
+          "from": [],
+          "condition": null,
+          "text": "14"
+        }
+      ],
+      "acText": "14",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 12,
+        "dex": 17,
+        "con": 14,
+        "int": 14,
+        "wis": 13,
+        "cha": 19
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "fiend",
+      "typeText": "fiend (devil)",
+      "typeDetails": {
+        "type": "fiend",
+        "tags": [
+          "devil"
+        ]
+      },
+      "cr": "3",
+      "crDetails": "3",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 120 ft. (unimpeded by magical Darkness)"
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Infernal; telepathy 120 ft."
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "perception": "+3",
+        "persuasion": "+8",
+        "stealth": "+5"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+4",
+        "wis": "+3"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Devil of Guile and Temptation\n\nWith a name that hints at their skill at gathering souls for the Nine Hells, harvester devils are smooth-talking creatures that resemble tieflings. Also known as falxugons among the ranks of the Nine Hells, harvester devils have short horns and expressive tails. Most harvester devils dress in flattering finery. They promise wealth or influence to corruptible mortals, often securing a deal with a contract they produce in a flash of brimstone. This contract binds the mortal signatory's soul to the Nine Hells.\n\nHarvester devils' contracts are lengthy and convoluted, but these devils are quick to make deals and might leave loopholes that can save a signatory's soul. Roll on or choose a result from the Contract Loopholes table to inspire a loophole an astute reader might discover.\n\n1d6 | The Contract Is Void If the Signatory...\n1 | Delivers ninety nine other souls to Mephistopheles.\n2 | Stands under the light of a full moon and a half-moon simultaneously.\n3 | Renounces the contract while in the Abyss.\n4 | Is under the protection of another fiend.\n5 | Has an identical twin or clone.\n6 | Tricks the devil into signing any other contract.\n\nUnfortunately, finding these dandyish devils' contractual loopholes is not nearly as much fun as I had hoped.\n— Astarion on Harvester Devils",
+      "fluffEntries": [
+        "Devil of Guile and Temptation",
+        "With a name that hints at their skill at gathering souls for the Nine Hells, harvester devils are smooth-talking creatures that resemble tieflings. Also known as falxugons among the ranks of the Nine Hells, harvester devils have short horns and expressive tails. Most harvester devils dress in flattering finery. They promise wealth or influence to corruptible mortals, often securing a deal with a contract they produce in a flash of brimstone. This contract binds the mortal signatory's soul to the Nine Hells.",
+        "Harvester devils' contracts are lengthy and convoluted, but these devils are quick to make deals and might leave loopholes that can save a signatory's soul. Roll on or choose a result from the Contract Loopholes table to inspire a loophole an astute reader might discover.",
+        {
+          "type": "table",
+          "colLabels": [
+            "1d6",
+            "The Contract Is Void If the Signatory..."
+          ],
+          "colStyles": [
+            "col-2 text-center",
+            "col-10"
+          ],
+          "rows": [
+            [
+              "1",
+              "Delivers ninety nine other souls to Mephistopheles."
+            ],
+            [
+              "2",
+              "Stands under the light of a full moon and a half-moon simultaneously."
+            ],
+            [
+              "3",
+              "Renounces the contract while in the Abyss."
+            ],
+            [
+              "4",
+              "Is under the protection of another fiend."
+            ],
+            [
+              "5",
+              "Has an identical twin or clone."
+            ],
+            [
+              "6",
+              "Tricks the devil into signing any other contract."
+            ]
+          ]
+        },
+        {
+          "type": "quote",
+          "entries": [
+            "Unfortunately, finding these dandyish devils' contractual loopholes is not nearly as much fun as I had hoped."
+          ],
+          "by": "Astarion on Harvester Devils"
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ABH/Harvester Devil.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/ABH/Harvester Devil.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/ABH/Harvester Devil.webp"
+          },
+          "width": 850,
+          "height": 1093
+        }
+      ],
+      "environment": [
+        "planar, nine hells"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Diabolic Ward",
+          "entries": [
+            "Attack rolls against the devil have Disadvantage. If the devil makes an attack roll, this trait is suppressed until the start of its next turn."
+          ],
+          "entryBlocks": [
+            "Attack rolls against the devil have Disadvantage. If the devil makes an attack roll, this trait is suppressed until the start of its next turn."
+          ]
+        },
+        {
+          "name": "Diabolical Restoration",
+          "entries": [
+            "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+          ],
+          "entryBlocks": [
+            "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The devil has Advantage on saving throws against spells and other magical effects."
+          ],
+          "entryBlocks": [
+            "The devil has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The devil makes two attacks, using Infernal Blade or Confounding Ray in any combination."
+          ],
+          "entryBlocks": [
+            "The devil makes two attacks, using Infernal Blade or Confounding Ray in any combination."
+          ]
+        },
+        {
+          "name": "Infernal Blade",
+          "entries": [
+            "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Slashing damage and 7 (2d6) Fire damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Slashing damage and 7 (2d6) Fire damage."
+          ]
+        },
+        {
+          "name": "Confounding Ray",
+          "entries": [
+            "Ranged Attack Roll: +5, range 120 ft. Hit: 13 (2d12) Psychic damage. If the target is a creature, it can't make Opportunity Attacks until the start of the devil's next turn."
+          ],
+          "entryBlocks": [
+            "Ranged Attack Roll: +5, range 120 ft. Hit: 13 (2d12) Psychic damage. If the target is a creature, it can't make Opportunity Attacks until the start of the devil's next turn."
+          ]
+        },
+        {
+          "name": "Compelling Contract (1/Day)",
+          "entries": [
+            "Charisma Saving Throw: DC 14, one creature within 30 feet of the devil. Failure: The target has the Charmed condition. While it is Charmed, it has the Stunned condition, except the target can speak. If the target agrees to the devil's contract, the effect ends. Otherwise, the target repeats the save whenever it takes damage and at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+          ],
+          "entryBlocks": [
+            "Charisma Saving Throw: DC 14, one creature within 30 feet of the devil. Failure: The target has the Charmed condition. While it is Charmed, it has the Stunned condition, except the target can speak. If the target agrees to the devil's contract, the effect ends. Otherwise, the target repeats the save whenever it takes damage and at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "cold"
+        ],
+        "immune": [
+          "fire",
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "poisoned"
+        ]
+      },
+      "resist": [
+        "cold"
+      ],
+      "immune": [
+        "fire; poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Harvester Devil",
+        "source": "ABH",
+        "page": 15,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "fiend",
+          "tags": [
+            "devil"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          14
+        ],
+        "hp": {
+          "average": 65,
+          "formula": "10d8 + 20"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 12,
+        "dex": 17,
+        "con": 14,
+        "int": 14,
+        "wis": 13,
+        "cha": 19,
+        "save": {
+          "con": "+4",
+          "wis": "+3"
+        },
+        "skill": {
+          "perception": "+3",
+          "persuasion": "+8",
+          "stealth": "+5"
+        },
+        "senses": [
+          "Darkvision 120 ft. (unimpeded by magical Darkness)"
+        ],
+        "passive": 13,
+        "resist": [
+          "cold"
+        ],
+        "immune": [
+          "fire",
+          "poison"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "poisoned"
+        ],
+        "languages": [
+          "Common",
+          "Infernal; telepathy 120 ft."
+        ],
+        "cr": "3",
+        "trait": [
+          {
+            "name": "Diabolic Ward",
+            "entries": [
+              "Attack rolls against the devil have Disadvantage. If the devil makes an attack roll, this trait is suppressed until the start of its next turn."
+            ]
+          },
+          {
+            "name": "Diabolical Restoration",
+            "entries": [
+              "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+            ]
+          },
+          {
+            "name": "Magic Resistance",
+            "entries": [
+              "The devil has Advantage on saving throws against spells and other magical effects."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The devil makes two attacks, using Infernal Blade or Confounding Ray in any combination."
+            ]
+          },
+          {
+            "name": "Infernal Blade",
+            "entries": [
+              "Melee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Slashing damage and 7 (2d6) Fire damage."
+            ]
+          },
+          {
+            "name": "Confounding Ray",
+            "entries": [
+              "Ranged Attack Roll: +5, range 120 ft. Hit: 13 (2d12) Psychic damage. If the target is a creature, it can't make Opportunity Attacks until the start of the devil's next turn."
+            ]
+          },
+          {
+            "name": "Compelling Contract (1/Day)",
+            "entries": [
+              "Charisma Saving Throw: DC 14, one creature within 30 feet of the devil. Failure: The target has the Charmed condition. While it is Charmed, it has the Stunned condition, except the target can speak. If the target agrees to the devil's contract, the effect ends. Otherwise, the target repeats the save whenever it takes damage and at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, nine hells"
+        ],
+        "traitTags": [
+          "Devil's Sight",
+          "Magic Resistance"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "I",
+          "TP"
+        ],
+        "damageTags": [
+          "F",
+          "S",
+          "Y"
+        ],
+        "miscTags": [
+          "MA",
+          "RA"
+        ],
+        "conditionInflict": [
+          "charmed",
+          "stunned"
+        ],
+        "savingThrowForced": [
+          "charisma"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Harvester Devil\n\nMedium fiend (devil), Lawful Evil\n\nAC: 14\n\nHP: 65 (10d8 + 20)\n\nSpeed: walk 30 ft.\n\nSTR: 12 | DEX: 17 | CON: 14 | INT: 14 | WIS: 13 | CHA: 19\n\nSaving Throws: con +4, wis +3\n\nSkills: perception +3, persuasion +8, stealth +5\n\nDamage Resistances: cold\n\nDamage Immunities: fire; poison\n\nCondition Immunities: charmed; poisoned\n\nSenses: Darkvision 120 ft. (unimpeded by magical Darkness)\n\nPassive Perception: 13\n\nLanguages: Common, Infernal; telepathy 120 ft.\n\nChallenge: 3\n\nTraits\n\nDiabolic Ward\nAttack rolls against the devil have Disadvantage. If the devil makes an attack roll, this trait is suppressed until the start of its next turn.\n\nDiabolical Restoration\nIf the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells.\n\nMagic Resistance\nThe devil has Advantage on saving throws against spells and other magical effects.\n\nActions\n\nMultiattack\nThe devil makes two attacks, using Infernal Blade or Confounding Ray in any combination.\n\nInfernal Blade\nMelee Attack Roll: +5, reach 5 ft. Hit: 6 (1d6 + 3) Slashing damage and 7 (2d6) Fire damage.\n\nConfounding Ray\nRanged Attack Roll: +5, range 120 ft. Hit: 13 (2d12) Psychic damage. If the target is a creature, it can't make Opportunity Attacks until the start of the devil's next turn.\n\nCompelling Contract (1/Day)\nCharisma Saving Throw: DC 14, one creature within 30 feet of the devil. Failure: The target has the Charmed condition. While it is Charmed, it has the Stunned condition, except the target can speak. If the target agrees to the devil's contract, the effect ends. Otherwise, the target repeats the save whenever it takes damage and at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically.\n\nBackground\n\nDevil of Guile and Temptation\n\nWith a name that hints at their skill at gathering souls for the Nine Hells, harvester devils are smooth-talking creatures that resemble tieflings. Also known as falxugons among the ranks of the Nine Hells, harvester devils have short horns and expressive tails. Most harvester devils dress in flattering finery. They promise wealth or influence to corruptible mortals, often securing a deal with a contract they produce in a flash of brimstone. This contract binds the mortal signatory's soul to the Nine Hells.\n\nHarvester devils' contracts are lengthy and convoluted, but these devils are quick to make deals and might leave loopholes that can save a signatory's soul. Roll on or choose a result from the Contract Loopholes table to inspire a loophole an astute reader might discover.\n\n1d6 | The Contract Is Void If the Signatory...\n1 | Delivers ninety nine other souls to Mephistopheles.\n2 | Stands under the light of a full moon and a half-moon simultaneously.\n3 | Renounces the contract while in the Abyss.\n4 | Is under the protection of another fiend.\n5 | Has an identical twin or clone.\n6 | Tricks the devil into signing any other contract.\n\nUnfortunately, finding these dandyish devils' contractual loopholes is not nearly as much fun as I had hoped.\n— Astarion on Harvester Devils",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "condition",
+          "name": "Charmed",
+          "source": "XPHB",
+          "displayText": "Charmed"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Darkness",
+          "source": "XPHB",
+          "displayText": "Darkness"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Disadvantage",
+          "source": "XPHB",
+          "displayText": "Disadvantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Hit Points",
+          "source": "XPHB",
+          "displayText": "Hit Points"
+        },
+        {
+          "kind": "condition",
+          "name": "Stunned",
+          "source": "XPHB",
+          "displayText": "Stunned"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d6 + 3",
+          "displayText": "1d6 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d12",
+          "displayText": "2d12",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "speaker-devil-abh",
+      "name": "Speaker Devil",
+      "source": "abh",
+      "sourceCode": "ABH",
+      "schemaVersion": "2.0.0",
+      "page": 17,
+      "hp": {
+        "average": 189,
+        "formula": "18d10 + 90",
+        "special": null
+      },
+      "ac": {
+        "value": 17,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 17,
+          "from": [],
+          "condition": null,
+          "text": "17"
+        }
+      ],
+      "acText": "17",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": 30,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 30 ft.",
+        "options": {
+          "walk": 30,
+          "fly": 30
+        }
+      },
+      "abilityScores": {
+        "str": 21,
+        "dex": 19,
+        "con": 20,
+        "int": 22,
+        "wis": 18,
+        "cha": 17
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "fiend",
+      "typeText": "fiend (devil)",
+      "typeDetails": {
+        "type": "fiend",
+        "tags": [
+          "devil"
+        ]
+      },
+      "cr": "12",
+      "crDetails": "12",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 18,
+      "passiveText": "18",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Infernal; telepathy 120 ft."
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+10",
+        "history": "+10",
+        "perception": "+8"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+9",
+        "int": "+10",
+        "wis": "+8",
+        "cha": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The devil casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 18):"
+          ],
+          "will": [
+            "Detect Magic",
+            "Detect Thoughts"
+          ],
+          "daily": {
+            "2e": [
+              "Dimension Door",
+              "Modify Memory"
+            ]
+          },
+          "ability": "int",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nThe devil casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 18):\n\nAt will: Detect Magic, Detect Thoughts\n\n2/day each: Dimension Door, Modify Memory",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Devil of Spoken Compulsion\n\nSpeaker devils are hulking, four-armed devils who discover the secrets of creatures they then compel to perform wicked deeds. Despite their large tongues, speaker devils speak with clear and pleasing voices. Among the ranks of the Nine Hells, they are known as logokrons.\n\nMany speaker devils are loyal to the archdevil Mephistopheles. These devils record the secrets they uncover in Mephistar, Mephistopheles's vast library in Cania. While greedy to uncover other creatures' secrets, speaker devils diligently redact any evidence of their own secrets, lest such knowledge be used against them.\n\nI know what you're thinking, and it's simply a terrible idea. Yes, yes, I know. That enormous tongue! And four arms! Oh, the possibilities! But trust me when I say it'll only end in tears.\n— Astarion on Speaker Devils",
+      "fluffEntries": [
+        "Devil of Spoken Compulsion",
+        "Speaker devils are hulking, four-armed devils who discover the secrets of creatures they then compel to perform wicked deeds. Despite their large tongues, speaker devils speak with clear and pleasing voices. Among the ranks of the Nine Hells, they are known as logokrons.",
+        "Many speaker devils are loyal to the archdevil Mephistopheles. These devils record the secrets they uncover in Mephistar, Mephistopheles's vast library in Cania. While greedy to uncover other creatures' secrets, speaker devils diligently redact any evidence of their own secrets, lest such knowledge be used against them.",
+        {
+          "type": "quote",
+          "entries": [
+            "I know what you're thinking, and it's simply a terrible idea. Yes, yes, I know. That enormous tongue! And four arms! Oh, the possibilities! But trust me when I say it'll only end in tears."
+          ],
+          "by": "Astarion on Speaker Devils"
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ABH/Speaker Devil.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/ABH/Speaker Devil.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/ABH/Speaker Devil.webp"
+          },
+          "width": 850,
+          "height": 1105
+        }
+      ],
+      "environment": [
+        "planar, nine hells"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Diabolical Restoration",
+          "entries": [
+            "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+          ],
+          "entryBlocks": [
+            "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The devil has Advantage on saving throws against spells and other magical effects."
+          ],
+          "entryBlocks": [
+            "The devil has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The devil makes two Thundering Halberd attacks."
+          ],
+          "entryBlocks": [
+            "The devil makes two Thundering Halberd attacks."
+          ]
+        },
+        {
+          "name": "Thundering Halberd",
+          "entries": [
+            "Melee Attack Roll: +9, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage plus 14 (4d6) Thunder damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +9, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage plus 14 (4d6) Thunder damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Utterance of Pain",
+          "entries": [
+            "Wisdom Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: The target has the Stunned condition until the end of the devil's next turn."
+          ],
+          "entryBlocks": [
+            "Wisdom Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: The target has the Stunned condition until the end of the devil's next turn."
+          ]
+        },
+        {
+          "name": "Utterance of Unmaking",
+          "entries": [
+            "Constitution Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: 22 (4d10) Force damage. Success: Half damage."
+          ],
+          "entryBlocks": [
+            "Constitution Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: 22 (4d10) Force damage. Success: Half damage."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "cold"
+        ],
+        "immune": [
+          "fire",
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [
+        "cold"
+      ],
+      "immune": [
+        "fire; poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Speaker Devil",
+        "source": "ABH",
+        "page": 17,
+        "size": [
+          "L"
+        ],
+        "type": {
+          "type": "fiend",
+          "tags": [
+            "devil"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          17
+        ],
+        "hp": {
+          "average": 189,
+          "formula": "18d10 + 90"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 30
+        },
+        "str": 21,
+        "dex": 19,
+        "con": 20,
+        "int": 22,
+        "wis": 18,
+        "cha": 17,
+        "save": {
+          "con": "+9",
+          "int": "+10",
+          "wis": "+8",
+          "cha": "+7"
+        },
+        "skill": {
+          "arcana": "+10",
+          "history": "+10",
+          "perception": "+8"
+        },
+        "senses": [
+          "Darkvision 120 ft."
+        ],
+        "passive": 18,
+        "resist": [
+          "cold"
+        ],
+        "immune": [
+          "fire",
+          "poison"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "languages": [
+          "Infernal; telepathy 120 ft."
+        ],
+        "cr": "12",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The devil casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 18):"
+            ],
+            "will": [
+              "Detect Magic",
+              "Detect Thoughts"
+            ],
+            "daily": {
+              "2e": [
+                "Dimension Door",
+                "Modify Memory"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Diabolical Restoration",
+            "entries": [
+              "If the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells."
+            ]
+          },
+          {
+            "name": "Magic Resistance",
+            "entries": [
+              "The devil has Advantage on saving throws against spells and other magical effects."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The devil makes two Thundering Halberd attacks."
+            ]
+          },
+          {
+            "name": "Thundering Halberd",
+            "entries": [
+              "Melee Attack Roll: +9, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage plus 14 (4d6) Thunder damage."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Utterance of Pain",
+            "entries": [
+              "Wisdom Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: The target has the Stunned condition until the end of the devil's next turn."
+            ]
+          },
+          {
+            "name": "Utterance of Unmaking",
+            "entries": [
+              "Constitution Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: 22 (4d10) Force damage. Success: Half damage."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, nine hells"
+        ],
+        "traitTags": [
+          "Magic Resistance"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "I",
+          "TP"
+        ],
+        "damageTags": [
+          "O",
+          "S",
+          "T"
+        ],
+        "damageTagsSpell": [
+          "O"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "MA",
+          "MLW",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "stunned"
+        ],
+        "conditionInflictSpell": [
+          "charmed",
+          "incapacitated"
+        ],
+        "savingThrowForced": [
+          "constitution",
+          "wisdom"
+        ],
+        "savingThrowForcedSpell": [
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Speaker Devil\n\nLarge fiend (devil), Lawful Evil\n\nAC: 17\n\nHP: 189 (18d10 + 90)\n\nSpeed: walk 30 ft., fly 30 ft.\n\nSTR: 21 | DEX: 19 | CON: 20 | INT: 22 | WIS: 18 | CHA: 17\n\nSaving Throws: con +9, int +10, wis +8, cha +7\n\nSkills: arcana +10, history +10, perception +8\n\nDamage Resistances: cold\n\nDamage Immunities: fire; poison\n\nCondition Immunities: poisoned\n\nSenses: Darkvision 120 ft.\n\nPassive Perception: 18\n\nLanguages: Infernal; telepathy 120 ft.\n\nChallenge: 12\n\nSpellcasting\n\nSpellcasting\n\nThe devil casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 18):\n\nAt will: Detect Magic, Detect Thoughts\n\n2/day each: Dimension Door, Modify Memory\n\nTraits\n\nDiabolical Restoration\nIf the devil dies outside the Nine Hells, its body disappears in sulfurous smoke, and it gains a new body instantly, reviving with all its Hit Points somewhere in the Nine Hells.\n\nMagic Resistance\nThe devil has Advantage on saving throws against spells and other magical effects.\n\nActions\n\nMultiattack\nThe devil makes two Thundering Halberd attacks.\n\nThundering Halberd\nMelee Attack Roll: +9, reach 10 ft. Hit: 16 (2d10 + 5) Slashing damage plus 14 (4d6) Thunder damage.\n\nBonus Actions\n\nUtterance of Pain\nWisdom Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: The target has the Stunned condition until the end of the devil's next turn.\n\nUtterance of Unmaking\nConstitution Saving Throw: DC 18, each creature in a 20-foot Emanation originating from the devil. Failure: 22 (4d10) Force damage. Success: Half damage.\n\nBackground\n\nDevil of Spoken Compulsion\n\nSpeaker devils are hulking, four-armed devils who discover the secrets of creatures they then compel to perform wicked deeds. Despite their large tongues, speaker devils speak with clear and pleasing voices. Among the ranks of the Nine Hells, they are known as logokrons.\n\nMany speaker devils are loyal to the archdevil Mephistopheles. These devils record the secrets they uncover in Mephistar, Mephistopheles's vast library in Cania. While greedy to uncover other creatures' secrets, speaker devils diligently redact any evidence of their own secrets, lest such knowledge be used against them.\n\nI know what you're thinking, and it's simply a terrible idea. Yes, yes, I know. That enormous tongue! And four arms! Oh, the possibilities! But trust me when I say it'll only end in tears.\n— Astarion on Speaker Devils",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Detect Magic",
+          "source": "XPHB",
+          "displayText": "Detect Magic",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Detect Thoughts",
+          "source": "XPHB",
+          "displayText": "Detect Thoughts",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Dimension Door",
+          "source": "XPHB",
+          "displayText": "Dimension Door",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Modify Memory",
+          "source": "XPHB",
+          "displayText": "Modify Memory",
+          "id": null,
+          "resolved": false
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Emanation [Area of Effect]",
+          "source": "XPHB",
+          "displayText": "Emanation"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Hit Points",
+          "source": "XPHB",
+          "displayText": "Hit Points"
+        },
+        {
+          "kind": "condition",
+          "name": "Stunned",
+          "source": "XPHB",
+          "displayText": "Stunned"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d10 + 5",
+          "displayText": "2d10 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d6",
+          "displayText": "4d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d10",
+          "displayText": "4d10",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "vampire-infernalist-abh",
+      "name": "Vampire Infernalist",
+      "source": "abh",
+      "sourceCode": "ABH",
+      "schemaVersion": "2.0.0",
+      "page": 18,
+      "hp": {
+        "average": 172,
+        "formula": "23d8 + 69",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 16,
+          "from": [],
+          "condition": null,
+          "text": "16"
+        }
+      ],
+      "acText": "16",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": 40,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft., fly 40 ft.",
+        "options": {
+          "walk": 40,
+          "fly": 40
+        }
+      },
+      "abilityScores": {
+        "str": 19,
+        "dex": 16,
+        "con": 17,
+        "int": 20,
+        "wis": 16,
+        "cha": 18
+      },
+      "size": [
+        "S",
+        "M"
+      ],
+      "sizeText": "Small or Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead (wizard)",
+      "typeDetails": {
+        "type": "undead",
+        "tags": [
+          "wizard"
+        ]
+      },
+      "cr": "14",
+      "crDetails": {
+        "cr": "14",
+        "xpLair": 13000
+      },
+      "proficiencyBonus": 5,
+      "proficiencyNote": "",
+      "passive": 18,
+      "passiveText": "18",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 120 ft. (unimpeded by magical Darkness)"
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Infernal"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+10",
+        "perception": "+8",
+        "religion": "+10",
+        "stealth": "+8"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+8",
+        "int": "+10"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The vampire casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):"
+          ],
+          "will": [
+            "Detect Magic",
+            "Detect Thoughts",
+            "Dispel Magic",
+            "Fireball (level 4 version)",
+            "Mage Hand",
+            "Prestidigitation"
+          ],
+          "daily": {
+            "1": [
+              "Wall of Fire"
+            ],
+            "2": [
+              "Scrying"
+            ]
+          },
+          "ability": "int",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nThe vampire casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):\n\nAt will: Detect Magic, Detect Thoughts, Dispel Magic, Fireball (level 4 version), Mage Hand, Prestidigitation\n\n1/day: Wall of Fire\n\n2/day: Scrying",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Vampire Arcanist of the Nine Hells\n\nWhile mortal wizards tend to hesitate before bartering their souls to devils for magical power, vampire wizards often believe their immortality will exempt them from any infernal claim to their souls. The archdevil Mephistopheles happily exploits such hubris and proves that even undead aren't immune to the laws of the Nine Hells.\n\nThe greatest hell-bound vampires are masters of hellfire called infernalists, who prey on mages. Vampire infernalists are usually too arrogant to work together; even a large city isn't likely to harbor more than one vampire infernalist. Vampire infernalists are dormant during the day, retreating to resting places hidden from the sun's searing rays before emerging at night to commit unsavory deeds.\n\nWhat?! A vampire who's sold their soul to Mephistopheles for even more power? Wound not my unbeating heart. Tell me it's not true! Oh, wait. Of course it is.\n— Astarion on Vampire Infernalists\n\nVampire Infernalist Lairs\nVampire infernalists lurk in gloomy libraries or ritual chambers, far from the sun's light.",
+      "fluffEntries": [
+        "Vampire Arcanist of the Nine Hells",
+        "While mortal wizards tend to hesitate before bartering their souls to devils for magical power, vampire wizards often believe their immortality will exempt them from any infernal claim to their souls. The archdevil Mephistopheles happily exploits such hubris and proves that even undead aren't immune to the laws of the Nine Hells.",
+        "The greatest hell-bound vampires are masters of hellfire called infernalists, who prey on mages. Vampire infernalists are usually too arrogant to work together; even a large city isn't likely to harbor more than one vampire infernalist. Vampire infernalists are dormant during the day, retreating to resting places hidden from the sun's searing rays before emerging at night to commit unsavory deeds.",
+        {
+          "type": "quote",
+          "entries": [
+            "What?! A vampire who's sold their soul to Mephistopheles for even more power? Wound not my unbeating heart. Tell me it's not true! Oh, wait. Of course it is."
+          ],
+          "by": "Astarion on Vampire Infernalists"
+        },
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Vampire Infernalist Lairs",
+              "entries": [
+                "Vampire infernalists lurk in gloomy libraries or ritual chambers, far from the sun's light."
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ABH/Vampire Infernalist.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/ABH/Vampire Infernalist.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/ABH/Vampire Infernalist.webp"
+          },
+          "width": 1700,
+          "height": 1090
+        }
+      ],
+      "environment": [
+        "planar, nine hells",
+        "underdark",
+        "urban"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 3,
+      "legendaryActionsLair": 4,
+      "legendaryGroup": {
+        "name": "Vampire Infernalist",
+        "source": "ABH",
+        "regionalEffects": [
+          "The region containing an infernalist's lair is warped by its presence, creating the following effects, all of which happen at the vampire's discretion:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Diabolic Beasts",
+                "entries": [
+                  "Animals in the vampire's domain serve the vampire's will. From dusk until dawn, Medium or smaller Beasts have the Charmed condition while within 1 mile of the lair."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Drained Essence",
+                "entries": [
+                  "Grasping shadows within 1 mile of the lair sap the body and mind. Creatures (excluding the vampire and its allies) that finish a Short or Long Rest while within 1 mile of the lair make a DC 15 Wisdom saving throw. On a failed save, a creature can't spend Hit Point Dice at the end of the rest and doesn't regain Hit Points, Hit Point Dice, or spell slots at the end of the rest."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Tenacious Lore",
+                "entries": [
+                  "Within 1 mile of the lair, flame doesn't burn written material."
+                ]
+              }
+            ]
+          },
+          "If the infernalist dies or moves its lair elsewhere, these effects end immediately."
+        ]
+      },
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+          "entries": [
+            "If the vampire fails a saving throw, it can choose to succeed instead."
+          ],
+          "entryBlocks": [
+            "If the vampire fails a saving throw, it can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Misty Escape",
+          "entries": [
+            "If the vampire drops to 0 Hit Points outside its resting place, the vampire uses Shape-Shift to become mist (no action required). If it can't use Shape-Shift, it is destroyed.\n\nWhile it has 0 Hit Points in mist form, it can't return to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it returns to its vampire form and has the Paralyzed condition until it regains any Hit Points, and it regains 1 Hit Point after spending 1 hour there."
+          ],
+          "entryBlocks": [
+            "If the vampire drops to 0 Hit Points outside its resting place, the vampire uses Shape-Shift to become mist (no action required). If it can't use Shape-Shift, it is destroyed.",
+            "While it has 0 Hit Points in mist form, it can't return to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it returns to its vampire form and has the Paralyzed condition until it regains any Hit Points, and it regains 1 Hit Point after spending 1 hour there."
+          ]
+        },
+        {
+          "name": "Vampire Weakness",
+          "entries": [
+            "The vampire has these weaknesses:\n\n• Forbiddance\nThe vampire can't enter a residence without an invitation from an occupant.\n• Running Water\nThe vampire takes 20 Acid damage if it ends its turn in running water.\n• Stake to the Heart\nIf a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition in its resting place, the vampire has the Paralyzed condition until the weapon is removed.\n• Sunlight\nThe vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+          ],
+          "entryBlocks": [
+            "The vampire has these weaknesses:",
+            {
+              "type": "list",
+              "style": "list-hang-subtrait",
+              "items": [
+                {
+                  "type": "itemSub",
+                  "name": "Forbiddance",
+                  "entries": [
+                    "The vampire can't enter a residence without an invitation from an occupant."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Running Water",
+                  "entries": [
+                    "The vampire takes 20 Acid damage if it ends its turn in running water."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Stake to the Heart",
+                  "entries": [
+                    "If a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition in its resting place, the vampire has the Paralyzed condition until the weapon is removed."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Sunlight",
+                  "entries": [
+                    "The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack (Vampire Form Only)",
+          "entries": [
+            "The vampire makes two Hellfire Claw attacks and uses Bite."
+          ],
+          "entryBlocks": [
+            "The vampire makes two Hellfire Claw attacks and uses Bite."
+          ]
+        },
+        {
+          "name": "Hellfire Claw (Vampire Form Only)",
+          "entries": [
+            "Melee Attack Roll: +9, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage plus 10 (3d6) Fire damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 17) from one of two claws."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +9, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage plus 10 (3d6) Fire damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 17) from one of two claws."
+          ]
+        },
+        {
+          "name": "Bite (Imp or Vampire Form Only)",
+          "entries": [
+            "Constitution Saving Throw: DC 18, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 6 (1d4 + 4) Piercing damage plus 16 (3d10) Necrotic damage and the creature loses its highest-level available spell slot (if any). The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount. A Humanoid reduced to 0 Hit Points by this damage and then buried rises the following sunset as a Vampire Spawn under the vampire's control."
+          ],
+          "entryBlocks": [
+            "Constitution Saving Throw: DC 18, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 6 (1d4 + 4) Piercing damage plus 16 (3d10) Necrotic damage and the creature loses its highest-level available spell slot (if any). The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount. A Humanoid reduced to 0 Hit Points by this damage and then buried rises the following sunset as a Vampire Spawn under the vampire's control."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Shape-Shift",
+          "entries": [
+            "If the vampire isn't in sunlight or running water, it shape-shifts into a Tiny imp (Speed 20 ft., Fly Speed 40 ft.), or a Medium cloud of mist (Speed 5 ft., Fly Speed 20 ft. [hover]), or it returns to its vampire form. Anything it is wearing transforms with it.\n\nWhile in imp form, the vampire's game statistics, other than its size and Speed, are unchanged.\n\nWhile in mist form, the vampire can't take any actions, speak, or manipulate objects. It is weightless and can enter an enemy's space and stop there. If air can pass through a space, the mist can do so, but it can't pass through liquid. It has Resistance to all damage, except the damage it takes from sunlight."
+          ],
+          "entryBlocks": [
+            "If the vampire isn't in sunlight or running water, it shape-shifts into a Tiny imp (Speed 20 ft., Fly Speed 40 ft.), or a Medium cloud of mist (Speed 5 ft., Fly Speed 20 ft. [hover]), or it returns to its vampire form. Anything it is wearing transforms with it.",
+            "While in imp form, the vampire's game statistics, other than its size and Speed, are unchanged.",
+            "While in mist form, the vampire can't take any actions, speak, or manipulate objects. It is weightless and can enter an enemy's space and stop there. If air can pass through a space, the mist can do so, but it can't pass through liquid. It has Resistance to all damage, except the damage it takes from sunlight."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [
+        {
+          "name": "Hellfire Strike",
+          "entries": [
+            "The vampire moves up to half its Speed, and it makes one Hellfire Claw attack."
+          ],
+          "entryBlocks": [
+            "The vampire moves up to half its Speed, and it makes one Hellfire Claw attack."
+          ]
+        },
+        {
+          "name": "Infernal Majesty",
+          "entries": [
+            "Charisma Saving Throw: DC 17, each creature in a 20-foot Emanation originating from the vampire. Failure: 9 (2d8) Psychic damage, and the target has the Frightened condition until the start of its next turn. Success: Half damage only. Failure or Success: The vampire can't take this action again until the start of its next turn."
+          ],
+          "entryBlocks": [
+            "Charisma Saving Throw: DC 17, each creature in a 20-foot Emanation originating from the vampire. Failure: 9 (2d8) Psychic damage, and the target has the Frightened condition until the start of its next turn. Success: Half damage only. Failure or Success: The vampire can't take this action again until the start of its next turn."
+          ]
+        },
+        {
+          "name": "Teleport",
+          "entries": [
+            "The vampire teleports up to 30 feet to an unoccupied space it can see."
+          ],
+          "entryBlocks": [
+            "The vampire teleports up to 30 feet to an unoccupied space it can see."
+          ]
+        }
+      ],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "fire",
+          "necrotic",
+          "poison"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": [
+          "poisoned"
+        ]
+      },
+      "resist": [
+        "fire; necrotic; poison"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "poisoned"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [
+        "The region containing an infernalist's lair is warped by its presence, creating the following effects, all of which happen at the vampire's discretion:",
+        {
+          "type": "list",
+          "style": "list-hang-notitle",
+          "items": [
+            {
+              "type": "item",
+              "name": "Diabolic Beasts",
+              "entries": [
+                "Animals in the vampire's domain serve the vampire's will. From dusk until dawn, Medium or smaller Beasts have the Charmed condition while within 1 mile of the lair."
+              ]
+            },
+            {
+              "type": "item",
+              "name": "Drained Essence",
+              "entries": [
+                "Grasping shadows within 1 mile of the lair sap the body and mind. Creatures (excluding the vampire and its allies) that finish a Short or Long Rest while within 1 mile of the lair make a DC 15 Wisdom saving throw. On a failed save, a creature can't spend Hit Point Dice at the end of the rest and doesn't regain Hit Points, Hit Point Dice, or spell slots at the end of the rest."
+              ]
+            },
+            {
+              "type": "item",
+              "name": "Tenacious Lore",
+              "entries": [
+                "Within 1 mile of the lair, flame doesn't burn written material."
+              ]
+            }
+          ]
+        },
+        "If the infernalist dies or moves its lair elsewhere, these effects end immediately."
+      ],
+      "regionalEffectsText": "The region containing an infernalist's lair is warped by its presence, creating the following effects, all of which happen at the vampire's discretion:\n\n• Diabolic Beasts\nAnimals in the vampire's domain serve the vampire's will. From dusk until dawn, Medium or smaller Beasts have the Charmed condition while within 1 mile of the lair.\n• Drained Essence\nGrasping shadows within 1 mile of the lair sap the body and mind. Creatures (excluding the vampire and its allies) that finish a Short or Long Rest while within 1 mile of the lair make a DC 15 Wisdom saving throw. On a failed save, a creature can't spend Hit Point Dice at the end of the rest and doesn't regain Hit Points, Hit Point Dice, or spell slots at the end of the rest.\n• Tenacious Lore\nWithin 1 mile of the lair, flame doesn't burn written material.\n\nIf the infernalist dies or moves its lair elsewhere, these effects end immediately.",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Vampire Infernalist",
+        "source": "ABH",
+        "page": 18,
+        "size": [
+          "S",
+          "M"
+        ],
+        "type": {
+          "type": "undead",
+          "tags": [
+            "wizard"
+          ]
+        },
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          16
+        ],
+        "hp": {
+          "average": 172,
+          "formula": "23d8 + 69"
+        },
+        "speed": {
+          "walk": 40,
+          "fly": 40
+        },
+        "initiative": {
+          "proficiency": 2
+        },
+        "str": 19,
+        "dex": 16,
+        "con": 17,
+        "int": 20,
+        "wis": 16,
+        "cha": 18,
+        "save": {
+          "con": "+8",
+          "int": "+10"
+        },
+        "skill": {
+          "arcana": "+10",
+          "perception": "+8",
+          "religion": "+10",
+          "stealth": "+8"
+        },
+        "senses": [
+          "Darkvision 120 ft. (unimpeded by magical Darkness)"
+        ],
+        "passive": 18,
+        "resist": [
+          "fire",
+          "necrotic",
+          "poison"
+        ],
+        "conditionImmune": [
+          "poisoned"
+        ],
+        "languages": [
+          "Common",
+          "Infernal"
+        ],
+        "cr": {
+          "cr": "14",
+          "xpLair": 13000
+        },
+        "gear": [
+          "orb|xphb"
+        ],
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The vampire casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):"
+            ],
+            "will": [
+              "Detect Magic",
+              "Detect Thoughts",
+              "Dispel Magic",
+              "Fireball (level 4 version)",
+              "Mage Hand",
+              "Prestidigitation"
+            ],
+            "daily": {
+              "1": [
+                "Wall of Fire"
+              ],
+              "2": [
+                "Scrying"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+            "entries": [
+              "If the vampire fails a saving throw, it can choose to succeed instead."
+            ]
+          },
+          {
+            "name": "Misty Escape",
+            "entries": [
+              "If the vampire drops to 0 Hit Points outside its resting place, the vampire uses Shape-Shift to become mist (no action required). If it can't use Shape-Shift, it is destroyed.",
+              "While it has 0 Hit Points in mist form, it can't return to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it returns to its vampire form and has the Paralyzed condition until it regains any Hit Points, and it regains 1 Hit Point after spending 1 hour there."
+            ]
+          },
+          {
+            "name": "Vampire Weakness",
+            "entries": [
+              "The vampire has these weaknesses:",
+              {
+                "type": "list",
+                "style": "list-hang-subtrait",
+                "items": [
+                  {
+                    "type": "itemSub",
+                    "name": "Forbiddance",
+                    "entries": [
+                      "The vampire can't enter a residence without an invitation from an occupant."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Running Water",
+                    "entries": [
+                      "The vampire takes 20 Acid damage if it ends its turn in running water."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Stake to the Heart",
+                    "entries": [
+                      "If a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition in its resting place, the vampire has the Paralyzed condition until the weapon is removed."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Sunlight",
+                    "entries": [
+                      "The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack (Vampire Form Only)",
+            "entries": [
+              "The vampire makes two Hellfire Claw attacks and uses Bite."
+            ]
+          },
+          {
+            "name": "Hellfire Claw (Vampire Form Only)",
+            "entries": [
+              "Melee Attack Roll: +9, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage plus 10 (3d6) Fire damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 17) from one of two claws."
+            ]
+          },
+          {
+            "name": "Bite (Imp or Vampire Form Only)",
+            "entries": [
+              "Constitution Saving Throw: DC 18, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 6 (1d4 + 4) Piercing damage plus 16 (3d10) Necrotic damage and the creature loses its highest-level available spell slot (if any). The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount. A Humanoid reduced to 0 Hit Points by this damage and then buried rises the following sunset as a Vampire Spawn under the vampire's control."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Shape-Shift",
+            "entries": [
+              "If the vampire isn't in sunlight or running water, it shape-shifts into a Tiny imp (Speed 20 ft., Fly Speed 40 ft.), or a Medium cloud of mist (Speed 5 ft., Fly Speed 20 ft. [hover]), or it returns to its vampire form. Anything it is wearing transforms with it.",
+              "While in imp form, the vampire's game statistics, other than its size and Speed, are unchanged.",
+              "While in mist form, the vampire can't take any actions, speak, or manipulate objects. It is weightless and can enter an enemy's space and stop there. If air can pass through a space, the mist can do so, but it can't pass through liquid. It has Resistance to all damage, except the damage it takes from sunlight."
+            ]
+          }
+        ],
+        "legendaryActionsLair": 4,
+        "legendary": [
+          {
+            "name": "Hellfire Strike",
+            "entries": [
+              "The vampire moves up to half its Speed, and it makes one Hellfire Claw attack."
+            ]
+          },
+          {
+            "name": "Infernal Majesty",
+            "entries": [
+              "Charisma Saving Throw: DC 17, each creature in a 20-foot Emanation originating from the vampire. Failure: 9 (2d8) Psychic damage, and the target has the Frightened condition until the start of its next turn. Success: Half damage only. Failure or Success: The vampire can't take this action again until the start of its next turn."
+            ]
+          },
+          {
+            "name": "Teleport",
+            "entries": [
+              "The vampire teleports up to 30 feet to an unoccupied space it can see."
+            ]
+          }
+        ],
+        "legendaryGroup": {
+          "name": "Vampire Infernalist",
+          "source": "ABH"
+        },
+        "environment": [
+          "planar, nine hells",
+          "underdark",
+          "urban"
+        ],
+        "traitTags": [
+          "Devil's Sight",
+          "Legendary Resistances"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "I"
+        ],
+        "damageTags": [
+          "A",
+          "F",
+          "N",
+          "P",
+          "S",
+          "Y"
+        ],
+        "damageTagsSpell": [
+          "F"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "HPR",
+          "MA"
+        ],
+        "conditionInflict": [
+          "frightened",
+          "grappled"
+        ],
+        "savingThrowForced": [
+          "charisma",
+          "constitution"
+        ],
+        "savingThrowForcedSpell": [
+          "dexterity",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Vampire Infernalist\n\nSmall or Medium undead (wizard), Lawful Evil\n\nAC: 16\n\nHP: 172 (23d8 + 69)\n\nSpeed: walk 40 ft., fly 40 ft.\n\nSTR: 19 | DEX: 16 | CON: 17 | INT: 20 | WIS: 16 | CHA: 18\n\nSaving Throws: con +8, int +10\n\nSkills: arcana +10, perception +8, religion +10, stealth +8\n\nDamage Resistances: fire; necrotic; poison\n\nCondition Immunities: poisoned\n\nSenses: Darkvision 120 ft. (unimpeded by magical Darkness)\n\nPassive Perception: 18\n\nLanguages: Common, Infernal\n\nChallenge: 14\n\nSpellcasting\n\nSpellcasting\n\nThe vampire casts one of the following spells, using Intelligence as the spellcasting ability (spell save DC 18):\n\nAt will: Detect Magic, Detect Thoughts, Dispel Magic, Fireball (level 4 version), Mage Hand, Prestidigitation\n\n1/day: Wall of Fire\n\n2/day: Scrying\n\nTraits\n\nLegendary Resistance (3/Day, or 4/Day in Lair)\nIf the vampire fails a saving throw, it can choose to succeed instead.\n\nMisty Escape\nIf the vampire drops to 0 Hit Points outside its resting place, the vampire uses Shape-Shift to become mist (no action required). If it can't use Shape-Shift, it is destroyed.\n\nWhile it has 0 Hit Points in mist form, it can't return to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it returns to its vampire form and has the Paralyzed condition until it regains any Hit Points, and it regains 1 Hit Point after spending 1 hour there.\n\nVampire Weakness\nThe vampire has these weaknesses:\n\n• Forbiddance\nThe vampire can't enter a residence without an invitation from an occupant.\n• Running Water\nThe vampire takes 20 Acid damage if it ends its turn in running water.\n• Stake to the Heart\nIf a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition in its resting place, the vampire has the Paralyzed condition until the weapon is removed.\n• Sunlight\nThe vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.\n\nActions\n\nMultiattack (Vampire Form Only)\nThe vampire makes two Hellfire Claw attacks and uses Bite.\n\nHellfire Claw (Vampire Form Only)\nMelee Attack Roll: +9, reach 5 ft. Hit: 13 (2d8 + 4) Slashing damage plus 10 (3d6) Fire damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 17) from one of two claws.\n\nBite (Imp or Vampire Form Only)\nConstitution Saving Throw: DC 18, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 6 (1d4 + 4) Piercing damage plus 16 (3d10) Necrotic damage and the creature loses its highest-level available spell slot (if any). The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount. A Humanoid reduced to 0 Hit Points by this damage and then buried rises the following sunset as a Vampire Spawn under the vampire's control.\n\nBonus Actions\n\nShape-Shift\nIf the vampire isn't in sunlight or running water, it shape-shifts into a Tiny imp (Speed 20 ft., Fly Speed 40 ft.), or a Medium cloud of mist (Speed 5 ft., Fly Speed 20 ft. [hover]), or it returns to its vampire form. Anything it is wearing transforms with it.\n\nWhile in imp form, the vampire's game statistics, other than its size and Speed, are unchanged.\n\nWhile in mist form, the vampire can't take any actions, speak, or manipulate objects. It is weightless and can enter an enemy's space and stop there. If air can pass through a space, the mist can do so, but it can't pass through liquid. It has Resistance to all damage, except the damage it takes from sunlight.\n\nLegendary Actions\n\nHellfire Strike\nThe vampire moves up to half its Speed, and it makes one Hellfire Claw attack.\n\nInfernal Majesty\nCharisma Saving Throw: DC 17, each creature in a 20-foot Emanation originating from the vampire. Failure: 9 (2d8) Psychic damage, and the target has the Frightened condition until the start of its next turn. Success: Half damage only. Failure or Success: The vampire can't take this action again until the start of its next turn.\n\nTeleport\nThe vampire teleports up to 30 feet to an unoccupied space it can see.\n\nRegional Effects\n\nThe region containing an infernalist's lair is warped by its presence, creating the following effects, all of which happen at the vampire's discretion:\n\n• Diabolic Beasts\nAnimals in the vampire's domain serve the vampire's will. From dusk until dawn, Medium or smaller Beasts have the Charmed condition while within 1 mile of the lair.\n• Drained Essence\nGrasping shadows within 1 mile of the lair sap the body and mind. Creatures (excluding the vampire and its allies) that finish a Short or Long Rest while within 1 mile of the lair make a DC 15 Wisdom saving throw. On a failed save, a creature can't spend Hit Point Dice at the end of the rest and doesn't regain Hit Points, Hit Point Dice, or spell slots at the end of the rest.\n• Tenacious Lore\nWithin 1 mile of the lair, flame doesn't burn written material.\n\nIf the infernalist dies or moves its lair elsewhere, these effects end immediately.\n\nBackground\n\nVampire Arcanist of the Nine Hells\n\nWhile mortal wizards tend to hesitate before bartering their souls to devils for magical power, vampire wizards often believe their immortality will exempt them from any infernal claim to their souls. The archdevil Mephistopheles happily exploits such hubris and proves that even undead aren't immune to the laws of the Nine Hells.\n\nThe greatest hell-bound vampires are masters of hellfire called infernalists, who prey on mages. Vampire infernalists are usually too arrogant to work together; even a large city isn't likely to harbor more than one vampire infernalist. Vampire infernalists are dormant during the day, retreating to resting places hidden from the sun's searing rays before emerging at night to commit unsavory deeds.\n\nWhat?! A vampire who's sold their soul to Mephistopheles for even more power? Wound not my unbeating heart. Tell me it's not true! Oh, wait. Of course it is.\n— Astarion on Vampire Infernalists\n\nVampire Infernalist Lairs\nVampire infernalists lurk in gloomy libraries or ritual chambers, far from the sun's light.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Detect Magic",
+          "source": "XPHB",
+          "displayText": "Detect Magic",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Detect Thoughts",
+          "source": "XPHB",
+          "displayText": "Detect Thoughts",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Dispel Magic",
+          "source": "XPHB",
+          "displayText": "Dispel Magic",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Fireball",
+          "source": "XPHB",
+          "displayText": "Fireball",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Mage Hand",
+          "source": "XPHB",
+          "displayText": "Mage Hand",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Prestidigitation",
+          "source": "XPHB",
+          "displayText": "Prestidigitation",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Scrying",
+          "source": "XPHB",
+          "displayText": "Scrying",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Wall of Fire",
+          "source": "XPHB",
+          "displayText": "Wall of Fire",
+          "id": null,
+          "resolved": false
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Darkness",
+          "source": "XPHB",
+          "displayText": "Darkness"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Disadvantage",
+          "source": "XPHB",
+          "displayText": "Disadvantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Emanation [Area of Effect]",
+          "source": "XPHB",
+          "displayText": "Emanation"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Fly Speed",
+          "source": "XPHB",
+          "displayText": "Fly Speed"
+        },
+        {
+          "kind": "condition",
+          "name": "Frightened",
+          "source": "XPHB",
+          "displayText": "Frightened"
+        },
+        {
+          "kind": "condition",
+          "name": "Grappled",
+          "source": "XPHB",
+          "displayText": "Grappled"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Hit Points",
+          "source": "XPHB",
+          "displayText": "Hit Point"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Hit Points",
+          "source": "XPHB",
+          "displayText": "Hit Points"
+        },
+        {
+          "kind": "condition",
+          "name": "Incapacitated",
+          "source": "XPHB",
+          "displayText": "Incapacitated"
+        },
+        {
+          "kind": "condition",
+          "name": "Paralyzed",
+          "source": "XPHB",
+          "displayText": "Paralyzed"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Resistance",
+          "source": "XPHB",
+          "displayText": "Resistance"
+        },
+        {
+          "kind": "condition",
+          "name": "Restrained",
+          "source": "XPHB",
+          "displayText": "Restrained"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Speed",
+          "source": "XPHB",
+          "displayText": "Speed"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d8 + 4",
+          "displayText": "2d8 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d6",
+          "displayText": "3d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4 + 4",
+          "displayText": "1d4 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "3d10",
+          "displayText": "3d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d8",
+          "displayText": "2d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "vampire-warden-abh",
+      "name": "Vampire Warden",
+      "source": "abh",
+      "sourceCode": "ABH",
+      "schemaVersion": "2.0.0",
+      "page": 20,
+      "hp": {
+        "average": 190,
+        "formula": "21d8 + 96",
+        "special": null
+      },
+      "ac": {
+        "value": 18,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 18,
+          "from": [],
+          "condition": null,
+          "text": "18"
+        }
+      ],
+      "acText": "18",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 21,
+        "dex": 15,
+        "con": 18,
+        "int": 10,
+        "wis": 14,
+        "cha": 17
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": "10",
+      "crDetails": "10",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 20,
+      "passiveText": "20",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+9",
+        "perception": "+10"
+      },
+      "skillOptions": [],
+      "save": {
+        "con": "+8",
+        "wis": "+6"
+      },
+      "spellcasting": [
+        {
+          "name": "Guardian's Command",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The vampire casts Compulsion, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15)."
+          ],
+          "will": [
+            "Compulsion"
+          ],
+          "ability": "cha",
+          "displayAs": "action",
+          "hidden": [
+            "will"
+          ]
+        }
+      ],
+      "spellcastingText": "Guardian's Command\n\nThe vampire casts Compulsion, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15).\n\nAt will: Compulsion",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Stone-Skinned, Blood-Drinking Guardian\n\nVampires need trusted guards for their lairs, minions, and treasures. After all, vampire familiars don't live for long and are inattentive while sleeping or simpering. Monstrous servants are often too unpredictable or simply unreliable. To keep their lairs safe, some vampires create more durable spawn to serve as watchful guardians. These vampire wardens appear to have the same pallid flesh as most vampires but, through sheer force of will, can shrug off blows that might fell others. When most vampires would be destroyed, a warden turns to stone, heals itself, and is ready for service once again.\n\nAh, these stony-skinned prats: the insufferable watchdogs of vampirekind. I once tried to play fetch with one of ours. It didn't go well.\n— Astarion on Vampire Wardens",
+      "fluffEntries": [
+        "Stone-Skinned, Blood-Drinking Guardian",
+        "Vampires need trusted guards for their lairs, minions, and treasures. After all, vampire familiars don't live for long and are inattentive while sleeping or simpering. Monstrous servants are often too unpredictable or simply unreliable. To keep their lairs safe, some vampires create more durable spawn to serve as watchful guardians. These vampire wardens appear to have the same pallid flesh as most vampires but, through sheer force of will, can shrug off blows that might fell others. When most vampires would be destroyed, a warden turns to stone, heals itself, and is ready for service once again.",
+        {
+          "type": "quote",
+          "entries": [
+            "Ah, these stony-skinned prats: the insufferable watchdogs of vampirekind. I once tried to play fetch with one of ours. It didn't go well."
+          ],
+          "by": "Astarion on Vampire Wardens"
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/ABH/Vampire Warden.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [
+        "underdark",
+        "urban"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The vampire has Advantage on saving throws against spells and other magical effects."
+          ],
+          "entryBlocks": [
+            "The vampire has Advantage on saving throws against spells and other magical effects."
+          ]
+        },
+        {
+          "name": "Vampire Weakness",
+          "entries": [
+            "The vampire has these weaknesses:\n\n• Forbiddance\nThe vampire can't enter a residence without an invitation from an occupant.\n• Running Water\nThe vampire takes 20 Acid damage if it ends its turn in running water.\n• Stake to the Heart\nIf a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition, the vampire has the Paralyzed condition until the weapon is removed.\n• Sunlight\nThe vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.\n• Immobile Restoration\nIf the vampire drops to 0 Hit Points while it doesn't have the Petrified condition, it turns to stone, regains 50 Hit Points, and has the Petrified condition for 1 hour."
+          ],
+          "entryBlocks": [
+            "The vampire has these weaknesses:",
+            {
+              "type": "list",
+              "style": "list-hang-subtrait",
+              "items": [
+                {
+                  "type": "itemSub",
+                  "name": "Forbiddance",
+                  "entries": [
+                    "The vampire can't enter a residence without an invitation from an occupant."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Running Water",
+                  "entries": [
+                    "The vampire takes 20 Acid damage if it ends its turn in running water."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Stake to the Heart",
+                  "entries": [
+                    "If a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition, the vampire has the Paralyzed condition until the weapon is removed."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Sunlight",
+                  "entries": [
+                    "The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+                  ]
+                },
+                {
+                  "type": "itemSub",
+                  "name": "Immobile Restoration",
+                  "entries": [
+                    "If the vampire drops to 0 Hit Points while it doesn't have the Petrified condition, it turns to stone, regains 50 Hit Points, and has the Petrified condition for 1 hour."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The vampire makes two Claw attacks and uses Bite or Guardian's Command."
+          ],
+          "entryBlocks": [
+            "The vampire makes two Claw attacks and uses Bite or Guardian's Command."
+          ]
+        },
+        {
+          "name": "Claw",
+          "entries": [
+            "Melee Attack Roll: +9, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage plus 7 (2d6) Necrotic damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 16) from one of two claws."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +9, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage plus 7 (2d6) Necrotic damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 16) from one of two claws."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Constitution Saving Throw: DC 16, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 7 (1d4 + 5) Piercing damage plus 7 (2d6) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount."
+          ],
+          "entryBlocks": [
+            "Constitution Saving Throw: DC 16, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 7 (1d4 + 5) Piercing damage plus 7 (2d6) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [
+        {
+          "name": "Resilient Flesh",
+          "entries": [
+            "Trigger: The vampire is hit by a melee attack roll from an attacker the vampire can see. Response: The vampire reduces the damage it takes from the attack by 11 (2d6 + 4)."
+          ],
+          "entryBlocks": [
+            "Trigger: The vampire is hit by a melee attack roll from an attacker the vampire can see. Response: The vampire reduces the damage it takes from the attack by 11 (2d6 + 4)."
+          ]
+        }
+      ],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "necrotic"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": [
+          "exhaustion",
+          "frightened"
+        ]
+      },
+      "resist": [
+        "necrotic"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "exhaustion; frightened"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Vampire Warden",
+        "source": "ABH",
+        "page": 20,
+        "size": [
+          "M"
+        ],
+        "type": "undead",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          18
+        ],
+        "hp": {
+          "average": 190,
+          "formula": "21d8 + 96"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "initiative": {
+          "proficiency": 1
+        },
+        "str": 21,
+        "dex": 15,
+        "con": 18,
+        "int": 10,
+        "wis": 14,
+        "cha": 17,
+        "save": {
+          "con": "+8",
+          "wis": "+6"
+        },
+        "skill": {
+          "athletics": "+9",
+          "perception": "+10"
+        },
+        "senses": [
+          "Darkvision 120 ft."
+        ],
+        "passive": 20,
+        "resist": [
+          "necrotic"
+        ],
+        "conditionImmune": [
+          "exhaustion",
+          "frightened"
+        ],
+        "languages": [
+          "Common"
+        ],
+        "cr": "10",
+        "spellcasting": [
+          {
+            "name": "Guardian's Command",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The vampire casts Compulsion, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15)."
+            ],
+            "will": [
+              "Compulsion"
+            ],
+            "ability": "cha",
+            "displayAs": "action",
+            "hidden": [
+              "will"
+            ]
+          }
+        ],
+        "trait": [
+          {
+            "name": "Magic Resistance",
+            "entries": [
+              "The vampire has Advantage on saving throws against spells and other magical effects."
+            ]
+          },
+          {
+            "name": "Vampire Weakness",
+            "entries": [
+              "The vampire has these weaknesses:",
+              {
+                "type": "list",
+                "style": "list-hang-subtrait",
+                "items": [
+                  {
+                    "type": "itemSub",
+                    "name": "Forbiddance",
+                    "entries": [
+                      "The vampire can't enter a residence without an invitation from an occupant."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Running Water",
+                    "entries": [
+                      "The vampire takes 20 Acid damage if it ends its turn in running water."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Stake to the Heart",
+                    "entries": [
+                      "If a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition, the vampire has the Paralyzed condition until the weapon is removed."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Sunlight",
+                    "entries": [
+                      "The vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks."
+                    ]
+                  },
+                  {
+                    "type": "itemSub",
+                    "name": "Immobile Restoration",
+                    "entries": [
+                      "If the vampire drops to 0 Hit Points while it doesn't have the Petrified condition, it turns to stone, regains 50 Hit Points, and has the Petrified condition for 1 hour."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The vampire makes two Claw attacks and uses Bite or Guardian's Command."
+            ]
+          },
+          {
+            "name": "Claw",
+            "entries": [
+              "Melee Attack Roll: +9, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage plus 7 (2d6) Necrotic damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 16) from one of two claws."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Constitution Saving Throw: DC 16, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 7 (1d4 + 5) Piercing damage plus 7 (2d6) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount."
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "name": "Resilient Flesh",
+            "entries": [
+              "Trigger: The vampire is hit by a melee attack roll from an attacker the vampire can see. Response: The vampire reduces the damage it takes from the attack by 11 (2d6 + 4)."
+            ]
+          }
+        ],
+        "environment": [
+          "underdark",
+          "urban"
+        ],
+        "tokenCredit": "ThePrisoner",
+        "tokenCustom": true,
+        "traitTags": [
+          "Magic Resistance"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "A",
+          "N",
+          "P",
+          "S"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "HPR",
+          "MA"
+        ],
+        "conditionInflict": [
+          "grappled"
+        ],
+        "conditionInflictSpell": [
+          "charmed"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ],
+        "savingThrowForcedSpell": [
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Vampire Warden\n\nMedium undead, Neutral Evil\n\nAC: 18\n\nHP: 190 (21d8 + 96)\n\nSpeed: walk 30 ft.\n\nSTR: 21 | DEX: 15 | CON: 18 | INT: 10 | WIS: 14 | CHA: 17\n\nSaving Throws: con +8, wis +6\n\nSkills: athletics +9, perception +10\n\nDamage Resistances: necrotic\n\nCondition Immunities: exhaustion; frightened\n\nSenses: Darkvision 120 ft.\n\nPassive Perception: 20\n\nLanguages: Common\n\nChallenge: 10\n\nSpellcasting\n\nGuardian's Command\n\nThe vampire casts Compulsion, requiring no spell components and using Charisma as the spellcasting ability (spell save DC 15).\n\nAt will: Compulsion\n\nTraits\n\nMagic Resistance\nThe vampire has Advantage on saving throws against spells and other magical effects.\n\nVampire Weakness\nThe vampire has these weaknesses:\n\n• Forbiddance\nThe vampire can't enter a residence without an invitation from an occupant.\n• Running Water\nThe vampire takes 20 Acid damage if it ends its turn in running water.\n• Stake to the Heart\nIf a weapon that deals Piercing damage is driven into the vampire's heart while the vampire has the Incapacitated condition, the vampire has the Paralyzed condition until the weapon is removed.\n• Sunlight\nThe vampire takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has Disadvantage on attack rolls and ability checks.\n• Immobile Restoration\nIf the vampire drops to 0 Hit Points while it doesn't have the Petrified condition, it turns to stone, regains 50 Hit Points, and has the Petrified condition for 1 hour.\n\nActions\n\nMultiattack\nThe vampire makes two Claw attacks and uses Bite or Guardian's Command.\n\nClaw\nMelee Attack Roll: +9, reach 5 ft. Hit: 14 (2d8 + 5) Slashing damage plus 7 (2d6) Necrotic damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 16) from one of two claws.\n\nBite\nConstitution Saving Throw: DC 16, one creature within 5 feet that is willing or that has the Grappled, Incapacitated, or Restrained condition. Failure: 7 (1d4 + 5) Piercing damage plus 7 (2d6) Necrotic damage. The target's Hit Point maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains Hit Points equal to that amount.\n\nReactions\n\nResilient Flesh\nTrigger: The vampire is hit by a melee attack roll from an attacker the vampire can see. Response: The vampire reduces the damage it takes from the attack by 11 (2d6 + 4).\n\nBackground\n\nStone-Skinned, Blood-Drinking Guardian\n\nVampires need trusted guards for their lairs, minions, and treasures. After all, vampire familiars don't live for long and are inattentive while sleeping or simpering. Monstrous servants are often too unpredictable or simply unreliable. To keep their lairs safe, some vampires create more durable spawn to serve as watchful guardians. These vampire wardens appear to have the same pallid flesh as most vampires but, through sheer force of will, can shrug off blows that might fell others. When most vampires would be destroyed, a warden turns to stone, heals itself, and is ready for service once again.\n\nAh, these stony-skinned prats: the insufferable watchdogs of vampirekind. I once tried to play fetch with one of ours. It didn't go well.\n— Astarion on Vampire Wardens",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Compulsion",
+          "source": "XPHB",
+          "displayText": "Compulsion",
+          "id": null,
+          "resolved": false
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Disadvantage",
+          "source": "XPHB",
+          "displayText": "Disadvantage"
+        },
+        {
+          "kind": "condition",
+          "name": "Grappled",
+          "source": "XPHB",
+          "displayText": "Grappled"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Hit Points",
+          "source": "XPHB",
+          "displayText": "Hit Point"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Hit Points",
+          "source": "XPHB",
+          "displayText": "Hit Points"
+        },
+        {
+          "kind": "condition",
+          "name": "Incapacitated",
+          "source": "XPHB",
+          "displayText": "Incapacitated"
+        },
+        {
+          "kind": "condition",
+          "name": "Paralyzed",
+          "source": "XPHB",
+          "displayText": "Paralyzed"
+        },
+        {
+          "kind": "condition",
+          "name": "Petrified",
+          "source": "XPHB",
+          "displayText": "Petrified"
+        },
+        {
+          "kind": "condition",
+          "name": "Restrained",
+          "source": "XPHB",
+          "displayText": "Restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d8 + 5",
+          "displayText": "2d8 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4 + 5",
+          "displayText": "1d4 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "2d6 + 4",
+          "displayText": "2d6 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "PaBTSO",
+  "items": [
+    {
+      "id": "item_PaBTSO_821f4600a59a7c695dc5",
+      "name": "Bracers of Celerity",
+      "source": "PaBTSO",
+      "page": 217,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This pair of lightweight bronze bracers is lined with soft, purple velvet and engraved with swirling designs.\n\nWhile you're wearing these bracers, all your speeds increase by 10 feet, and you have advantage on saving throws you make to avoid or end the paralyzed or restrained condition on yourself.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Bracers of Celerity\nType: Wondrous Item\nRarity: rare\nRequires attunement\n\nThis pair of lightweight bronze bracers is lined with soft, purple velvet and engraved with swirling designs.\n\nWhile you're wearing these bracers, all your speeds increase by 10 feet, and you have advantage on saving throws you make to avoid or end the paralyzed or restrained condition on yourself.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_2a8ca0c53ee19cfd3c67",
+      "name": "Cape of Enlargement",
+      "source": "PaBTSO",
+      "page": 217,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "recharge": "dawn",
+        "rechargeAmount": "1d3",
+        "charges": 3
+      },
+      "rulesText": "Ancient runes are stitched in silver thread along the hem of this grayish-purple cape.\n\nThe cape has 3 charges. As a bonus action while wearing the cape, you can expend 1 of its charges to enlarge yourself, granting yourself the following benefits:\n\n- Your size increases by one category—from Medium to Large, for example. If there isn't enough room for your size to increase by one category, you instead become the maximum possible size in the space available.\n- You have advantage on Strength checks and Strength saving throws.\n- When you hit with an attack roll using a weapon or an unarmed strike, you can add your proficiency bonus to the attack's damage.\n\nThese benefits last for 10 minutes or until you use another bonus action to dismiss them. The cape regains 1d3 expended charges daily at dawn.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Cape of Enlargement\nType: Wondrous Item\nRarity: very rare\nRequires attunement\nCharges: 3\nRecharge: 1d3 (dawn)\n\nAncient runes are stitched in silver thread along the hem of this grayish-purple cape.\n\nThe cape has 3 charges. As a bonus action while wearing the cape, you can expend 1 of its charges to enlarge yourself, granting yourself the following benefits:\n\n- Your size increases by one category—from Medium to Large, for example. If there isn't enough room for your size to increase by one category, you instead become the maximum possible size in the space available.\n- You have advantage on Strength checks and Strength saving throws.\n- When you hit with an attack roll using a weapon or an unarmed strike, you can add your proficiency bonus to the attack's damage.\n\nThese benefits last for 10 minutes or until you use another bonus action to dismiss them. The cape regains 1d3 expended charges daily at dawn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_8429255de5fc03b05164",
+      "name": "Dragonguard",
+      "source": "PaBTSO",
+      "page": 72,
+      "recordKind": "item",
+      "type": {
+        "name": "Medium Armor",
+        "source": "PHB",
+        "description": "",
+        "code": "MA"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_c34362e17f5c6f74bf13",
+        "name": "Breastplate",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 20,
+        "ac": 14,
+        "bonusAc": "+1",
+        "armor": true
+      },
+      "rulesText": "You have a +1 bonus to AC while wearing this armor.\n\nThis breastplate has a gold dragon motif worked into its design. Created for a human hero of old Neverwinter named Tergon, it grants its wearer advantage on saving throws against the breath weapons of Dragons.\n\nThis armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer's vital organs while leaving the wearer relatively unencumbered.\n\nBase item rules\nThis armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer's vital organs while leaving the wearer relatively unencumbered.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Dragonguard\nType: Medium Armor\nRarity: rare\nWeight: 20 lb.\nAC: 14 + Dexterity modifier (maximum 2)\nAC bonus: +1\n\nYou have a +1 bonus to AC while wearing this armor.\n\nThis breastplate has a gold dragon motif worked into its design. Created for a human hero of old Neverwinter named Tergon, it grants its wearer advantage on saving throws against the breath weapons of Dragons.\n\nThis armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer's vital organs while leaving the wearer relatively unencumbered.\n\nBase item rules\nThis armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer's vital organs while leaving the wearer relatively unencumbered.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_80efbd2e9671a6fb4437",
+      "name": "Flayer Slayer",
+      "source": "PaBTSO",
+      "page": 217,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Heavy",
+          "source": "PHB",
+          "description": "Heavy\nCreatures that are Small or Tiny have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small or Tiny creature to use effectively.",
+          "code": "H",
+          "displayName": "heavy"
+        },
+        {
+          "name": "Two-Handed",
+          "source": "PHB",
+          "description": "Two-Handed\nThis weapon requires two hands to use. This property is relevant only when you attack with the weapon, not when you simply hold it.",
+          "code": "2H",
+          "displayName": "two-handed"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_4a2dcb8d2442112b2080",
+        "name": "Greataxe",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 7,
+        "weaponCategory": "martial",
+        "dmg1": "1d12",
+        "dmgType": "slashing",
+        "bonusWeapon": "+1",
+        "weapon": true
+      },
+      "rulesText": "Carvings of decapitated mind flayers adorn this greataxe's metal blade. You gain a +1 bonus to attack and damage rolls made with this greataxe.\n\nAn Aberration hit with this greataxe takes an extra 1d12 slashing damage. If the Aberration is currently grappling a creature, the Aberration must succeed on a DC 15 Strength saving throw or release each creature it is grappling.\n\nHeavy\nCreatures that are Small or Tiny have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small or Tiny creature to use effectively.\n\nTwo-Handed\nThis weapon requires two hands to use. This property is relevant only when you attack with the weapon, not when you simply hold it.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Flayer Slayer\nType: Melee Weapon\nRarity: rare\nRequires attunement\nWeight: 7 lb.\nDamage: 1d12 slashing\nWeapon category: martial\nProperties: heavy, two-handed\nWeapon attack and damage bonus: +1\n\nCarvings of decapitated mind flayers adorn this greataxe's metal blade. You gain a +1 bonus to attack and damage rolls made with this greataxe.\n\nAn Aberration hit with this greataxe takes an extra 1d12 slashing damage. If the Aberration is currently grappling a creature, the Aberration must succeed on a DC 15 Strength saving throw or release each creature it is grappling.\n\nHeavy\nCreatures that are Small or Tiny have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small or Tiny creature to use effectively.\n\nTwo-Handed\nThis weapon requires two hands to use. This property is relevant only when you attack with the weapon, not when you simply hold it.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_ffa8f0f70c78eda53cf8",
+      "name": "Hew",
+      "source": "PaBTSO",
+      "page": 54,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d10)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_c6fa406b0fadbaa0f463",
+        "name": "Battleaxe",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "martial",
+        "dmg1": "1d8",
+        "dmgType": "slashing",
+        "dmg2": "1d10",
+        "bonusWeapon": "+1",
+        "weapon": true
+      },
+      "rulesText": "You have a +1 bonus to attack and damage rolls made with this magic weapon.\n\nHew is a +1 battleaxe that deals maximum damage when the wielder attacks a Plant creature or an object made of wood. The axe's creator used it for protection in the forest while he cut firewood.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Hew\nType: Melee Weapon\nRarity: uncommon\nWeight: 4 lb.\nDamage: 1d8 slashing\nWeapon category: martial\nProperties: versatile (1d10)\nWeapon attack and damage bonus: +1\n\nYou have a +1 bonus to attack and damage rolls made with this magic weapon.\n\nHew is a +1 battleaxe that deals maximum damage when the wielder attacks a Plant creature or an object made of wood. The axe's creator used it for protection in the forest while he cut firewood.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_7a5c944c918489e1b94b",
+      "name": "Lightbringer",
+      "source": "PaBTSO",
+      "page": 72,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_57e17bc362e16cf8e48e",
+        "name": "Mace",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 4,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "bonusWeapon": "+1",
+        "weapon": true
+      },
+      "rulesText": "You have a +1 bonus to attack and damage rolls made with this magic weapon.\n\nThis weapon, known as Lightbringer, was made for a cleric of Lathander, the god of dawn. The head of the mace is shaped like a sunburst and is made of solid brass. The mace glows as bright as a torch when its wielder commands. While glowing, the mace deals an extra 1d6 radiant damage to Undead creatures.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Lightbringer\nType: Melee Weapon\nRarity: uncommon\nWeight: 4 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nWeapon attack and damage bonus: +1\n\nYou have a +1 bonus to attack and damage rolls made with this magic weapon.\n\nThis weapon, known as Lightbringer, was made for a cleric of Lathander, the god of dawn. The head of the mace is shaped like a sunburst and is made of solid brass. The mace glows as bright as a torch when its wielder commands. While glowing, the mace deals an extra 1d6 radiant damage to Undead creatures.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_4be2f22c81a8d1b53790",
+      "name": "Luminous War Pick",
+      "source": "PaBTSO",
+      "page": 217,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_944a6606bef89bab7fbb",
+        "name": "War Pick",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "weight": 2,
+        "weaponCategory": "martial",
+        "dmg1": "1d8",
+        "dmgType": "piercing",
+        "bonusWeapon": "+1",
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "daylight"
+            ]
+          }
+        },
+        "weapon": true
+      },
+      "rulesText": "The haft of this war pick is inlaid with crushed pearlescent stones that imbue the weapon with a faint luminescence. You gain a +1 bonus to attack and damage rolls made with this war pick.\n\nWhile wielding the war pick, you can use a bonus action to cast the daylight spell, choosing a point on the war pick. Once you use this bonus action, it can't be used again until the next dawn.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Luminous War Pick.webp",
+          "kind": "internal",
+          "width": 525,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "daylight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Luminous War Pick\nType: Melee Weapon\nRarity: rare\nRequires attunement\nWeight: 2 lb.\nDamage: 1d8 piercing\nWeapon category: martial\nWeapon attack and damage bonus: +1\n\nThe haft of this war pick is inlaid with crushed pearlescent stones that imbue the weapon with a faint luminescence. You gain a +1 bonus to attack and damage rolls made with this war pick.\n\nWhile wielding the war pick, you can use a bonus action to cast the daylight spell, choosing a point on the war pick. Once you use this bonus action, it can't be used again until the next dawn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_8c34b95001eed6fb5010",
+      "name": "Mind Crystal (Careful)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose up to three creatures affected by the spell. The chosen creatures automatically succeed on their saving throws against the spell.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Careful)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose up to three creatures affected by the spell. The chosen creatures automatically succeed on their saving throws against the spell.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_f2f2a628ed73834d5150",
+      "name": "Mind Crystal (Distant)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a range of 5 feet or more and doesn't have a range of self, the spell's range increases by 100 feet. If the spell has a range of touch, its range becomes 30 feet.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Distant)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a range of 5 feet or more and doesn't have a range of self, the spell's range increases by 100 feet. If the spell has a range of touch, its range becomes 30 feet.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_92b2011e2e767695c24c",
+      "name": "Mind Crystal (Empowered)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nWhen you roll damage for the spell, you can reroll up to three damage dice. You must use the new rolls.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Empowered)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nWhen you roll damage for the spell, you can reroll up to three damage dice. You must use the new rolls.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_45d6ec4c784ac01a0598",
+      "name": "Mind Crystal (Extended)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a duration of 1 minute or longer, double the spell's duration, to a maximum duration of 24 hours.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Extended)\nType: Wondrous Item\nRarity: uncommon\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nIf the spell has a duration of 1 minute or longer, double the spell's duration, to a maximum duration of 24 hours.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_8d724ec79d29018f6cad",
+      "name": "Mind Crystal (Heightened)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose one creature affected by the spell. That creature has disadvantage on the first saving throw it makes against the spell.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Heightened)\nType: Wondrous Item\nRarity: rare\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nChoose one creature affected by the spell. That creature has disadvantage on the first saving throw it makes against the spell.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_ee88d24b25304de1621c",
+      "name": "Mind Crystal (Quickened)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou change the spell's casting time to 1 bonus action for this casting.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Quickened)\nType: Wondrous Item\nRarity: rare\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou change the spell's casting time to 1 bonus action for this casting.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_abd2a73c437d9567f160",
+      "name": "Mind Crystal (Subtle)",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "common",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou cast the spell without any somatic or verbal components for this casting.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mind Crystal.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 542
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mind Crystal (Subtle)\nType: Wondrous Item\nRarity: common\n\nThis gemstone contains a crystallized bit of spellcasting magic.\n\nWhen you cast a spell that has a casting time of 1 action while holding the mind crystal, you can modify the spell in the way described below. You can use only a single mind crystal to modify the spell, and you can't use a mind crystal and a Metamagic option on the same spell. Once you use the mind crystal, it becomes a nonmagical gem worth 50 gp.\n\nModify Spell\nYou cast the spell without any somatic or verbal components for this casting.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_2bd88d40cac9cb41059e",
+      "name": "Mindblasting Cap",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This soft, violet cap bears stitching in the pattern of folds on a brain.\n\nAs a bonus action while wearing the cap, you can project psychic energy in a 60-foot cone. Each creature in that area must make a DC 15 Intelligence saving throw. On a failed save, a creature takes 5d8 psychic damage and has the stunned condition for 1 minute. On a successful save, the creature takes half as much damage only. At the end of each of its turns, a stunned creature can repeat the saving throw, ending the stunned condition on itself on a success.\n\nOnce this bonus action is used, it can't be used again until the next dawn.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mindblasting Cap\nType: Wondrous Item\nRarity: very rare\nRequires attunement\n\nThis soft, violet cap bears stitching in the pattern of folds on a brain.\n\nAs a bonus action while wearing the cap, you can project psychic energy in a 60-foot cone. Each creature in that area must make a DC 15 Intelligence saving throw. On a failed save, a creature takes 5d8 psychic damage and has the stunned condition for 1 minute. On a successful save, the creature takes half as much damage only. At the end of each of its turns, a stunned creature can repeat the saving throw, ending the stunned condition on itself on a success.\n\nOnce this bonus action is used, it can't be used again until the next dawn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_6e00dc97e6465332e0c8",
+      "name": "Mindguard Crown",
+      "source": "PaBTSO",
+      "page": 218,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "resist": [
+          "psychic"
+        ],
+        "wondrous": true
+      },
+      "rulesText": "While you wear this adamantine crown, you have advantage on Intelligence, Wisdom, and Charisma saving throws, and you have resistance to psychic damage.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mindguard Crown.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 819
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mindguard Crown\nType: Wondrous Item\nRarity: very rare\nRequires attunement\nDamage resistance: psychic\n\nWhile you wear this adamantine crown, you have advantage on Intelligence, Wisdom, and Charisma saving throws, and you have resistance to psychic damage.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_9469d4bad6914a5bb33a",
+      "name": "Mudslick Tower",
+      "source": "PaBTSO",
+      "page": 219,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "You can use an action to place this 1-inch-diameter granite sphere on the ground and speak its command word, which is \"petrification\" in Terran. The sphere rapidly grows into a stout tower that remains until you use an action to touch the tower and speak the command word again, whereupon the tower shrinks back to a 1-inch-diameter granite sphere. The tower must be empty to shrink in this way. The tower bristles with muddy knobs that constantly extrude and retract across its surface, as though the tower were breathing through a coating of thick mud.\n\nEach creature in the area where the tower appears must make a DC 15 Dexterity saving throw, taking 10d10 bludgeoning damage on a failed save, or half as much damage on a successful one. In either case, the creature is pushed to an unoccupied space outside but next to the tower. Objects in the area that aren't being worn or carried take this damage and are pushed automatically.\n\nWhenever it expands, the mudslick tower merges with any natural stone it touches, awkwardly tipping and wedging itself to touch as much natural stone as it can.\n\nThe tower is 20 feet on a side and 30 feet high, with arrow slits on all sides and a battlement atop it. Its interior is divided into two floors, with a ladder running along one wall to connect them. The ladder ends at a trapdoor leading to the roof. When activated, the tower has a small door on the side facing you. The door opens only at your command, which you can speak as a bonus action. It is immune to the knock spell and similar magic, such as that of a chime of opening.\n\nAlthough it looks like stone, the tower is made of adamantine, and its magic prevents creatures from tipping it over. The roof, the door, and the walls each have 100 hit points, immunity to damage from nonmagical weapons excluding siege weapons, and resistance to all other damage. While merged with natural stone, the mudslick tower has immunity to all damage. Only a wish spell can repair the tower (this use of the spell counts as replicating a spell of 8th level or lower). Each casting of wish causes the roof, the door, or one wall to regain 50 hit points.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Mudslick Tower.webp",
+          "kind": "internal",
+          "width": 779,
+          "height": 1000
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "knock",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "wish",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Mudslick Tower\nType: Wondrous Item\nRarity: very rare\n\nYou can use an action to place this 1-inch-diameter granite sphere on the ground and speak its command word, which is \"petrification\" in Terran. The sphere rapidly grows into a stout tower that remains until you use an action to touch the tower and speak the command word again, whereupon the tower shrinks back to a 1-inch-diameter granite sphere. The tower must be empty to shrink in this way. The tower bristles with muddy knobs that constantly extrude and retract across its surface, as though the tower were breathing through a coating of thick mud.\n\nEach creature in the area where the tower appears must make a DC 15 Dexterity saving throw, taking 10d10 bludgeoning damage on a failed save, or half as much damage on a successful one. In either case, the creature is pushed to an unoccupied space outside but next to the tower. Objects in the area that aren't being worn or carried take this damage and are pushed automatically.\n\nWhenever it expands, the mudslick tower merges with any natural stone it touches, awkwardly tipping and wedging itself to touch as much natural stone as it can.\n\nThe tower is 20 feet on a side and 30 feet high, with arrow slits on all sides and a battlement atop it. Its interior is divided into two floors, with a ladder running along one wall to connect them. The ladder ends at a trapdoor leading to the roof. When activated, the tower has a small door on the side facing you. The door opens only at your command, which you can speak as a bonus action. It is immune to the knock spell and similar magic, such as that of a chime of opening.\n\nAlthough it looks like stone, the tower is made of adamantine, and its magic prevents creatures from tipping it over. The roof, the door, and the walls each have 100 hit points, immunity to damage from nonmagical weapons excluding siege weapons, and resistance to all other damage. While merged with natural stone, the mudslick tower has immunity to all damage. Only a wish spell can repair the tower (this use of the spell counts as replicating a spell of 8th level or lower). Each casting of wish causes the roof, the door, or one wall to regain 50 hit points.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_245a1823eb68d974d2ce",
+      "name": "Netherese Ring of Protection",
+      "source": "PaBTSO",
+      "page": 50,
+      "recordKind": "item",
+      "type": {
+        "name": "Ring",
+        "source": "DMG",
+        "description": "",
+        "code": "RG"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "bonusAc": "+1",
+        "bonusSavingThrow": "+4"
+      },
+      "rulesText": "You gain a +1 bonus to AC and saving throws while wearing this ring.\n\nThe ring is made from a single piece of mystical green glass that's stronger than steel. It has the added property of making the wearer less likely to drop or lose anything held in the hand the ring is on. The wearer receives a +4 bonus to saving throws or checks made to avoid dropping or being disarmed of any item held in that hand.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Netherese Ring of Protection\nType: Ring\nRarity: rare\nRequires attunement\nAC bonus: +1\nSaving throw bonus: +4\n\nYou gain a +1 bonus to AC and saving throws while wearing this ring.\n\nThe ring is made from a single piece of mystical green glass that's stronger than steel. It has the added property of making the wearer less likely to drop or lose anything held in the hand the ring is on. The wearer receives a +4 bonus to saving throws or checks made to avoid dropping or being disarmed of any item held in that hand.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_9e8ea81b89ccfbef26e0",
+      "name": "Potion of Psionic Fortitude",
+      "source": "PaBTSO",
+      "page": 219,
+      "recordKind": "item",
+      "type": {
+        "name": "Potion",
+        "source": "PHB",
+        "description": "",
+        "code": "P"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "When you drink this potion, you have advantage for 1 hour on saving throws you make to avoid or end the charmed or stunned condition on yourself.\n\nThis black potion swirls with shimmering flecks of pink and purple.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Potion of Psionic Fortitude\nType: Potion\nRarity: uncommon\n\nWhen you drink this potion, you have advantage for 1 hour on saving throws you make to avoid or end the charmed or stunned condition on yourself.\n\nThis black potion swirls with shimmering flecks of pink and purple.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_a5c547921dccf2b5c4e5",
+      "name": "Ring of the Orator",
+      "source": "PaBTSO",
+      "page": 219,
+      "recordKind": "item",
+      "type": {
+        "name": "Ring",
+        "source": "DMG",
+        "description": "",
+        "code": "RG"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "recharge": "dawn",
+        "rechargeAmount": "1d6",
+        "charges": 6
+      },
+      "rulesText": "This ring has 6 charges. While you wear it, you can expend 1 of its charges to project your voice to be heard clearly by all creatures within 1 mile of yourself, regardless of intervening noise, for 1 minute. Magical silence, 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood blocks this projection. If you project your voice while speaking a language the listening creatures don't understand, you can make the creatures understand what you're saying. You must be able to see the creatures to make them understand. The ring regains 1d6 expended charges daily at dawn.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/PaBTSO/Ring of the Orator.webp",
+          "kind": "internal",
+          "width": 1000,
+          "height": 790
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Ring of the Orator\nType: Ring\nRarity: uncommon\nRequires attunement\nCharges: 6\nRecharge: 1d6 (dawn)\n\nThis ring has 6 charges. While you wear it, you can expend 1 of its charges to project your voice to be heard clearly by all creatures within 1 mile of yourself, regardless of intervening noise, for 1 minute. Magical silence, 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood blocks this projection. If you project your voice while speaking a language the listening creatures don't understand, you can make the creatures understand what you're saying. You must be able to see the creatures to make them understand. The ring regains 1d6 expended charges daily at dawn.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_31dfba0697cf8d327747",
+      "name": "Spider Staff",
+      "source": "PaBTSO",
+      "page": 220,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a bard, sorcerer, warlock, or wizard"
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "class": "bard"
+          },
+          {
+            "class": "sorcerer"
+          },
+          {
+            "class": "warlock"
+          },
+          {
+            "class": "wizard"
+          }
+        ],
+        "weight": 4,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "recharge": "dusk",
+        "rechargeAmount": "1d6 + 4",
+        "charges": 10,
+        "staff": true,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "spider climb"
+            ],
+            "2": [
+              "web"
+            ]
+          }
+        }
+      },
+      "rulesText": "The top of this magic quarterstaff is shaped like a spider. It deals an extra 1d6 poison damage on a hit when used to make a weapon attack.\n\nSpells\nThe staff has 10 charges. While holding it, you can expend the requisite number of charges to cast one of the following spells from the staff: spider climb (1 charge) or web (2 charges; spell save DC 15).\n\nThe staff regains 1d6 + 4 expended charges daily at dusk. If you expend the staff's last charge, roll a d20. On a 1, the staff crumbles to dust and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "class",
+          "name": "bard",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "sorcerer",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "warlock",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "wizard",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "spider climb",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "web",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Spider Staff\nType: Melee Weapon\nRarity: rare\nRequires attunement by a bard, sorcerer, warlock, or wizard\nWeight: 4 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 10\nRecharge: 1d6 + 4 (dusk)\n\nThe top of this magic quarterstaff is shaped like a spider. It deals an extra 1d6 poison damage on a hit when used to make a weapon attack.\n\nSpells\nThe staff has 10 charges. While holding it, you can expend the requisite number of charges to cast one of the following spells from the staff: spider climb (1 charge) or web (2 charges; spell save DC 15).\n\nThe staff regains 1d6 + 4 expended charges daily at dusk. If you expend the staff's last charge, roll a d20. On a 1, the staff crumbles to dust and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_2f31997ea7f9f0c2632c",
+      "name": "Staff of Defense",
+      "source": "PaBTSO",
+      "page": 220,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a bard, sorcerer, warlock, or wizard"
+      },
+      "properties": [
+        {
+          "name": "Versatile",
+          "source": "PHB",
+          "description": "Versatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+          "code": "V",
+          "displayName": "versatile (1d8)"
+        }
+      ],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "class": "bard"
+          },
+          {
+            "class": "sorcerer"
+          },
+          {
+            "class": "warlock"
+          },
+          {
+            "class": "wizard"
+          }
+        ],
+        "weight": 3,
+        "weaponCategory": "simple",
+        "dmg1": "1d6",
+        "dmgType": "bludgeoning",
+        "dmg2": "1d8",
+        "bonusAc": "+1",
+        "recharge": "dawn",
+        "rechargeAmount": "1d6 + 4",
+        "charges": 10,
+        "staff": true,
+        "attachedSpells": {
+          "charges": {
+            "1": [
+              "mage armor"
+            ],
+            "2": [
+              "shield"
+            ]
+          }
+        }
+      },
+      "rulesText": "This slender, hollow staff is made of glass yet is as strong as oak. It weighs 3 pounds. While holding the staff, you have a +1 bonus to your Armor Class.\n\nSpells\nThe staff has 10 charges. While holding it, you can expend the requisite number of charges to cast one of the following spells from the staff: mage armor (1 charge) or shield (2 charges).\n\nThe staff regains 1d6 + 4 expended charges daily at dawn. If you expend the staff's last charge, roll a d20. On a 1, the staff shatters and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "class",
+          "name": "bard",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "sorcerer",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "warlock",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "class",
+          "name": "wizard",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Staff of Defense\nType: Melee Weapon\nRarity: rare\nRequires attunement by a bard, sorcerer, warlock, or wizard\nWeight: 3 lb.\nDamage: 1d6 bludgeoning\nWeapon category: simple\nProperties: versatile (1d8)\nCharges: 10\nRecharge: 1d6 + 4 (dawn)\nAC bonus: +1\n\nThis slender, hollow staff is made of glass yet is as strong as oak. It weighs 3 pounds. While holding the staff, you have a +1 bonus to your Armor Class.\n\nSpells\nThe staff has 10 charges. While holding it, you can expend the requisite number of charges to cast one of the following spells from the staff: mage armor (1 charge) or shield (2 charges).\n\nThe staff regains 1d6 + 4 expended charges daily at dawn. If you expend the staff's last charge, roll a d20. On a 1, the staff shatters and is destroyed.\n\nVersatile\nThis weapon can be used with one or two hands. A damage value in parentheses appears with the property—the damage when the weapon is used with two hands to make a melee attack.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_PaBTSO_b9af3c182de3ac6b51f6",
+      "name": "Statuette of Augury",
+      "source": "PaBTSO",
+      "page": 62,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "unknown (magic)",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "attachedSpells": [
+          "augury"
+        ]
+      },
+      "rulesText": "This gold statuette of an elf is worth 100 gp, and is imbued with divination magic. A non-evil creature grasping the statue can ask it a question and receive a telepathic response, as though the creature had cast augury. Once a creature has asked its question and received a response, it can never activate the statuette again.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "augury",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Statuette of Augury\nType: Wondrous Item\nRarity: unknown (magic)\n\nThis gold statuette of an elf is worth 100 gp, and is imbued with divination magic. A non-evil creature grasping the statue can ask it a question and receive a telepathic response, as though the creature had cast augury. Once a creature has asked its question and received a response, it can never activate the statuette again.",
+      "textFullyResolved": true
+    }
+  ]
+}

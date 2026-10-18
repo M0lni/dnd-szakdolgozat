@@ -1,0 +1,165 @@
+{
+  "source": "SKT",
+  "items": [
+    {
+      "id": "item_SKT_dbe3ff9013b2169bfe36",
+      "name": "Banner of the Krig Rune",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_1f82058c14743e729699",
+      "name": "Blod Stone",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_8bc9e5a74e43e676b4f4",
+      "name": "Claw of the Wyrm Rune",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_0df449a26915407698b8",
+      "name": "Clockwork Dog",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_db632dc32dc1348c07eb",
+      "name": "Conch of Teleportation",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_2efa9f507941edc2d006",
+      "name": "Dragon Thighbone Club",
+      "type": "Melee Weapon",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_5c389931105d4a4a4b11",
+      "name": "Faerie Dust",
+      "type": "Other",
+      "rarity": "unknown (magic)",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_29a926e4b2a4508d47d8",
+      "name": "Gavel of the Venn Rune",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_2101c0f2ebdad1b7d4e5",
+      "name": "Gurt's Greataxe",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_b3cb9776154e44af0b11",
+      "name": "Ingot of the Skold Rune",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_c48fb694053a401bd9f0",
+      "name": "Korolnor Scepter",
+      "type": "Melee Weapon",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_9d5c9816b2dede606c49",
+      "name": "Navigation Orb",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_3a289ac22cb0f4358461",
+      "name": "Opal of the Ild Rune",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_3fc973f6a2495cc30583",
+      "name": "Orb of the Stein Rune",
+      "type": "Wondrous Item",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_46ccb48b4c1e13bde324",
+      "name": "Pennant of the Vind Rune",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_9baa6ceb0d17649f69a9",
+      "name": "Potion of Giant Size",
+      "type": "Potion",
+      "rarity": "legendary",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_e3d7cf5266336b7bcd86",
+      "name": "Robe of Serpents",
+      "type": "Wondrous Item",
+      "rarity": "uncommon",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_64ec003e659359b5b7a0",
+      "name": "Rod of the Vonindod",
+      "type": "Rod",
+      "rarity": "rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_e187899e69447e8a9099",
+      "name": "Shard of the Ise Rune",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SKT_edafd3cdaa536bcfb487",
+      "name": "Wyrmskull Throne",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}

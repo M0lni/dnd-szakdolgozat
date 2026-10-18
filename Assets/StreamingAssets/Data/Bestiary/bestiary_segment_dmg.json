@@ -1,0 +1,768 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "dmg",
+  "sourceCode": "DMG",
+  "monsterCount": 3,
+  "monsters": [
+    {
+      "id": "avatar-of-death-dmg",
+      "name": "Avatar of Death",
+      "source": "dmg",
+      "sourceCode": "DMG",
+      "schemaVersion": "2.0.0",
+      "page": 164,
+      "hp": {
+        "average": null,
+        "formula": null,
+        "special": "half the hit point maximum of its summoner"
+      },
+      "ac": {
+        "value": 20,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 20,
+          "from": [],
+          "condition": null,
+          "text": "20"
+        }
+      ],
+      "acText": "20",
+      "speed": {
+        "walk": 60,
+        "burrow": null,
+        "climb": null,
+        "fly": 60,
+        "swim": null,
+        "hover": true,
+        "text": "walk 60 ft., fly 60 ft. (hover)",
+        "options": {
+          "walk": 60,
+          "fly": {
+            "number": 60,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        }
+      },
+      "abilityScores": {
+        "str": 16,
+        "dex": 16,
+        "con": 16,
+        "int": 16,
+        "wis": 16,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "undead",
+      "typeText": "undead",
+      "typeDetails": "undead",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft.",
+          "truesight 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "all languages known to its summoner"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Summoned by the \"Skull\" card from the Deck of Many Things.",
+      "fluffEntries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Summoned by the \"Skull\" card from the Deck of Many Things."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DMG/Avatar of Death.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Incorporeal Movement",
+          "entries": [
+            "The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+          ],
+          "entryBlocks": [
+            "The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+          ]
+        },
+        {
+          "name": "Turn Immunity",
+          "entries": [
+            "The avatar is immune to features that turn undead."
+          ],
+          "entryBlocks": [
+            "The avatar is immune to features that turn undead."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Reaping Scythe",
+          "entries": [
+            "The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage."
+          ],
+          "entryBlocks": [
+            "The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [
+          "necrotic",
+          "poison"
+        ],
+        "vulnerable": [],
+        "conditionImmune": [
+          "charmed",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "unconscious"
+        ]
+      },
+      "resist": [],
+      "immune": [
+        "necrotic; poison"
+      ],
+      "vulnerable": [],
+      "conditionImmune": [
+        "charmed; frightened; paralyzed; petrified; poisoned; unconscious"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Avatar of Death",
+        "source": "DMG",
+        "page": 164,
+        "srd": true,
+        "referenceSources": [
+          "BMT",
+          "TCE"
+        ],
+        "reprintedAs": [
+          "Avatar of Death|XDMG"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "undead",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          20
+        ],
+        "hp": {
+          "special": "half the hit point maximum of its summoner"
+        },
+        "speed": {
+          "walk": 60,
+          "fly": {
+            "number": 60,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        },
+        "str": 16,
+        "dex": 16,
+        "con": 16,
+        "int": 16,
+        "wis": 16,
+        "cha": 16,
+        "senses": [
+          "darkvision 60 ft.",
+          "truesight 60 ft."
+        ],
+        "passive": 13,
+        "immune": [
+          "necrotic",
+          "poison"
+        ],
+        "conditionImmune": [
+          "charmed",
+          "frightened",
+          "paralyzed",
+          "petrified",
+          "poisoned",
+          "unconscious"
+        ],
+        "languages": [
+          "all languages known to its summoner"
+        ],
+        "trait": [
+          {
+            "name": "Incorporeal Movement",
+            "entries": [
+              "The avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+            ]
+          },
+          {
+            "name": "Turn Immunity",
+            "entries": [
+              "The avatar is immune to features that turn undead."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Reaping Scythe",
+            "entries": [
+              "The avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage."
+            ]
+          }
+        ],
+        "traitTags": [
+          "Incorporeal Movement",
+          "Turn Immunity"
+        ],
+        "senseTags": [
+          "D",
+          "U"
+        ],
+        "languageTags": [
+          "XX"
+        ],
+        "damageTags": [
+          "N",
+          "O",
+          "S"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Avatar of Death\n\nMedium undead, Neutral Evil\n\nAC: 20\n\nHP: half the hit point maximum of its summoner\n\nSpeed: walk 60 ft., fly 60 ft. (hover)\n\nSTR: 16 | DEX: 16 | CON: 16 | INT: 16 | WIS: 16 | CHA: 16\n\nDamage Immunities: necrotic; poison\n\nCondition Immunities: charmed; frightened; paralyzed; petrified; poisoned; unconscious\n\nSenses: darkvision 60 ft., truesight 60 ft.\n\nPassive Perception: 13\n\nLanguages: all languages known to its summoner\n\nTraits\n\nIncorporeal Movement\nThe avatar can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object.\n\nTurn Immunity\nThe avatar is immune to features that turn undead.\n\nActions\n\nReaping Scythe\nThe avatar sweeps its spectral scythe through a creature within 5 feet of it, dealing 7 (1d8 + 3) slashing damage plus 4 (1d8) necrotic damage.\n\nBackground\n\nSummoned by the \"Skull\" card from the Deck of Many Things.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "Deck of Many Things",
+          "source": "DMG",
+          "displayText": "Deck of Many Things"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d10",
+          "displayText": "1d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 3",
+          "displayText": "1d8 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8",
+          "displayText": "1d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "giant-fly-dmg",
+      "name": "Giant Fly",
+      "source": "dmg",
+      "sourceCode": "DMG",
+      "schemaVersion": "2.0.0",
+      "page": 169,
+      "hp": {
+        "average": 19,
+        "formula": "3d10 + 3",
+        "special": null
+      },
+      "ac": {
+        "value": 11,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 11,
+          "from": [],
+          "condition": null,
+          "text": "11"
+        }
+      ],
+      "acText": "11",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": 60,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft., fly 60 ft.",
+        "options": {
+          "walk": 30,
+          "fly": 60
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 13,
+        "con": 13,
+        "int": 2,
+        "wis": 10,
+        "cha": 3
+      },
+      "size": [
+        "L"
+      ],
+      "sizeText": "Large",
+      "alignment": "Unaligned",
+      "alignmentOptions": [
+        "U"
+      ],
+      "type": "beast",
+      "typeText": "beast",
+      "typeDetails": "beast",
+      "cr": null,
+      "crDetails": null,
+      "proficiencyBonus": null,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": true,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DMG/Giant Fly.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/DMG/Giant Fly.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/DMG/Giant Fly.webp"
+          },
+          "width": 1000,
+          "height": 792
+        }
+      ],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Giant Fly",
+        "source": "DMG",
+        "page": 169,
+        "reprintedAs": [
+          "Giant Fly|XDMG"
+        ],
+        "size": [
+          "L"
+        ],
+        "type": "beast",
+        "alignment": [
+          "U"
+        ],
+        "ac": [
+          11
+        ],
+        "hp": {
+          "average": 19,
+          "formula": "3d10 + 3"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 60
+        },
+        "str": 14,
+        "dex": 13,
+        "con": 13,
+        "int": 2,
+        "wis": 10,
+        "cha": 3,
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "passive": 10,
+        "senseTags": [
+          "D"
+        ],
+        "hasToken": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Giant Fly\n\nLarge beast, Unaligned\n\nAC: 11\n\nHP: 19 (3d10 + 3)\n\nSpeed: walk 30 ft., fly 60 ft.\n\nSTR: 14 | DEX: 13 | CON: 13 | INT: 2 | WIS: 10 | CHA: 3\n\nSenses: darkvision 60 ft.\n\nPassive Perception: 10",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [],
+      "markupResolved": true
+    },
+    {
+      "id": "larva-dmg",
+      "name": "Larva",
+      "source": "dmg",
+      "sourceCode": "DMG",
+      "schemaVersion": "2.0.0",
+      "page": 63,
+      "hp": {
+        "average": 9,
+        "formula": "2d8",
+        "special": null
+      },
+      "ac": {
+        "value": 9,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 9,
+          "from": [],
+          "condition": null,
+          "text": "9"
+        }
+      ],
+      "acText": "9",
+      "speed": {
+        "walk": 20,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 20 ft.",
+        "options": {
+          "walk": 20
+        }
+      },
+      "abilityScores": {
+        "str": 9,
+        "dex": 9,
+        "con": 10,
+        "int": 6,
+        "wis": 10,
+        "cha": 2
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "fiend",
+      "typeText": "fiend",
+      "typeDetails": "fiend",
+      "cr": "0",
+      "crDetails": "0",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "understands the languages it knew in life but can't speak"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": false,
+      "hasFluffImages": false,
+      "fluffText": "",
+      "fluffEntries": [],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/DMG/Larva.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Larva",
+        "source": "DMG",
+        "page": 63,
+        "referenceSources": [
+          "BGDIA",
+          "CoA",
+          "SatO",
+          "ToFW"
+        ],
+        "reprintedAs": [
+          "Larva|XMM"
+        ],
+        "size": [
+          "M"
+        ],
+        "type": "fiend",
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          9
+        ],
+        "hp": {
+          "average": 9,
+          "formula": "2d8"
+        },
+        "speed": {
+          "walk": 20
+        },
+        "str": 9,
+        "dex": 9,
+        "con": 10,
+        "int": 6,
+        "wis": 10,
+        "cha": 2,
+        "passive": 10,
+        "languages": [
+          "understands the languages it knew in life but can't speak"
+        ],
+        "cr": "0",
+        "action": [
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) piercing damage."
+            ]
+          }
+        ],
+        "languageTags": [
+          "CS",
+          "LF"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "miscTags": [
+          "MW"
+        ],
+        "hasToken": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Larva\n\nMedium fiend, Neutral Evil\n\nAC: 9\n\nHP: 9 (2d8)\n\nSpeed: walk 20 ft.\n\nSTR: 9 | DEX: 9 | CON: 10 | INT: 6 | WIS: 10 | CHA: 2\n\nPassive Perception: 10\n\nLanguages: understands the languages it knew in life but can't speak\n\nChallenge: 0\n\nActions\n\nBite\nMelee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) piercing damage.",
+      "spellReferences": [],
+      "externalReferences": [],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 - 1",
+          "displayText": "1d4 - 1",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

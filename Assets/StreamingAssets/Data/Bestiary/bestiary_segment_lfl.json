@@ -1,0 +1,3060 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "lfl",
+  "sourceCode": "LFL",
+  "monsterCount": 8,
+  "monsters": [
+    {
+      "id": "incarnation-of-transience-lfl",
+      "name": "Incarnation of Transience",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 142,
+        "formula": "15d12 + 45",
+        "special": null
+      },
+      "ac": {
+        "value": 16,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 16,
+          "from": [],
+          "condition": null,
+          "text": "16"
+        }
+      ],
+      "acText": "16",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 40,
+        "hover": false,
+        "text": "walk 40 ft., swim 40 ft.",
+        "options": {
+          "walk": 40,
+          "swim": 40
+        }
+      },
+      "abilityScores": {
+        "str": 21,
+        "dex": 20,
+        "con": 17,
+        "int": 10,
+        "wis": 14,
+        "cha": 16
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Neutral",
+      "alignmentOptions": [
+        "N"
+      ],
+      "type": "fey",
+      "typeText": "fey",
+      "typeDetails": "fey",
+      "cr": "7",
+      "crDetails": "7",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Sylvan; telepathy 120 ft."
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "dex": "+8",
+        "con": "+6"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The incarnations of transience represent all that is fleeting or ephemeral. Despite their apparent bulk, these incarnations are actually ephemeral beings with only a spectral existence in material reality. Each incarnation resembles a saurian behemoth with an axolotl face, a many-frilled tail, and a hulking back covered in bright-orange pustules. In Lorwyn, transience incarnations embody the changing of seasons and the flowing of rivers. In Shadowmoor, these incarnations embody disease passing through its hosts, or the susurration of fallen leaves blowing through an empty village.\n\nIncarnations of Nature\nIncarnations of nature embody abstract ideas such as curiosity, relief, or terror. Incarnations of nature are beyond the ken of most mortal beings—untamable, primal, and awe inspiring.\n\nIn the realm of Lorwyn-Shadowmoor, these beings take the forms of chimeric behemoths that combine the features of three or more creatures. In Lorwyn, incarnations of nature often embody positive, exhilarating emotions. In Shadowmoor, they often manifest dour, violent impulses.\n\nAn incarnation of nature that wanders from Lorwyn to Shadowmoor or vice versa retains its core identity but might transform physically. An incarnation of hope in Lorwyn, for example, might resemble a giant dove with a lizard's tail and leonine legs; in Shadowmoor, this same being might instead resemble a giant crow with a rattlesnake's tail, its leonine legs stained with blood.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "The incarnations of transience represent all that is fleeting or ephemeral. Despite their apparent bulk, these incarnations are actually ephemeral beings with only a spectral existence in material reality. Each incarnation resembles a saurian behemoth with an axolotl face, a many-frilled tail, and a hulking back covered in bright-orange pustules. In Lorwyn, transience incarnations embody the changing of seasons and the flowing of rivers. In Shadowmoor, these incarnations embody disease passing through its hosts, or the susurration of fallen leaves blowing through an empty village."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Incarnations of Nature",
+          "entries": [
+            "Incarnations of nature embody abstract ideas such as curiosity, relief, or terror. Incarnations of nature are beyond the ken of most mortal beings—untamable, primal, and awe inspiring.",
+            "In the realm of Lorwyn-Shadowmoor, these beings take the forms of chimeric behemoths that combine the features of three or more creatures. In Lorwyn, incarnations of nature often embody positive, exhilarating emotions. In Shadowmoor, they often manifest dour, violent impulses.",
+            "An incarnation of nature that wanders from Lorwyn to Shadowmoor or vice versa retains its core identity but might transform physically. An incarnation of hope in Lorwyn, for example, might resemble a giant dove with a lizard's tail and leonine legs; in Shadowmoor, this same being might instead resemble a giant crow with a rattlesnake's tail, its leonine legs stained with blood."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Incarnation of Transience.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LFL/Incarnation of Transience.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LFL/Incarnation of Transience.webp"
+          },
+          "width": 1000,
+          "height": 735
+        }
+      ],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [
+        "Incarnation of Nature"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Ephemeral Movement",
+          "entries": [
+            "The incarnation can move through other creatures and objects as if they were Difficult Terrain, and its movement doesn't provoke Opportunity Attacks. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+          ],
+          "entryBlocks": [
+            "The incarnation can move through other creatures and objects as if they were Difficult Terrain, and its movement doesn't provoke Opportunity Attacks. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The incarnation has Advantage on saving throws against spells and other magical effects."
+          ],
+          "entryBlocks": [
+            "The incarnation has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The incarnation makes three attacks, using Bite or Miasmic Globule in any combination."
+          ],
+          "entryBlocks": [
+            "The incarnation makes three attacks, using Bite or Miasmic Globule in any combination."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "Melee Attack Roll: +8, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +8, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage."
+          ]
+        },
+        {
+          "name": "Miasmic Globule",
+          "entries": [
+            "Ranged Attack Roll: +8, range 60/120 ft. Hit: 15 (6d4) Acid damage, and the target's Speed is reduced by 10 feet until the end of the incarnation's next turn."
+          ],
+          "entryBlocks": [
+            "Ranged Attack Roll: +8, range 60/120 ft. Hit: 15 (6d4) Acid damage, and the target's Speed is reduced by 10 feet until the end of the incarnation's next turn."
+          ]
+        },
+        {
+          "name": "Spectral Stampede",
+          "entries": [
+            "The incarnation moves up to 80 feet in a straight line. Each creature whose space the incarnation enters is targeted once by the following effect. Dexterity Saving Throw: DC 16. Failure: 18 (4d8) Force damage. If the target is the incarnation's size or smaller, it has the Prone condition. Success: Half damage only."
+          ],
+          "entryBlocks": [
+            "The incarnation moves up to 80 feet in a straight line. Each creature whose space the incarnation enters is targeted once by the following effect. Dexterity Saving Throw: DC 16. Failure: 18 (4d8) Force damage. If the target is the incarnation's size or smaller, it has the Prone condition. Success: Half damage only."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Shape-Shift",
+          "entries": [
+            "The incarnation changes its size to Medium, Large, or Huge."
+          ],
+          "entryBlocks": [
+            "The incarnation changes its size to Medium, Large, or Huge."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": [
+          "grappled",
+          "paralyzed",
+          "petrified",
+          "prone",
+          "restrained"
+        ]
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "grappled; paralyzed; petrified; prone; restrained"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Incarnation of Transience",
+        "group": [
+          "Incarnation of Nature"
+        ],
+        "source": "LFL",
+        "size": [
+          "H"
+        ],
+        "type": "fey",
+        "alignment": [
+          "N"
+        ],
+        "ac": [
+          16
+        ],
+        "hp": {
+          "average": 142,
+          "formula": "15d12 + 45"
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 40
+        },
+        "initiative": {
+          "proficiency": 1
+        },
+        "str": 21,
+        "dex": 20,
+        "con": 17,
+        "int": 10,
+        "wis": 14,
+        "cha": 16,
+        "save": {
+          "dex": "+8",
+          "con": "+6"
+        },
+        "senses": [
+          "Darkvision 60 ft."
+        ],
+        "passive": 12,
+        "conditionImmune": [
+          "grappled",
+          "paralyzed",
+          "petrified",
+          "prone",
+          "restrained"
+        ],
+        "languages": [
+          "Sylvan; telepathy 120 ft."
+        ],
+        "cr": "7",
+        "trait": [
+          {
+            "name": "Ephemeral Movement",
+            "entries": [
+              "The incarnation can move through other creatures and objects as if they were Difficult Terrain, and its movement doesn't provoke Opportunity Attacks. It takes 5 (1d10) Force damage if it ends its turn inside an object."
+            ]
+          },
+          {
+            "name": "Magic Resistance",
+            "entries": [
+              "The incarnation has Advantage on saving throws against spells and other magical effects."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The incarnation makes three attacks, using Bite or Miasmic Globule in any combination."
+            ]
+          },
+          {
+            "name": "Bite",
+            "entries": [
+              "Melee Attack Roll: +8, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage."
+            ]
+          },
+          {
+            "name": "Miasmic Globule",
+            "entries": [
+              "Ranged Attack Roll: +8, range 60/120 ft. Hit: 15 (6d4) Acid damage, and the target's Speed is reduced by 10 feet until the end of the incarnation's next turn."
+            ]
+          },
+          {
+            "name": "Spectral Stampede",
+            "entries": [
+              "The incarnation moves up to 80 feet in a straight line. Each creature whose space the incarnation enters is targeted once by the following effect. Dexterity Saving Throw: DC 16. Failure: 18 (4d8) Force damage. If the target is the incarnation's size or smaller, it has the Prone condition. Success: Half damage only."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Shape-Shift",
+            "entries": [
+              "The incarnation changes its size to Medium, Large, or Huge."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "traitTags": [
+          "Magic Resistance"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "S",
+          "TP"
+        ],
+        "damageTags": [
+          "A",
+          "O",
+          "P"
+        ],
+        "miscTags": [
+          "MA",
+          "RA"
+        ],
+        "conditionInflict": [
+          "prone"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Incarnation of Transience\n\nHuge fey, Neutral\n\nAC: 16\n\nHP: 142 (15d12 + 45)\n\nSpeed: walk 40 ft., swim 40 ft.\n\nSTR: 21 | DEX: 20 | CON: 17 | INT: 10 | WIS: 14 | CHA: 16\n\nSaving Throws: dex +8, con +6\n\nCondition Immunities: grappled; paralyzed; petrified; prone; restrained\n\nSenses: Darkvision 60 ft.\n\nPassive Perception: 12\n\nLanguages: Sylvan; telepathy 120 ft.\n\nChallenge: 7\n\nTraits\n\nEphemeral Movement\nThe incarnation can move through other creatures and objects as if they were Difficult Terrain, and its movement doesn't provoke Opportunity Attacks. It takes 5 (1d10) Force damage if it ends its turn inside an object.\n\nMagic Resistance\nThe incarnation has Advantage on saving throws against spells and other magical effects.\n\nActions\n\nMultiattack\nThe incarnation makes three attacks, using Bite or Miasmic Globule in any combination.\n\nBite\nMelee Attack Roll: +8, reach 5 ft. Hit: 14 (2d8 + 5) Piercing damage.\n\nMiasmic Globule\nRanged Attack Roll: +8, range 60/120 ft. Hit: 15 (6d4) Acid damage, and the target's Speed is reduced by 10 feet until the end of the incarnation's next turn.\n\nSpectral Stampede\nThe incarnation moves up to 80 feet in a straight line. Each creature whose space the incarnation enters is targeted once by the following effect. Dexterity Saving Throw: DC 16. Failure: 18 (4d8) Force damage. If the target is the incarnation's size or smaller, it has the Prone condition. Success: Half damage only.\n\nBonus Actions\n\nShape-Shift\nThe incarnation changes its size to Medium, Large, or Huge.\n\nBackground\n\nThe incarnations of transience represent all that is fleeting or ephemeral. Despite their apparent bulk, these incarnations are actually ephemeral beings with only a spectral existence in material reality. Each incarnation resembles a saurian behemoth with an axolotl face, a many-frilled tail, and a hulking back covered in bright-orange pustules. In Lorwyn, transience incarnations embody the changing of seasons and the flowing of rivers. In Shadowmoor, these incarnations embody disease passing through its hosts, or the susurration of fallen leaves blowing through an empty village.\n\nIncarnations of Nature\nIncarnations of nature embody abstract ideas such as curiosity, relief, or terror. Incarnations of nature are beyond the ken of most mortal beings—untamable, primal, and awe inspiring.\n\nIn the realm of Lorwyn-Shadowmoor, these beings take the forms of chimeric behemoths that combine the features of three or more creatures. In Lorwyn, incarnations of nature often embody positive, exhilarating emotions. In Shadowmoor, they often manifest dour, violent impulses.\n\nAn incarnation of nature that wanders from Lorwyn to Shadowmoor or vice versa retains its core identity but might transform physically. An incarnation of hope in Lorwyn, for example, might resemble a giant dove with a lizard's tail and leonine legs; in Shadowmoor, this same being might instead resemble a giant crow with a rattlesnake's tail, its leonine legs stained with blood.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Difficult Terrain",
+          "source": "XPHB",
+          "displayText": "Difficult Terrain"
+        },
+        {
+          "kind": "condition",
+          "name": "Prone",
+          "source": "XPHB",
+          "displayText": "Prone"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Speed",
+          "source": "XPHB",
+          "displayText": "Speed"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d10",
+          "displayText": "1d10",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d8 + 5",
+          "displayText": "2d8 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "6d4",
+          "displayText": "6d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d8",
+          "displayText": "4d8",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "incarnation-of-vibrance-lfl",
+      "name": "Incarnation of Vibrance",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 230,
+        "formula": "20d12 + 100",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 14,
+          "from": [],
+          "condition": null,
+          "text": "14"
+        }
+      ],
+      "acText": "14",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft.",
+        "options": {
+          "walk": 40
+        }
+      },
+      "abilityScores": {
+        "str": 20,
+        "dex": 17,
+        "con": 20,
+        "int": 10,
+        "wis": 16,
+        "cha": 21
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Neutral",
+      "alignmentOptions": [
+        "N"
+      ],
+      "type": "fey",
+      "typeText": "fey",
+      "typeDetails": "fey",
+      "cr": "10",
+      "crDetails": "10",
+      "proficiencyBonus": 4,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Sylvan; telepathy 120 ft."
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "con": "+9",
+        "cha": "+9"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The incarnation casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability:"
+          ],
+          "will": [
+            "Daylight",
+            "Druidcraft",
+            "Plant Growth"
+          ],
+          "daily": {
+            "1": [
+              "Blindness/Deafness"
+            ]
+          },
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nThe incarnation casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability:\n\nAt will: Daylight, Druidcraft, Plant Growth\n\n1/day: Blindness/Deafness",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "The incarnations of vibrance each resemble a titanic canine with a body of colorful foliage and horns like the branches of a blossoming cherry tree. When vibrance incarnations are in Lorwyn, meadows flourish and crop fields ripen in their presence, and kithkin rejoice when these incarnations pay their clachan a visit. In Shadowmoor, these same creatures are an ill omen—gruesome wolfhounds often accompanied by invasive plant species and frenzied wild beasts.\n\nIncarnations of Nature\nIncarnations of nature embody abstract ideas such as curiosity, relief, or terror. Incarnations of nature are beyond the ken of most mortal beings—untamable, primal, and awe inspiring.\n\nIn the realm of Lorwyn-Shadowmoor, these beings take the forms of chimeric behemoths that combine the features of three or more creatures. In Lorwyn, incarnations of nature often embody positive, exhilarating emotions. In Shadowmoor, they often manifest dour, violent impulses.\n\nAn incarnation of nature that wanders from Lorwyn to Shadowmoor or vice versa retains its core identity but might transform physically. An incarnation of hope in Lorwyn, for example, might resemble a giant dove with a lizard's tail and leonine legs; in Shadowmoor, this same being might instead resemble a giant crow with a rattlesnake's tail, its leonine legs stained with blood.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "The incarnations of vibrance each resemble a titanic canine with a body of colorful foliage and horns like the branches of a blossoming cherry tree. When vibrance incarnations are in Lorwyn, meadows flourish and crop fields ripen in their presence, and kithkin rejoice when these incarnations pay their clachan a visit. In Shadowmoor, these same creatures are an ill omen—gruesome wolfhounds often accompanied by invasive plant species and frenzied wild beasts."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Incarnations of Nature",
+          "entries": [
+            "Incarnations of nature embody abstract ideas such as curiosity, relief, or terror. Incarnations of nature are beyond the ken of most mortal beings—untamable, primal, and awe inspiring.",
+            "In the realm of Lorwyn-Shadowmoor, these beings take the forms of chimeric behemoths that combine the features of three or more creatures. In Lorwyn, incarnations of nature often embody positive, exhilarating emotions. In Shadowmoor, they often manifest dour, violent impulses.",
+            "An incarnation of nature that wanders from Lorwyn to Shadowmoor or vice versa retains its core identity but might transform physically. An incarnation of hope in Lorwyn, for example, might resemble a giant dove with a lizard's tail and leonine legs; in Shadowmoor, this same being might instead resemble a giant crow with a rattlesnake's tail, its leonine legs stained with blood."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Incarnation of Vibrance.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LFL/Incarnation of Vibrance.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LFL/Incarnation of Vibrance.webp"
+          },
+          "width": 1000,
+          "height": 735
+        }
+      ],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [
+        "Incarnation of Nature"
+      ],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The incarnation has Advantage on saving throws against spells and other magical effects."
+          ],
+          "entryBlocks": [
+            "The incarnation has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The incarnation makes two Vine attacks and uses Radiant Blast. It can replace one vine attack with a use of Spellcasting to cast Blindness/Deafness if available."
+          ],
+          "entryBlocks": [
+            "The incarnation makes two Vine attacks and uses Radiant Blast. It can replace one vine attack with a use of Spellcasting to cast Blindness/Deafness if available."
+          ]
+        },
+        {
+          "name": "Vine",
+          "entries": [
+            "Melee Attack Roll: +9, reach 20 ft. Hit: 18 (3d8 + 5) Bludgeoning damage. If the target is the incarnation's size or smaller, it has the Grappled condition (escape DC 15) from one of two vines."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +9, reach 20 ft. Hit: 18 (3d8 + 5) Bludgeoning damage. If the target is the incarnation's size or smaller, it has the Grappled condition (escape DC 15) from one of two vines."
+          ]
+        },
+        {
+          "name": "Radiant Blast",
+          "entries": [
+            "Constitution Saving Throw: DC 17, each creature of the incarnation's choice in a 20-foot Emanation originating from the incarnation. Failure: The creature takes 14 (2d8 + 5) Radiant damage. Success: Half damage."
+          ],
+          "entryBlocks": [
+            "Constitution Saving Throw: DC 17, each creature of the incarnation's choice in a 20-foot Emanation originating from the incarnation. Failure: The creature takes 14 (2d8 + 5) Radiant damage. Success: Half damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Shape-Shift",
+          "entries": [
+            "The incarnation changes its size to Medium, Large, or Huge."
+          ],
+          "entryBlocks": [
+            "The incarnation changes its size to Medium, Large, or Huge."
+          ]
+        },
+        {
+          "name": "Teleport",
+          "entries": [
+            "The incarnation teleports up to 60 feet to an unoccupied space it can see. The incarnation can't teleport while it has a creature Grappled."
+          ],
+          "entryBlocks": [
+            "The incarnation teleports up to 60 feet to an unoccupied space it can see. The incarnation can't teleport while it has a creature Grappled."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          "radiant"
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "frightened"
+        ]
+      },
+      "resist": [
+        "radiant"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [
+        "blinded; charmed; deafened; frightened"
+      ],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Incarnation of Vibrance",
+        "group": [
+          "Incarnation of Nature"
+        ],
+        "source": "LFL",
+        "size": [
+          "H"
+        ],
+        "type": "fey",
+        "alignment": [
+          "N"
+        ],
+        "ac": [
+          14
+        ],
+        "hp": {
+          "average": 230,
+          "formula": "20d12 + 100"
+        },
+        "speed": {
+          "walk": 40
+        },
+        "initiative": {
+          "proficiency": 1
+        },
+        "str": 20,
+        "dex": 17,
+        "con": 20,
+        "int": 10,
+        "wis": 16,
+        "cha": 21,
+        "save": {
+          "con": "+9",
+          "cha": "+9"
+        },
+        "senses": [
+          "Darkvision 60 ft."
+        ],
+        "passive": 13,
+        "resist": [
+          "radiant"
+        ],
+        "conditionImmune": [
+          "blinded",
+          "charmed",
+          "deafened",
+          "frightened"
+        ],
+        "languages": [
+          "Sylvan; telepathy 120 ft."
+        ],
+        "cr": "10",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The incarnation casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability:"
+            ],
+            "will": [
+              "Daylight",
+              "Druidcraft",
+              "Plant Growth"
+            ],
+            "daily": {
+              "1": [
+                "Blindness/Deafness"
+              ]
+            },
+            "ability": "cha",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Magic Resistance",
+            "entries": [
+              "The incarnation has Advantage on saving throws against spells and other magical effects."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The incarnation makes two Vine attacks and uses Radiant Blast. It can replace one vine attack with a use of Spellcasting to cast Blindness/Deafness if available."
+            ]
+          },
+          {
+            "name": "Vine",
+            "entries": [
+              "Melee Attack Roll: +9, reach 20 ft. Hit: 18 (3d8 + 5) Bludgeoning damage. If the target is the incarnation's size or smaller, it has the Grappled condition (escape DC 15) from one of two vines."
+            ]
+          },
+          {
+            "name": "Radiant Blast",
+            "entries": [
+              "Constitution Saving Throw: DC 17, each creature of the incarnation's choice in a 20-foot Emanation originating from the incarnation. Failure: The creature takes 14 (2d8 + 5) Radiant damage. Success: Half damage."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Shape-Shift",
+            "entries": [
+              "The incarnation changes its size to Medium, Large, or Huge."
+            ]
+          },
+          {
+            "name": "Teleport",
+            "entries": [
+              "The incarnation teleports up to 60 feet to an unoccupied space it can see. The incarnation can't teleport while it has a creature Grappled."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "traitTags": [
+          "Magic Resistance"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack",
+          "Teleport"
+        ],
+        "languageTags": [
+          "S",
+          "TP"
+        ],
+        "damageTags": [
+          "B",
+          "R"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "MA",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "grappled"
+        ],
+        "conditionInflictSpell": [
+          "blinded",
+          "deafened"
+        ],
+        "savingThrowForced": [
+          "constitution"
+        ],
+        "savingThrowForcedSpell": [
+          "constitution"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Incarnation of Vibrance\n\nHuge fey, Neutral\n\nAC: 14\n\nHP: 230 (20d12 + 100)\n\nSpeed: walk 40 ft.\n\nSTR: 20 | DEX: 17 | CON: 20 | INT: 10 | WIS: 16 | CHA: 21\n\nSaving Throws: con +9, cha +9\n\nDamage Resistances: radiant\n\nCondition Immunities: blinded; charmed; deafened; frightened\n\nSenses: Darkvision 60 ft.\n\nPassive Perception: 13\n\nLanguages: Sylvan; telepathy 120 ft.\n\nChallenge: 10\n\nSpellcasting\n\nSpellcasting\n\nThe incarnation casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability:\n\nAt will: Daylight, Druidcraft, Plant Growth\n\n1/day: Blindness/Deafness\n\nTraits\n\nMagic Resistance\nThe incarnation has Advantage on saving throws against spells and other magical effects.\n\nActions\n\nMultiattack\nThe incarnation makes two Vine attacks and uses Radiant Blast. It can replace one vine attack with a use of Spellcasting to cast Blindness/Deafness if available.\n\nVine\nMelee Attack Roll: +9, reach 20 ft. Hit: 18 (3d8 + 5) Bludgeoning damage. If the target is the incarnation's size or smaller, it has the Grappled condition (escape DC 15) from one of two vines.\n\nRadiant Blast\nConstitution Saving Throw: DC 17, each creature of the incarnation's choice in a 20-foot Emanation originating from the incarnation. Failure: The creature takes 14 (2d8 + 5) Radiant damage. Success: Half damage.\n\nBonus Actions\n\nShape-Shift\nThe incarnation changes its size to Medium, Large, or Huge.\n\nTeleport\nThe incarnation teleports up to 60 feet to an unoccupied space it can see. The incarnation can't teleport while it has a creature Grappled.\n\nBackground\n\nThe incarnations of vibrance each resemble a titanic canine with a body of colorful foliage and horns like the branches of a blossoming cherry tree. When vibrance incarnations are in Lorwyn, meadows flourish and crop fields ripen in their presence, and kithkin rejoice when these incarnations pay their clachan a visit. In Shadowmoor, these same creatures are an ill omen—gruesome wolfhounds often accompanied by invasive plant species and frenzied wild beasts.\n\nIncarnations of Nature\nIncarnations of nature embody abstract ideas such as curiosity, relief, or terror. Incarnations of nature are beyond the ken of most mortal beings—untamable, primal, and awe inspiring.\n\nIn the realm of Lorwyn-Shadowmoor, these beings take the forms of chimeric behemoths that combine the features of three or more creatures. In Lorwyn, incarnations of nature often embody positive, exhilarating emotions. In Shadowmoor, they often manifest dour, violent impulses.\n\nAn incarnation of nature that wanders from Lorwyn to Shadowmoor or vice versa retains its core identity but might transform physically. An incarnation of hope in Lorwyn, for example, might resemble a giant dove with a lizard's tail and leonine legs; in Shadowmoor, this same being might instead resemble a giant crow with a rattlesnake's tail, its leonine legs stained with blood.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Blindness/Deafness",
+          "source": "XPHB",
+          "displayText": "Blindness/Deafness",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Daylight",
+          "source": "XPHB",
+          "displayText": "Daylight",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Druidcraft",
+          "source": "XPHB",
+          "displayText": "Druidcraft",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Plant Growth",
+          "source": "XPHB",
+          "displayText": "Plant Growth",
+          "id": null,
+          "resolved": false
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Emanation [Area of Effect]",
+          "source": "XPHB",
+          "displayText": "Emanation"
+        },
+        {
+          "kind": "condition",
+          "name": "Grappled",
+          "source": "XPHB",
+          "displayText": "Grappled"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d8 + 5",
+          "displayText": "3d8 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d8 + 5",
+          "displayText": "2d8 + 5",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "lorwyn-giant-lfl",
+      "name": "Lorwyn Giant",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 115,
+        "formula": "11d12 + 44",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft.",
+        "options": {
+          "walk": 40
+        }
+      },
+      "abilityScores": {
+        "str": 21,
+        "dex": 13,
+        "con": 18,
+        "int": 9,
+        "wis": 16,
+        "cha": 8
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Chaotic Neutral",
+      "alignmentOptions": [
+        "C",
+        "N"
+      ],
+      "type": "giant",
+      "typeText": "giant",
+      "typeDetails": "giant",
+      "cr": "6",
+      "crDetails": "6",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Giant"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "con": "+7",
+        "wis": "+6"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "In Lorwyn, giants are curious colossi who roam vast plains, bathe in salty lagoons, and nap against mountains. They sometimes lend their brawn to smaller species who have something interesting to offer in return.\n\nGiants\nThe giants of the realm of Lorwyn-Shadowmoor are wise, ancient beings wandering their homeland in search of wondrous things or simply a place to rest. They are deeply in tune with nature but care little for the smaller denizens around them. At best, this makes a giant aloof and disinterested in the squabbles of boggarts, kithkin, elves, and others. At worst, giants might be wrathful toward smaller folk, seeing them as invasive pests to be squashed.\n\nWhen a giant in the realm of Lorwyn-Shadowmoor sleeps, it often has vivid, dramatic dreams. Giants see their dreams as powerful augurs or important messages that border on divine inspiration. These giants mark their resting spots with enormous stone archways to ensure their respites go uninterrupted.\n\nSmart adventurers avoid these archways for fear of evoking the sleeping giant's ire. Treasure hunters might search for the archways in hopes of finding the place abandoned but still stocked with a giant's valuable relics. Such treasure hunters do well to tread carefully, for when angered, these giants can unleash the might of mountains and crush foes with the force of an avalanche.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "In Lorwyn, giants are curious colossi who roam vast plains, bathe in salty lagoons, and nap against mountains. They sometimes lend their brawn to smaller species who have something interesting to offer in return."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Giants",
+          "entries": [
+            "The giants of the realm of Lorwyn-Shadowmoor are wise, ancient beings wandering their homeland in search of wondrous things or simply a place to rest. They are deeply in tune with nature but care little for the smaller denizens around them. At best, this makes a giant aloof and disinterested in the squabbles of boggarts, kithkin, elves, and others. At worst, giants might be wrathful toward smaller folk, seeing them as invasive pests to be squashed.",
+            "When a giant in the realm of Lorwyn-Shadowmoor sleeps, it often has vivid, dramatic dreams. Giants see their dreams as powerful augurs or important messages that border on divine inspiration. These giants mark their resting spots with enormous stone archways to ensure their respites go uninterrupted.",
+            "Smart adventurers avoid these archways for fear of evoking the sleeping giant's ire. Treasure hunters might search for the archways in hopes of finding the place abandoned but still stocked with a giant's valuable relics. Such treasure hunters do well to tread carefully, for when angered, these giants can unleash the might of mountains and crush foes with the force of an avalanche."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Lorwyn Giant.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LFL/Lorwyn Giant.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LFL/Lorwyn Giant.webp"
+          },
+          "width": 1000,
+          "height": 602
+        }
+      ],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The giant makes two attacks, using Stone Sword or Boulder in any combination."
+          ],
+          "entryBlocks": [
+            "The giant makes two attacks, using Stone Sword or Boulder in any combination."
+          ]
+        },
+        {
+          "name": "Stone Sword",
+          "entries": [
+            "Melee Attack Roll: +8, reach 15 ft. Hit: 21 (3d10 + 5) Slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +8, reach 15 ft. Hit: 21 (3d10 + 5) Slashing damage."
+          ]
+        },
+        {
+          "name": "Boulder",
+          "entries": [
+            "Ranged Attack Roll: +8, range 60/240 ft. Hit: 14 (2d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+          ],
+          "entryBlocks": [
+            "Ranged Attack Roll: +8, range 60/240 ft. Hit: 14 (2d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Name Sleep (Recharge 5–6)",
+          "entries": [
+            "The giant falls into a deep, restorative slumber. The giant gains 20 Temporary Hit Points and has the Unconscious condition until it takes damage or the end of its next turn. The giant has Advantage on ability checks and saving throws for 1 minute."
+          ],
+          "entryBlocks": [
+            "The giant falls into a deep, restorative slumber. The giant gains 20 Temporary Hit Points and has the Unconscious condition until it takes damage or the end of its next turn. The giant has Advantage on ability checks and saving throws for 1 minute."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Lorwyn Giant",
+        "source": "LFL",
+        "size": [
+          "H"
+        ],
+        "type": "giant",
+        "alignment": [
+          "C",
+          "N"
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "average": 115,
+          "formula": "11d12 + 44"
+        },
+        "speed": {
+          "walk": 40
+        },
+        "str": 21,
+        "dex": 13,
+        "con": 18,
+        "int": 9,
+        "wis": 16,
+        "cha": 8,
+        "save": {
+          "con": "+7",
+          "wis": "+6"
+        },
+        "passive": 13,
+        "languages": [
+          "Common",
+          "Giant"
+        ],
+        "cr": "6",
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The giant makes two attacks, using Stone Sword or Boulder in any combination."
+            ]
+          },
+          {
+            "name": "Stone Sword",
+            "entries": [
+              "Melee Attack Roll: +8, reach 15 ft. Hit: 21 (3d10 + 5) Slashing damage."
+            ]
+          },
+          {
+            "name": "Boulder",
+            "entries": [
+              "Ranged Attack Roll: +8, range 60/240 ft. Hit: 14 (2d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Name Sleep (Recharge 5–6)",
+            "entries": [
+              "The giant falls into a deep, restorative slumber. The giant gains 20 Temporary Hit Points and has the Unconscious condition until it takes damage or the end of its next turn. The giant has Advantage on ability checks and saving throws for 1 minute."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "treasure": [
+          "arcana"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "GI"
+        ],
+        "damageTags": [
+          "B",
+          "S"
+        ],
+        "miscTags": [
+          "MA",
+          "RA",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "prone",
+          "unconscious"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Lorwyn Giant\n\nHuge giant, Chaotic Neutral\n\nAC: 13\n\nHP: 115 (11d12 + 44)\n\nSpeed: walk 40 ft.\n\nSTR: 21 | DEX: 13 | CON: 18 | INT: 9 | WIS: 16 | CHA: 8\n\nSaving Throws: con +7, wis +6\n\nPassive Perception: 13\n\nLanguages: Common, Giant\n\nChallenge: 6\n\nActions\n\nMultiattack\nThe giant makes two attacks, using Stone Sword or Boulder in any combination.\n\nStone Sword\nMelee Attack Roll: +8, reach 15 ft. Hit: 21 (3d10 + 5) Slashing damage.\n\nBoulder\nRanged Attack Roll: +8, range 60/240 ft. Hit: 14 (2d8 + 5) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.\n\nBonus Actions\n\nName Sleep (Recharge 5–6)\nThe giant falls into a deep, restorative slumber. The giant gains 20 Temporary Hit Points and has the Unconscious condition until it takes damage or the end of its next turn. The giant has Advantage on ability checks and saving throws for 1 minute.\n\nBackground\n\nIn Lorwyn, giants are curious colossi who roam vast plains, bathe in salty lagoons, and nap against mountains. They sometimes lend their brawn to smaller species who have something interesting to offer in return.\n\nGiants\nThe giants of the realm of Lorwyn-Shadowmoor are wise, ancient beings wandering their homeland in search of wondrous things or simply a place to rest. They are deeply in tune with nature but care little for the smaller denizens around them. At best, this makes a giant aloof and disinterested in the squabbles of boggarts, kithkin, elves, and others. At worst, giants might be wrathful toward smaller folk, seeing them as invasive pests to be squashed.\n\nWhen a giant in the realm of Lorwyn-Shadowmoor sleeps, it often has vivid, dramatic dreams. Giants see their dreams as powerful augurs or important messages that border on divine inspiration. These giants mark their resting spots with enormous stone archways to ensure their respites go uninterrupted.\n\nSmart adventurers avoid these archways for fear of evoking the sleeping giant's ire. Treasure hunters might search for the archways in hopes of finding the place abandoned but still stocked with a giant's valuable relics. Such treasure hunters do well to tread carefully, for when angered, these giants can unleash the might of mountains and crush foes with the force of an avalanche.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Advantage",
+          "source": "XPHB",
+          "displayText": "Advantage"
+        },
+        {
+          "kind": "condition",
+          "name": "Prone",
+          "source": "XPHB",
+          "displayText": "Prone"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Temporary Hit Points",
+          "source": "XPHB",
+          "displayText": "Temporary Hit Points"
+        },
+        {
+          "kind": "condition",
+          "name": "Unconscious",
+          "source": "XPHB",
+          "displayText": "Unconscious"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d10 + 5",
+          "displayText": "3d10 + 5",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d8 + 5",
+          "displayText": "2d8 + 5",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "merrow-doublespeaker-lfl",
+      "name": "Merrow Doublespeaker",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 67,
+        "formula": "9d8 + 27",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 14,
+          "from": [],
+          "condition": null,
+          "text": "14"
+        }
+      ],
+      "acText": "14",
+      "speed": {
+        "walk": 20,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 40,
+        "hover": false,
+        "text": "walk 20 ft., swim 40 ft.",
+        "options": {
+          "walk": 20,
+          "swim": 40
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 17,
+        "con": 16,
+        "int": 12,
+        "wis": 13,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Evil",
+      "alignmentOptions": [
+        "L",
+        "E"
+      ],
+      "type": "monstrosity",
+      "typeText": "monstrosity",
+      "typeDetails": "monstrosity",
+      "cr": "4",
+      "crDetails": "4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Primordial (Aquan)"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "deception": "+5",
+        "stealth": "+5"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+5",
+        "cha": "+5"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "The merrow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):"
+          ],
+          "will": [
+            "Command",
+            "Mage Hand",
+            "Minor Illusion"
+          ],
+          "ability": "cha",
+          "displayAs": "action"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nThe merrow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):\n\nAt will: Command, Mage Hand, Minor Illusion",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Most Shadowmoor merrow are Merrow Doublespeakers, seeking to trick those not wise to their nature. These merrows' tail spines are dangerous; doublespeakers can use them to stab or throw at foes.\n\nMerrow\nMerrow are primarily water-dwelling people who exploit the realm of Lorwyn-Shadowmoor's land-dwelling species. They resemble large fish with humanoid torsos and arms, though their forms vary widely. Merrow are often capable warriors, but most prefer to duel with cutting words before resorting to physical violence.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "Most Shadowmoor merrow are Merrow Doublespeakers, seeking to trick those not wise to their nature. These merrows' tail spines are dangerous; doublespeakers can use them to stab or throw at foes."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Merrow",
+          "entries": [
+            "Merrow are primarily water-dwelling people who exploit the realm of Lorwyn-Shadowmoor's land-dwelling species. They resemble large fish with humanoid torsos and arms, though their forms vary widely. Merrow are often capable warriors, but most prefer to duel with cutting words before resorting to physical violence."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Merrow Doublespeaker.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LFL/Merrow Doublespeaker.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LFL/Merrow Doublespeaker.webp"
+          },
+          "width": 1000,
+          "height": 602
+        }
+      ],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The merrow can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The merrow can breathe air and water."
+          ]
+        },
+        {
+          "name": "Mimicry",
+          "entries": [
+            "The merrow can mimic voices and animal sounds. A creature that hears the mimicries can tell they are imitations with a successful DC 15 Wisdom (Insight) check."
+          ],
+          "entryBlocks": [
+            "The merrow can mimic voices and animal sounds. A creature that hears the mimicries can tell they are imitations with a successful DC 15 Wisdom (Insight) check."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The merrow makes three Spined Tail attacks. It can replace one of these attacks with a use of Spellcasting to cast Command."
+          ],
+          "entryBlocks": [
+            "The merrow makes three Spined Tail attacks. It can replace one of these attacks with a use of Spellcasting to cast Command."
+          ]
+        },
+        {
+          "name": "Spined Tail",
+          "entries": [
+            "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 20/60 ft. Hit: 14 (3d6 + 4) Piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 20/60 ft. Hit: 14 (3d6 + 4) Piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Merrow Doublespeaker",
+        "source": "LFL",
+        "size": [
+          "M"
+        ],
+        "type": "monstrosity",
+        "alignment": [
+          "L",
+          "E"
+        ],
+        "ac": [
+          14
+        ],
+        "hp": {
+          "average": 67,
+          "formula": "9d8 + 27"
+        },
+        "speed": {
+          "walk": 20,
+          "swim": 40
+        },
+        "str": 18,
+        "dex": 17,
+        "con": 16,
+        "int": 12,
+        "wis": 13,
+        "cha": 16,
+        "save": {
+          "dex": "+5",
+          "cha": "+5"
+        },
+        "skill": {
+          "deception": "+5",
+          "stealth": "+5"
+        },
+        "senses": [
+          "Darkvision 120 ft."
+        ],
+        "passive": 11,
+        "languages": [
+          "Common",
+          "Primordial (Aquan)"
+        ],
+        "cr": "4",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The merrow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):"
+            ],
+            "will": [
+              "Command",
+              "Mage Hand",
+              "Minor Illusion"
+            ],
+            "ability": "cha",
+            "displayAs": "action"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The merrow can breathe air and water."
+            ]
+          },
+          {
+            "name": "Mimicry",
+            "entries": [
+              "The merrow can mimic voices and animal sounds. A creature that hears the mimicries can tell they are imitations with a successful DC 15 Wisdom (Insight) check."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The merrow makes three Spined Tail attacks. It can replace one of these attacks with a use of Spellcasting to cast Command."
+            ]
+          },
+          {
+            "name": "Spined Tail",
+            "entries": [
+              "Melee or Ranged Attack Roll: +6, reach 5 ft. or range 20/60 ft. Hit: 14 (3d6 + 4) Piercing damage."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "treasure": [
+          "individual"
+        ],
+        "traitTags": [
+          "Amphibious",
+          "Mimicry"
+        ],
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "AQ",
+          "C",
+          "P"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "spellcastingTags": [
+          "O"
+        ],
+        "miscTags": [
+          "MA",
+          "RA"
+        ],
+        "conditionInflictSpell": [
+          "prone"
+        ],
+        "savingThrowForcedSpell": [
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Merrow Doublespeaker\n\nMedium monstrosity, Lawful Evil\n\nAC: 14\n\nHP: 67 (9d8 + 27)\n\nSpeed: walk 20 ft., swim 40 ft.\n\nSTR: 18 | DEX: 17 | CON: 16 | INT: 12 | WIS: 13 | CHA: 16\n\nSaving Throws: dex +5, cha +5\n\nSkills: deception +5, stealth +5\n\nSenses: Darkvision 120 ft.\n\nPassive Perception: 11\n\nLanguages: Common, Primordial (Aquan)\n\nChallenge: 4\n\nSpellcasting\n\nSpellcasting\n\nThe merrow casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save DC 13):\n\nAt will: Command, Mage Hand, Minor Illusion\n\nTraits\n\nAmphibious\nThe merrow can breathe air and water.\n\nMimicry\nThe merrow can mimic voices and animal sounds. A creature that hears the mimicries can tell they are imitations with a successful DC 15 Wisdom (Insight) check.\n\nActions\n\nMultiattack\nThe merrow makes three Spined Tail attacks. It can replace one of these attacks with a use of Spellcasting to cast Command.\n\nSpined Tail\nMelee or Ranged Attack Roll: +6, reach 5 ft. or range 20/60 ft. Hit: 14 (3d6 + 4) Piercing damage.\n\nBackground\n\nMost Shadowmoor merrow are Merrow Doublespeakers, seeking to trick those not wise to their nature. These merrows' tail spines are dangerous; doublespeakers can use them to stab or throw at foes.\n\nMerrow\nMerrow are primarily water-dwelling people who exploit the realm of Lorwyn-Shadowmoor's land-dwelling species. They resemble large fish with humanoid torsos and arms, though their forms vary widely. Merrow are often capable warriors, but most prefer to duel with cutting words before resorting to physical violence.",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "Command",
+          "source": "XPHB",
+          "displayText": "Command",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Mage Hand",
+          "source": "XPHB",
+          "displayText": "Mage Hand",
+          "id": null,
+          "resolved": false
+        },
+        {
+          "kind": "spell",
+          "name": "Minor Illusion",
+          "source": "XPHB",
+          "displayText": "Minor Illusion",
+          "id": null,
+          "resolved": false
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Insight",
+          "source": "XPHB",
+          "displayText": "Insight"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "3d6 + 4",
+          "displayText": "3d6 + 4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "merrow-haranguer-lfl",
+      "name": "Merrow Haranguer",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 90,
+        "formula": "12d8 + 36",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 14,
+          "from": [],
+          "condition": null,
+          "text": "14"
+        }
+      ],
+      "acText": "14",
+      "speed": {
+        "walk": 5,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": 40,
+        "hover": false,
+        "text": "walk 5 ft., swim 40 ft.",
+        "options": {
+          "walk": 5,
+          "swim": 40
+        }
+      },
+      "abilityScores": {
+        "str": 18,
+        "dex": 18,
+        "con": 16,
+        "int": 14,
+        "wis": 15,
+        "cha": 19
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Lawful Neutral",
+      "alignmentOptions": [
+        "L",
+        "N"
+      ],
+      "type": "monstrosity",
+      "typeText": "monstrosity",
+      "typeDetails": "monstrosity",
+      "cr": "5",
+      "crDetails": "5",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 12,
+      "passiveText": "12",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Primordial (Aquan)"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "performance": "+7",
+        "persuasion": "+7"
+      },
+      "skillOptions": [],
+      "save": {
+        "dex": "+7",
+        "cha": "+7"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Most Lorwyn merrow are Merrow Haranguers, who seek to overwhelm others with a glut of highly critical language to get their way.\n\nMerrow\nMerrow are primarily water-dwelling people who exploit the realm of Lorwyn-Shadowmoor's land-dwelling species. They resemble large fish with humanoid torsos and arms, though their forms vary widely. Merrow are often capable warriors, but most prefer to duel with cutting words before resorting to physical violence.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "Most Lorwyn merrow are Merrow Haranguers, who seek to overwhelm others with a glut of highly critical language to get their way."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Merrow",
+          "entries": [
+            "Merrow are primarily water-dwelling people who exploit the realm of Lorwyn-Shadowmoor's land-dwelling species. They resemble large fish with humanoid torsos and arms, though their forms vary widely. Merrow are often capable warriors, but most prefer to duel with cutting words before resorting to physical violence."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Merrow Haranguer.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LFL/Merrow Haranguer.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LFL/Merrow Haranguer.webp"
+          },
+          "width": 1000,
+          "height": 735
+        }
+      ],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Amphibious",
+          "entries": [
+            "The merrow can breathe air and water."
+          ],
+          "entryBlocks": [
+            "The merrow can breathe air and water."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The merrow makes three attacks, using Coral Scepter and Poisoned Longbow in any combination."
+          ],
+          "entryBlocks": [
+            "The merrow makes three attacks, using Coral Scepter and Poisoned Longbow in any combination."
+          ]
+        },
+        {
+          "name": "Coral Scepter",
+          "entries": [
+            "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d10 + 4) Bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d10 + 4) Bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Poisoned Longbow",
+          "entries": [
+            "Ranged Attack Roll: +7, range 150/600 ft. Hit: 8 (1d8 + 4) Piercing damage plus 7 (2d6) Poison damage."
+          ],
+          "entryBlocks": [
+            "Ranged Attack Roll: +7, range 150/600 ft. Hit: 8 (1d8 + 4) Piercing damage plus 7 (2d6) Poison damage."
+          ]
+        },
+        {
+          "name": "Invective",
+          "entries": [
+            "Wisdom Saving Throw: DC 15, up to three creatures the merrow can see within 60 feet. Failure: 14 (4d6) Psychic damage, and the creature has Disadvantage on its next attack roll before the end of the merrow's next turn. Success: Half damage only."
+          ],
+          "entryBlocks": [
+            "Wisdom Saving Throw: DC 15, up to three creatures the merrow can see within 60 feet. Failure: 14 (4d6) Psychic damage, and the creature has Disadvantage on its next attack roll before the end of the merrow's next turn. Success: Half damage only."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Merrow Haranguer",
+        "source": "LFL",
+        "size": [
+          "M"
+        ],
+        "type": "monstrosity",
+        "alignment": [
+          "L",
+          "N"
+        ],
+        "ac": [
+          14
+        ],
+        "hp": {
+          "average": 90,
+          "formula": "12d8 + 36"
+        },
+        "speed": {
+          "walk": 5,
+          "swim": 40
+        },
+        "str": 18,
+        "dex": 18,
+        "con": 16,
+        "int": 14,
+        "wis": 15,
+        "cha": 19,
+        "save": {
+          "dex": "+7",
+          "cha": "+7"
+        },
+        "skill": {
+          "performance": "+7",
+          "persuasion": "+7"
+        },
+        "passive": 12,
+        "languages": [
+          "Common",
+          "Primordial (Aquan)"
+        ],
+        "cr": "5",
+        "trait": [
+          {
+            "name": "Amphibious",
+            "entries": [
+              "The merrow can breathe air and water."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The merrow makes three attacks, using Coral Scepter and Poisoned Longbow in any combination."
+            ]
+          },
+          {
+            "name": "Coral Scepter",
+            "entries": [
+              "Melee Attack Roll: +7, reach 5 ft. Hit: 14 (2d10 + 4) Bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Poisoned Longbow",
+            "entries": [
+              "Ranged Attack Roll: +7, range 150/600 ft. Hit: 8 (1d8 + 4) Piercing damage plus 7 (2d6) Poison damage."
+            ]
+          },
+          {
+            "name": "Invective",
+            "entries": [
+              "Wisdom Saving Throw: DC 15, up to three creatures the merrow can see within 60 feet. Failure: 14 (4d6) Psychic damage, and the creature has Disadvantage on its next attack roll before the end of the merrow's next turn. Success: Half damage only."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "treasure": [
+          "individual"
+        ],
+        "traitTags": [
+          "Amphibious"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "AQ",
+          "C",
+          "P"
+        ],
+        "damageTags": [
+          "B",
+          "I",
+          "P",
+          "Y"
+        ],
+        "miscTags": [
+          "MA",
+          "RA",
+          "RNG"
+        ],
+        "savingThrowForced": [
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Merrow Haranguer\n\nMedium monstrosity, Lawful Neutral\n\nAC: 14\n\nHP: 90 (12d8 + 36)\n\nSpeed: walk 5 ft., swim 40 ft.\n\nSTR: 18 | DEX: 18 | CON: 16 | INT: 14 | WIS: 15 | CHA: 19\n\nSaving Throws: dex +7, cha +7\n\nSkills: performance +7, persuasion +7\n\nPassive Perception: 12\n\nLanguages: Common, Primordial (Aquan)\n\nChallenge: 5\n\nTraits\n\nAmphibious\nThe merrow can breathe air and water.\n\nActions\n\nMultiattack\nThe merrow makes three attacks, using Coral Scepter and Poisoned Longbow in any combination.\n\nCoral Scepter\nMelee Attack Roll: +7, reach 5 ft. Hit: 14 (2d10 + 4) Bludgeoning damage.\n\nPoisoned Longbow\nRanged Attack Roll: +7, range 150/600 ft. Hit: 8 (1d8 + 4) Piercing damage plus 7 (2d6) Poison damage.\n\nInvective\nWisdom Saving Throw: DC 15, up to three creatures the merrow can see within 60 feet. Failure: 14 (4d6) Psychic damage, and the creature has Disadvantage on its next attack roll before the end of the merrow's next turn. Success: Half damage only.\n\nBackground\n\nMost Lorwyn merrow are Merrow Haranguers, who seek to overwhelm others with a glut of highly critical language to get their way.\n\nMerrow\nMerrow are primarily water-dwelling people who exploit the realm of Lorwyn-Shadowmoor's land-dwelling species. They resemble large fish with humanoid torsos and arms, though their forms vary widely. Merrow are often capable warriors, but most prefer to duel with cutting words before resorting to physical violence.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "variantrule",
+          "name": "Disadvantage",
+          "source": "XPHB",
+          "displayText": "Disadvantage"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d10 + 4",
+          "displayText": "2d10 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 4",
+          "displayText": "1d8 + 4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "4d6",
+          "displayText": "4d6",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "noggle-ransacker-lfl",
+      "name": "Noggle Ransacker",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 13,
+        "formula": "3d6 + 3",
+        "special": null
+      },
+      "ac": {
+        "value": 12,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 12,
+          "from": [],
+          "condition": null,
+          "text": "12"
+        }
+      ],
+      "acText": "12",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 14,
+        "dex": 15,
+        "con": 13,
+        "int": 8,
+        "wis": 10,
+        "cha": 12
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Chaotic Neutral",
+      "alignmentOptions": [
+        "C",
+        "N"
+      ],
+      "type": "fey",
+      "typeText": "fey",
+      "typeDetails": "fey",
+      "cr": "1/4",
+      "crDetails": "1/4",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 10,
+      "passiveText": "10",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Sylvan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "stealth": "+4"
+      },
+      "skillOptions": [],
+      "save": {},
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": true,
+      "fluffText": "Noggles don't burglarize—they ransack. Still, despite their indiscretion, many noggles choose to wear masks, bandannas, or flimsy disguises to obscure their identities.\n\nNoggles\nNoggles are bipedal, donkey-like Fey that delight in thievery and mischief. They enjoy stealing from other creatures not out of necessity, but out of principle. This principle can be summarized by a common Sylvan expression that roughly translates to \"that's mine!\" Noggles are found only in Shadowmoor, where they roam and cause chaos.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "Noggles don't burglarize—they ransack. Still, despite their indiscretion, many noggles choose to wear masks, bandannas, or flimsy disguises to obscure their identities."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Noggles",
+          "entries": [
+            "Noggles are bipedal, donkey-like Fey that delight in thievery and mischief. They enjoy stealing from other creatures not out of necessity, but out of principle. This principle can be summarized by a common Sylvan expression that roughly translates to \"that's mine!\" Noggles are found only in Shadowmoor, where they roam and cause chaos."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Noggle Ransacker.webp",
+      "portraitImagePath": "Data/Bestiary/Images/bestiary/LFL/Noggle Ransacker.webp",
+      "portraitPathOrigin": "fluff",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/LFL/Noggle Ransacker.webp"
+          },
+          "width": 1000,
+          "height": 735
+        }
+      ],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Siege Monster",
+          "entries": [
+            "The noggle deals double damage to objects and structures."
+          ],
+          "entryBlocks": [
+            "The noggle deals double damage to objects and structures."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Sabotaging Swipe",
+          "entries": [
+            "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage. If the target is wearing armor, it is subjected to the following effect. Dexterity Saving Throw: DC 12. Failure: The armor takes a -1 penalty to the AC it offers. The target can take an action to remove the penalty from its armor."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage. If the target is wearing armor, it is subjected to the following effect. Dexterity Saving Throw: DC 12. Failure: The armor takes a -1 penalty to the AC it offers. The target can take an action to remove the penalty from its armor."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Nimble Escape",
+          "entries": [
+            "The noggle takes the Disengage or Hide action."
+          ],
+          "entryBlocks": [
+            "The noggle takes the Disengage or Hide action."
+          ]
+        }
+      ],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Noggle Ransacker",
+        "source": "LFL",
+        "size": [
+          "S"
+        ],
+        "type": "fey",
+        "alignment": [
+          "C",
+          "N"
+        ],
+        "ac": [
+          12
+        ],
+        "hp": {
+          "average": 13,
+          "formula": "3d6 + 3"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 14,
+        "dex": 15,
+        "con": 13,
+        "int": 8,
+        "wis": 10,
+        "cha": 12,
+        "skill": {
+          "stealth": "+4"
+        },
+        "senses": [
+          "Darkvision 60 ft."
+        ],
+        "passive": 10,
+        "languages": [
+          "Common",
+          "Sylvan"
+        ],
+        "cr": "1/4",
+        "trait": [
+          {
+            "name": "Siege Monster",
+            "entries": [
+              "The noggle deals double damage to objects and structures."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Sabotaging Swipe",
+            "entries": [
+              "Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage. If the target is wearing armor, it is subjected to the following effect. Dexterity Saving Throw: DC 12. Failure: The armor takes a -1 penalty to the AC it offers. The target can take an action to remove the penalty from its armor."
+            ]
+          }
+        ],
+        "bonus": [
+          {
+            "name": "Nimble Escape",
+            "entries": [
+              "The noggle takes the Disengage or Hide action."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "treasure": [
+          "individual"
+        ],
+        "traitTags": [
+          "Siege Monster"
+        ],
+        "senseTags": [
+          "D"
+        ],
+        "languageTags": [
+          "C",
+          "S"
+        ],
+        "damageTags": [
+          "S"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true,
+        "hasFluffImages": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Noggle Ransacker\n\nSmall fey, Chaotic Neutral\n\nAC: 12\n\nHP: 13 (3d6 + 3)\n\nSpeed: walk 30 ft.\n\nSTR: 14 | DEX: 15 | CON: 13 | INT: 8 | WIS: 10 | CHA: 12\n\nSkills: stealth +4\n\nSenses: Darkvision 60 ft.\n\nPassive Perception: 10\n\nLanguages: Common, Sylvan\n\nChallenge: 1/4\n\nTraits\n\nSiege Monster\nThe noggle deals double damage to objects and structures.\n\nActions\n\nSabotaging Swipe\nMelee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) Slashing damage. If the target is wearing armor, it is subjected to the following effect. Dexterity Saving Throw: DC 12. Failure: The armor takes a -1 penalty to the AC it offers. The target can take an action to remove the penalty from its armor.\n\nBonus Actions\n\nNimble Escape\nThe noggle takes the Disengage or Hide action.\n\nBackground\n\nNoggles don't burglarize—they ransack. Still, despite their indiscretion, many noggles choose to wear masks, bandannas, or flimsy disguises to obscure their identities.\n\nNoggles\nNoggles are bipedal, donkey-like Fey that delight in thievery and mischief. They enjoy stealing from other creatures not out of necessity, but out of principle. This principle can be summarized by a common Sylvan expression that roughly translates to \"that's mine!\" Noggles are found only in Shadowmoor, where they roam and cause chaos.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Disengage",
+          "source": "XPHB",
+          "displayText": "Disengage"
+        },
+        {
+          "kind": "action",
+          "name": "Hide",
+          "source": "XPHB",
+          "displayText": "Hide"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "noggle-wild-mage-lfl",
+      "name": "Noggle Wild Mage",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 22,
+        "formula": "4d6 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 11,
+        "dex": 16,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 17
+      },
+      "size": [
+        "S"
+      ],
+      "sizeText": "Small",
+      "alignment": "Chaotic Neutral",
+      "alignmentOptions": [
+        "C",
+        "N"
+      ],
+      "type": "fey",
+      "typeText": "fey",
+      "typeDetails": "fey",
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 11,
+      "passiveText": "11",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 60 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Sylvan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "con": "+4",
+        "cha": "+5"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "Some noggles have a powerful connection to the strange magic that suffuses the realm of Lorwyn-Shadowmoor. Such wild mages exist on the peripheries of noggle society as pariahs and vagabonds. Their innate magic becomes strongest when they are most desperate, such as in the heat of battle.\n\nNoggles\nNoggles are bipedal, donkey-like Fey that delight in thievery and mischief. They enjoy stealing from other creatures not out of necessity, but out of principle. This principle can be summarized by a common Sylvan expression that roughly translates to \"that's mine!\" Noggles are found only in Shadowmoor, where they roam and cause chaos.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "Some noggles have a powerful connection to the strange magic that suffuses the realm of Lorwyn-Shadowmoor. Such wild mages exist on the peripheries of noggle society as pariahs and vagabonds. Their innate magic becomes strongest when they are most desperate, such as in the heat of battle."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Noggles",
+          "entries": [
+            "Noggles are bipedal, donkey-like Fey that delight in thievery and mischief. They enjoy stealing from other creatures not out of necessity, but out of principle. This principle can be summarized by a common Sylvan expression that roughly translates to \"that's mine!\" Noggles are found only in Shadowmoor, where they roam and cause chaos."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Noggle Wild Mage.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Bloodied Wild Magic",
+          "entries": [
+            "While Bloodied, the noggle has a Fly Speed of 30 feet and it can choose for any damage it deals to be Force damage."
+          ],
+          "entryBlocks": [
+            "While Bloodied, the noggle has a Fly Speed of 30 feet and it can choose for any damage it deals to be Force damage."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The noggle makes two attacks, using Noggling Stick or Befuddling Ray in any combination."
+          ],
+          "entryBlocks": [
+            "The noggle makes two attacks, using Noggling Stick or Befuddling Ray in any combination."
+          ]
+        },
+        {
+          "name": "Noggling Stick",
+          "entries": [
+            "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage."
+          ]
+        },
+        {
+          "name": "Befuddling Ray",
+          "entries": [
+            "Ranged Attack Roll: +5, range 60 ft. Hit: 6 (1d6 + 3) Psychic damage, and the target subtracts 1d4 from the next saving throw it makes before the end of the noggle's next turn."
+          ],
+          "entryBlocks": [
+            "Ranged Attack Roll: +5, range 60 ft. Hit: 6 (1d6 + 3) Psychic damage, and the target subtracts 1d4 from the next saving throw it makes before the end of the noggle's next turn."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Noggle Wild Mage",
+        "source": "LFL",
+        "size": [
+          "S"
+        ],
+        "type": "fey",
+        "alignment": [
+          "C",
+          "N"
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "average": 22,
+          "formula": "4d6 + 8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 11,
+        "dex": 16,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 17,
+        "save": {
+          "con": "+4",
+          "cha": "+5"
+        },
+        "senses": [
+          "Darkvision 60 ft."
+        ],
+        "passive": 11,
+        "languages": [
+          "Common",
+          "Sylvan"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Bloodied Wild Magic",
+            "entries": [
+              "While Bloodied, the noggle has a Fly Speed of 30 feet and it can choose for any damage it deals to be Force damage."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The noggle makes two attacks, using Noggling Stick or Befuddling Ray in any combination."
+            ]
+          },
+          {
+            "name": "Noggling Stick",
+            "entries": [
+              "Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage."
+            ]
+          },
+          {
+            "name": "Befuddling Ray",
+            "entries": [
+              "Ranged Attack Roll: +5, range 60 ft. Hit: 6 (1d6 + 3) Psychic damage, and the target subtracts 1d4 from the next saving throw it makes before the end of the noggle's next turn."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "treasure": [
+          "individual"
+        ],
+        "tokenCustom": true,
+        "senseTags": [
+          "D"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C",
+          "S"
+        ],
+        "damageTags": [
+          "B",
+          "Y"
+        ],
+        "miscTags": [
+          "MA",
+          "RA"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Noggle Wild Mage\n\nSmall fey, Chaotic Neutral\n\nAC: 13\n\nHP: 22 (4d6 + 8)\n\nSpeed: walk 30 ft.\n\nSTR: 11 | DEX: 16 | CON: 14 | INT: 10 | WIS: 12 | CHA: 17\n\nSaving Throws: con +4, cha +5\n\nSenses: Darkvision 60 ft.\n\nPassive Perception: 11\n\nLanguages: Common, Sylvan\n\nChallenge: 1\n\nTraits\n\nBloodied Wild Magic\nWhile Bloodied, the noggle has a Fly Speed of 30 feet and it can choose for any damage it deals to be Force damage.\n\nActions\n\nMultiattack\nThe noggle makes two attacks, using Noggling Stick or Befuddling Ray in any combination.\n\nNoggling Stick\nMelee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Bludgeoning damage plus 2 (1d4) Psychic damage.\n\nBefuddling Ray\nRanged Attack Roll: +5, range 60 ft. Hit: 6 (1d6 + 3) Psychic damage, and the target subtracts 1d4 from the next saving throw it makes before the end of the noggle's next turn.\n\nBackground\n\nSome noggles have a powerful connection to the strange magic that suffuses the realm of Lorwyn-Shadowmoor. Such wild mages exist on the peripheries of noggle society as pariahs and vagabonds. Their innate magic becomes strongest when they are most desperate, such as in the heat of battle.\n\nNoggles\nNoggles are bipedal, donkey-like Fey that delight in thievery and mischief. They enjoy stealing from other creatures not out of necessity, but out of principle. This principle can be summarized by a common Sylvan expression that roughly translates to \"that's mine!\" Noggles are found only in Shadowmoor, where they roam and cause chaos.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "status",
+          "name": "Bloodied",
+          "source": "XPHB",
+          "displayText": "Bloodied"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Fly Speed",
+          "source": "XPHB",
+          "displayText": "Fly Speed"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 3",
+          "displayText": "1d4 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d6 + 3",
+          "displayText": "1d6 + 3",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "shadowmoor-giant-lfl",
+      "name": "Shadowmoor Giant",
+      "source": "lfl",
+      "sourceCode": "LFL",
+      "schemaVersion": "2.0.0",
+      "page": null,
+      "hp": {
+        "average": 172,
+        "formula": "15d12 + 75",
+        "special": null
+      },
+      "ac": {
+        "value": 14,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 14,
+          "from": [],
+          "condition": null,
+          "text": "14"
+        }
+      ],
+      "acText": "14",
+      "speed": {
+        "walk": 40,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 40 ft.",
+        "options": {
+          "walk": 40
+        }
+      },
+      "abilityScores": {
+        "str": 22,
+        "dex": 14,
+        "con": 20,
+        "int": 7,
+        "wis": 19,
+        "cha": 8
+      },
+      "size": [
+        "H"
+      ],
+      "sizeText": "Huge",
+      "alignment": "Chaotic Evil",
+      "alignmentOptions": [
+        "C",
+        "E"
+      ],
+      "type": "giant",
+      "typeText": "giant",
+      "typeDetails": "giant",
+      "cr": "8",
+      "crDetails": "8",
+      "proficiencyBonus": 3,
+      "proficiencyNote": "",
+      "passive": 14,
+      "passiveText": "14",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": [
+          "Darkvision 120 ft."
+        ]
+      },
+      "languages": {
+        "known": [
+          "Giant"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {},
+      "skillOptions": [],
+      "save": {
+        "con": "+8",
+        "wis": "+7"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "A giant in Shadowmoor takes great slumbers bordering on hibernation. These giants sleep for so long that they fuse with the surrounding earth, imbuing them with the land's ambient wild magic. The giants can mold and wield this wild magic to devastating effect.\n\nGiants\nThe giants of the realm of Lorwyn-Shadowmoor are wise, ancient beings wandering their homeland in search of wondrous things or simply a place to rest. They are deeply in tune with nature but care little for the smaller denizens around them. At best, this makes a giant aloof and disinterested in the squabbles of boggarts, kithkin, elves, and others. At worst, giants might be wrathful toward smaller folk, seeing them as invasive pests to be squashed.\n\nWhen a giant in the realm of Lorwyn-Shadowmoor sleeps, it often has vivid, dramatic dreams. Giants see their dreams as powerful augurs or important messages that border on divine inspiration. These giants mark their resting spots with enormous stone archways to ensure their respites go uninterrupted.\n\nSmart adventurers avoid these archways for fear of evoking the sleeping giant's ire. Treasure hunters might search for the archways in hopes of finding the place abandoned but still stocked with a giant's valuable relics. Such treasure hunters do well to tread carefully, for when angered, these giants can unleash the might of mountains and crush foes with the force of an avalanche.",
+      "fluffEntries": [
+        {
+          "type": "section",
+          "entries": [
+            "A giant in Shadowmoor takes great slumbers bordering on hibernation. These giants sleep for so long that they fuse with the surrounding earth, imbuing them with the land's ambient wild magic. The giants can mold and wield this wild magic to devastating effect."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Giants",
+          "entries": [
+            "The giants of the realm of Lorwyn-Shadowmoor are wise, ancient beings wandering their homeland in search of wondrous things or simply a place to rest. They are deeply in tune with nature but care little for the smaller denizens around them. At best, this makes a giant aloof and disinterested in the squabbles of boggarts, kithkin, elves, and others. At worst, giants might be wrathful toward smaller folk, seeing them as invasive pests to be squashed.",
+            "When a giant in the realm of Lorwyn-Shadowmoor sleeps, it often has vivid, dramatic dreams. Giants see their dreams as powerful augurs or important messages that border on divine inspiration. These giants mark their resting spots with enormous stone archways to ensure their respites go uninterrupted.",
+            "Smart adventurers avoid these archways for fear of evoking the sleeping giant's ire. Treasure hunters might search for the archways in hopes of finding the place abandoned but still stocked with a giant's valuable relics. Such treasure hunters do well to tread carefully, for when angered, these giants can unleash the might of mountains and crush foes with the force of an avalanche."
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/LFL/Shadowmoor Giant.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [
+        "planar, feywild"
+      ],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The giant makes three attacks, using Tree Club or Boulder in any combination."
+          ],
+          "entryBlocks": [
+            "The giant makes three attacks, using Tree Club or Boulder in any combination."
+          ]
+        },
+        {
+          "name": "Tree Club",
+          "entries": [
+            "Melee Attack Roll: +9, reach 15 ft. Hit: 17 (2d10 + 6) Bludgeoning damage."
+          ],
+          "entryBlocks": [
+            "Melee Attack Roll: +9, reach 15 ft. Hit: 17 (2d10 + 6) Bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Boulder",
+          "entries": [
+            "Ranged Attack Roll: +9, range 60/240 ft. Hit: 13 (2d6 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+          ],
+          "entryBlocks": [
+            "Ranged Attack Roll: +9, range 60/240 ft. Hit: 13 (2d6 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+          ]
+        },
+        {
+          "name": "Wild Magic Cataclysm (Recharge 5–6)",
+          "entries": [
+            "Dexterity Saving Throw: DC 15, each creature in a 20-foot-radius Sphere centered on a point within 120 feet. Failure: 28 (8d6) damage (roll 1d4 to determine damage type: 1—Acid; 2—Fire; 3—Lightning; 4—Thunder). Success: Half damage."
+          ],
+          "entryBlocks": [
+            "Dexterity Saving Throw: DC 15, each creature in a 20-foot-radius Sphere centered on a point within 120 feet. Failure: 28 (8d6) damage (roll 1d4 to determine damage type: 1—Acid; 2—Fire; 3—Lightning; 4—Thunder). Success: Half damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Shadowmoor Giant",
+        "source": "LFL",
+        "size": [
+          "H"
+        ],
+        "type": "giant",
+        "alignment": [
+          "C",
+          "E"
+        ],
+        "ac": [
+          14
+        ],
+        "hp": {
+          "average": 172,
+          "formula": "15d12 + 75"
+        },
+        "speed": {
+          "walk": 40
+        },
+        "str": 22,
+        "dex": 14,
+        "con": 20,
+        "int": 7,
+        "wis": 19,
+        "cha": 8,
+        "save": {
+          "con": "+8",
+          "wis": "+7"
+        },
+        "senses": [
+          "Darkvision 120 ft."
+        ],
+        "passive": 14,
+        "languages": [
+          "Giant"
+        ],
+        "cr": "8",
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The giant makes three attacks, using Tree Club or Boulder in any combination."
+            ]
+          },
+          {
+            "name": "Tree Club",
+            "entries": [
+              "Melee Attack Roll: +9, reach 15 ft. Hit: 17 (2d10 + 6) Bludgeoning damage."
+            ]
+          },
+          {
+            "name": "Boulder",
+            "entries": [
+              "Ranged Attack Roll: +9, range 60/240 ft. Hit: 13 (2d6 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition."
+            ]
+          },
+          {
+            "name": "Wild Magic Cataclysm (Recharge 5–6)",
+            "entries": [
+              "Dexterity Saving Throw: DC 15, each creature in a 20-foot-radius Sphere centered on a point within 120 feet. Failure: 28 (8d6) damage (roll 1d4 to determine damage type: 1—Acid; 2—Fire; 3—Lightning; 4—Thunder). Success: Half damage."
+            ]
+          }
+        ],
+        "environment": [
+          "planar, feywild"
+        ],
+        "treasure": [
+          "arcana"
+        ],
+        "tokenCustom": true,
+        "senseTags": [
+          "SD"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "GI"
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "AOE",
+          "MA",
+          "MLW",
+          "RA",
+          "RCH"
+        ],
+        "conditionInflict": [
+          "prone"
+        ],
+        "savingThrowForced": [
+          "dexterity"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Shadowmoor Giant\n\nHuge giant, Chaotic Evil\n\nAC: 14\n\nHP: 172 (15d12 + 75)\n\nSpeed: walk 40 ft.\n\nSTR: 22 | DEX: 14 | CON: 20 | INT: 7 | WIS: 19 | CHA: 8\n\nSaving Throws: con +8, wis +7\n\nSenses: Darkvision 120 ft.\n\nPassive Perception: 14\n\nLanguages: Giant\n\nChallenge: 8\n\nActions\n\nMultiattack\nThe giant makes three attacks, using Tree Club or Boulder in any combination.\n\nTree Club\nMelee Attack Roll: +9, reach 15 ft. Hit: 17 (2d10 + 6) Bludgeoning damage.\n\nBoulder\nRanged Attack Roll: +9, range 60/240 ft. Hit: 13 (2d6 + 6) Bludgeoning damage. If the target is a Large or smaller creature, it has the Prone condition.\n\nWild Magic Cataclysm (Recharge 5–6)\nDexterity Saving Throw: DC 15, each creature in a 20-foot-radius Sphere centered on a point within 120 feet. Failure: 28 (8d6) damage (roll 1d4 to determine damage type: 1—Acid; 2—Fire; 3—Lightning; 4—Thunder). Success: Half damage.\n\nBackground\n\nA giant in Shadowmoor takes great slumbers bordering on hibernation. These giants sleep for so long that they fuse with the surrounding earth, imbuing them with the land's ambient wild magic. The giants can mold and wield this wild magic to devastating effect.\n\nGiants\nThe giants of the realm of Lorwyn-Shadowmoor are wise, ancient beings wandering their homeland in search of wondrous things or simply a place to rest. They are deeply in tune with nature but care little for the smaller denizens around them. At best, this makes a giant aloof and disinterested in the squabbles of boggarts, kithkin, elves, and others. At worst, giants might be wrathful toward smaller folk, seeing them as invasive pests to be squashed.\n\nWhen a giant in the realm of Lorwyn-Shadowmoor sleeps, it often has vivid, dramatic dreams. Giants see their dreams as powerful augurs or important messages that border on divine inspiration. These giants mark their resting spots with enormous stone archways to ensure their respites go uninterrupted.\n\nSmart adventurers avoid these archways for fear of evoking the sleeping giant's ire. Treasure hunters might search for the archways in hopes of finding the place abandoned but still stocked with a giant's valuable relics. Such treasure hunters do well to tread carefully, for when angered, these giants can unleash the might of mountains and crush foes with the force of an avalanche.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "Prone",
+          "source": "XPHB",
+          "displayText": "Prone"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Sphere [Area of Effect]",
+          "source": "XPHB",
+          "displayText": "Sphere"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d10 + 6",
+          "displayText": "2d10 + 6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "2d6 + 6",
+          "displayText": "2d6 + 6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "8d6",
+          "displayText": "8d6",
+          "parameters": []
+        },
+        {
+          "kind": "dice",
+          "expression": "1d4",
+          "displayText": "1d4",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

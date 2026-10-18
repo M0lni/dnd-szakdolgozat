@@ -1,0 +1,1274 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "aitfr-fcd",
+  "sourceCode": "AitFR-FCD",
+  "monsterCount": 2,
+  "monsters": [
+    {
+      "id": "mercenary-envoy-aitfr-fcd",
+      "name": "Mercenary Envoy",
+      "source": "aitfr-fcd",
+      "sourceCode": "AitFR-FCD",
+      "schemaVersion": "2.0.0",
+      "page": 10,
+      "hp": {
+        "average": 26,
+        "formula": "4d8 + 8",
+        "special": null
+      },
+      "ac": {
+        "value": 15,
+        "from": [
+          "chain shirt"
+        ],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "from": [
+            "chain shirt"
+          ],
+          "value": 15,
+          "condition": null,
+          "text": "15 (chain shirt)"
+        }
+      ],
+      "acText": "15 (chain shirt)",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 15,
+        "dex": 15,
+        "con": 15,
+        "int": 10,
+        "wis": 12,
+        "cha": 9
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "",
+      "alignmentOptions": null,
+      "type": "humanoid",
+      "typeText": "humanoid",
+      "typeDetails": "humanoid",
+      "cr": "1",
+      "crDetails": "1",
+      "proficiencyBonus": 2,
+      "proficiencyNote": "",
+      "passive": 13,
+      "passiveText": "13",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "athletics": "+4",
+        "perception": "+3"
+      },
+      "skillOptions": [],
+      "save": {
+        "str": "+4",
+        "con": "+4"
+      },
+      "spellcasting": [],
+      "spellcastingText": "",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "These mercenaries stand for the Banner of Blades and the Iron Lions at Tyreus's fortress, but they might not be representative of those armies. These are rank-and-file warriors capable of demonstrating coordinated attacks and formations. They are neither the most capable lieutenants nor the rough-and-tumble masses of these small armies.\n\nFor the purposes of their Inspired Courage feature, the mercenaries of both companies consider each other allies while at the fortress—unless the adventurers do something to drive them apart.",
+      "fluffEntries": [
+        "These mercenaries stand for the Banner of Blades and the Iron Lions at Tyreus's fortress, but they might not be representative of those armies. These are rank-and-file warriors capable of demonstrating coordinated attacks and formations. They are neither the most capable lieutenants nor the rough-and-tumble masses of these small armies.",
+        "For the purposes of their Inspired Courage feature, the mercenaries of both companies consider each other allies while at the fortress—unless the adventurers do something to drive them apart."
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/AitFR-FCD/Mercenary Envoy.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": false,
+      "isNamedCreature": false,
+      "aliases": [],
+      "legendaryActions": 0,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Inspired Courage",
+          "entries": [
+            "The mercenary has advantage on savings throws against being charmed, frightened, grappled, or restrained while within 5 feet of at least one ally."
+          ],
+          "entryBlocks": [
+            "The mercenary has advantage on savings throws against being charmed, frightened, grappled, or restrained while within 5 feet of at least one ally."
+          ]
+        },
+        {
+          "name": "Martial Advantage",
+          "entries": [
+            "Once per turn, the mercenary can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the mercenary that isn't incapacitated."
+          ],
+          "entryBlocks": [
+            "Once per turn, the mercenary can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the mercenary that isn't incapacitated."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The mercenary makes two longsword attacks."
+          ],
+          "entryBlocks": [
+            "The mercenary makes two longsword attacks."
+          ]
+        },
+        {
+          "name": "Longsword",
+          "entries": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage."
+          ],
+          "entryBlocks": [
+            "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage."
+          ]
+        },
+        {
+          "name": "Heavy Crossbow",
+          "entries": [
+            "Ranged Weapon Attack: +4 to hit, range\n\n100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage."
+          ],
+          "entryBlocks": [
+            "Ranged Weapon Attack: +4 to hit, range",
+            "100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Mercenary Envoy",
+        "source": "AitFR-FCD",
+        "page": 10,
+        "size": [
+          "M"
+        ],
+        "type": "humanoid",
+        "ac": [
+          {
+            "ac": 15,
+            "from": [
+              "chain shirt"
+            ]
+          }
+        ],
+        "hp": {
+          "average": 26,
+          "formula": "4d8 + 8"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 15,
+        "dex": 15,
+        "con": 15,
+        "int": 10,
+        "wis": 12,
+        "cha": 9,
+        "save": {
+          "str": "+4",
+          "con": "+4"
+        },
+        "skill": {
+          "athletics": "+4",
+          "perception": "+3"
+        },
+        "passive": 13,
+        "languages": [
+          "Common"
+        ],
+        "cr": "1",
+        "trait": [
+          {
+            "name": "Inspired Courage",
+            "entries": [
+              "The mercenary has advantage on savings throws against being charmed, frightened, grappled, or restrained while within 5 feet of at least one ally."
+            ]
+          },
+          {
+            "name": "Martial Advantage",
+            "entries": [
+              "Once per turn, the mercenary can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the mercenary that isn't incapacitated."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The mercenary makes two longsword attacks."
+            ]
+          },
+          {
+            "name": "Longsword",
+            "entries": [
+              "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage."
+            ]
+          },
+          {
+            "name": "Heavy Crossbow",
+            "entries": [
+              "Ranged Weapon Attack: +4 to hit, range",
+              "100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "heavy crossbow|phb",
+          "longsword|phb"
+        ],
+        "actionTags": [
+          "Multiattack"
+        ],
+        "languageTags": [
+          "C"
+        ],
+        "damageTags": [
+          "P",
+          "S"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RNG",
+          "RW"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Mercenary Envoy\n\nMedium humanoid, \n\nAC: 15 (chain shirt)\n\nHP: 26 (4d8 + 8)\n\nSpeed: walk 30 ft.\n\nSTR: 15 | DEX: 15 | CON: 15 | INT: 10 | WIS: 12 | CHA: 9\n\nSaving Throws: str +4, con +4\n\nSkills: athletics +4, perception +3\n\nPassive Perception: 13\n\nLanguages: Common\n\nChallenge: 1\n\nTraits\n\nInspired Courage\nThe mercenary has advantage on savings throws against being charmed, frightened, grappled, or restrained while within 5 feet of at least one ally.\n\nMartial Advantage\nOnce per turn, the mercenary can deal an extra 7 (2d6) damage to a creature it hits with a weapon attack if that creature is within 5 feet of an ally of the mercenary that isn't incapacitated.\n\nActions\n\nMultiattack\nThe mercenary makes two longsword attacks.\n\nLongsword\nMelee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage.\n\nHeavy Crossbow\nRanged Weapon Attack: +4 to hit, range\n\n100/400 ft., one target. Hit: 7 (1d10 + 2) piercing damage.\n\nBackground\n\nThese mercenaries stand for the Banner of Blades and the Iron Lions at Tyreus's fortress, but they might not be representative of those armies. These are rank-and-file warriors capable of demonstrating coordinated attacks and formations. They are neither the most capable lieutenants nor the rough-and-tumble masses of these small armies.\n\nFor the purposes of their Inspired Courage feature, the mercenaries of both companies consider each other allies while at the fortress—unless the adventurers do something to drive them apart.",
+      "spellReferences": [],
+      "externalReferences": [
+        {
+          "kind": "item",
+          "name": "chain shirt",
+          "source": "phb",
+          "displayText": "chain shirt"
+        },
+        {
+          "kind": "condition",
+          "name": "charmed",
+          "source": null,
+          "displayText": "charmed"
+        },
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": null,
+          "displayText": "frightened"
+        },
+        {
+          "kind": "condition",
+          "name": "grappled",
+          "source": null,
+          "displayText": "grappled"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        },
+        {
+          "kind": "condition",
+          "name": "restrained",
+          "source": null,
+          "displayText": "restrained"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "2d6",
+          "displayText": "2d6",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d8 + 2",
+          "displayText": "1d8 + 2",
+          "parameters": []
+        },
+        {
+          "kind": "damage",
+          "expression": "1d10 + 2",
+          "displayText": "1d10 + 2",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    },
+    {
+      "id": "tyreus-illusionist-aitfr-fcd",
+      "name": "Tyreus, Illusionist",
+      "source": "aitfr-fcd",
+      "sourceCode": "AitFR-FCD",
+      "schemaVersion": "2.0.0",
+      "page": 11,
+      "hp": {
+        "average": 156,
+        "formula": "24d8 + 48",
+        "special": null
+      },
+      "ac": {
+        "value": 13,
+        "from": [],
+        "condition": null,
+        "braces": false
+      },
+      "acOptions": [
+        {
+          "value": 13,
+          "from": [],
+          "condition": null,
+          "text": "13"
+        }
+      ],
+      "acText": "13",
+      "speed": {
+        "walk": 30,
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "hover": false,
+        "text": "walk 30 ft.",
+        "options": {
+          "walk": 30
+        }
+      },
+      "abilityScores": {
+        "str": 10,
+        "dex": 16,
+        "con": 14,
+        "int": 20,
+        "wis": 15,
+        "cha": 16
+      },
+      "size": [
+        "M"
+      ],
+      "sizeText": "Medium",
+      "alignment": "Neutral Evil",
+      "alignmentOptions": [
+        "N",
+        "E"
+      ],
+      "type": "humanoid",
+      "typeText": "humanoid (human)",
+      "typeDetails": {
+        "type": "humanoid",
+        "tags": [
+          "human"
+        ]
+      },
+      "cr": "13",
+      "crDetails": "13",
+      "proficiencyBonus": 5,
+      "proficiencyNote": "",
+      "passive": 17,
+      "passiveText": "17",
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "truesight": null,
+        "tremorsense": null,
+        "custom": []
+      },
+      "languages": {
+        "known": [
+          "Common",
+          "Deep Speech",
+          "Draconic",
+          "Primordial",
+          "Sylvan"
+        ],
+        "any": null,
+        "cantSpeak": false
+      },
+      "skill": {
+        "arcana": "+12",
+        "deception": "+8",
+        "history": "+10",
+        "perception": "+7"
+      },
+      "skillOptions": [],
+      "save": {
+        "int": "+10",
+        "wis": "+7"
+      },
+      "spellcasting": [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries": [
+            "Tyreus is a 16th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). He has the following wizard spells prepared."
+          ],
+          "spells": {
+            "0": {
+              "spells": [
+                "fire bolt",
+                "light",
+                "mage hand",
+                "minor illusion",
+                "shocking grasp"
+              ]
+            },
+            "1": {
+              "slots": 4,
+              "spells": [
+                "mage armor",
+                "magic missile",
+                "shield",
+                "thunderwave"
+              ]
+            },
+            "2": {
+              "slots": 3,
+              "spells": [
+                "invisibility*",
+                "mirror image*",
+                "phantasmal force*"
+              ]
+            },
+            "3": {
+              "slots": 3,
+              "spells": [
+                "counterspell",
+                "fly",
+                "lightning bolt",
+                "major image*"
+              ]
+            },
+            "4": {
+              "slots": 3,
+              "spells": [
+                "banishment",
+                "hallucinatory terrain*",
+                "phantasmal killer*",
+                "stoneskin"
+              ]
+            },
+            "5": {
+              "slots": 2,
+              "spells": [
+                "conjure elemental",
+                "mislead*",
+                "telekinesis"
+              ]
+            },
+            "6": {
+              "slots": 1,
+              "spells": [
+                "disintegrate"
+              ]
+            },
+            "7": {
+              "slots": 1,
+              "spells": [
+                "plane shift"
+              ]
+            },
+            "8": {
+              "slots": 1,
+              "spells": [
+                "maze"
+              ]
+            }
+          },
+          "footerEntries": [
+            "*(Illusion spell of 1st level or higher)"
+          ],
+          "ability": "int"
+        }
+      ],
+      "spellcastingText": "Spellcasting\n\nTyreus is a 16th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). He has the following wizard spells prepared.\n\nCantrips (at will): fire bolt, light, mage hand, minor illusion, shocking grasp\n\nLevel 1 (4 slots): mage armor, magic missile, shield, thunderwave\n\nLevel 2 (3 slots): invisibility*, mirror image*, phantasmal force*\n\nLevel 3 (3 slots): counterspell, fly, lightning bolt, major image*\n\nLevel 4 (3 slots): banishment, hallucinatory terrain*, phantasmal killer*, stoneskin\n\nLevel 5 (2 slots): conjure elemental, mislead*, telekinesis\n\nLevel 6 (1 slot): disintegrate\n\nLevel 7 (1 slot): plane shift\n\nLevel 8 (1 slot): maze\n\n*(Illusion spell of 1st level or higher)",
+      "hasToken": true,
+      "hasFluff": true,
+      "hasFluffImages": false,
+      "fluffText": "When he was young, living in the vast, internecine planar city of Ravnica, Tyreus's parents, Tyberio and Ayraea, forbade him from pursuing any study of magic or wizardry. They didn't want Tyreus embroiled in a life of danger and skullduggery—as was common in Ravnica. But Tyreus came to understand that at least part of his father's motive for forbidding magic was Tyberio's own rebellion against his adventurous parents. When he learned that his grandmother had once been a powerful mage, Tyreus wanted to follow in her footsteps.\n\nPower Hungry\nTyreus has always wanted to be distinctive, admired, and powerful. He saw magic as a way to achieve a greatness he felt Tyberio had tried to deny him. In secret, Tyreus sought out ways to learn magic, but as he was forced to hide his ambition and his studies, he found cohorts in the worst places. Evil mages stoked his hunger for power and eroded his conscience.\n\nMundane Fury\nTyreus went months without speaking to his parents. Before he even knew they were sick, Tyberio and Ayraea passed away. Furious at his inability to help them—and their silent stubbornness—Tyreus sought the kind of power that would help him create places he could control. First, he studied the magic of illusions. He thought he could create illusions so real that he could live within them, fool others, and thus control his own destiny. Then he found another possibility.\n\nSelfish Pursuits\nIn journals Tyberio had hidden from him, written by Tyberio's mother, the wizard Sylvene, Tyreus found tales of the Stone of Creation, an artifact capable of creating places and structures seemingly from the imagination alone. Tyreus thus sought out everything he could learn about Sylvene and the Stone, leading him to another world—Faerûn—and the remote Highstar Lake, where the Stone was lost long ago.\n\nLost to Ambition\nIt may be too late for Tyreus. He has devoted himself to his own grandeur now and lost sight of why he wanted power in the first place. He doesn't want to help anyone but himself. He sees those who would help him or share in his ambitions as threats to his own power. He doesn't want approval or alliances; he wants subservience. Whether he realizes it or not, he doesn't care whom he hurts to get what he wants.\n\nPersonality Traits\n\"I laugh to buy myself time to think, even though my gut instincts are often better than most people's calculated efforts.\"\n\nIdeals\n\"Power. People try to take things from me, to limit or deny me, but I don't allow it. Real power is deciding other people's fates.\"\n\nBonds\n\"I'll make time for other people when I have a kingdom to call my own. Then I'll know who I can trust: the people who don't get in my way.\"\n\nFlaws\n\"I have a bad temper. Why can't people see I know what I'm doing?\"",
+      "fluffEntries": [
+        "When he was young, living in the vast, internecine planar city of Ravnica, Tyreus's parents, Tyberio and Ayraea, forbade him from pursuing any study of magic or wizardry. They didn't want Tyreus embroiled in a life of danger and skullduggery—as was common in Ravnica. But Tyreus came to understand that at least part of his father's motive for forbidding magic was Tyberio's own rebellion against his adventurous parents. When he learned that his grandmother had once been a powerful mage, Tyreus wanted to follow in her footsteps.",
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Power Hungry",
+                  "entries": [
+                    "Tyreus has always wanted to be distinctive, admired, and powerful. He saw magic as a way to achieve a greatness he felt Tyberio had tried to deny him. In secret, Tyreus sought out ways to learn magic, but as he was forced to hide his ambition and his studies, he found cohorts in the worst places. Evil mages stoked his hunger for power and eroded his conscience."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Mundane Fury",
+                  "entries": [
+                    "Tyreus went months without speaking to his parents. Before he even knew they were sick, Tyberio and Ayraea passed away. Furious at his inability to help them—and their silent stubbornness—Tyreus sought the kind of power that would help him create places he could control. First, he studied the magic of illusions. He thought he could create illusions so real that he could live within them, fool others, and thus control his own destiny. Then he found another possibility."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Selfish Pursuits",
+                  "entries": [
+                    "In journals Tyberio had hidden from him, written by Tyberio's mother, the wizard Sylvene, Tyreus found tales of the Stone of Creation, an artifact capable of creating places and structures seemingly from the imagination alone. Tyreus thus sought out everything he could learn about Sylvene and the Stone, leading him to another world—Faerûn—and the remote Highstar Lake, where the Stone was lost long ago."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Lost to Ambition",
+              "entries": [
+                "It may be too late for Tyreus. He has devoted himself to his own grandeur now and lost sight of why he wanted power in the first place. He doesn't want to help anyone but himself. He sees those who would help him or share in his ambitions as threats to his own power. He doesn't want approval or alliances; he wants subservience. Whether he realizes it or not, he doesn't care whom he hurts to get what he wants."
+              ]
+            },
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Personality Traits",
+                  "entries": [
+                    "\"I laugh to buy myself time to think, even though my gut instincts are often better than most people's calculated efforts.\""
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Ideals",
+                  "entries": [
+                    "\"Power. People try to take things from me, to limit or deny me, but I don't allow it. Real power is deciding other people's fates.\""
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Bonds",
+                  "entries": [
+                    "\"I'll make time for other people when I have a kingdom to call my own. Then I'll know who I can trust: the people who don't get in my way.\""
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Flaws",
+                  "entries": [
+                    "\"I have a bad temper. Why can't people see I know what I'm doing?\""
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tokenImagePath": "Data/Bestiary/Images/bestiary/tokens/AitFR-FCD/Tyreus, Illusionist.webp",
+      "portraitImagePath": "",
+      "portraitPathOrigin": "none",
+      "images": [],
+      "environment": [],
+      "group": [],
+      "otherSources": [],
+      "isNpc": true,
+      "isNamedCreature": true,
+      "aliases": [],
+      "legendaryActions": 3,
+      "legendaryActionsLair": null,
+      "legendaryGroup": null,
+      "versionIds": [],
+      "trait": [
+        {
+          "name": "Legendary Resistance (3/Day)",
+          "entries": [
+            "If Tyreus fails a saving throw, he can choose to succeed instead."
+          ],
+          "entryBlocks": [
+            "If Tyreus fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Illusory Reality",
+          "entries": [
+            "When Tyreus casts an illusion spell of 1st level or higher, he can choose one inanimate, nonmagical object that is part of the illusion and make that object real. He can do this on his turn as a bonus action while the spell is ongoing.\n\nThe object remains real for 1 minute. The object can't deal damage or otherwise directly harm anyone."
+          ],
+          "entryBlocks": [
+            "When Tyreus casts an illusion spell of 1st level or higher, he can choose one inanimate, nonmagical object that is part of the illusion and make that object real. He can do this on his turn as a bonus action while the spell is ongoing.",
+            "The object remains real for 1 minute. The object can't deal damage or otherwise directly harm anyone."
+          ]
+        },
+        {
+          "name": "Displacement (Recharges after Tyreus Casts an Illusion Spell of 1st Level or Higher)",
+          "entries": [
+            "As a bonus action, Tyreus projects an illusion that makes him appear to be standing a few inches from his actual location, causing any creature to have disadvantage on attack rolls against Tyreus. The effect ends if Tyreus takes damage, he is incapacitated, or his speed becomes 0."
+          ],
+          "entryBlocks": [
+            "As a bonus action, Tyreus projects an illusion that makes him appear to be standing a few inches from his actual location, causing any creature to have disadvantage on attack rolls against Tyreus. The effect ends if Tyreus takes damage, he is incapacitated, or his speed becomes 0."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Dagger",
+          "entries": [
+            "Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+          ],
+          "entryBlocks": [
+            "Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+          ]
+        },
+        {
+          "name": "Modify Illusion",
+          "entries": [
+            "When Tyreus casts an illusion spell that has a duration of 1 minute or longer, he can use his action to change the nature of that illusion (using the spell's normal parameters for the illusion), provided that he can see the illusion."
+          ],
+          "entryBlocks": [
+            "When Tyreus casts an illusion spell that has a duration of 1 minute or longer, he can use his action to change the nature of that illusion (using the spell's normal parameters for the illusion), provided that he can see the illusion."
+          ]
+        }
+      ],
+      "bonus": [],
+      "reaction": [],
+      "legendary": [
+        {
+          "name": "Scrutinize",
+          "entries": [
+            "Tyreus makes an Intelligence (Investigation) or Wisdom (Perception) check."
+          ],
+          "entryBlocks": [
+            "Tyreus makes an Intelligence (Investigation) or Wisdom (Perception) check."
+          ]
+        },
+        {
+          "name": "Cast Cantrip",
+          "entries": [
+            "Tyreus casts a cantrip from his spell list."
+          ],
+          "entryBlocks": [
+            "Tyreus casts a cantrip from his spell list."
+          ]
+        },
+        {
+          "name": "Cast Spell (Costs 1-3 Actions)",
+          "entries": [
+            "Tyreus uses a spell slot to cast a 1st-, 2nd-, or 3rd-level spell that he has prepared. Doing so costs 1 legendary action per level of the spell."
+          ],
+          "entryBlocks": [
+            "Tyreus uses a spell slot to cast a 1st-, 2nd-, or 3rd-level spell that he has prepared. Doing so costs 1 legendary action per level of the spell."
+          ]
+        }
+      ],
+      "mythic": [],
+      "variant": [],
+      "damageModifiers": {
+        "resist": [
+          {
+            "special": "damage from spells"
+          },
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "(from stoneskin)",
+            "preNote": "nonmagical",
+            "cond": true
+          }
+        ],
+        "immune": [],
+        "vulnerable": [],
+        "conditionImmune": []
+      },
+      "resist": [
+        "damage from spells; nonmagical bludgeoning; piercing; slashing (from stoneskin)"
+      ],
+      "immune": [],
+      "vulnerable": [],
+      "conditionImmune": [],
+      "actionHeader": [],
+      "actionHeaderText": "",
+      "bonusHeader": [],
+      "bonusHeaderText": "",
+      "reactionHeader": [],
+      "reactionHeaderText": "",
+      "legendaryHeader": [],
+      "legendaryHeaderText": "",
+      "mythicHeader": [],
+      "mythicHeaderText": "",
+      "lairActions": [],
+      "lairActionsText": "",
+      "regionalEffects": [],
+      "regionalEffectsText": "",
+      "mythicEncounter": [],
+      "mythicEncounterText": "",
+      "sourceData": {
+        "name": "Tyreus, Illusionist",
+        "isNpc": true,
+        "isNamedCreature": true,
+        "source": "AitFR-FCD",
+        "page": 11,
+        "size": [
+          "M"
+        ],
+        "type": {
+          "type": "humanoid",
+          "tags": [
+            "human"
+          ]
+        },
+        "alignment": [
+          "N",
+          "E"
+        ],
+        "ac": [
+          13
+        ],
+        "hp": {
+          "average": 156,
+          "formula": "24d8 + 48"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "str": 10,
+        "dex": 16,
+        "con": 14,
+        "int": 20,
+        "wis": 15,
+        "cha": 16,
+        "save": {
+          "int": "+10",
+          "wis": "+7"
+        },
+        "skill": {
+          "arcana": "+12",
+          "deception": "+8",
+          "history": "+10",
+          "perception": "+7"
+        },
+        "passive": 17,
+        "resist": [
+          {
+            "special": "damage from spells"
+          },
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ],
+            "note": "(from stoneskin)",
+            "preNote": "nonmagical",
+            "cond": true
+          }
+        ],
+        "languages": [
+          "Common",
+          "Deep Speech",
+          "Draconic",
+          "Primordial",
+          "Sylvan"
+        ],
+        "cr": "13",
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "Tyreus is a 16th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). He has the following wizard spells prepared."
+            ],
+            "spells": {
+              "0": {
+                "spells": [
+                  "fire bolt",
+                  "light",
+                  "mage hand",
+                  "minor illusion",
+                  "shocking grasp"
+                ]
+              },
+              "1": {
+                "slots": 4,
+                "spells": [
+                  "mage armor",
+                  "magic missile",
+                  "shield",
+                  "thunderwave"
+                ]
+              },
+              "2": {
+                "slots": 3,
+                "spells": [
+                  "invisibility*",
+                  "mirror image*",
+                  "phantasmal force*"
+                ]
+              },
+              "3": {
+                "slots": 3,
+                "spells": [
+                  "counterspell",
+                  "fly",
+                  "lightning bolt",
+                  "major image*"
+                ]
+              },
+              "4": {
+                "slots": 3,
+                "spells": [
+                  "banishment",
+                  "hallucinatory terrain*",
+                  "phantasmal killer*",
+                  "stoneskin"
+                ]
+              },
+              "5": {
+                "slots": 2,
+                "spells": [
+                  "conjure elemental",
+                  "mislead*",
+                  "telekinesis"
+                ]
+              },
+              "6": {
+                "slots": 1,
+                "spells": [
+                  "disintegrate"
+                ]
+              },
+              "7": {
+                "slots": 1,
+                "spells": [
+                  "plane shift"
+                ]
+              },
+              "8": {
+                "slots": 1,
+                "spells": [
+                  "maze"
+                ]
+              }
+            },
+            "footerEntries": [
+              "*(Illusion spell of 1st level or higher)"
+            ],
+            "ability": "int"
+          }
+        ],
+        "trait": [
+          {
+            "name": "Legendary Resistance (3/Day)",
+            "entries": [
+              "If Tyreus fails a saving throw, he can choose to succeed instead."
+            ]
+          },
+          {
+            "name": "Illusory Reality",
+            "entries": [
+              "When Tyreus casts an illusion spell of 1st level or higher, he can choose one inanimate, nonmagical object that is part of the illusion and make that object real. He can do this on his turn as a bonus action while the spell is ongoing.",
+              "The object remains real for 1 minute. The object can't deal damage or otherwise directly harm anyone."
+            ]
+          },
+          {
+            "name": "Displacement (Recharges after Tyreus Casts an Illusion Spell of 1st Level or Higher)",
+            "entries": [
+              "As a bonus action, Tyreus projects an illusion that makes him appear to be standing a few inches from his actual location, causing any creature to have disadvantage on attack rolls against Tyreus. The effect ends if Tyreus takes damage, he is incapacitated, or his speed becomes 0."
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Dagger",
+            "entries": [
+              "Melee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage."
+            ]
+          },
+          {
+            "name": "Modify Illusion",
+            "entries": [
+              "When Tyreus casts an illusion spell that has a duration of 1 minute or longer, he can use his action to change the nature of that illusion (using the spell's normal parameters for the illusion), provided that he can see the illusion."
+            ]
+          }
+        ],
+        "legendary": [
+          {
+            "name": "Scrutinize",
+            "entries": [
+              "Tyreus makes an Intelligence (Investigation) or Wisdom (Perception) check."
+            ]
+          },
+          {
+            "name": "Cast Cantrip",
+            "entries": [
+              "Tyreus casts a cantrip from his spell list."
+            ]
+          },
+          {
+            "name": "Cast Spell (Costs 1-3 Actions)",
+            "entries": [
+              "Tyreus uses a spell slot to cast a 1st-, 2nd-, or 3rd-level spell that he has prepared. Doing so costs 1 legendary action per level of the spell."
+            ]
+          }
+        ],
+        "tokenCustom": true,
+        "attachedItems": [
+          "dagger|phb"
+        ],
+        "traitTags": [
+          "Legendary Resistances"
+        ],
+        "languageTags": [
+          "C",
+          "DR",
+          "DS",
+          "P",
+          "S"
+        ],
+        "damageTags": [
+          "P"
+        ],
+        "damageTagsSpell": [
+          "F",
+          "L",
+          "O",
+          "T",
+          "Y"
+        ],
+        "spellcastingTags": [
+          "CW"
+        ],
+        "miscTags": [
+          "MLW",
+          "MW",
+          "RW",
+          "THW"
+        ],
+        "conditionInflictSpell": [
+          "blinded",
+          "deafened",
+          "frightened",
+          "incapacitated",
+          "invisible",
+          "restrained"
+        ],
+        "savingThrowForcedSpell": [
+          "charisma",
+          "constitution",
+          "dexterity",
+          "intelligence",
+          "wisdom"
+        ],
+        "hasToken": true,
+        "hasFluff": true
+      },
+      "isVersion": false,
+      "baseId": null,
+      "missingStats": [],
+      "description": "Tyreus, Illusionist\n\nMedium humanoid (human), Neutral Evil\n\nAC: 13\n\nHP: 156 (24d8 + 48)\n\nSpeed: walk 30 ft.\n\nSTR: 10 | DEX: 16 | CON: 14 | INT: 20 | WIS: 15 | CHA: 16\n\nSaving Throws: int +10, wis +7\n\nSkills: arcana +12, deception +8, history +10, perception +7\n\nDamage Resistances: damage from spells; nonmagical bludgeoning; piercing; slashing (from stoneskin)\n\nPassive Perception: 17\n\nLanguages: Common, Deep Speech, Draconic, Primordial, Sylvan\n\nChallenge: 13\n\nSpellcasting\n\nSpellcasting\n\nTyreus is a 16th-level spellcaster. His spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). He has the following wizard spells prepared.\n\nCantrips (at will): fire bolt, light, mage hand, minor illusion, shocking grasp\n\nLevel 1 (4 slots): mage armor, magic missile, shield, thunderwave\n\nLevel 2 (3 slots): invisibility*, mirror image*, phantasmal force*\n\nLevel 3 (3 slots): counterspell, fly, lightning bolt, major image*\n\nLevel 4 (3 slots): banishment, hallucinatory terrain*, phantasmal killer*, stoneskin\n\nLevel 5 (2 slots): conjure elemental, mislead*, telekinesis\n\nLevel 6 (1 slot): disintegrate\n\nLevel 7 (1 slot): plane shift\n\nLevel 8 (1 slot): maze\n\n*(Illusion spell of 1st level or higher)\n\nTraits\n\nLegendary Resistance (3/Day)\nIf Tyreus fails a saving throw, he can choose to succeed instead.\n\nIllusory Reality\nWhen Tyreus casts an illusion spell of 1st level or higher, he can choose one inanimate, nonmagical object that is part of the illusion and make that object real. He can do this on his turn as a bonus action while the spell is ongoing.\n\nThe object remains real for 1 minute. The object can't deal damage or otherwise directly harm anyone.\n\nDisplacement (Recharges after Tyreus Casts an Illusion Spell of 1st Level or Higher)\nAs a bonus action, Tyreus projects an illusion that makes him appear to be standing a few inches from his actual location, causing any creature to have disadvantage on attack rolls against Tyreus. The effect ends if Tyreus takes damage, he is incapacitated, or his speed becomes 0.\n\nActions\n\nDagger\nMelee or Ranged Weapon Attack: +8 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage.\n\nModify Illusion\nWhen Tyreus casts an illusion spell that has a duration of 1 minute or longer, he can use his action to change the nature of that illusion (using the spell's normal parameters for the illusion), provided that he can see the illusion.\n\nLegendary Actions\n\nScrutinize\nTyreus makes an Intelligence (Investigation) or Wisdom (Perception) check.\n\nCast Cantrip\nTyreus casts a cantrip from his spell list.\n\nCast Spell (Costs 1-3 Actions)\nTyreus uses a spell slot to cast a 1st-, 2nd-, or 3rd-level spell that he has prepared. Doing so costs 1 legendary action per level of the spell.\n\nBackground\n\nWhen he was young, living in the vast, internecine planar city of Ravnica, Tyreus's parents, Tyberio and Ayraea, forbade him from pursuing any study of magic or wizardry. They didn't want Tyreus embroiled in a life of danger and skullduggery—as was common in Ravnica. But Tyreus came to understand that at least part of his father's motive for forbidding magic was Tyberio's own rebellion against his adventurous parents. When he learned that his grandmother had once been a powerful mage, Tyreus wanted to follow in her footsteps.\n\nPower Hungry\nTyreus has always wanted to be distinctive, admired, and powerful. He saw magic as a way to achieve a greatness he felt Tyberio had tried to deny him. In secret, Tyreus sought out ways to learn magic, but as he was forced to hide his ambition and his studies, he found cohorts in the worst places. Evil mages stoked his hunger for power and eroded his conscience.\n\nMundane Fury\nTyreus went months without speaking to his parents. Before he even knew they were sick, Tyberio and Ayraea passed away. Furious at his inability to help them—and their silent stubbornness—Tyreus sought the kind of power that would help him create places he could control. First, he studied the magic of illusions. He thought he could create illusions so real that he could live within them, fool others, and thus control his own destiny. Then he found another possibility.\n\nSelfish Pursuits\nIn journals Tyberio had hidden from him, written by Tyberio's mother, the wizard Sylvene, Tyreus found tales of the Stone of Creation, an artifact capable of creating places and structures seemingly from the imagination alone. Tyreus thus sought out everything he could learn about Sylvene and the Stone, leading him to another world—Faerûn—and the remote Highstar Lake, where the Stone was lost long ago.\n\nLost to Ambition\nIt may be too late for Tyreus. He has devoted himself to his own grandeur now and lost sight of why he wanted power in the first place. He doesn't want to help anyone but himself. He sees those who would help him or share in his ambitions as threats to his own power. He doesn't want approval or alliances; he wants subservience. Whether he realizes it or not, he doesn't care whom he hurts to get what he wants.\n\nPersonality Traits\n\"I laugh to buy myself time to think, even though my gut instincts are often better than most people's calculated efforts.\"\n\nIdeals\n\"Power. People try to take things from me, to limit or deny me, but I don't allow it. Real power is deciding other people's fates.\"\n\nBonds\n\"I'll make time for other people when I have a kingdom to call my own. Then I'll know who I can trust: the people who don't get in my way.\"\n\nFlaws\n\"I have a bad temper. Why can't people see I know what I'm doing?\"",
+      "spellReferences": [
+        {
+          "kind": "spell",
+          "name": "banishment",
+          "source": "PHB",
+          "displayText": "banishment",
+          "id": "spell_PHB_3a815d4c5d2fc9284275",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "conjure elemental",
+          "source": "PHB",
+          "displayText": "conjure elemental",
+          "id": "spell_PHB_f83424d69b9ac05da20c",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "counterspell",
+          "source": "PHB",
+          "displayText": "counterspell",
+          "id": "spell_PHB_00c6d0117fb670abad77",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "disintegrate",
+          "source": "PHB",
+          "displayText": "disintegrate",
+          "id": "spell_PHB_efae16015bc58133835e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "fire bolt",
+          "source": "PHB",
+          "displayText": "fire bolt",
+          "id": "spell_PHB_47e89fb4e631a7e0fe15",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "fly",
+          "source": "PHB",
+          "displayText": "fly",
+          "id": "spell_PHB_c68f8709becf3ee8281e",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "hallucinatory terrain",
+          "source": "PHB",
+          "displayText": "hallucinatory terrain",
+          "id": "spell_PHB_a53e8bc2e964a2abb10d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "displayText": "invisibility",
+          "id": "spell_PHB_a3c9e78efa98aa243e08",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "displayText": "light",
+          "id": "spell_PHB_3583068fc66d9c2d1914",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "lightning bolt",
+          "source": "PHB",
+          "displayText": "lightning bolt",
+          "id": "spell_PHB_9cb9caa233b2cf31253d",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage armor",
+          "source": "PHB",
+          "displayText": "mage armor",
+          "id": "spell_PHB_187923c0f363e52b6489",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "displayText": "mage hand",
+          "id": "spell_PHB_b93b7655b4227620a07a",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "magic missile",
+          "source": "PHB",
+          "displayText": "magic missile",
+          "id": "spell_PHB_04206bc38986a56ded49",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "major image",
+          "source": "PHB",
+          "displayText": "major image",
+          "id": "spell_PHB_ed725c5359216b58c929",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "maze",
+          "source": "PHB",
+          "displayText": "maze",
+          "id": "spell_PHB_9377a006fee68f3ecb02",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "minor illusion",
+          "source": "PHB",
+          "displayText": "minor illusion",
+          "id": "spell_PHB_197eed434c01178e0c48",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mirror image",
+          "source": "PHB",
+          "displayText": "mirror image",
+          "id": "spell_PHB_204ec34f5fd00b5b6136",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "mislead",
+          "source": "PHB",
+          "displayText": "mislead",
+          "id": "spell_PHB_5a4c612f256271f90fdc",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "phantasmal force",
+          "source": "PHB",
+          "displayText": "phantasmal force",
+          "id": "spell_PHB_a80096e73f8743137e07",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "phantasmal killer",
+          "source": "PHB",
+          "displayText": "phantasmal killer",
+          "id": "spell_PHB_1a3267fff2d52b9288f2",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "plane shift",
+          "source": "PHB",
+          "displayText": "plane shift",
+          "id": "spell_PHB_c1d467cca86409ffee97",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shield",
+          "source": "PHB",
+          "displayText": "shield",
+          "id": "spell_PHB_efd55160101b73db0f5f",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "shocking grasp",
+          "source": "PHB",
+          "displayText": "shocking grasp",
+          "id": "spell_PHB_848ab0ab4cfbce06fcb1",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "stoneskin",
+          "source": "PHB",
+          "displayText": "stoneskin",
+          "id": "spell_PHB_52f996f835ee824abac1",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "telekinesis",
+          "source": "PHB",
+          "displayText": "telekinesis",
+          "id": "spell_PHB_2aa90191fccc53a29190",
+          "resolved": true
+        },
+        {
+          "kind": "spell",
+          "name": "thunderwave",
+          "source": "PHB",
+          "displayText": "thunderwave",
+          "id": "spell_PHB_89065ff1f2aa30c3f4cf",
+          "resolved": true
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Investigation",
+          "source": null,
+          "displayText": "Investigation"
+        },
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": null,
+          "displayText": "Perception"
+        },
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": null,
+          "displayText": "incapacitated"
+        }
+      ],
+      "diceExpressions": [
+        {
+          "kind": "damage",
+          "expression": "1d4 + 3",
+          "displayText": "1d4 + 3",
+          "parameters": []
+        }
+      ],
+      "markupResolved": true
+    }
+  ]
+}

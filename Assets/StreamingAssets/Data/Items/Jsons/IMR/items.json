@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "IMR",
+  "items": [
+    {
+      "id": "item_IMR_5ce3fe89c0f08e4203ef",
+      "name": "Blood of the Lycanthrope",
+      "source": "IMR",
+      "page": 93,
+      "recordKind": "item",
+      "type": {
+        "name": "Unspecified",
+        "description": ""
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "poison": true,
+        "poisonTypes": [
+          "injury"
+        ],
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "This poison is created from blood harvested from a dead or incapacitated lycanthrope in its animal or hybrid form. A creature subjected to this poison must succeed on a DC 12 Constitution saving throw or be cursed with lycanthropy (see the Monster Manual). The curse lasts until removed by the remove curse spell or similar magic.\n\nThe type of lycanthropy depends on the lycanthrope used to create the poison. To determine the type of lycanthropy randomly, roll a d6:\n\nd6 | Lycanthropy\n1-3 | Wererat\n4-5 | Werewolf\n6 | Wereboar",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "condition",
+          "name": "incapacitated",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "Wereboar",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "Wererat",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "Werewolf",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "variantrule",
+          "name": "Player Characters as Lycanthropes",
+          "source": "MM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Blood of the Lycanthrope\nType: Unspecified\nRarity: none\nPoison delivery: injury\n\nThis poison is created from blood harvested from a dead or incapacitated lycanthrope in its animal or hybrid form. A creature subjected to this poison must succeed on a DC 12 Constitution saving throw or be cursed with lycanthropy (see the Monster Manual). The curse lasts until removed by the remove curse spell or similar magic.\n\nThe type of lycanthropy depends on the lycanthrope used to create the poison. To determine the type of lycanthropy randomly, roll a d6:\n\nd6 | Lycanthropy\n1-3 | Wererat\n4-5 | Werewolf\n6 | Wereboar",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_b08a832a70610fe3ce5c",
+      "name": "Blood of the Lycanthrope Antidote",
+      "source": "IMR",
+      "page": 94,
+      "recordKind": "item",
+      "type": {
+        "name": "Potion",
+        "source": "PHB",
+        "description": "",
+        "code": "P"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "This clear potion has dark red flecks within, resembling clotted blood. When you drink this potion, it removes the curse of lycanthropy from you if that curse was imposed by a lycanthrope's bite or similar effect.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Blood of the Lycanthrope Antidote\nType: Potion\nRarity: uncommon\n\nThis clear potion has dark red flecks within, resembling clotted blood. When you drink this potion, it removes the curse of lycanthropy from you if that curse was imposed by a lycanthrope's bite or similar effect.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_284f83ff4804fab945ba",
+      "name": "Bridle of Capturing",
+      "source": "IMR",
+      "page": 94,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "dominate beast"
+            ]
+          }
+        }
+      },
+      "rulesText": "This fine leather bridle tugs at the hand when first held, as though it longs to reach out for a beast nearby. When you hold one end of the bridle, you can use an action to speak its command word, causing the other end to lash out at a beast you can see within 20 feet of you. The target must succeed on a DC 17 Charisma saving throw or have the bridle tie itself around its neck, then fall under your command as if subjected to the dominate beast spell. Once the targeted is affected, you do not need to hold the other end of the bridle to command it. With a successful saving throw, the target becomes immune to the bridle's power until the next dawn.\n\nA creature controlled by the bridle can be released by the creature that bound it as a bonus action. A creature controlled by the bridle can make a DC 17 Charisma check each day at dawn. On a success, the creature is no longer affected by the bridle.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "dominate beast",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Bridle of Capturing\nType: Wondrous Item\nRarity: rare\n\nThis fine leather bridle tugs at the hand when first held, as though it longs to reach out for a beast nearby. When you hold one end of the bridle, you can use an action to speak its command word, causing the other end to lash out at a beast you can see within 20 feet of you. The target must succeed on a DC 17 Charisma saving throw or have the bridle tie itself around its neck, then fall under your command as if subjected to the dominate beast spell. Once the targeted is affected, you do not need to hold the other end of the bridle to command it. With a successful saving throw, the target becomes immune to the bridle's power until the next dawn.\n\nA creature controlled by the bridle can be released by the creature that bound it as a bonus action. A creature controlled by the bridle can make a DC 17 Charisma check each day at dawn. On a success, the creature is no longer affected by the bridle.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_c97178476fcc0656dc41",
+      "name": "Crown of the Forest",
+      "source": "IMR",
+      "page": 7,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "While wearing this crown, a character automatically fails any Intelligence (Investigation) check made to see through an illusion. An illusion that is touched still has its true nature revealed. However, a character wearing a crown has such a strong sense that the illusion is real that they might not know which of their senses to believe.\n\nIf this crown is closely examined by a character who succeeds on a DC 20 Intelligence (Nature) or Wisdom (Perception) check, or with a detect magic spell cast using a 3rd-level or higher spell slot, the nature of its magic is discovered.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Investigation",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Nature",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect magic",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Crown of the Forest\nType: Wondrous Item\nRarity: uncommon\n\nWhile wearing this crown, a character automatically fails any Intelligence (Investigation) check made to see through an illusion. An illusion that is touched still has its true nature revealed. However, a character wearing a crown has such a strong sense that the illusion is real that they might not know which of their senses to believe.\n\nIf this crown is closely examined by a character who succeeds on a DC 20 Intelligence (Nature) or Wisdom (Perception) check, or with a detect magic spell cast using a 3rd-level or higher spell slot, the nature of its magic is discovered.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_3325a2d5b46910df2cc7",
+      "name": "Dust of the Mummy",
+      "source": "IMR",
+      "page": 93,
+      "recordKind": "item",
+      "type": {
+        "name": "Unspecified",
+        "description": ""
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "poison": true,
+        "poisonTypes": [
+          "inhaled"
+        ],
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "This poison is created during a mummy's embalming process, distilled from the dead creature's removed organs. A creature subjected to this poison must succeed on a DC 12 Constitution saving throw or be cursed with mummy rot. The cursed creature can't regain hit points, and its hit point maximum decreases by 10 (3d6) for every 24 hours that elapse. If the curse reduces the creature's hit point maximum to 0, the creature dies, and its body turns to dust. The curse lasts until removed by the remove curse spell or similar magic.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Dust of the Mummy\nType: Unspecified\nRarity: none\nPoison delivery: inhaled\n\nThis poison is created during a mummy's embalming process, distilled from the dead creature's removed organs. A creature subjected to this poison must succeed on a DC 12 Constitution saving throw or be cursed with mummy rot. The cursed creature can't regain hit points, and its hit point maximum decreases by 10 (3d6) for every 24 hours that elapse. If the curse reduces the creature's hit point maximum to 0, the creature dies, and its body turns to dust. The curse lasts until removed by the remove curse spell or similar magic.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_1cb1a452acc631c4b654",
+      "name": "Ioun Stone of Vitality",
+      "source": "IMR",
+      "page": 94,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "bonusSavingThrow": "+1"
+      },
+      "rulesText": "An Ioun stone is named after Ioun, a god of knowledge and prophecy revered on some worlds. Many types of Ioun stone exist, each type a distinct combination of shape and color.\n\nWhen you use an action to toss one of these stones into the air, the stone orbits your head at a distance of 1d3 feet and confers a benefit to you. Thereafter, another creature must use an action to grasp or net the stone to separate it from you, either by making a successful attack roll against AC 24 or a successful DC 24 Dexterity (Acrobatics) check. You can use an action to seize and stow the stone, ending its effect.\n\nA stone has AC 24, 10 hit points, and resistance to all damage. It is considered to be an object that is being worn while it orbits your head.\n\nYou gain a +1 bonus to death saving throws while this luminous green-and-blue marbled sphere orbits your head.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "skill",
+          "name": "Acrobatics",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Ioun Stone of Vitality\nType: Wondrous Item\nRarity: very rare\nRequires attunement\nSaving throw bonus: +1\n\nAn Ioun stone is named after Ioun, a god of knowledge and prophecy revered on some worlds. Many types of Ioun stone exist, each type a distinct combination of shape and color.\n\nWhen you use an action to toss one of these stones into the air, the stone orbits your head at a distance of 1d3 feet and confers a benefit to you. Thereafter, another creature must use an action to grasp or net the stone to separate it from you, either by making a successful attack roll against AC 24 or a successful DC 24 Dexterity (Acrobatics) check. You can use an action to seize and stow the stone, ending its effect.\n\nA stone has AC 24, 10 hit points, and resistance to all damage. It is considered to be an object that is being worn while it orbits your head.\n\nYou gain a +1 bonus to death saving throws while this luminous green-and-blue marbled sphere orbits your head.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_72601d3c4c1029374b22",
+      "name": "Mummy Rot Antidote",
+      "source": "IMR",
+      "page": 94,
+      "recordKind": "item",
+      "type": {
+        "name": "Potion",
+        "source": "PHB",
+        "description": "",
+        "code": "P"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "White dust swirls constantly within this pale gray potion. When you drink the potion, it cures you of mummy rot.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Mummy Rot Antidote\nType: Potion\nRarity: uncommon\n\nWhite dust swirls constantly within this pale gray potion. When you drink the potion, it cures you of mummy rot.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_648b57f5935561030579",
+      "name": "Ruinblade",
+      "source": "IMR",
+      "page": 95,
+      "recordKind": "item",
+      "type": {
+        "name": "Melee Weapon",
+        "source": "PHB",
+        "description": "",
+        "code": "M"
+      },
+      "rarity": "legendary",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [
+        {
+          "name": "Heavy",
+          "source": "PHB",
+          "description": "Heavy\nCreatures that are Small or Tiny have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small or Tiny creature to use effectively.",
+          "code": "H",
+          "displayName": "heavy"
+        },
+        {
+          "name": "Two-Handed",
+          "source": "PHB",
+          "description": "Two-Handed\nThis weapon requires two hands to use. This property is relevant only when you attack with the weapon, not when you simply hold it.",
+          "code": "2H",
+          "displayName": "two-handed"
+        }
+      ],
+      "masteries": [],
+      "baseItem": {
+        "id": "item_PHB_4fae080d525c39b56a15",
+        "name": "Greatsword",
+        "source": "PHB"
+      },
+      "mechanics": {
+        "curse": true,
+        "sentient": true,
+        "weight": 6,
+        "weaponCategory": "martial",
+        "dmg1": "2d6",
+        "dmgType": "slashing",
+        "bonusWeapon": "+2",
+        "attachedSpells": {
+          "daily": {
+            "1e": [
+              "blight"
+            ]
+          },
+          "other": [
+            "disintegrate"
+          ]
+        },
+        "weapon": true
+      },
+      "rulesText": "Ruinblade is a unique weapon possessed by Moghadam, the architect of the Tomb of Horrors. A symbol of his authority, Moghadam carries the weapon during the time frame of the adventure to intimidate the tomb's workers. (In later years, after Acererak trapped Moghadam in the completed tomb as an undead archwraith, Moghadam was able to use the weapon as his own phylactery.)\n\nA small jade version of the green devil face of the Tomb of Horrors is fashioned into the hilt of the weapon, with the blade extending from its open mouth. The blade always appears ruined and rusting, and causes its surroundings to appear reflected in the blade as if in a state of decay.\n\nYou gain a +2 bonus to attack and damage rolls made with this magic weapon. When you hit an undead creature with it, the attack deals an extra 1d8 force damage.\n\nIn addition, the weapon has the following properties:\n\nBlighted Ruin\nYou can cast the blight spell from the weapon (DC 15). Once used, this property of the weapon can't be used until the next dawn.\n\nDestructive Ruin\nYou can cast the disintegrate spell from the weapon, but can target only a nonmagical object or a creation of magical force. Once used, this property of the weapon can't be used until dawn seven days later.\n\nCurse\nThis weapon is cursed, and becoming attuned to it extends the curse to you. Until the curse is broken with a remove curse spell or similar magic, you are unwilling to part with the weapon.\n\nThe weapon must take direct part in the destruction of 1,000 gp worth of materials and objects every seven days, or a conflict arises between you and the weapon at the end of the seventh day.\n\nSentience\nRuinblade is a sentient lawful evil weapon with an Intelligence of 15, a Wisdom of 8, and a Charisma of 16. It has hearing and darkvision out to a range of 120 feet.\n\nThe weapon can speak, read, and understand Common, and can communicate with its wielder telepathically. Its voice is a rough, ruined echo. While you are attuned to it, Ruinblade also understands every language you know.\n\nPersonality\nRuinblade speaks either with a dolorous or frenetic tone, depending on its mood. That mood improves when the sword is actively engaged in acts of destruction, but worsens if the blade is left inactive too long.\n\nThe weapon's purpose is to ruin and unmake existing objects, so that its owner can rebuild the world from a blank slate. It thus encourages its wielder to engage in constant destruction, claiming that this will allow the creation of a more superior vision from the ruin of what came before.\n\nHeavy\nCreatures that are Small or Tiny have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small or Tiny creature to use effectively.\n\nTwo-Handed\nThis weapon requires two hands to use. This property is relevant only when you attack with the weapon, not when you simply hold it.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "Moghadam",
+          "source": "IMR",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "Acererak",
+          "source": "ToA",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "sense",
+          "name": "darkvision",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "blight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "disintegrate",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Ruinblade\nType: Melee Weapon\nRarity: legendary\nRequires attunement\nWeight: 6 lb.\nDamage: 2d6 slashing\nWeapon category: martial\nProperties: heavy, two-handed\nWeapon attack and damage bonus: +2\n\nRuinblade is a unique weapon possessed by Moghadam, the architect of the Tomb of Horrors. A symbol of his authority, Moghadam carries the weapon during the time frame of the adventure to intimidate the tomb's workers. (In later years, after Acererak trapped Moghadam in the completed tomb as an undead archwraith, Moghadam was able to use the weapon as his own phylactery.)\n\nA small jade version of the green devil face of the Tomb of Horrors is fashioned into the hilt of the weapon, with the blade extending from its open mouth. The blade always appears ruined and rusting, and causes its surroundings to appear reflected in the blade as if in a state of decay.\n\nYou gain a +2 bonus to attack and damage rolls made with this magic weapon. When you hit an undead creature with it, the attack deals an extra 1d8 force damage.\n\nIn addition, the weapon has the following properties:\n\nBlighted Ruin\nYou can cast the blight spell from the weapon (DC 15). Once used, this property of the weapon can't be used until the next dawn.\n\nDestructive Ruin\nYou can cast the disintegrate spell from the weapon, but can target only a nonmagical object or a creation of magical force. Once used, this property of the weapon can't be used until dawn seven days later.\n\nCurse\nThis weapon is cursed, and becoming attuned to it extends the curse to you. Until the curse is broken with a remove curse spell or similar magic, you are unwilling to part with the weapon.\n\nThe weapon must take direct part in the destruction of 1,000 gp worth of materials and objects every seven days, or a conflict arises between you and the weapon at the end of the seventh day.\n\nSentience\nRuinblade is a sentient lawful evil weapon with an Intelligence of 15, a Wisdom of 8, and a Charisma of 16. It has hearing and darkvision out to a range of 120 feet.\n\nThe weapon can speak, read, and understand Common, and can communicate with its wielder telepathically. Its voice is a rough, ruined echo. While you are attuned to it, Ruinblade also understands every language you know.\n\nPersonality\nRuinblade speaks either with a dolorous or frenetic tone, depending on its mood. That mood improves when the sword is actively engaged in acts of destruction, but worsens if the blade is left inactive too long.\n\nThe weapon's purpose is to ruin and unmake existing objects, so that its owner can rebuild the world from a blank slate. It thus encourages its wielder to engage in constant destruction, claiming that this will allow the creation of a more superior vision from the ruin of what came before.\n\nHeavy\nCreatures that are Small or Tiny have disadvantage on attack rolls with heavy weapons. A heavy weapon's size and bulk make it too large for a Small or Tiny creature to use effectively.\n\nTwo-Handed\nThis weapon requires two hands to use. This property is relevant only when you attack with the weapon, not when you simply hold it.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_f9c6c89abc3798499c14",
+      "name": "The Infernal Machine of Lum the Mad",
+      "source": "IMR",
+      "page": 96,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "artifact",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true,
+        "bonusWeaponAttack": "+1",
+        "modifySpeed": {
+          "static": {
+            "fly": 150
+          }
+        },
+        "attachedSpells": {
+          "will": [
+            "wish"
+          ],
+          "daily": {
+            "1e": [
+              "conjure animals",
+              "summon lesser demons"
+            ]
+          },
+          "other": [
+            "comprehend languages",
+            "conjure elemental",
+            "conjure fey",
+            "conjure minor elementals",
+            "conjure woodland beings",
+            "daylight",
+            "detect thoughts",
+            "divination",
+            "gaseous form",
+            "goodberry",
+            "haste",
+            "healing word",
+            "invisibility",
+            "legend lore",
+            "light",
+            "mage hand",
+            "misty step",
+            "modify memory",
+            "Mordenkainen's faithful hound",
+            "nondetection",
+            "prestidigitation",
+            "raise dead",
+            "slow",
+            "speak with plants",
+            "summon greater demon",
+            "teleport",
+            "unseen servant",
+            "zone of truth"
+          ]
+        }
+      },
+      "rulesText": "This strange device was once thought to have been built by gods long forgotten and to have survived the eons since their passing, for it is incredibly ancient and crafted by means unlike anything known today. However, its true origins derive from a planar craft that crashed in the Barrier Peaks, for the Infernal Machine once functioned as this craft's central command console.\n\nExplorers who discovered the crash site removed the command console and brought it back to civilization, not understanding its true purpose or powers. In later years, the console came into the possession of Baron Lum. By experimenting with its many controls, he was able to achieve astounding and destructive magical effects in the building of his empire, and so the artifact came to be known as the Infernal Machine of Lum the Mad. Yet with Lum's eventual defeat, his great machine was destroyed.\n\nThe Infernal Machine is a delicate, intricate, bulky, and heavy device, weighing some 5,500 pounds. It can be operated using a control panel containing sixty levers, forty dials, twenty switches, and a number of jeweled components. These controls generate all kinds of powers and effects, as noted below.\n\nSilver Wire\nThe Infernal Machine's great size makes it largely immobile. To make ongoing use of the machine (such as while adventuring), it can be connected to its attuned user by a silver wire, a supply of which can always be produced from the machine's inner workings. This silver wire shares the same general nature as the silvery cord of an astral projection spell, connecting to the body of the user and trailing behind them. When so attached, the wire becomes invisible, astral, and extends to virtually infinite length.\n\nAs long as the wire remains intact, the attuned user can make full use of the Infernal Machine's powers, with their effects centered around the user. If the wire is cut—something that can happen only when an effect specifically states that it can cut an astral projection's silvery cord—the user suffers a sudden burst of feedback from the machine that kills them instantly.\n\nAny effect of the Infernal Machine that requires concentration can be concentrated on by a remote user. The Infernal Machine's effects have a spell save DC of 14 or the attuned user's spell save DC, whichever is higher.\n\nSummon Monster\nWhen first used by Baron Lum, the Infernal Machine was known for its ability to unleash terrible monsters within the world. Specific combinations of its controls can still recreate the effects of various spells of the conjuration school, as follows:\n\n- 1/day: conjure animals, summon lesser demons\n- 1/7 days: conjure minor elementals, conjure woodland beings, summon greater demon\n- 1/month: conjure elemental, conjure fey\n\nWish\nThe Infernal Machine has the ability to bend the nature of reality, with the proper combination of controls recreating the effect of a wish spell (including all side effects). Due to the complex nature of its programming, this feature can be used only once per month. Each time this effect is used, there is a cumulative 10% chance of the Infernal Machine malfunctioning, necessitating seven days' worth of repairs and reprogramming, as well as the expenditure of 500 gp in parts, before it can be used again. When these repairs are done, the cumulative chance of malfunction returns to 10 percent.\n\nRandom Properties\nThere are far more possible combinations for the Infernal Machine's controls than can ever be known or matrixed—especially as the controls shift position and reset themselves over time. At the end of each long rest of the user attuned to it, the Infernal Machine generates 1d4 + 1 random beneficial properties and 1d4 + 1 detrimental properties. Roll for each of these properties on the Infernal Machine Properties table. To keep things interesting, the DM might roll secretly for detrimental properties, revealing those properties only during the course of play.\n\nOnce set, these properties last until the end of the attuned user's next long rest.\n\n(Our thanks to the D&D community for their suggestions for the properties of the Infernal Machine of Lum the Mad!)\n\nDestroying the Machine\nThe Infernal Machine of Lum the Mad is self-repairing of anything short of catastrophic damage, and how it was disabled in Lum's time remains a mystery. It is rumored that if one specific combination of controls is set, the Infernal Machine will enter a repair mode, allowing unfettered access to its inner workings—and preventing it from restoring itself if it is attacked. Alternatively, other combinations of controls might cause the Infernal Machine to teleport its most critical components to some hiding place deep in space and time, rendering it inoperable until those components are found again.\n\nInfernal Machine Properties\nd100 | Beneficial Property | Detrimental Property\n01 | You have a flying speed of 150 feet but lose all other movement. | You are blinded.\n02 | You can cast the speak with animals spell at will, but can use it to speak with only one animal of your choice. | All animals despise you. You have disadvantage on Wisdom (Animal Handling) checks.\n03 | One weapon or item you carry of your choice gains a walking speed of 30 feet and goes where you tell it. | Your armor and clothing feels unnaturally tight. Unless you go naked, roll a d4 each time you are attacked and subtract the number rolled from your AC.\n04 | You can cast the legend lore spell three times. | Whenever you make an Intelligence check or use divination magic to learn something about a creature, that knowledge comes with added trivia of the DM's devising.\n05 | You emanate a weak magnetic aura. The first time during a combat that a creature attacks you with a metal weapon, that creature has disadvantage on the attack roll. | Metal rusts in response to your touch—including metal armor you wear and metal weapons you hold—reproducing the effect of the rust monster's Rust Metal trait.\n06 | Your fingers sprout tiny clockwork picks, granting you advantage on ability checks made using thieves' tools or tinker's tools. | Any metal object you wield or wear is covered in a thin layer of oil that drips occasionally and leaves your fingerprints everywhere.\n07 | You can cast the speak with animals spell at will, but can use it to communicate only with insects. | Disturbing whispers on the edge of hearing haunt all creatures within 30 feet of you, causing those creatures to recall their saddest memories.\n08 | You have a +1 bonus to Wisdom (Insight checks) involving creatures you can see. | Your body is ghostly and translucent except for your bones. You have vulnerability to radiant damage, and you have disadvantage on attack rolls while in direct sunlight.\n09 | You summon a unicorn that obeys your commands. If you give a command that violates the unicorn's alignment, the unicorn immediately vanishes. | You grow a unicorn horn.\n10 | A specialized clockwork compass floats in front of you. You can name one character, place, or object on the same plane as you and have the compass point constantly in the direction of the named target. You gain no knowledge of the distance to the target. | A specialized clockwork compass floats in front of you, and points toward you. The DM determines whether a creature currently looking for you is drawn to your location. Additionally, when a creature attacks you for the first time during an encounter, it has advantage on the attack roll.\n11 | Your clothes are wrapped in illusion that makes them appear to be the very latest style, drawing praise and attention. You have a +1 bonus to Charisma checks. | Any food and drink you eat spoils as you swallow it. Each time you eat or drink, you are poisoned for 1 hour.\n12 | You have a +1 bonus to attack rolls with weapons or spells (your choice). | The cure wounds spell restores no hit points for you.\n13 | You have an innate sense of direction. You automatically succeed on ability checks made to avoid becoming lost. | Whenever you move, a magical voice calls out your direction and how far you've gone. The voice cannot be silenced or stopped.\n14 | You constantly see afterimages of all events that occurred within 30 feet of you over the previous hour. | You are distracted by voices and visions, forcing you to succeed on a Wisdom saving throw every 4 hours or gain one level of exhaustion.\n15 | You understand all languages, as if under the effect of a comprehend languages spell. | Whenever you speak, you speak in a random language (possibly including languages you don't normally know).\n16 | You have +1 bonus to initiative rolls. | You are unable to hear any speech louder than a whisper.\n17 | An exact duplicate of you appears next to you, dressed as you but lacking any gear. The duplicate functions as a familiar and has the statistics of a cat. | An exact duplicate of you appears next to you, dressed as you but lacking any gear. It loudly tries to convince all other creatures that it is you, and you are its familiar. If destroyed, it reappears in 1d4 hours.\n18 | While you are afflicted by a disease or suffering the poisoned or frightened condition, whenever you hit a humanoid with a melee attack, the target must succeed on a DC 15 Constitution saving throw. On a failed save, you transfer the disease or the condition to the target, and the disease or condition ends for you. | Water becomes intensely acidic to you. If you are submerged in water, you take 1d6 acid damage at the start of each of your turns, and drinking pure water causes you to be poisoned for 1 hour.\n19 | A random Huge beast appears next to you (chosen by the DM) as if with the conjure animals spell. You have a telepathic link to this beast, such that you can give it commands even if it can't hear you. | A random Huge beast appears next to you (chosen by the DM) and attacks at once.\n20 | You have 1 luck point, which you can use as if you had taken the Lucky feat. If you have taken that feat, you have 1 extra luck point. | Those around you perceive you as dishonest, even when you are completely truthful. You automatically fail Charisma checks.\n21 | If you drop to 0 hit points, a phantom guardian appears next to you, functioning as if you had cast the Mordenkainen's faithful hound spell. The guardian disappears if you die, regain hit points, or regain consciousness. | No one takes you seriously, imposing disadvantage on Charisma (Deception and Persuasion) checks, and causing you to automatically fail Charisma (Intimidation) checks.\n22 | You can cast the gaseous form spell on yourself three times. When you do, instead of appearing as mist, you appear as a swirling puff of feathers. | Your body is covered in feathers.\n23 | You have advantage on death saving throws. | You have disadvantage on all saving throws except death saving throws.\n24 | You can cast speak with animals at will, but can use it to communicate only with dogs. | All cats are automatically hostile toward you.\n25 | You can cast the raise dead spell once, requiring no material components. | If you drop to 0 hit points, you automatically suffer 1 failed death saving throw.\n26 | Each time you finish a short rest, up to 100 silver pieces already in your possession become gold pieces, and up to 100 copper pieces become silver pieces. | All coins you touch become worthless tin.\n27 | Anything poisonous within 50 feet of you is automatically detected and marked by the image of a small frog that is visible only to you. | A dozen small frogs constantly follow you around, chirping loudly.\n28 | You gain the benefit of a nondetection spell. | Your appearance changes randomly as determined by the DM, as if you were under the effect of a disguise self spell.\n29 | You can cast the mage hand cantrip at will. | A disembodied spirit follows you around, stealing and scattering coins from you, crumbling your food, and playing with your weapons and gear.\n30 | You are able to decipher any text. | You lose the ability to speak any language. This has no effect on casting spells with verbal components.\n31 | You can cast the speak with plants spell three times. | Your skin turns green, and you must drink a half gallon of fresh water every 4 hours or take 1d4 necrotic damage.\n32 | You know whether creatures within 15 feet of you are lying, as if you were the center of a zone of truth spell. | Whenever you would speak falsely, you cannot speak at all.\n33 | You gain a sense of destiny that directs you toward an important goal, as determined by the DM. | Your head is filled with an unpleasant buzzing that imposes disadvantage on Intelligence checks and saving throws.\n34 | All creatures you speak with automatically believe your words, as if you have succeeded on a Charisma (Deception or Persuasion) check against them. Any sign of threatening or duplicitous action on your part negates this automatic success. | Your personal tastes reverse, such that your favorite foods, hobbies, music, and so forth become unbearable to you.\n35 | Your shadow becomes an undead shadow that shares your alignment and is under your control. | Your shadow behaves disapprovingly whenever you're not looking—stealing things, mocking you behind your back, taunting opponents or friends, and so on.\n36 | Your skin is covered by slime. You automatically succeed on ability checks and saving throws made to escape a grapple. | Your skin is covered by slime. You must succeed on a DC 10 Dexterity saving throw to sit down, open doors, and perform other mundane tasks of the DM's determination.\n37 | Flowers turn to face you as you pass them. | Mundane animals can't look at you.\n38 | Each time you finish a short rest, you suddenly sprout a covering of fragrant leaves. The leaves fall off after 1d10 minutes, revealing 1d6 magic fruits that can be plucked from your head. Each fruit functions as a berry created with the goodberry spell. | Whenever you stop moving for 10 minutes or more, you discover that your boots or shoes have set down roots that must be pulled free with a successful DC 20 Strength check.\n39 | Choose a creature you can see. That creature must succeed on a DC 15 Dexterity saving throw or drop one item they are holding (DM's choice). You can use this property three times. | Each time you roll a 1 on a Dexterity check, you drop one object you are holding (DM's choice).\n40 | A group of small forest animals appears and follows you everywhere, singing and dancing. These magical creatures can perform any task you desire that could be performed by a prestidigitation spell. | You break out into song whenever you roll a 1 on any die.\n41 | Your possessions change their state or appearance at the DM's determination, giving you hints of potential future events. For example, your sword might become suddenly bloodstained to warn of an upcoming combat encounter, your clothes might become damp to warn of a water-filled pit trap ahead, and so on. | You take a −5 penalty to initiative rolls.\n42 | Whenever you roll a 1 on a d20, you have advantage on your next d20 roll. | Whenever you roll a 1 on a d20, you have disadvantage on your next d20 roll.\n43 | Grass, moss, and flowers instantly grow in your footsteps. You are also unaffected by difficult terrain created by plants. | Any harm that befalls a plant you can see (a woodcutter sawing down a tree, a gardener pulling weeds, and so forth) fills you with a sadness that imposes disadvantage on ability checks for 1 minute.\n44 | You automatically know the direction to the greatest danger within 500 feet of you. | You leave a trail of black footprints that allow anyone to automatically follow you.\n45 | You can cast the detect thoughts spell three times. | All creatures within 30 feet of you automatically know your surface thoughts, as if having cast detect thoughts against you.\n46 | You can cast the misty step spell three times. When you do, you must begin and end your teleportation in an area of shadow. | While in direct sunlight, you have disadvantage on attack rolls as well as on Wisdom (Perception) checks that rely on sight.\n47 | Creatures cannot gain advantage on attacks made against you as a result of another creature using the Help action. | You have disadvantage on Dexterity (Acrobatics) checks.\n48 | You have increased lung capacity, increasing your walking speed by 10 feet and letting you hold your breath for twice as long as normal. | Whenever you exert yourself by fighting, running, and so forth, you breathe out intermittent gouts of flame that deal 1d4 fire damage to you.\n49 | You can cast the daylight spell three times. | An evil undead creature that comes within 30 feet of you for the first time is charmed by you until the end of your next turn.\n50 | When you touch a copper piece, it transmutes to become two copper pieces. You can duplicate a maximum of 1,000 coins this way. | Food doesn't satiate you, and you must eat double the amount of food you normally eat to avoid feeling hungry.\n51 | You shed light like a torch, as if you were the target of a light cantrip. | No one else can take a short rest within 40 feet of you, as everything you say or do seems distracting to them.\n52 | You can cast the divination spell once. | Whenever you make an Intelligence check or saving throw, you receive a grim vision of the DM's determination, imposing disadvantage on your next attack roll, ability check, or saving throw.\n53 | As an action, you can become incorporeal for 10 minutes, allowing you to move through other creatures and objects as if they were difficult terrain. You take 5 (1d10) force damage if you end your turn inside an object. You can use this property once. | Your senses diminish as if the world were faded around you, imposing disadvantage on Wisdom (Perception) checks.\n54 | While you take a short rest, the area within 50 feet of you takes on the illusory appearance of a beautiful forest glade. | The first time an ally you can see takes damage as a result of failing a saving throw, you take the damage instead of them.\n55 | As a bonus action, you can choose one creature within 10 feet of you and know one secret about it, as determined by the DM. | The remove curse, lesser restoration, and greater restoration spells have no effect on you.\n56 | You can predict the weather conditions for the next 24 hours with perfect accuracy. | A rain cloud follows you around, drizzling on you constantly even while indoors.\n57 | You have telepathy out to a range of 120 feet. | You hear the voices of creatures you can see in your head from time to time (as detailed by the DM), but you have no idea whether what you're hearing is the truth or not.\n58 | You can cast speak with animals at will, but you can use it to communicate only with goats. Any goat you speak with becomes charmed by you for 1 hour. | You become distraught unless your clothing is all the same color, imposing disadvantage on Intelligence, Wisdom, and Charisma checks and saving throws.\n59 | You have resistance to fire damage. | You gain no benefit from any potion.\n60 | You have immunity to the charmed and frightened conditions. | You can speak only in a monotone voice, imposing disadvantage on Charisma checks.\n61 | You and each creature within 10 feet of you have resistance to necrotic damage. | Any Wisdom (Medicine) check you make or that is made to help you is made with disadvantage.\n62 | The first creature you hit with a weapon attack on each of your turns takes 1d4 fire damage at the start of its next turn. | You are blinded while in bright light, and your shadow takes on a monstrous appearance.\n63 | No creature can learn your alignment by magical means, and you have advantage on Charisma checks involving creatures that also share your alignment. | You have disadvantage on Charisma checks involving creatures that do not share your alignment.\n64 | As a bonus action, you cause yourself and a willing ally you can see to swap positions by teleportation. | Whenever you roll a 1 on a d20 roll, you and an ally you can see swap positions by teleportation.\n65 | As an action, you cause difficult terrain within 50 feet of you to become normal terrain. You can use this property three times. | Each time you move through difficult terrain, your speed is reduced by 10 feet until the end of your next turn.\n66 | You increase one ability score of your choice by 2. You can increase an ability score above 20 using this property, but the increase is lost when this property ends. | Whenever you roll a 1 on an attack roll, ability check, or saving throw using your highest ability score, you take 1d4 psychic damage.\n67 | As an action, you learn the direction and distance to the nearest magic item not in the possession of you or any of your allies. | Each creature within 30 feet of you automatically knows which magic items you carry.\n68 | As an action while you are in dim light or darkness, you can become invisible, as if targeted by the invisibility spell. In addition to becoming visible if you attack or cast a spell, you become visible if you move into bright light. You can use this property three times. | While in bright light, you have disadvantage on initiative rolls.\n69 | You can read and understand all the languages commonly spoken within 1 mile of you, as determined by the DM. | While speaking, you occasionally use nonsense words, imposing disadvantage on Charisma checks.\n70 | You know one cantrip of the DM's choice, and can cast one 1st-level spell of the DM's choice at will. | Whenever you cast a spell or use a magic item property that requires an action or a bonus action to activate, roll on the Wild Magic Surge table (see the sorcerer section in chapter 3 of the Player's Handbook) to see what happens.\n71 | Whenever you roll a 20 on a d20, you can immediately end one effect on you. | Whenever you roll a 1 on a d20, you are blinded until the end of your next turn.\n72 | Any clothing you wear is covered with a magical map image that shows all the local area you are aware of. This map doesn't reveal anything you don't know, but grants advantage on ability checks to find secret doors and to navigate back to where you've been. | Any rope you touch transforms into a poisonous snake that attacks you.\n73 | You summon a slithering tracker that obeys your commands. | You take on the appearance of having translucent skin, with your bones and organs slightly visible within.\n74 | You have a fresh-scrubbed appearance, and a sweet perfume surrounds you. You have advantage on Charisma (Persuasion) checks. | Whenever you fail a Charisma (Persuasion) check, the subject of the check becomes irrationally resentful of you, seeking to undermine you in ways determined by the DM.\n75 | You can cast the control weather spell. | Each time you deal or take cold damage or fire damage, you must succeed on a DC 10 Charisma saving throw or accidentally summon a hostile air elemental or fire elemental (depending on the damage dealt).\n76 | A tiny construct resembling a gynosphinx follows you around. It can truthfully answer up to ten yes-or-no questions regarding the campaign, at the DM's discretion. | A tiny construct resembling a gynosphinx follows you around. It constantly asks unsolvable riddles of other creatures, and insults those creatures when they fail to answer correctly.\n77 | A creature appears next to you that is a hybrid of any two nonmagical beasts (akin to the owlbear). The creature serves you as if created by a conjure animals spell. The DM determines the creature's statistics. | A creature appears next to you that is a hybrid of any two nonmagical beasts (akin to the owlbear). Unless you succeed on a DC 12 Wisdom (Animal Handling) check, the creature attacks you before wandering off. The DM determines the creature's statistics.\n78 | You can cast the teleport spell, always arriving on target when you do. You can use this property once. | Each time you walk through a doorway or similar portal, you must succeed on a DC 10 Intelligence check or step into a skewed timeline. On a failure, you and all allies within 10 feet of you skip ahead 1d4 minutes. To other creatures, it appears that you and other affected creatures disappear for that length of time, then appear again in the doorway.\n79 | You can cast the haste spell on yourself. You can use this property three times. | Each time you are reduced to 0 hit points then stabilized, you suffer the effect of a slow spell.\n80 | You do not need to breathe and cease to do so, making you immune to inhaled poisons and suffocation. | Whenever you speak (including casting a spell with a verbal component), you must first use a bonus action to breathe.\n81 | Your blood is venomous, granting you immunity to poison and to the poisoned condition. You can cast the speak with animals spell at will, but you can use it to communicate only with snakes. | Your tongue is long and forked, causing you to speak in a hiss. You have disadvantage on Charisma checks involving speech, and you must succeed on a DC 15 Constitution check to cast a spell with a verbal component.\n82 | You grow gills and have the ability to breathe air and water. You also sprout a pair of tentacles from your shoulders that have a reach of 10 feet and can be used to perform any action you could perform with your hands. The tentacles cannot attack or grapple. | You are constantly followed by 1d4 octopuses that can breathe air and water, and which have a walking speed of 30 feet. Each time combat breaks out, you must succeed on a DC 13 Wisdom (Animal Handling) check or have the octopuses panic and attack you.\n83 | You can cast the misty step spell three times. When you do, you must begin and end your teleportation in an area of fire. Any fire damage you take during the same turn in which you use misty step is restored automatically at the end of your turn. | Whenever you start your turn within 30 feet of an ongoing fire effect, you must succeed on a DC 13 Wisdom saving throw or move toward the fire and into it if possible.\n84 | When you look at the sky, you see it overlaid with navigational symbols. You have advantage on ability checks made to avoid becoming lost while outdoors. | You have disadvantage on Wisdom (Perception) checks while indoors.\n85 | You can cast the healing word spell three times. | Undead are drawn to you, making it impossible for you to hide from them. Each undead creature you face in combat has advantage on its first attack roll against you.\n86 | Any food you touch is transformed into a culinary delight. You have advantage on Charisma checks while interacting with any creatures that have eaten of this food. | You constantly hear distracting music that throws off your timing, imposing disadvantage on initiative rolls and Dexterity checks.\n87 | Your mind is filled with lost facts and lore, granting advantage on Intelligence checks. | You forget your name, and must be constantly reminded of it by your allies.\n88 | Your touch can change small nonmagical objects into chocolate. | Anything you eat or drink makes you feel overly sated and full, imposing disadvantage on Strength checks for 1 hour.\n89 | Each time you finish a short rest, you regain 1d8 hit points. Each creature that took a short rest with you and remained within 30 feet of you for the duration also gains this benefit. | Each time you finish a short rest, you take 3d8 psychic damage. At your determination, you can transfer some or all of this damage to any creatures that took a short rest with you and remained within 30 feet of you for the duration.\n90 | Each time you finish a short rest, you find 1d10 small gems worth 10 gp each in your possession. | Whenever you spend coins or gems, any character you give them to becomes convinced that the wealth was stolen from them.\n91 | When you hit a creature for the first time during an encounter, its Armor Class is reduced by 1. | Whenever you roll a 1 on a weapon attack roll, the weapon shatters like glass. The weapon magically reforms in 1d4 rounds.\n92 | Each time you enter a settlement, you are treated as though you are known there and a friend, even if you are neither. | Each time you roll a 1 on an attack roll, ability check, or saving throw, you grow one inch taller. Your clothing and armor does not grow with you.\n93 | While standing in a doorway, you can cast the teleport spell. Your destination must be another doorway you know. You can use this property once. | Each time you finish a short rest, you forget one of your allies (of the DM's choice) and no longer trust that character. You lose this distrust at the end of your next short rest.\n94 | As an action, you cause a swirling storm of rocks and dust to surround you in a 10-foot radius for 1 minute. Each creature hostile to you that enters the area must succeed on a DC 12 Constitution saving throw or take 1d6 bludgeoning damage and be blinded for 1 round. You can use this property three times. | Fire elementals, water elementals, and other creatures of fire and water (as determined by the DM) regard you as their enemy, and focus their attacks against you to the exclusion of all else.\n95 | As an action, you learn the names of every humanoid creature within 30 feet of you. | Whenever you roll a 1 on a Strength or Dexterity check that incorporates touching an object, you stick to that object for 1 minute. It takes a successful DC 20 Strength check to free yourself.\n96 | You can cast the modify memory spell once. | Whenever you make an Intelligence check or saving throw, you must succeed on a DC 13 Charisma saving throw or lose all your memories of the past hour.\n97 | You can ignore the verbal component of any spell you cast. | You must shout the verbal component of any spell you cast.\n98 | As an action, you conjure a mindless, shapeless force that is your exact duplicate. You control this force as if it were the product of an unseen servant spell, except that it is visible. | Each time you see your own reflection, you must succeed on a DC 12 Charisma saving throw. On a failure, you treat your allies as enemies and vice versa for 1 minute, attacking the wrong targets, betraying your companions in social situations, and so forth. You can repeat the saving throw at the end of each of your turns, ending the effect on a success.\n99 | As an action, you can replace one of your hands with any nonmagical weapon, tool, or piece of adventuring equipment of reasonable size (as determined by the DM). | Your hands feel unnaturally large, imposing disadvantage on Dexterity (Sleight of Hand) checks and Dexterity checks using thieves' tools or artisan's tools. The first weapon attack roll you make in any encounter is made with disadvantage.\n00 | All creatures of a particular type other than humanoid (as chosen by the DM) are incapable of acting hostile toward you as long as you do not attack, threaten, or provoke them. | Whenever you meet a creature of a particular type other than humanoid (as chosen by the DM), there is a 1 percent cumulative chance that the tarrasque is magically summoned within 1 mile of you. The tarrasque has no knowledge of your existence. It runs amok for 1d6 × 10 minutes, then magically returns to its previous location.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [
+        {
+          "id": "item_PHB_bf64f88522fa63ca8e3b",
+          "name": "Acid (vial)",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Acid (vial)\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 2500 cp\n\nAs an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon. On a hit, the target takes 2d6 acid damage."
+        },
+        {
+          "id": "item_PHB_f2de77a20bc4a762dca9",
+          "name": "Alchemist's Fire (flask)",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Alchemist's Fire (flask)\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 5000 cp\n\nThis sticky, adhesive fluid ignites when exposed to air. As an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's fire as an improvised weapon. On a hit, the target takes 1d4 fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames."
+        },
+        {
+          "id": "item_PHB_1e46db2a5d98859cbe1e",
+          "name": "Alchemist's Supplies",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Alchemist's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 5000 cp\n\nAdditional rules\nAlchemist's supplies enable a character to produce useful concoctions, such as acid or alchemist's fire.\n\nComponents\nAlchemist's supplies include two glass beakers, a metal frame to hold a beaker in place over an open flame, a glass stirring rod, a small mortar and pestle, and a pouch of common alchemical ingredients, including salt, powdered iron, and purified water.\n\nArcana\nProficiency with alchemist's supplies allows you to unlock more information on Arcana checks involving potions and similar materials.\n\nInvestigation\nWhen you inspect an area for clues, proficiency with alchemist's supplies grants additional insight into any chemicals or other substances that might have been used in the area.\n\nAlchemical Crafting\nYou can use this tool proficiency to create alchemical items. A character can spend money to collect raw materials, which weigh 1 pound for every 50 gp spent. The DM can allow a character to make a check using the indicated skill with advantage. As part of a long rest, you can use alchemist's supplies to make one dose of acid, alchemist's fire, antitoxin, oil, perfume, or soap. Subtract half the value of the created item from the total gp worth of raw materials you are carrying.\n\nAlchemist's Supplies\nActivity | DC\nCreate a puff of thick smoke | 10\nIdentify a poison | 10\nIdentify a substance | 15\nStart a fire | 15\nNeutralize acid | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_db88469ef986259dad4a",
+          "name": "Antitoxin (vial)",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Antitoxin (vial)\nType: Adventuring Gear\nRarity: none\nValue: 5000 cp\n\nA creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour. It confers no benefit to undead or constructs."
+        },
+        {
+          "id": "group_PHB_9d9ec5f3816426d642a1",
+          "name": "Artisan's Tools",
+          "source": "PHB",
+          "recordKind": "group",
+          "description": "Artisan's Tools\nType: Artisan's Tools\nRarity: none\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_08dcd41bff133a449c48",
+          "name": "Brewer's Supplies",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Brewer's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 9 lb.\nValue: 2000 cp\n\nAdditional rules\nBrewing is the art of producing beer. Not only does beer serve as an alcoholic beverage, but the process of brewing purifies water. Crafting beer takes weeks of fermentation, but only a few hours of work.\n\nComponents\nBrewer's supplies include a large glass jug, a quantity of hops, a siphon, and several feet of tubing.\n\nHistory\nProficiency with brewer's supplies gives you additional insight on Intelligence (History) checks concerning events that involve alcohol as a significant element.\n\nMedicine\nThis tool proficiency grants additional insight when you treat anyone suffering from alcohol poisoning or when you can use alcohol to dull pain.\n\nPersuasion\nA stiff drink can help soften the hardest heart. Your proficiency with brewer's supplies can help you ply someone with drink, giving them just enough alcohol to mellow their mood.\n\nPotable Water\nYour knowledge of brewing enables you to purify water that would otherwise be undrinkable. As part of a long rest, you can purify up to 6 gallons of water, or 1 gallon as part of a short rest.\n\nBrewer's Supplies\nActivity | DC\nDetect poison or impurities in a drink | 10\nIdentify alcohol | 15\nIgnore effects of alcohol | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_21bbc16957f0287f26de",
+          "name": "Calligrapher's Supplies",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Calligrapher's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 1000 cp\n\nAdditional rules\nCalligraphy treats writing as a delicate, beautiful art. Calligraphers produce text that is pleasing to the eye, using a style that is difficult to forge. Their supplies also give them some ability to examine scripts and determine if they are legitimate, since a calligrapher's training involves long hours of studying writing and attempting to replicate its style and design.\n\nComponents\nCalligrapher's supplies include ink, a dozen sheets of parchment, and three quills.\n\nArcana\nAlthough calligraphy is of little help in deciphering the content of magical writings, proficiency with these supplies can aid in identifying who wrote a script of a magical nature.\n\nHistory\nThis tool proficiency can augment the benefit of successful checks made to analyze or investigate ancient writings, scrolls, or other texts, including runes etched in stone or messages in frescoes or other displays.\n\nDecipher Treasure Map\nThis tool proficiency grants you expertise in examining maps. You can make an Intelligence check to determine a map's age, whether a map includes any hidden messages, or similar facts.\n\nCalligrapher's Supplies\nActivity | DC\nIdentify writer of nonmagical script | 10\nDetermine writer's state of mind | 15\nSpot forged text | 15\nForge a signature | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_59c5c7fa85891f9ea2d8",
+          "name": "Carpenter's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Carpenter's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 6 lb.\nValue: 800 cp\n\nAdditional rules\nSkill at carpentry enables a character to construct wooden structures. A carpenter can build a house, a shack, a wooden cabinet, or similar items.\n\nComponents\nCarpenter's tools include a saw, a hammer, nails, a hatchet, a square, a ruler, an adze, a plane, and a chisel.\n\nHistory\nThis tool proficiency aids you in identifying the use and the origin of wooden buildings and other large wooden objects.\n\nInvestigation\nYou gain additional insight when inspecting areas within wooden structures, because you know tricks of construction that can conceal areas from discovery.\n\nPerception\nYou can spot irregularities in wooden walls or floors, making it easier to find trap doors and secret passages.\n\nStealth\nYou can quickly assess the weak spots in a wooden floor, making it easier to avoid the places that creak and groan when they're stepped on.\n\nFortify\nWith 1 minute of work and raw materials, you can make a door or window harder to force open. Increase the DC needed to open it by 5.\n\nTemporary Shelter\nAs part of a long rest, you can construct a lean-to or a similar shelter to keep your group dry and in the shade for the duration of the rest. Because it was fashioned quickly from whatever wood was available, the shelter collapses 1d3 days after being assembled.\n\nCarpenter's Tools\nActivity | DC\nBuild a simple wooden structure | 10\nDesign a complex wooden structure | 15\nFind a weak point in a wooden wall | 15\nPry apart a door | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_153eed6164b65f2eba90",
+          "name": "Cartographer's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Cartographer's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 6 lb.\nValue: 1500 cp\n\nAdditional rules\nUsing cartographer's tools, you can create accurate maps to make travel easier for yourself and those who come after you. These maps can range from large-scale depictions of mountain ranges to diagrams that show the layout of a dungeon level.\n\nComponents\nCartographer's tools consist of a quill, ink, parchment, a pair of compasses, calipers, and a ruler.\n\nArcana, History, Religion\nYou can use your knowledge of maps and locations to unearth more detailed information when you use these skills. For instance, you might spot hidden messages in a map, identify when the map was made to determine if geographical features have changed since then, and so forth.\n\nNature\nYour familiarity with physical geography makes it easier for you to answer questions or solve issues relating to the terrain around you.\n\nSurvival\nYour understanding of geography makes it easier to find paths to civilization, to predict areas where villages or towns might be found, and to avoid becoming lost. You have studied so many maps that common patterns, such as how trade routes evolve and where settlements arise in relation to geographic locations, are familiar to you.\n\nCraft a Map\nWhile traveling, you can draw a map as you go in addition to engaging in other activity.\n\nCartographer's Tools\nActivity | DC\nDetermine a map's age and origin | 10\nEstimate direction and distance to a landmark | 15\nDiscern that a map is fake | 15\nFill in a missing part of a map | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_8d073c8aa0db0b2d5351",
+          "name": "Cobbler's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Cobbler's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 500 cp\n\nAdditional rules\nAlthough the cobbler's trade might seem too humble for an adventurer, a good pair of boots will see a character across rugged wilderness and through deadly dungeons.\n\nComponents\nCobbler's tools consist of a hammer, an awl, a knife, a shoe stand, a cutter, spare leather, and thread.\n\nArcana, History\nYour knowledge of shoes aids you in identifying the magical properties of enchanted boots or the history of such items.\n\nInvestigation\nFootwear holds a surprising number of secrets. You can learn where someone has recently visited by examining the wear and the dirt that has accumulated on their shoes. Your experience in repairing shoes makes it easier for you to identify where damage might come from.\n\nMaintain Shoes\nAs part of a long rest, you can repair your companions' shoes. For the next 24 hours, up to six creatures of your choice who wear shoes you worked on can travel up to 10 hours a day without making saving throws to avoid exhaustion.\n\nCraft Hidden Compartment\nWith 8 hours of work, you can add a hidden compartment to a pair of shoes. The compartment can hold an object up to 3 inches long and 1 inch wide and deep. You make an Intelligence check using your tool proficiency to determine the Intelligence (Investigation) check DC needed to find the compartment.\n\nCobbler's Tools\nActivity | DC\nDetermine a shoe's age and origin | 10\nFind a hidden compartment in a boot heel | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_ee0a889209639babcc24",
+          "name": "Cook's Utensils",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Cook's Utensils\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 100 cp\n\nAdditional rules\nAdventuring is a hard life. With a cook along on the journey, your meals will be much better than the typical mix of hardtack and dried fruit.\n\nComponents\nCook's utensils include a metal pot, knives, forks, a stirring spoon, and a ladle.\n\nHistory\nYour knowledge of cooking techniques allows you to assess the social patterns involved in a culture's eating habits.\n\nMedicine\nWhen administering treatment, you can transform medicine that is bitter or sour into a pleasing concoction.\n\nSurvival\nWhen foraging for food, you can make do with ingredients you scavenge that others would be unable to transform into nourishing meals.\n\nPrepare Meals\nAs part of a short rest, you can prepare a tasty meal that helps your companions regain their strength. You and up to five creatures of your choice regain 1 extra hit point per Hit Die spent during a short rest, provided you have access to your cook's utensils and sufficient food.\n\nCook's Utensils\nActivity | DC\nCreate a typical meal | 10\nDuplicate a meal | 10\nSpot poison or impurities in food | 15\nCreate a gourmet meal | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_8a7c6c8e08a125e46ec0",
+          "name": "Glassblower's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Glassblower's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 3000 cp\n\nAdditional rules\nSomeone who is proficient with glassblower's tools has not only the ability to shape glass, but also specialized knowledge of the methods used to produce glass objects.\n\nComponents\nThe tools include a blowpipe, a small marver, blocks, and tweezers. You need a source of heat to work glass.\n\nArcana, History\nYour knowledge of glassmaking techniques aids you when you examine glass objects, such as potion bottles or glass items found in a treasure hoard. For instance, you can study how a glass potion bottle has been changed by its contents to help determine a potion's effects. (A potion might leave behind a residue, deform the glass, or stain it.)\n\nInvestigation\nWhen you study an area, your knowledge can aid you if the clues include broken glass or glass objects.\n\nIdentify Weakness\nWith 1 minute of study, you can identify the weak points in a glass object. Any damage dealt to the object by striking a weak spot is doubled.\n\nGlassblower's Tools\nActivity | DC\nIdentify source of glass | 10\nDetermine what a glass object once held | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_9eeb1f62d066b5def074",
+          "name": "Jeweler's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Jeweler's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 2 lb.\nValue: 2500 cp\n\nAdditional rules\nTraining with jeweler's tools includes the basic techniques needed to beautify gems. It also gives you expertise in identifying precious stones.\n\nComponents\nJeweler's tools consist of a small saw and hammer, files, pliers, and tweezers.\n\nArcana\nProficiency with jeweler's tools grants you knowledge about the reputed mystical uses of gems. This insight proves handy when you make Arcana checks related to gems or gem-encrusted items.\n\nInvestigation\nWhen you inspect jeweled objects, your proficiency with jeweler's tools aids you in picking out clues they might hold.\n\nIdentify Gems\nYou can identify gems and determine their value at a glance.\n\nJeweler's Tools\nActivity | DC\nModify a gem's appearance | 15\nDetermine a gem's history | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_8ed8ef23ee6d26c3bb79",
+          "name": "Leatherworker's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Leatherworker's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 500 cp\n\nAdditional rules\nKnowledge of leatherworking extends to lore concerning animal hides and their properties. It also confers knowledge of leather armor and similar goods.\n\nComponents\nLeatherworker's tools include a knife, a small mallet, an edger, a hole punch, thread, and leather scraps.\n\nArcana\nYour expertise in working with leather grants you added insight when you inspect magic items crafted from leather, such as boots and some cloaks.\n\nInvestigation\nYou gain added insight when studying leather items or clues related to them, as you draw on your knowledge of leather to pick out details that others would overlook.\n\nIdentify Hides\nWhen looking at a hide or a leather item, you can determine the source of the leather and any special techniques used to treat it. For example, you can spot the difference between leather crafted using dwarven methods and leather crafted using halfling methods.\n\nLeatherworker's Tools\nActivity | DC\nModify a leather item's appearance | 10\nDetermine a leather item's history | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_a42d8324146868d36851",
+          "name": "Mason's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Mason's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 1000 cp\n\nAdditional rules\nMason's tools allow you to craft stone structures, including walls and buildings crafted from brick.\n\nComponents\nMason's tools consist of a trowel, a hammer, a chisel, brushes, and a square.\n\nHistory\nYour expertise aids you in identifying a stone building's date of construction and purpose, along with insight into who might have built it.\n\nInvestigation\nYou gain additional insight when inspecting areas within stone structures.\n\nPerception\nYou can spot irregularities in stone walls or floors, making it easier to find trap doors and secret passages.\n\nDemolition\nYour knowledge of masonry allows you to spot weak points in brick walls. You deal double damage to such structures with your weapon attacks.\n\nMason's Tools\nActivity | DC\nChisel a small hole in a stone wall | 10\nFind a weak point in a stone wall | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_d92ca69575c11eab927a",
+          "name": "Oil (flask)",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Oil (flask)\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 10 cp\n\nOil usually comes in a clay flask that holds 1 pint. As an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon. On a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil. You can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level. If lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn."
+        },
+        {
+          "id": "item_PHB_d618b0db61523cdb657d",
+          "name": "Painter's Supplies",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Painter's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 1000 cp\n\nAdditional rules\nProficiency with painter's supplies represents your ability to paint and draw. You also acquire an understanding of art history, which can aid you in examining works of art.\n\nComponents\nPainter's supplies include an easel, canvas, paints, brushes, charcoal sticks, and a palette.\n\nArcana, History, Religion\nYour expertise aids you in uncovering lore of any sort that is attached to a work of art, such as the magical properties of a painting or the origins of a strange mural found in a dungeon.\n\nInvestigation, Perception\nWhen you inspect a painting or a similar work of visual art, your knowledge of the practices behind creating it can grant you additional insight.\n\nPainting and Drawing\nAs part of a short or long rest, you can produce a simple work of art. Although your work might lack precision, you can capture an image or a scene, or make a quick copy of a piece of art you saw.\n\nPainter's Supplies\nActivity | DC\nPaint an accurate portrait | 10\nCreate a painting with a hidden message | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_3ea6721eb5664315f903",
+          "name": "Perfume (vial)",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Perfume (vial)\nType: Adventuring Gear\nRarity: none\nValue: 500 cp"
+        },
+        {
+          "id": "item_PHB_27ee6a50bd2d9d80c207",
+          "name": "Potter's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Potter's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 3 lb.\nValue: 1000 cp\n\nAdditional rules\nPotter's tools are used to create a variety of ceramic objects, most typically pots and similar vessels.\n\nComponents\nPotter's tools include potter's needles, ribs, scrapers, a knife, and calipers.\n\nHistory\nYour expertise aids you in identifying ceramic objects, including when they were created and their likely place or culture of origin.\n\nInvestigation, Perception\nYou gain additional insight when inspecting ceramics, uncovering clues others would overlook by spotting minor irregularities.\n\nReconstruction\nBy examining pottery shards, you can determine an object's original, intact form and its likely purpose.\n\nPotter's Tools\nActivity | DC\nDetermine what a vessel once held | 10\nCreate a serviceable pot | 15\nFind a weak point in a ceramic object | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_bca347fb9aa43eef613d",
+          "name": "Smith's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Smith's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 2000 cp\n\nAdditional rules\nSmith's tools allow you to work metal, heating it to alter its shape, repair damage, or work raw ingots into useful items.\n\nComponents\nSmith's tools include hammers, tongs, charcoal, rags, and a whetstone.\n\nArcana and History\nYour expertise lends you additional insight when examining metal objects, such as weapons.\n\nInvestigation\nYou can spot clues and make deductions that others might overlook when an investigation involves armor, weapons, or other metalwork.\n\nRepair\nWith access to your tools and an open flame hot enough to make metal pliable, you can restore 10 hit points to a damaged metal object for each hour of work.\n\nSmith's Tools\nActivity | DC\nSharpen a dull blade | 10\nRepair a suit of armor | 15\nSunder a nonmagical metal object | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_cc45e78d9d7a0372f473",
+          "name": "Soap",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Soap\nType: Adventuring Gear\nRarity: none\nValue: 2 cp"
+        },
+        {
+          "id": "item_PHB_fdefc6f61c793a067536",
+          "name": "Thieves' Tools",
+          "source": "PHB",
+          "recordKind": "item",
+          "description": "Thieves' Tools\nType: Tool\nRarity: none\nWeight: 1 lb.\nValue: 2500 cp\n\nThis set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.\n\nAdditional rules\nPerhaps the most common tools used by adventurers, thieves' tools are designed for picking locks and foiling traps. Proficiency with the tools also grants you a general knowledge of traps and locks.\n\nComponents\nThieves' tools include a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers.\n\nHistory\nYour knowledge of traps grants you insight when answering questions about locations that are renowned for their traps.\n\nInvestigation and Perception\nYou gain additional insight when looking for traps, because you have learned a variety of common signs that betray their presence.\n\nSet a Trap\nJust as you can disable traps, you can also set them. As part of a short rest, you can create a trap using items you have on hand. The total of your check becomes the DC for someone else's attempt to discover or disable the trap. The trap deals damage appropriate to the materials used in crafting it (such as poison or a weapon) or damage equal to half the total of your check, whichever the DM deems appropriate.\n\nThieves' Tools\nActivity | DC\nPick a lock | Varies\nDisable a trap | Varies"
+        },
+        {
+          "id": "item_PHB_4742a925727dd9c55c81",
+          "name": "Tinker's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Tinker's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 10 lb.\nValue: 5000 cp\n\nAdditional rules\nA set of tinker's tools is designed to enable you to repair many mundane objects. Though you can't manufacture much with tinker's tools, you can mend torn clothes, sharpen a worn sword, and patch a tattered suit of chain mail.\n\nComponents\nTinker's tools include a variety of hand tools, thread, needles, a whetstone, scraps of cloth and leather, and a small pot of glue.\n\nHistory\nYou can determine the age and origin of objects, even if you have only a few pieces remaining from the original.\n\nInvestigation\nWhen you inspect a damaged object, you gain knowledge of how it was damaged and how long ago.\n\nRepair\nYou can restore 10 hit points to a damaged object for each hour of work. For any object, you need access to the raw materials required to repair it. For metal objects, you need access to an open flame hot enough to make the metal pliable.\n\nTinker's Tools\nActivity | DC\nTemporarily repair a disabled device | 10\nRepair an item in half the time | 15\nImprovise a temporary item using scraps | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_bc41de86afd277930fdb",
+          "name": "Weaver's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Weaver's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 100 cp\n\nAdditional rules\nWeaver's tools allow you to create cloth and tailor it into articles of clothing.\n\nComponents\nWeaver's tools include thread, needles, and scraps of cloth. You know how to work a loom, but such equipment is too large to transport.\n\nArcana, History\nYour expertise lends you additional insight when examining cloth objects, including cloaks and robes.\n\nInvestigation\nUsing your knowledge of the process of creating cloth objects, you can spot clues and make deductions that others would overlook when you examine tapestries, upholstery, clothing, and other woven items.\n\nRepair\nAs part of a short rest, you can repair a single damaged cloth object.\n\nCraft Clothing\nAssuming you have access to sufficient cloth and thread, you can create an outfit for a creature as part of a long rest.\n\nWeaver's Tools\nActivity | DC\nRepurpose cloth | 10\nMend a hole in a piece of cloth | 10\nTailor an outfit | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        },
+        {
+          "id": "item_PHB_c27c2714526d9998cc0a",
+          "name": "Woodcarver's Tools",
+          "source": "PHB",
+          "recordKind": "baseItem",
+          "description": "Woodcarver's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 100 cp\n\nAdditional rules\nWoodcarver's tools allow you to craft intricate objects from wood, such as wooden tokens or arrows.\n\nComponents\nWoodcarver's tools consist of a knife, a gouge, and a small saw.\n\nArcana, History\nYour expertise lends you additional insight when you examine wooden objects, such as figurines or arrows.\n\nNature\nYour knowledge of wooden objects gives you some added insight when you examine trees.\n\nRepair\nAs part of a short rest, you can repair a single damaged wooden object.\n\nCraft Arrows\nAs part of a short rest, you can craft up to five arrows. As part of a long rest, you can craft up to twenty. You must have enough wood on hand to produce them.\n\nWoodcarver's Tools\nActivity | DC\nCraft a small wooden figurine | 10\nCarve an intricate pattern in wood | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency."
+        }
+      ],
+      "externalReferences": [
+        {
+          "kind": "action",
+          "name": "Help",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "blinded",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "charmed",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "exhaustion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "frightened",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "invisible",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "condition",
+          "name": "poisoned",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "air elemental",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "cat",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "fire elemental",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "gynosphinx",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "octopus",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "owlbear",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "poisonous snake",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "shadow",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "tarrasque",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "unicorn",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "water elemental",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "slithering tracker",
+          "source": "VGM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Acrobatics",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Animal Handling",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Arcana",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Deception",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "History",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Insight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Intimidation",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Investigation",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Medicine",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Perception",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Persuasion",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Sleight of Hand",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "astral projection",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "comprehend languages",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "conjure animals",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "conjure elemental",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "conjure fey",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "conjure minor elementals",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "conjure woodland beings",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "control weather",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "cure wounds",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "daylight",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "detect thoughts",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "disguise self",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "divination",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "gaseous form",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "goodberry",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "greater restoration",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "haste",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "healing word",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "invisibility",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "legend lore",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "lesser restoration",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "light",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "mage hand",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "misty step",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "modify memory",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Mordenkainen's faithful hound",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "nondetection",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "prestidigitation",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "raise dead",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "slow",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "speak with animals",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "speak with plants",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "teleport",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "unseen servant",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "wish",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "zone of truth",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "summon greater demon",
+          "source": "XGE",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "summon lesser demons",
+          "source": "XGE",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "table",
+          "name": "Wild Magic Surge",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "The Infernal Machine of Lum the Mad\nType: Wondrous Item\nRarity: artifact\nRequires attunement\nWeapon attack bonus: +1\nSpeed modification: static: {'fly': 150}\n\nThis strange device was once thought to have been built by gods long forgotten and to have survived the eons since their passing, for it is incredibly ancient and crafted by means unlike anything known today. However, its true origins derive from a planar craft that crashed in the Barrier Peaks, for the Infernal Machine once functioned as this craft's central command console.\n\nExplorers who discovered the crash site removed the command console and brought it back to civilization, not understanding its true purpose or powers. In later years, the console came into the possession of Baron Lum. By experimenting with its many controls, he was able to achieve astounding and destructive magical effects in the building of his empire, and so the artifact came to be known as the Infernal Machine of Lum the Mad. Yet with Lum's eventual defeat, his great machine was destroyed.\n\nThe Infernal Machine is a delicate, intricate, bulky, and heavy device, weighing some 5,500 pounds. It can be operated using a control panel containing sixty levers, forty dials, twenty switches, and a number of jeweled components. These controls generate all kinds of powers and effects, as noted below.\n\nSilver Wire\nThe Infernal Machine's great size makes it largely immobile. To make ongoing use of the machine (such as while adventuring), it can be connected to its attuned user by a silver wire, a supply of which can always be produced from the machine's inner workings. This silver wire shares the same general nature as the silvery cord of an astral projection spell, connecting to the body of the user and trailing behind them. When so attached, the wire becomes invisible, astral, and extends to virtually infinite length.\n\nAs long as the wire remains intact, the attuned user can make full use of the Infernal Machine's powers, with their effects centered around the user. If the wire is cut—something that can happen only when an effect specifically states that it can cut an astral projection's silvery cord—the user suffers a sudden burst of feedback from the machine that kills them instantly.\n\nAny effect of the Infernal Machine that requires concentration can be concentrated on by a remote user. The Infernal Machine's effects have a spell save DC of 14 or the attuned user's spell save DC, whichever is higher.\n\nSummon Monster\nWhen first used by Baron Lum, the Infernal Machine was known for its ability to unleash terrible monsters within the world. Specific combinations of its controls can still recreate the effects of various spells of the conjuration school, as follows:\n\n- 1/day: conjure animals, summon lesser demons\n- 1/7 days: conjure minor elementals, conjure woodland beings, summon greater demon\n- 1/month: conjure elemental, conjure fey\n\nWish\nThe Infernal Machine has the ability to bend the nature of reality, with the proper combination of controls recreating the effect of a wish spell (including all side effects). Due to the complex nature of its programming, this feature can be used only once per month. Each time this effect is used, there is a cumulative 10% chance of the Infernal Machine malfunctioning, necessitating seven days' worth of repairs and reprogramming, as well as the expenditure of 500 gp in parts, before it can be used again. When these repairs are done, the cumulative chance of malfunction returns to 10 percent.\n\nRandom Properties\nThere are far more possible combinations for the Infernal Machine's controls than can ever be known or matrixed—especially as the controls shift position and reset themselves over time. At the end of each long rest of the user attuned to it, the Infernal Machine generates 1d4 + 1 random beneficial properties and 1d4 + 1 detrimental properties. Roll for each of these properties on the Infernal Machine Properties table. To keep things interesting, the DM might roll secretly for detrimental properties, revealing those properties only during the course of play.\n\nOnce set, these properties last until the end of the attuned user's next long rest.\n\n(Our thanks to the D&D community for their suggestions for the properties of the Infernal Machine of Lum the Mad!)\n\nDestroying the Machine\nThe Infernal Machine of Lum the Mad is self-repairing of anything short of catastrophic damage, and how it was disabled in Lum's time remains a mystery. It is rumored that if one specific combination of controls is set, the Infernal Machine will enter a repair mode, allowing unfettered access to its inner workings—and preventing it from restoring itself if it is attacked. Alternatively, other combinations of controls might cause the Infernal Machine to teleport its most critical components to some hiding place deep in space and time, rendering it inoperable until those components are found again.\n\nInfernal Machine Properties\nd100 | Beneficial Property | Detrimental Property\n01 | You have a flying speed of 150 feet but lose all other movement. | You are blinded.\n02 | You can cast the speak with animals spell at will, but can use it to speak with only one animal of your choice. | All animals despise you. You have disadvantage on Wisdom (Animal Handling) checks.\n03 | One weapon or item you carry of your choice gains a walking speed of 30 feet and goes where you tell it. | Your armor and clothing feels unnaturally tight. Unless you go naked, roll a d4 each time you are attacked and subtract the number rolled from your AC.\n04 | You can cast the legend lore spell three times. | Whenever you make an Intelligence check or use divination magic to learn something about a creature, that knowledge comes with added trivia of the DM's devising.\n05 | You emanate a weak magnetic aura. The first time during a combat that a creature attacks you with a metal weapon, that creature has disadvantage on the attack roll. | Metal rusts in response to your touch—including metal armor you wear and metal weapons you hold—reproducing the effect of the rust monster's Rust Metal trait.\n06 | Your fingers sprout tiny clockwork picks, granting you advantage on ability checks made using thieves' tools or tinker's tools. | Any metal object you wield or wear is covered in a thin layer of oil that drips occasionally and leaves your fingerprints everywhere.\n07 | You can cast the speak with animals spell at will, but can use it to communicate only with insects. | Disturbing whispers on the edge of hearing haunt all creatures within 30 feet of you, causing those creatures to recall their saddest memories.\n08 | You have a +1 bonus to Wisdom (Insight checks) involving creatures you can see. | Your body is ghostly and translucent except for your bones. You have vulnerability to radiant damage, and you have disadvantage on attack rolls while in direct sunlight.\n09 | You summon a unicorn that obeys your commands. If you give a command that violates the unicorn's alignment, the unicorn immediately vanishes. | You grow a unicorn horn.\n10 | A specialized clockwork compass floats in front of you. You can name one character, place, or object on the same plane as you and have the compass point constantly in the direction of the named target. You gain no knowledge of the distance to the target. | A specialized clockwork compass floats in front of you, and points toward you. The DM determines whether a creature currently looking for you is drawn to your location. Additionally, when a creature attacks you for the first time during an encounter, it has advantage on the attack roll.\n11 | Your clothes are wrapped in illusion that makes them appear to be the very latest style, drawing praise and attention. You have a +1 bonus to Charisma checks. | Any food and drink you eat spoils as you swallow it. Each time you eat or drink, you are poisoned for 1 hour.\n12 | You have a +1 bonus to attack rolls with weapons or spells (your choice). | The cure wounds spell restores no hit points for you.\n13 | You have an innate sense of direction. You automatically succeed on ability checks made to avoid becoming lost. | Whenever you move, a magical voice calls out your direction and how far you've gone. The voice cannot be silenced or stopped.\n14 | You constantly see afterimages of all events that occurred within 30 feet of you over the previous hour. | You are distracted by voices and visions, forcing you to succeed on a Wisdom saving throw every 4 hours or gain one level of exhaustion.\n15 | You understand all languages, as if under the effect of a comprehend languages spell. | Whenever you speak, you speak in a random language (possibly including languages you don't normally know).\n16 | You have +1 bonus to initiative rolls. | You are unable to hear any speech louder than a whisper.\n17 | An exact duplicate of you appears next to you, dressed as you but lacking any gear. The duplicate functions as a familiar and has the statistics of a cat. | An exact duplicate of you appears next to you, dressed as you but lacking any gear. It loudly tries to convince all other creatures that it is you, and you are its familiar. If destroyed, it reappears in 1d4 hours.\n18 | While you are afflicted by a disease or suffering the poisoned or frightened condition, whenever you hit a humanoid with a melee attack, the target must succeed on a DC 15 Constitution saving throw. On a failed save, you transfer the disease or the condition to the target, and the disease or condition ends for you. | Water becomes intensely acidic to you. If you are submerged in water, you take 1d6 acid damage at the start of each of your turns, and drinking pure water causes you to be poisoned for 1 hour.\n19 | A random Huge beast appears next to you (chosen by the DM) as if with the conjure animals spell. You have a telepathic link to this beast, such that you can give it commands even if it can't hear you. | A random Huge beast appears next to you (chosen by the DM) and attacks at once.\n20 | You have 1 luck point, which you can use as if you had taken the Lucky feat. If you have taken that feat, you have 1 extra luck point. | Those around you perceive you as dishonest, even when you are completely truthful. You automatically fail Charisma checks.\n21 | If you drop to 0 hit points, a phantom guardian appears next to you, functioning as if you had cast the Mordenkainen's faithful hound spell. The guardian disappears if you die, regain hit points, or regain consciousness. | No one takes you seriously, imposing disadvantage on Charisma (Deception and Persuasion) checks, and causing you to automatically fail Charisma (Intimidation) checks.\n22 | You can cast the gaseous form spell on yourself three times. When you do, instead of appearing as mist, you appear as a swirling puff of feathers. | Your body is covered in feathers.\n23 | You have advantage on death saving throws. | You have disadvantage on all saving throws except death saving throws.\n24 | You can cast speak with animals at will, but can use it to communicate only with dogs. | All cats are automatically hostile toward you.\n25 | You can cast the raise dead spell once, requiring no material components. | If you drop to 0 hit points, you automatically suffer 1 failed death saving throw.\n26 | Each time you finish a short rest, up to 100 silver pieces already in your possession become gold pieces, and up to 100 copper pieces become silver pieces. | All coins you touch become worthless tin.\n27 | Anything poisonous within 50 feet of you is automatically detected and marked by the image of a small frog that is visible only to you. | A dozen small frogs constantly follow you around, chirping loudly.\n28 | You gain the benefit of a nondetection spell. | Your appearance changes randomly as determined by the DM, as if you were under the effect of a disguise self spell.\n29 | You can cast the mage hand cantrip at will. | A disembodied spirit follows you around, stealing and scattering coins from you, crumbling your food, and playing with your weapons and gear.\n30 | You are able to decipher any text. | You lose the ability to speak any language. This has no effect on casting spells with verbal components.\n31 | You can cast the speak with plants spell three times. | Your skin turns green, and you must drink a half gallon of fresh water every 4 hours or take 1d4 necrotic damage.\n32 | You know whether creatures within 15 feet of you are lying, as if you were the center of a zone of truth spell. | Whenever you would speak falsely, you cannot speak at all.\n33 | You gain a sense of destiny that directs you toward an important goal, as determined by the DM. | Your head is filled with an unpleasant buzzing that imposes disadvantage on Intelligence checks and saving throws.\n34 | All creatures you speak with automatically believe your words, as if you have succeeded on a Charisma (Deception or Persuasion) check against them. Any sign of threatening or duplicitous action on your part negates this automatic success. | Your personal tastes reverse, such that your favorite foods, hobbies, music, and so forth become unbearable to you.\n35 | Your shadow becomes an undead shadow that shares your alignment and is under your control. | Your shadow behaves disapprovingly whenever you're not looking—stealing things, mocking you behind your back, taunting opponents or friends, and so on.\n36 | Your skin is covered by slime. You automatically succeed on ability checks and saving throws made to escape a grapple. | Your skin is covered by slime. You must succeed on a DC 10 Dexterity saving throw to sit down, open doors, and perform other mundane tasks of the DM's determination.\n37 | Flowers turn to face you as you pass them. | Mundane animals can't look at you.\n38 | Each time you finish a short rest, you suddenly sprout a covering of fragrant leaves. The leaves fall off after 1d10 minutes, revealing 1d6 magic fruits that can be plucked from your head. Each fruit functions as a berry created with the goodberry spell. | Whenever you stop moving for 10 minutes or more, you discover that your boots or shoes have set down roots that must be pulled free with a successful DC 20 Strength check.\n39 | Choose a creature you can see. That creature must succeed on a DC 15 Dexterity saving throw or drop one item they are holding (DM's choice). You can use this property three times. | Each time you roll a 1 on a Dexterity check, you drop one object you are holding (DM's choice).\n40 | A group of small forest animals appears and follows you everywhere, singing and dancing. These magical creatures can perform any task you desire that could be performed by a prestidigitation spell. | You break out into song whenever you roll a 1 on any die.\n41 | Your possessions change their state or appearance at the DM's determination, giving you hints of potential future events. For example, your sword might become suddenly bloodstained to warn of an upcoming combat encounter, your clothes might become damp to warn of a water-filled pit trap ahead, and so on. | You take a −5 penalty to initiative rolls.\n42 | Whenever you roll a 1 on a d20, you have advantage on your next d20 roll. | Whenever you roll a 1 on a d20, you have disadvantage on your next d20 roll.\n43 | Grass, moss, and flowers instantly grow in your footsteps. You are also unaffected by difficult terrain created by plants. | Any harm that befalls a plant you can see (a woodcutter sawing down a tree, a gardener pulling weeds, and so forth) fills you with a sadness that imposes disadvantage on ability checks for 1 minute.\n44 | You automatically know the direction to the greatest danger within 500 feet of you. | You leave a trail of black footprints that allow anyone to automatically follow you.\n45 | You can cast the detect thoughts spell three times. | All creatures within 30 feet of you automatically know your surface thoughts, as if having cast detect thoughts against you.\n46 | You can cast the misty step spell three times. When you do, you must begin and end your teleportation in an area of shadow. | While in direct sunlight, you have disadvantage on attack rolls as well as on Wisdom (Perception) checks that rely on sight.\n47 | Creatures cannot gain advantage on attacks made against you as a result of another creature using the Help action. | You have disadvantage on Dexterity (Acrobatics) checks.\n48 | You have increased lung capacity, increasing your walking speed by 10 feet and letting you hold your breath for twice as long as normal. | Whenever you exert yourself by fighting, running, and so forth, you breathe out intermittent gouts of flame that deal 1d4 fire damage to you.\n49 | You can cast the daylight spell three times. | An evil undead creature that comes within 30 feet of you for the first time is charmed by you until the end of your next turn.\n50 | When you touch a copper piece, it transmutes to become two copper pieces. You can duplicate a maximum of 1,000 coins this way. | Food doesn't satiate you, and you must eat double the amount of food you normally eat to avoid feeling hungry.\n51 | You shed light like a torch, as if you were the target of a light cantrip. | No one else can take a short rest within 40 feet of you, as everything you say or do seems distracting to them.\n52 | You can cast the divination spell once. | Whenever you make an Intelligence check or saving throw, you receive a grim vision of the DM's determination, imposing disadvantage on your next attack roll, ability check, or saving throw.\n53 | As an action, you can become incorporeal for 10 minutes, allowing you to move through other creatures and objects as if they were difficult terrain. You take 5 (1d10) force damage if you end your turn inside an object. You can use this property once. | Your senses diminish as if the world were faded around you, imposing disadvantage on Wisdom (Perception) checks.\n54 | While you take a short rest, the area within 50 feet of you takes on the illusory appearance of a beautiful forest glade. | The first time an ally you can see takes damage as a result of failing a saving throw, you take the damage instead of them.\n55 | As a bonus action, you can choose one creature within 10 feet of you and know one secret about it, as determined by the DM. | The remove curse, lesser restoration, and greater restoration spells have no effect on you.\n56 | You can predict the weather conditions for the next 24 hours with perfect accuracy. | A rain cloud follows you around, drizzling on you constantly even while indoors.\n57 | You have telepathy out to a range of 120 feet. | You hear the voices of creatures you can see in your head from time to time (as detailed by the DM), but you have no idea whether what you're hearing is the truth or not.\n58 | You can cast speak with animals at will, but you can use it to communicate only with goats. Any goat you speak with becomes charmed by you for 1 hour. | You become distraught unless your clothing is all the same color, imposing disadvantage on Intelligence, Wisdom, and Charisma checks and saving throws.\n59 | You have resistance to fire damage. | You gain no benefit from any potion.\n60 | You have immunity to the charmed and frightened conditions. | You can speak only in a monotone voice, imposing disadvantage on Charisma checks.\n61 | You and each creature within 10 feet of you have resistance to necrotic damage. | Any Wisdom (Medicine) check you make or that is made to help you is made with disadvantage.\n62 | The first creature you hit with a weapon attack on each of your turns takes 1d4 fire damage at the start of its next turn. | You are blinded while in bright light, and your shadow takes on a monstrous appearance.\n63 | No creature can learn your alignment by magical means, and you have advantage on Charisma checks involving creatures that also share your alignment. | You have disadvantage on Charisma checks involving creatures that do not share your alignment.\n64 | As a bonus action, you cause yourself and a willing ally you can see to swap positions by teleportation. | Whenever you roll a 1 on a d20 roll, you and an ally you can see swap positions by teleportation.\n65 | As an action, you cause difficult terrain within 50 feet of you to become normal terrain. You can use this property three times. | Each time you move through difficult terrain, your speed is reduced by 10 feet until the end of your next turn.\n66 | You increase one ability score of your choice by 2. You can increase an ability score above 20 using this property, but the increase is lost when this property ends. | Whenever you roll a 1 on an attack roll, ability check, or saving throw using your highest ability score, you take 1d4 psychic damage.\n67 | As an action, you learn the direction and distance to the nearest magic item not in the possession of you or any of your allies. | Each creature within 30 feet of you automatically knows which magic items you carry.\n68 | As an action while you are in dim light or darkness, you can become invisible, as if targeted by the invisibility spell. In addition to becoming visible if you attack or cast a spell, you become visible if you move into bright light. You can use this property three times. | While in bright light, you have disadvantage on initiative rolls.\n69 | You can read and understand all the languages commonly spoken within 1 mile of you, as determined by the DM. | While speaking, you occasionally use nonsense words, imposing disadvantage on Charisma checks.\n70 | You know one cantrip of the DM's choice, and can cast one 1st-level spell of the DM's choice at will. | Whenever you cast a spell or use a magic item property that requires an action or a bonus action to activate, roll on the Wild Magic Surge table (see the sorcerer section in chapter 3 of the Player's Handbook) to see what happens.\n71 | Whenever you roll a 20 on a d20, you can immediately end one effect on you. | Whenever you roll a 1 on a d20, you are blinded until the end of your next turn.\n72 | Any clothing you wear is covered with a magical map image that shows all the local area you are aware of. This map doesn't reveal anything you don't know, but grants advantage on ability checks to find secret doors and to navigate back to where you've been. | Any rope you touch transforms into a poisonous snake that attacks you.\n73 | You summon a slithering tracker that obeys your commands. | You take on the appearance of having translucent skin, with your bones and organs slightly visible within.\n74 | You have a fresh-scrubbed appearance, and a sweet perfume surrounds you. You have advantage on Charisma (Persuasion) checks. | Whenever you fail a Charisma (Persuasion) check, the subject of the check becomes irrationally resentful of you, seeking to undermine you in ways determined by the DM.\n75 | You can cast the control weather spell. | Each time you deal or take cold damage or fire damage, you must succeed on a DC 10 Charisma saving throw or accidentally summon a hostile air elemental or fire elemental (depending on the damage dealt).\n76 | A tiny construct resembling a gynosphinx follows you around. It can truthfully answer up to ten yes-or-no questions regarding the campaign, at the DM's discretion. | A tiny construct resembling a gynosphinx follows you around. It constantly asks unsolvable riddles of other creatures, and insults those creatures when they fail to answer correctly.\n77 | A creature appears next to you that is a hybrid of any two nonmagical beasts (akin to the owlbear). The creature serves you as if created by a conjure animals spell. The DM determines the creature's statistics. | A creature appears next to you that is a hybrid of any two nonmagical beasts (akin to the owlbear). Unless you succeed on a DC 12 Wisdom (Animal Handling) check, the creature attacks you before wandering off. The DM determines the creature's statistics.\n78 | You can cast the teleport spell, always arriving on target when you do. You can use this property once. | Each time you walk through a doorway or similar portal, you must succeed on a DC 10 Intelligence check or step into a skewed timeline. On a failure, you and all allies within 10 feet of you skip ahead 1d4 minutes. To other creatures, it appears that you and other affected creatures disappear for that length of time, then appear again in the doorway.\n79 | You can cast the haste spell on yourself. You can use this property three times. | Each time you are reduced to 0 hit points then stabilized, you suffer the effect of a slow spell.\n80 | You do not need to breathe and cease to do so, making you immune to inhaled poisons and suffocation. | Whenever you speak (including casting a spell with a verbal component), you must first use a bonus action to breathe.\n81 | Your blood is venomous, granting you immunity to poison and to the poisoned condition. You can cast the speak with animals spell at will, but you can use it to communicate only with snakes. | Your tongue is long and forked, causing you to speak in a hiss. You have disadvantage on Charisma checks involving speech, and you must succeed on a DC 15 Constitution check to cast a spell with a verbal component.\n82 | You grow gills and have the ability to breathe air and water. You also sprout a pair of tentacles from your shoulders that have a reach of 10 feet and can be used to perform any action you could perform with your hands. The tentacles cannot attack or grapple. | You are constantly followed by 1d4 octopuses that can breathe air and water, and which have a walking speed of 30 feet. Each time combat breaks out, you must succeed on a DC 13 Wisdom (Animal Handling) check or have the octopuses panic and attack you.\n83 | You can cast the misty step spell three times. When you do, you must begin and end your teleportation in an area of fire. Any fire damage you take during the same turn in which you use misty step is restored automatically at the end of your turn. | Whenever you start your turn within 30 feet of an ongoing fire effect, you must succeed on a DC 13 Wisdom saving throw or move toward the fire and into it if possible.\n84 | When you look at the sky, you see it overlaid with navigational symbols. You have advantage on ability checks made to avoid becoming lost while outdoors. | You have disadvantage on Wisdom (Perception) checks while indoors.\n85 | You can cast the healing word spell three times. | Undead are drawn to you, making it impossible for you to hide from them. Each undead creature you face in combat has advantage on its first attack roll against you.\n86 | Any food you touch is transformed into a culinary delight. You have advantage on Charisma checks while interacting with any creatures that have eaten of this food. | You constantly hear distracting music that throws off your timing, imposing disadvantage on initiative rolls and Dexterity checks.\n87 | Your mind is filled with lost facts and lore, granting advantage on Intelligence checks. | You forget your name, and must be constantly reminded of it by your allies.\n88 | Your touch can change small nonmagical objects into chocolate. | Anything you eat or drink makes you feel overly sated and full, imposing disadvantage on Strength checks for 1 hour.\n89 | Each time you finish a short rest, you regain 1d8 hit points. Each creature that took a short rest with you and remained within 30 feet of you for the duration also gains this benefit. | Each time you finish a short rest, you take 3d8 psychic damage. At your determination, you can transfer some or all of this damage to any creatures that took a short rest with you and remained within 30 feet of you for the duration.\n90 | Each time you finish a short rest, you find 1d10 small gems worth 10 gp each in your possession. | Whenever you spend coins or gems, any character you give them to becomes convinced that the wealth was stolen from them.\n91 | When you hit a creature for the first time during an encounter, its Armor Class is reduced by 1. | Whenever you roll a 1 on a weapon attack roll, the weapon shatters like glass. The weapon magically reforms in 1d4 rounds.\n92 | Each time you enter a settlement, you are treated as though you are known there and a friend, even if you are neither. | Each time you roll a 1 on an attack roll, ability check, or saving throw, you grow one inch taller. Your clothing and armor does not grow with you.\n93 | While standing in a doorway, you can cast the teleport spell. Your destination must be another doorway you know. You can use this property once. | Each time you finish a short rest, you forget one of your allies (of the DM's choice) and no longer trust that character. You lose this distrust at the end of your next short rest.\n94 | As an action, you cause a swirling storm of rocks and dust to surround you in a 10-foot radius for 1 minute. Each creature hostile to you that enters the area must succeed on a DC 12 Constitution saving throw or take 1d6 bludgeoning damage and be blinded for 1 round. You can use this property three times. | Fire elementals, water elementals, and other creatures of fire and water (as determined by the DM) regard you as their enemy, and focus their attacks against you to the exclusion of all else.\n95 | As an action, you learn the names of every humanoid creature within 30 feet of you. | Whenever you roll a 1 on a Strength or Dexterity check that incorporates touching an object, you stick to that object for 1 minute. It takes a successful DC 20 Strength check to free yourself.\n96 | You can cast the modify memory spell once. | Whenever you make an Intelligence check or saving throw, you must succeed on a DC 13 Charisma saving throw or lose all your memories of the past hour.\n97 | You can ignore the verbal component of any spell you cast. | You must shout the verbal component of any spell you cast.\n98 | As an action, you conjure a mindless, shapeless force that is your exact duplicate. You control this force as if it were the product of an unseen servant spell, except that it is visible. | Each time you see your own reflection, you must succeed on a DC 12 Charisma saving throw. On a failure, you treat your allies as enemies and vice versa for 1 minute, attacking the wrong targets, betraying your companions in social situations, and so forth. You can repeat the saving throw at the end of each of your turns, ending the effect on a success.\n99 | As an action, you can replace one of your hands with any nonmagical weapon, tool, or piece of adventuring equipment of reasonable size (as determined by the DM). | Your hands feel unnaturally large, imposing disadvantage on Dexterity (Sleight of Hand) checks and Dexterity checks using thieves' tools or artisan's tools. The first weapon attack roll you make in any encounter is made with disadvantage.\n00 | All creatures of a particular type other than humanoid (as chosen by the DM) are incapable of acting hostile toward you as long as you do not attack, threaten, or provoke them. | Whenever you meet a creature of a particular type other than humanoid (as chosen by the DM), there is a 1 percent cumulative chance that the tarrasque is magically summoned within 1 mile of you. The tarrasque has no knowledge of your existence. It runs amok for 1d6 × 10 minutes, then magically returns to its previous location.\n\nReferenced item rules\n\nAcid (vial)\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 2500 cp\n\nAs an action, you can splash the contents of this vial onto a creature within 5 feet of you or throw the vial up to 20 feet, shattering it on impact. In either case, make a ranged attack against a creature or object, treating the acid as an improvised weapon. On a hit, the target takes 2d6 acid damage.\n\nAlchemist's Fire (flask)\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 5000 cp\n\nThis sticky, adhesive fluid ignites when exposed to air. As an action, you can throw this flask up to 20 feet, shattering it on impact. Make a ranged attack against a creature or object, treating the alchemist's fire as an improvised weapon. On a hit, the target takes 1d4 fire damage at the start of each of its turns. A creature can end this damage by using its action to make a DC 10 Dexterity check to extinguish the flames.\n\nAlchemist's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 5000 cp\n\nAdditional rules\nAlchemist's supplies enable a character to produce useful concoctions, such as acid or alchemist's fire.\n\nComponents\nAlchemist's supplies include two glass beakers, a metal frame to hold a beaker in place over an open flame, a glass stirring rod, a small mortar and pestle, and a pouch of common alchemical ingredients, including salt, powdered iron, and purified water.\n\nArcana\nProficiency with alchemist's supplies allows you to unlock more information on Arcana checks involving potions and similar materials.\n\nInvestigation\nWhen you inspect an area for clues, proficiency with alchemist's supplies grants additional insight into any chemicals or other substances that might have been used in the area.\n\nAlchemical Crafting\nYou can use this tool proficiency to create alchemical items. A character can spend money to collect raw materials, which weigh 1 pound for every 50 gp spent. The DM can allow a character to make a check using the indicated skill with advantage. As part of a long rest, you can use alchemist's supplies to make one dose of acid, alchemist's fire, antitoxin, oil, perfume, or soap. Subtract half the value of the created item from the total gp worth of raw materials you are carrying.\n\nAlchemist's Supplies\nActivity | DC\nCreate a puff of thick smoke | 10\nIdentify a poison | 10\nIdentify a substance | 15\nStart a fire | 15\nNeutralize acid | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nAntitoxin (vial)\nType: Adventuring Gear\nRarity: none\nValue: 5000 cp\n\nA creature that drinks this vial of liquid gains advantage on saving throws against poison for 1 hour. It confers no benefit to undead or constructs.\n\nArtisan's Tools\nType: Artisan's Tools\nRarity: none\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nBrewer's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 9 lb.\nValue: 2000 cp\n\nAdditional rules\nBrewing is the art of producing beer. Not only does beer serve as an alcoholic beverage, but the process of brewing purifies water. Crafting beer takes weeks of fermentation, but only a few hours of work.\n\nComponents\nBrewer's supplies include a large glass jug, a quantity of hops, a siphon, and several feet of tubing.\n\nHistory\nProficiency with brewer's supplies gives you additional insight on Intelligence (History) checks concerning events that involve alcohol as a significant element.\n\nMedicine\nThis tool proficiency grants additional insight when you treat anyone suffering from alcohol poisoning or when you can use alcohol to dull pain.\n\nPersuasion\nA stiff drink can help soften the hardest heart. Your proficiency with brewer's supplies can help you ply someone with drink, giving them just enough alcohol to mellow their mood.\n\nPotable Water\nYour knowledge of brewing enables you to purify water that would otherwise be undrinkable. As part of a long rest, you can purify up to 6 gallons of water, or 1 gallon as part of a short rest.\n\nBrewer's Supplies\nActivity | DC\nDetect poison or impurities in a drink | 10\nIdentify alcohol | 15\nIgnore effects of alcohol | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nCalligrapher's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 1000 cp\n\nAdditional rules\nCalligraphy treats writing as a delicate, beautiful art. Calligraphers produce text that is pleasing to the eye, using a style that is difficult to forge. Their supplies also give them some ability to examine scripts and determine if they are legitimate, since a calligrapher's training involves long hours of studying writing and attempting to replicate its style and design.\n\nComponents\nCalligrapher's supplies include ink, a dozen sheets of parchment, and three quills.\n\nArcana\nAlthough calligraphy is of little help in deciphering the content of magical writings, proficiency with these supplies can aid in identifying who wrote a script of a magical nature.\n\nHistory\nThis tool proficiency can augment the benefit of successful checks made to analyze or investigate ancient writings, scrolls, or other texts, including runes etched in stone or messages in frescoes or other displays.\n\nDecipher Treasure Map\nThis tool proficiency grants you expertise in examining maps. You can make an Intelligence check to determine a map's age, whether a map includes any hidden messages, or similar facts.\n\nCalligrapher's Supplies\nActivity | DC\nIdentify writer of nonmagical script | 10\nDetermine writer's state of mind | 15\nSpot forged text | 15\nForge a signature | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nCarpenter's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 6 lb.\nValue: 800 cp\n\nAdditional rules\nSkill at carpentry enables a character to construct wooden structures. A carpenter can build a house, a shack, a wooden cabinet, or similar items.\n\nComponents\nCarpenter's tools include a saw, a hammer, nails, a hatchet, a square, a ruler, an adze, a plane, and a chisel.\n\nHistory\nThis tool proficiency aids you in identifying the use and the origin of wooden buildings and other large wooden objects.\n\nInvestigation\nYou gain additional insight when inspecting areas within wooden structures, because you know tricks of construction that can conceal areas from discovery.\n\nPerception\nYou can spot irregularities in wooden walls or floors, making it easier to find trap doors and secret passages.\n\nStealth\nYou can quickly assess the weak spots in a wooden floor, making it easier to avoid the places that creak and groan when they're stepped on.\n\nFortify\nWith 1 minute of work and raw materials, you can make a door or window harder to force open. Increase the DC needed to open it by 5.\n\nTemporary Shelter\nAs part of a long rest, you can construct a lean-to or a similar shelter to keep your group dry and in the shade for the duration of the rest. Because it was fashioned quickly from whatever wood was available, the shelter collapses 1d3 days after being assembled.\n\nCarpenter's Tools\nActivity | DC\nBuild a simple wooden structure | 10\nDesign a complex wooden structure | 15\nFind a weak point in a wooden wall | 15\nPry apart a door | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nCartographer's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 6 lb.\nValue: 1500 cp\n\nAdditional rules\nUsing cartographer's tools, you can create accurate maps to make travel easier for yourself and those who come after you. These maps can range from large-scale depictions of mountain ranges to diagrams that show the layout of a dungeon level.\n\nComponents\nCartographer's tools consist of a quill, ink, parchment, a pair of compasses, calipers, and a ruler.\n\nArcana, History, Religion\nYou can use your knowledge of maps and locations to unearth more detailed information when you use these skills. For instance, you might spot hidden messages in a map, identify when the map was made to determine if geographical features have changed since then, and so forth.\n\nNature\nYour familiarity with physical geography makes it easier for you to answer questions or solve issues relating to the terrain around you.\n\nSurvival\nYour understanding of geography makes it easier to find paths to civilization, to predict areas where villages or towns might be found, and to avoid becoming lost. You have studied so many maps that common patterns, such as how trade routes evolve and where settlements arise in relation to geographic locations, are familiar to you.\n\nCraft a Map\nWhile traveling, you can draw a map as you go in addition to engaging in other activity.\n\nCartographer's Tools\nActivity | DC\nDetermine a map's age and origin | 10\nEstimate direction and distance to a landmark | 15\nDiscern that a map is fake | 15\nFill in a missing part of a map | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nCobbler's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 500 cp\n\nAdditional rules\nAlthough the cobbler's trade might seem too humble for an adventurer, a good pair of boots will see a character across rugged wilderness and through deadly dungeons.\n\nComponents\nCobbler's tools consist of a hammer, an awl, a knife, a shoe stand, a cutter, spare leather, and thread.\n\nArcana, History\nYour knowledge of shoes aids you in identifying the magical properties of enchanted boots or the history of such items.\n\nInvestigation\nFootwear holds a surprising number of secrets. You can learn where someone has recently visited by examining the wear and the dirt that has accumulated on their shoes. Your experience in repairing shoes makes it easier for you to identify where damage might come from.\n\nMaintain Shoes\nAs part of a long rest, you can repair your companions' shoes. For the next 24 hours, up to six creatures of your choice who wear shoes you worked on can travel up to 10 hours a day without making saving throws to avoid exhaustion.\n\nCraft Hidden Compartment\nWith 8 hours of work, you can add a hidden compartment to a pair of shoes. The compartment can hold an object up to 3 inches long and 1 inch wide and deep. You make an Intelligence check using your tool proficiency to determine the Intelligence (Investigation) check DC needed to find the compartment.\n\nCobbler's Tools\nActivity | DC\nDetermine a shoe's age and origin | 10\nFind a hidden compartment in a boot heel | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nCook's Utensils\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 100 cp\n\nAdditional rules\nAdventuring is a hard life. With a cook along on the journey, your meals will be much better than the typical mix of hardtack and dried fruit.\n\nComponents\nCook's utensils include a metal pot, knives, forks, a stirring spoon, and a ladle.\n\nHistory\nYour knowledge of cooking techniques allows you to assess the social patterns involved in a culture's eating habits.\n\nMedicine\nWhen administering treatment, you can transform medicine that is bitter or sour into a pleasing concoction.\n\nSurvival\nWhen foraging for food, you can make do with ingredients you scavenge that others would be unable to transform into nourishing meals.\n\nPrepare Meals\nAs part of a short rest, you can prepare a tasty meal that helps your companions regain their strength. You and up to five creatures of your choice regain 1 extra hit point per Hit Die spent during a short rest, provided you have access to your cook's utensils and sufficient food.\n\nCook's Utensils\nActivity | DC\nCreate a typical meal | 10\nDuplicate a meal | 10\nSpot poison or impurities in food | 15\nCreate a gourmet meal | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nGlassblower's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 3000 cp\n\nAdditional rules\nSomeone who is proficient with glassblower's tools has not only the ability to shape glass, but also specialized knowledge of the methods used to produce glass objects.\n\nComponents\nThe tools include a blowpipe, a small marver, blocks, and tweezers. You need a source of heat to work glass.\n\nArcana, History\nYour knowledge of glassmaking techniques aids you when you examine glass objects, such as potion bottles or glass items found in a treasure hoard. For instance, you can study how a glass potion bottle has been changed by its contents to help determine a potion's effects. (A potion might leave behind a residue, deform the glass, or stain it.)\n\nInvestigation\nWhen you study an area, your knowledge can aid you if the clues include broken glass or glass objects.\n\nIdentify Weakness\nWith 1 minute of study, you can identify the weak points in a glass object. Any damage dealt to the object by striking a weak spot is doubled.\n\nGlassblower's Tools\nActivity | DC\nIdentify source of glass | 10\nDetermine what a glass object once held | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nJeweler's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 2 lb.\nValue: 2500 cp\n\nAdditional rules\nTraining with jeweler's tools includes the basic techniques needed to beautify gems. It also gives you expertise in identifying precious stones.\n\nComponents\nJeweler's tools consist of a small saw and hammer, files, pliers, and tweezers.\n\nArcana\nProficiency with jeweler's tools grants you knowledge about the reputed mystical uses of gems. This insight proves handy when you make Arcana checks related to gems or gem-encrusted items.\n\nInvestigation\nWhen you inspect jeweled objects, your proficiency with jeweler's tools aids you in picking out clues they might hold.\n\nIdentify Gems\nYou can identify gems and determine their value at a glance.\n\nJeweler's Tools\nActivity | DC\nModify a gem's appearance | 15\nDetermine a gem's history | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nLeatherworker's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 500 cp\n\nAdditional rules\nKnowledge of leatherworking extends to lore concerning animal hides and their properties. It also confers knowledge of leather armor and similar goods.\n\nComponents\nLeatherworker's tools include a knife, a small mallet, an edger, a hole punch, thread, and leather scraps.\n\nArcana\nYour expertise in working with leather grants you added insight when you inspect magic items crafted from leather, such as boots and some cloaks.\n\nInvestigation\nYou gain added insight when studying leather items or clues related to them, as you draw on your knowledge of leather to pick out details that others would overlook.\n\nIdentify Hides\nWhen looking at a hide or a leather item, you can determine the source of the leather and any special techniques used to treat it. For example, you can spot the difference between leather crafted using dwarven methods and leather crafted using halfling methods.\n\nLeatherworker's Tools\nActivity | DC\nModify a leather item's appearance | 10\nDetermine a leather item's history | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nMason's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 1000 cp\n\nAdditional rules\nMason's tools allow you to craft stone structures, including walls and buildings crafted from brick.\n\nComponents\nMason's tools consist of a trowel, a hammer, a chisel, brushes, and a square.\n\nHistory\nYour expertise aids you in identifying a stone building's date of construction and purpose, along with insight into who might have built it.\n\nInvestigation\nYou gain additional insight when inspecting areas within stone structures.\n\nPerception\nYou can spot irregularities in stone walls or floors, making it easier to find trap doors and secret passages.\n\nDemolition\nYour knowledge of masonry allows you to spot weak points in brick walls. You deal double damage to such structures with your weapon attacks.\n\nMason's Tools\nActivity | DC\nChisel a small hole in a stone wall | 10\nFind a weak point in a stone wall | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nOil (flask)\nType: Adventuring Gear\nRarity: none\nWeight: 1 lb.\nValue: 10 cp\n\nOil usually comes in a clay flask that holds 1 pint. As an action, you can splash the oil in this flask onto a creature within 5 feet of you or throw it up to 20 feet, shattering it on impact. Make a ranged attack against a target creature or object, treating the oil as an improvised weapon. On a hit, the target is covered in oil. If the target takes any fire damage before the oil dries (after 1 minute), the target takes an additional 5 fire damage from the burning oil. You can also pour a flask of oil on the ground to cover a 5-foot-square area, provided that the surface is level. If lit, the oil burns for 2 rounds and deals 5 fire damage to any creature that enters the area or ends its turn in the area. A creature can take this damage only once per turn.\n\nPainter's Supplies\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 1000 cp\n\nAdditional rules\nProficiency with painter's supplies represents your ability to paint and draw. You also acquire an understanding of art history, which can aid you in examining works of art.\n\nComponents\nPainter's supplies include an easel, canvas, paints, brushes, charcoal sticks, and a palette.\n\nArcana, History, Religion\nYour expertise aids you in uncovering lore of any sort that is attached to a work of art, such as the magical properties of a painting or the origins of a strange mural found in a dungeon.\n\nInvestigation, Perception\nWhen you inspect a painting or a similar work of visual art, your knowledge of the practices behind creating it can grant you additional insight.\n\nPainting and Drawing\nAs part of a short or long rest, you can produce a simple work of art. Although your work might lack precision, you can capture an image or a scene, or make a quick copy of a piece of art you saw.\n\nPainter's Supplies\nActivity | DC\nPaint an accurate portrait | 10\nCreate a painting with a hidden message | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nPerfume (vial)\nType: Adventuring Gear\nRarity: none\nValue: 500 cp\n\nPotter's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 3 lb.\nValue: 1000 cp\n\nAdditional rules\nPotter's tools are used to create a variety of ceramic objects, most typically pots and similar vessels.\n\nComponents\nPotter's tools include potter's needles, ribs, scrapers, a knife, and calipers.\n\nHistory\nYour expertise aids you in identifying ceramic objects, including when they were created and their likely place or culture of origin.\n\nInvestigation, Perception\nYou gain additional insight when inspecting ceramics, uncovering clues others would overlook by spotting minor irregularities.\n\nReconstruction\nBy examining pottery shards, you can determine an object's original, intact form and its likely purpose.\n\nPotter's Tools\nActivity | DC\nDetermine what a vessel once held | 10\nCreate a serviceable pot | 15\nFind a weak point in a ceramic object | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nSmith's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 8 lb.\nValue: 2000 cp\n\nAdditional rules\nSmith's tools allow you to work metal, heating it to alter its shape, repair damage, or work raw ingots into useful items.\n\nComponents\nSmith's tools include hammers, tongs, charcoal, rags, and a whetstone.\n\nArcana and History\nYour expertise lends you additional insight when examining metal objects, such as weapons.\n\nInvestigation\nYou can spot clues and make deductions that others might overlook when an investigation involves armor, weapons, or other metalwork.\n\nRepair\nWith access to your tools and an open flame hot enough to make metal pliable, you can restore 10 hit points to a damaged metal object for each hour of work.\n\nSmith's Tools\nActivity | DC\nSharpen a dull blade | 10\nRepair a suit of armor | 15\nSunder a nonmagical metal object | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nSoap\nType: Adventuring Gear\nRarity: none\nValue: 2 cp\n\nThieves' Tools\nType: Tool\nRarity: none\nWeight: 1 lb.\nValue: 2500 cp\n\nThis set of tools includes a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers. Proficiency with these tools lets you add your proficiency bonus to any ability checks you make to disarm traps or open locks.\n\nAdditional rules\nPerhaps the most common tools used by adventurers, thieves' tools are designed for picking locks and foiling traps. Proficiency with the tools also grants you a general knowledge of traps and locks.\n\nComponents\nThieves' tools include a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers.\n\nHistory\nYour knowledge of traps grants you insight when answering questions about locations that are renowned for their traps.\n\nInvestigation and Perception\nYou gain additional insight when looking for traps, because you have learned a variety of common signs that betray their presence.\n\nSet a Trap\nJust as you can disable traps, you can also set them. As part of a short rest, you can create a trap using items you have on hand. The total of your check becomes the DC for someone else's attempt to discover or disable the trap. The trap deals damage appropriate to the materials used in crafting it (such as poison or a weapon) or damage equal to half the total of your check, whichever the DM deems appropriate.\n\nThieves' Tools\nActivity | DC\nPick a lock | Varies\nDisable a trap | Varies\n\nTinker's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 10 lb.\nValue: 5000 cp\n\nAdditional rules\nA set of tinker's tools is designed to enable you to repair many mundane objects. Though you can't manufacture much with tinker's tools, you can mend torn clothes, sharpen a worn sword, and patch a tattered suit of chain mail.\n\nComponents\nTinker's tools include a variety of hand tools, thread, needles, a whetstone, scraps of cloth and leather, and a small pot of glue.\n\nHistory\nYou can determine the age and origin of objects, even if you have only a few pieces remaining from the original.\n\nInvestigation\nWhen you inspect a damaged object, you gain knowledge of how it was damaged and how long ago.\n\nRepair\nYou can restore 10 hit points to a damaged object for each hour of work. For any object, you need access to the raw materials required to repair it. For metal objects, you need access to an open flame hot enough to make the metal pliable.\n\nTinker's Tools\nActivity | DC\nTemporarily repair a disabled device | 10\nRepair an item in half the time | 15\nImprovise a temporary item using scraps | 20\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nWeaver's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 100 cp\n\nAdditional rules\nWeaver's tools allow you to create cloth and tailor it into articles of clothing.\n\nComponents\nWeaver's tools include thread, needles, and scraps of cloth. You know how to work a loom, but such equipment is too large to transport.\n\nArcana, History\nYour expertise lends you additional insight when examining cloth objects, including cloaks and robes.\n\nInvestigation\nUsing your knowledge of the process of creating cloth objects, you can spot clues and make deductions that others would overlook when you examine tapestries, upholstery, clothing, and other woven items.\n\nRepair\nAs part of a short rest, you can repair a single damaged cloth object.\n\nCraft Clothing\nAssuming you have access to sufficient cloth and thread, you can create an outfit for a creature as part of a long rest.\n\nWeaver's Tools\nActivity | DC\nRepurpose cloth | 10\nMend a hole in a piece of cloth | 10\nTailor an outfit | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.\n\nWoodcarver's Tools\nType: Artisan's Tools\nRarity: none\nWeight: 5 lb.\nValue: 100 cp\n\nAdditional rules\nWoodcarver's tools allow you to craft intricate objects from wood, such as wooden tokens or arrows.\n\nComponents\nWoodcarver's tools consist of a knife, a gouge, and a small saw.\n\nArcana, History\nYour expertise lends you additional insight when you examine wooden objects, such as figurines or arrows.\n\nNature\nYour knowledge of wooden objects gives you some added insight when you examine trees.\n\nRepair\nAs part of a short rest, you can repair a single damaged wooden object.\n\nCraft Arrows\nAs part of a short rest, you can craft up to five arrows. As part of a long rest, you can craft up to twenty. You must have enough wood on hand to produce them.\n\nWoodcarver's Tools\nActivity | DC\nCraft a small wooden figurine | 10\nCarve an intricate pattern in wood | 15\n\nItem type rules\nArtisan's Tools\nThese special tools include the items needed to pursue a craft or trade. Proficiency with a set of artisan's tools lets you add your proficiency bonus to any ability checks you make using the tools in your craft. Each type of artisan's tools requires a separate proficiency.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_ecdc746131fccf94b4bb",
+      "name": "Thessaltoxin",
+      "source": "IMR",
+      "page": 93,
+      "recordKind": "item",
+      "type": {
+        "name": "Unspecified",
+        "description": ""
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "poison": true,
+        "poisonTypes": [
+          "ingested",
+          "injury"
+        ],
+        "attachedSpells": [
+          "polymorph"
+        ],
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "This poison was first created using blood harvested from the artificer Thessalar. A creature subjected to the poison must succeed on a DC 15 Constitution saving throw or take on a new form as if affected by the polymorph spell. The creature's new form is a random beast or a creature it has seen within the last 24 hours (as chosen by the DM). This transformation lasts until the end of the target's next long rest. This effect is not subject to dispel magic or remove curse, but a greater restoration spell restores the creature to its original form.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "dispel magic",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "greater restoration",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "polymorph",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "remove curse",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Thessaltoxin\nType: Unspecified\nRarity: none\nPoison delivery: ingested, injury\n\nThis poison was first created using blood harvested from the artificer Thessalar. A creature subjected to the poison must succeed on a DC 15 Constitution saving throw or take on a new form as if affected by the polymorph spell. The creature's new form is a random beast or a creature it has seen within the last 24 hours (as chosen by the DM). This transformation lasts until the end of the target's next long rest. This effect is not subject to dispel magic or remove curse, but a greater restoration spell restores the creature to its original form.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_IMR_612f15668d02c36b6203",
+      "name": "Thessaltoxin Antidote",
+      "source": "IMR",
+      "page": 95,
+      "recordKind": "item",
+      "type": {
+        "name": "Potion",
+        "source": "PHB",
+        "description": "",
+        "code": "P"
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "miscTags": [
+          "CNS"
+        ]
+      },
+      "rulesText": "This potion appears to change color and texture each time you look at it. When you drink the potion, it ends the polymorph effect imposed by thessaltoxin.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "spell",
+          "name": "polymorph",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Thessaltoxin Antidote\nType: Potion\nRarity: uncommon\n\nThis potion appears to change color and texture each time you look at it. When you drink the potion, it ends the polymorph effect imposed by thessaltoxin.",
+      "textFullyResolved": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "source": "SCAG",
+  "items": [
+    {
+      "id": "item_SCAG_c18475e81a32f32d591e",
+      "name": "Birdpipes",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_8a760da4845e3b73b661",
+      "name": "Glaur",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_2ed014e4a204341bf42f",
+      "name": "Hand Drum",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_19759088fe89ac1ac0f7",
+      "name": "Longhorn",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_b6222756196be70641fc",
+      "name": "Shawm",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_c3274060d5d0ae2a1119",
+      "name": "Songhorn",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_766390126caa0c625c92",
+      "name": "Spiked Armor",
+      "type": "Medium Armor",
+      "rarity": "unknown",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_e4e6b83f42319fbae3c4",
+      "name": "Tantan",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_53bfff68155f1426dfdf",
+      "name": "Thelarr",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_989889e4f51c3f471dff",
+      "name": "Tocken",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_e04e68e0b04fb9575fe3",
+      "name": "Wargong",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_831ec0684b23a574d70c",
+      "name": "Yarting",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_SCAG_9e517962fbaf924dd002",
+      "name": "Zulkoon",
+      "type": "Instrument",
+      "rarity": "none",
+      "hasImages": false,
+      "textFullyResolved": true
+    }
+  ]
+}

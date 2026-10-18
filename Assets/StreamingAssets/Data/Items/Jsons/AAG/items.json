@@ -1,0 +1,1031 @@
+{
+  "schemaVersion": "1.3.0",
+  "source": "AAG",
+  "items": [
+    {
+      "id": "item_AAG_ee427fc5f36062dce086",
+      "name": "Basic Fishing Equipment",
+      "source": "AAG",
+      "page": 21,
+      "recordKind": "item",
+      "type": {
+        "name": "Adventuring Gear",
+        "source": "PHB",
+        "description": "",
+        "code": "G"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 10
+      },
+      "rulesText": "Basic Fishing Equipment includes a pole, a line, a hook, and either a lure or some bait.\n\nFishing is a popular pastime in Wildspace and the Astral Sea, though this activity isn't possible aboard a ship that is moving faster than its flying speed. At the end of each hour spent fishing, a character can make a DC 15 Wisdom (Survival) check. A failed check indicates no fish is caught during that hour. On a successful check, roll a d10 and consult the Fishing table to determine the catch.\n\nd10 | Catch\n1–2 | Tiny, inedible fish (a creature that consumes it is poisoned for 1 hour)\n3–5 | Tiny, edible fish (feeds one person)\n6–8 | Small, edible fish (feeds up to four people)\n9 | Hostile space eel (see Boo's Astral Menagerie; feeds up to twelve people)\n10 | Hostile gray scavver (see Boo's Astral Menagerie; feeds up to twenty people), some other creature of the DM's choosing, or an Tiny object of the DM's choosing",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Boo's Astral Menagerie",
+          "source": "BAM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "gray scavver",
+          "source": "BAM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "space eel",
+          "source": "BAM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "skill",
+          "name": "Survival",
+          "source": "PHB",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Basic Fishing Equipment\nType: Adventuring Gear\nRarity: none\nValue: 10 cp\n\nBasic Fishing Equipment includes a pole, a line, a hook, and either a lure or some bait.\n\nFishing is a popular pastime in Wildspace and the Astral Sea, though this activity isn't possible aboard a ship that is moving faster than its flying speed. At the end of each hour spent fishing, a character can make a DC 15 Wisdom (Survival) check. A failed check indicates no fish is caught during that hour. On a successful check, roll a d10 and consult the Fishing table to determine the catch.\n\nd10 | Catch\n1–2 | Tiny, inedible fish (a creature that consumes it is poisoned for 1 hour)\n3–5 | Tiny, edible fish (feeds one person)\n6–8 | Small, edible fish (feeds up to four people)\n9 | Hostile space eel (see Boo's Astral Menagerie; feeds up to twelve people)\n10 | Hostile gray scavver (see Boo's Astral Menagerie; feeds up to twenty people), some other creature of the DM's choosing, or an Tiny object of the DM's choosing",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_998d06a986186140baa6",
+      "name": "Bombard",
+      "source": "AAG",
+      "page": 26,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 5000000,
+        "crew": 12,
+        "vehAc": 15,
+        "vehHp": 300,
+        "vehDmgThresh": 20,
+        "vehSpeed": 4,
+        "capCargo": 150,
+        "seeAlsoVehicle": [
+          "Bombard"
+        ]
+      },
+      "rulesText": "Bombards are built by giff. The major feature of each ship is an enormous cannon that fires massive cannon balls capable of blowing other ships to smithereens. (The cannon is included in the cost of the ship.) A bombard can carry up to fourteen giant cannon balls, each of which weighs 10 tons. These cannon balls make up most of the weight of the ship's cargo. A winch mounted on the aft deck is used to load the cannon balls on board.\n\nA bombard can float and sail on water, but it can't land safely on the ground (its keel would cause it to roll on its side).",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Bombard",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Bombard\nType: Vehicle (Space)\nRarity: none\nValue: 5000000 cp\nCrew: 12\nCargo capacity (tons): 150\nVehicle AC: 15\nVehicle hit points: 300\nVehicle speed (mph): 4\nVehicle damage threshold: 20\n\nBombards are built by giff. The major feature of each ship is an enormous cannon that fires massive cannon balls capable of blowing other ships to smithereens. (The cannon is included in the cost of the ship.) A bombard can carry up to fourteen giant cannon balls, each of which weighs 10 tons. These cannon balls make up most of the weight of the ship's cargo. A winch mounted on the aft deck is used to load the cannon balls on board.\n\nA bombard can float and sail on water, but it can't land safely on the ground (its keel would cause it to roll on its side).",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_cab0f64c02982e0b3b45",
+      "name": "Damselfly Ship",
+      "source": "AAG",
+      "page": 28,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2000000,
+        "crew": 9,
+        "vehAc": 19,
+        "vehHp": 200,
+        "vehDmgThresh": 15,
+        "vehSpeed": 8,
+        "capCargo": 5,
+        "seeAlsoVehicle": [
+          "Damselfly Ship"
+        ]
+      },
+      "rulesText": "This swift but cramped ship is made mostly of metal. It can't float on water, but its legs enable it to land safely on the ground. A sliding hatch just behind the wings allows access to the ship's mangonel turret. The ship's cargo hold can easily be turned into crew cabins or another weapon deck.\n\nDamselfly ships are often used as courier vessels and armored transports. Explorers and pirates like them because they're fast and sturdy. Military leaders use them as command ships for the same reasons.\n\nDamselfly ship owners are a proud lot, fond of painting their ships in colorful patterns as well as customizing their vessels with special equipment. Large, private gatherings of damselfly ship owners are not uncommon; they use these get-togethers to show off their ships and to race one another through asteroid belts and other obstacle courses, either for rewards or bragging rights.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Damselfly Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Damselfly Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2000000 cp\nCrew: 9\nCargo capacity (tons): 5\nVehicle AC: 19\nVehicle hit points: 200\nVehicle speed (mph): 8\nVehicle damage threshold: 15\n\nThis swift but cramped ship is made mostly of metal. It can't float on water, but its legs enable it to land safely on the ground. A sliding hatch just behind the wings allows access to the ship's mangonel turret. The ship's cargo hold can easily be turned into crew cabins or another weapon deck.\n\nDamselfly ships are often used as courier vessels and armored transports. Explorers and pirates like them because they're fast and sturdy. Military leaders use them as command ships for the same reasons.\n\nDamselfly ship owners are a proud lot, fond of painting their ships in colorful patterns as well as customizing their vessels with special equipment. Large, private gatherings of damselfly ship owners are not uncommon; they use these get-togethers to show off their ships and to race one another through asteroid belts and other obstacle courses, either for rewards or bragging rights.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7f96352e0e445459092d",
+      "name": "Fish Suit",
+      "source": "AAG",
+      "page": 22,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "very rare",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "This bulky suit, which fully encases your head and body, takes 1 minute to don or doff. While worn, it enables you to breathe in an airless environment and renders you immune to the harmful effects of any gas that surrounds you. The suit also grants you a swimming speed equal to your walking speed while underwater, or a flying speed equal to your walking speed in an environment with no gravity.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/AAG/Fish Suit.webp",
+          "kind": "internal",
+          "width": 850,
+          "height": 924,
+          "credit": "Olga Drebas"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Fish Suit\nType: Wondrous Item\nRarity: very rare\n\nThis bulky suit, which fully encases your head and body, takes 1 minute to don or doff. While worn, it enables you to breathe in an airless environment and renders you immune to the harmful effects of any gas that surrounds you. The suit also grants you a swimming speed equal to your walking speed while underwater, or a flying speed equal to your walking speed in an environment with no gravity.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_285e16b0f31b8aa40e25",
+      "name": "Flying Fish Ship",
+      "source": "AAG",
+      "page": 30,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2000000,
+        "crew": 10,
+        "vehAc": 15,
+        "vehHp": 250,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4.5,
+        "capCargo": 13,
+        "seeAlsoVehicle": [
+          "Flying Fish Ship"
+        ]
+      },
+      "rulesText": "Aside from space galleons, flying fish ships are the most common vessels in Wildspace, favorites among merchants and adventurers alike.\n\nA flying fish ship can float and sail on water, but it isn't built to land on the ground (the ventral fins would snap under the weight of the ship during landing, and the keel would cause the ship to roll to one side).\n\nTypical weapons on a flying fish ship include a forward-mounted mangonel and an aft-mounted ballista.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Flying Fish Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Flying Fish Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2000000 cp\nCrew: 10\nCargo capacity (tons): 13\nVehicle AC: 15\nVehicle hit points: 250\nVehicle speed (mph): 4.5\nVehicle damage threshold: 15\n\nAside from space galleons, flying fish ships are the most common vessels in Wildspace, favorites among merchants and adventurers alike.\n\nA flying fish ship can float and sail on water, but it isn't built to land on the ground (the ventral fins would snap under the weight of the ship during landing, and the keel would cause the ship to roll to one side).\n\nTypical weapons on a flying fish ship include a forward-mounted mangonel and an aft-mounted ballista.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_9e220129bf84df48095d",
+      "name": "Hammerhead Ship",
+      "source": "AAG",
+      "page": 32,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 4000000,
+        "crew": 15,
+        "vehAc": 15,
+        "vehHp": 400,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4,
+        "capCargo": 30,
+        "seeAlsoVehicle": [
+          "Hammerhead Ship"
+        ]
+      },
+      "rulesText": "Hammerhead ships are popular craft, especially among pirates and merchants carrying heavy cargo. They can float on water and sail across it, but they aren't built to land on the ground (their keels would cause them to tip to one side). Standard weapons on a hammerhead ship include fore and aft mangonels, a ballista, and a reinforced bow for ramming.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Hammerhead Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Hammerhead Ship\nType: Vehicle (Space)\nRarity: none\nValue: 4000000 cp\nCrew: 15\nCargo capacity (tons): 30\nVehicle AC: 15\nVehicle hit points: 400\nVehicle speed (mph): 4\nVehicle damage threshold: 15\n\nHammerhead ships are popular craft, especially among pirates and merchants carrying heavy cargo. They can float on water and sail across it, but they aren't built to land on the ground (their keels would cause them to tip to one side). Standard weapons on a hammerhead ship include fore and aft mangonels, a ballista, and a reinforced bow for ramming.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7fcf152b02aa05355504",
+      "name": "Lamprey Ship",
+      "source": "AAG",
+      "page": 34,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2000000,
+        "crew": 15,
+        "vehAc": 15,
+        "vehHp": 250,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4,
+        "capCargo": 6,
+        "seeAlsoVehicle": [
+          "Lamprey Ship"
+        ]
+      },
+      "rulesText": "Lamprey ships are antiquated, being among the oldest spelljamming ships still in use. Psurlons (see Boo's Astral Menagerie) are particularly fond of them.\n\nUsing the metal grappling jaws built into its bow, a lamprey ship can attach itself to another ship, which is a critical feature during boarding actions. Other standard weapons include four ballistae on the main deck.\n\nA lamprey can float on water, though it can't land safely on the ground. Lamprey ships that land on the ground have the distressing habit of rolling over, as more than a few crews have discovered to their dismay.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Lamprey Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Lamprey Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2000000 cp\nCrew: 15\nCargo capacity (tons): 6\nVehicle AC: 15\nVehicle hit points: 250\nVehicle speed (mph): 4\nVehicle damage threshold: 15\n\nLamprey ships are antiquated, being among the oldest spelljamming ships still in use. Psurlons (see Boo's Astral Menagerie) are particularly fond of them.\n\nUsing the metal grappling jaws built into its bow, a lamprey ship can attach itself to another ship, which is a critical feature during boarding actions. Other standard weapons include four ballistae on the main deck.\n\nA lamprey can float on water, though it can't land safely on the ground. Lamprey ships that land on the ground have the distressing habit of rolling over, as more than a few crews have discovered to their dismay.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7775c01f9f3cd3350602",
+      "name": "Living Ship",
+      "source": "AAG",
+      "page": 36,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500000,
+        "crew": 5,
+        "vehAc": 15,
+        "vehHp": 250,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4.5,
+        "capCargo": 10,
+        "seeAlsoVehicle": [
+          "Living Ship"
+        ]
+      },
+      "rulesText": "Druids, rangers, and clerics devoted to gods of nature are often found aboard living ships, as are Wildspace explorers who don't want to have to worry about their ship's air envelope becoming fouled during a long voyage.\n\nThis ship's main distinctive feature is the fully grown treant on the aft deck. The treant has a speed of 0 because its roots are woven into the deck; it and the ship are inseparable. If the ship is reduced to 0 hit points, the treant dies of shock. The ship can function if its treant dies, but the treant can never be replaced with another.\n\nWhen the treant finishes a long rest, it repairs the ship's hull, enabling the ship to regain 4d12 hit points, and refreshes the ship's air envelope (turning deadly air into foul air, or foul air into fresh air).\n\nA living ship can float on water and sail across it, but it can't land safely on the ground (its keel would cause it to roll on its side). Its standard weaponry is an aft-mounted ballista.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "creature",
+          "name": "treant",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "vehicle",
+          "name": "Living Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Living Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2500000 cp\nCrew: 5\nCargo capacity (tons): 10\nVehicle AC: 15\nVehicle hit points: 250\nVehicle speed (mph): 4.5\nVehicle damage threshold: 15\n\nDruids, rangers, and clerics devoted to gods of nature are often found aboard living ships, as are Wildspace explorers who don't want to have to worry about their ship's air envelope becoming fouled during a long voyage.\n\nThis ship's main distinctive feature is the fully grown treant on the aft deck. The treant has a speed of 0 because its roots are woven into the deck; it and the ship are inseparable. If the ship is reduced to 0 hit points, the treant dies of shock. The ship can function if its treant dies, but the treant can never be replaced with another.\n\nWhen the treant finishes a long rest, it repairs the ship's hull, enabling the ship to regain 4d12 hit points, and refreshes the ship's air envelope (turning deadly air into foul air, or foul air into fresh air).\n\nA living ship can float on water and sail across it, but it can't land safely on the ground (its keel would cause it to roll on its side). Its standard weaponry is an aft-mounted ballista.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_b86144e5ba7571a3130c",
+      "name": "Nautiloid",
+      "source": "AAG",
+      "page": 38,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 5000000,
+        "crew": 20,
+        "vehAc": 15,
+        "vehHp": 400,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4.5,
+        "capCargo": 17,
+        "seeAlsoVehicle": [
+          "Nautiloid"
+        ]
+      },
+      "rulesText": "Built and used by mind flayers, nautiloids are designed exclusively for space travel. They can't float on water, nor can they land safely on the ground.\n\nAs an action, a creature attuned to a nautiloid's spelljamming helm and in physical contact with the ship can transport the nautiloid and all creatures and objects aboard it to a different plane of existence, at or near a destination envisioned by the spelljammer (or to a random location on the plane if no destination is envisioned). This property is a feature of the ship, not the spelljamming helm. Each time this property is used, roll a d6. On a 5–6, the property recharges after 1 minute; otherwise, it can't be used again for 24 hours.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Nautiloid",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Nautiloid\nType: Vehicle (Space)\nRarity: none\nValue: 5000000 cp\nCrew: 20\nCargo capacity (tons): 17\nVehicle AC: 15\nVehicle hit points: 400\nVehicle speed (mph): 4.5\nVehicle damage threshold: 15\n\nBuilt and used by mind flayers, nautiloids are designed exclusively for space travel. They can't float on water, nor can they land safely on the ground.\n\nAs an action, a creature attuned to a nautiloid's spelljamming helm and in physical contact with the ship can transport the nautiloid and all creatures and objects aboard it to a different plane of existence, at or near a destination envisioned by the spelljammer (or to a random location on the plane if no destination is envisioned). This property is a feature of the ship, not the spelljamming helm. Each time this property is used, roll a d6. On a 5–6, the property recharges after 1 minute; otherwise, it can't be used again for 24 hours.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_7d4a267d344db531082b",
+      "name": "Nightspider",
+      "source": "AAG",
+      "page": 40,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 5000000,
+        "crew": 25,
+        "vehAc": 19,
+        "vehHp": 300,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4.5,
+        "capCargo": 50,
+        "seeAlsoVehicle": [
+          "Nightspider"
+        ]
+      },
+      "rulesText": "Neogi terrorize Wildspace in ships of their own construction, which others call nightspiders. These vessels often wait in ambush for other ships. Once a target ship is identified, the neogi try to steal its spelljamming helm and capture its crew.\n\nA nightspider's crew usually consists of nineteen neogi and up to a half-dozen umber hulks, which the neogi use as shock troops.\n\nNightspiders are designed for space travel alone and can't float on water or land safely on the ground (the weight of the ship would snap its spindly legs, destroying its weblike rigging in the process). Standard weaponry on a nightspider includes four ballistae (two forward-facing and two aft-facing) and a forward-facing mangonel.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Nightspider",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Nightspider\nType: Vehicle (Space)\nRarity: none\nValue: 5000000 cp\nCrew: 25\nCargo capacity (tons): 50\nVehicle AC: 19\nVehicle hit points: 300\nVehicle speed (mph): 4.5\nVehicle damage threshold: 15\n\nNeogi terrorize Wildspace in ships of their own construction, which others call nightspiders. These vessels often wait in ambush for other ships. Once a target ship is identified, the neogi try to steal its spelljamming helm and capture its crew.\n\nA nightspider's crew usually consists of nineteen neogi and up to a half-dozen umber hulks, which the neogi use as shock troops.\n\nNightspiders are designed for space travel alone and can't float on water or land safely on the ground (the weight of the ship would snap its spindly legs, destroying its weblike rigging in the process). Standard weaponry on a nightspider includes four ballistae (two forward-facing and two aft-facing) and a forward-facing mangonel.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_3e7727b01613a29fe2b5",
+      "name": "Scorpion Ship",
+      "source": "AAG",
+      "page": 42,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500000,
+        "crew": 12,
+        "vehAc": 19,
+        "vehHp": 250,
+        "vehDmgThresh": 15,
+        "vehSpeed": 3.5,
+        "capCargo": 12,
+        "seeAlsoVehicle": [
+          "Scorpion Ship"
+        ]
+      },
+      "rulesText": "Scorpion ships are archaic metal warships that have never lost their popularity, largely because of their versatility. Articulated legs enable a scorpion ship to land safely on the ground and move across a solid surface at a walking speed of 30 feet. The ship can't float on water, however. A ballista is mounted on the top deck, and a mangonel is perched on the end of the tail. The ship's two claws are relatively inefficient in combat, but a claw that grabs a creature can quickly take it out of action.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Scorpion Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Scorpion Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2500000 cp\nCrew: 12\nCargo capacity (tons): 12\nVehicle AC: 19\nVehicle hit points: 250\nVehicle speed (mph): 3.5\nVehicle damage threshold: 15\n\nScorpion ships are archaic metal warships that have never lost their popularity, largely because of their versatility. Articulated legs enable a scorpion ship to land safely on the ground and move across a solid surface at a walking speed of 30 feet. The ship can't float on water, however. A ballista is mounted on the top deck, and a mangonel is perched on the end of the tail. The ship's two claws are relatively inefficient in combat, but a claw that grabs a creature can quickly take it out of action.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_6310e3a95c5a1fb6d92e",
+      "name": "Shrike Ship",
+      "source": "AAG",
+      "page": 44,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2000000,
+        "crew": 11,
+        "vehAc": 15,
+        "vehHp": 250,
+        "vehDmgThresh": 15,
+        "vehSpeed": 8,
+        "capCargo": 20,
+        "seeAlsoVehicle": [
+          "Shrike Ship"
+        ]
+      },
+      "rulesText": "This swift vessel is a relatively recent design, quickly gaining popularity with merchants and pirates. A shrike ship's legs enable it to land safely on the ground. The ship can float but isn't built for traveling on water and sinks quickly in rough seas.\n\nStandard weaponry on a shrike ship includes three ballistae—one on the forecastle, one in the middle of the top deck, and one on the sterncastle. In a desperate situation, the ship's reinforced bow can be used as a piercing ram.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Shrike Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Shrike Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2000000 cp\nCrew: 11\nCargo capacity (tons): 20\nVehicle AC: 15\nVehicle hit points: 250\nVehicle speed (mph): 8\nVehicle damage threshold: 15\n\nThis swift vessel is a relatively recent design, quickly gaining popularity with merchants and pirates. A shrike ship's legs enable it to land safely on the ground. The ship can float but isn't built for traveling on water and sinks quickly in rough seas.\n\nStandard weaponry on a shrike ship includes three ballistae—one on the forecastle, one in the middle of the top deck, and one on the sterncastle. In a desperate situation, the ship's reinforced bow can be used as a piercing ram.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_1bd392ce81c3b80078df",
+      "name": "Space Galleon",
+      "source": "AAG",
+      "page": 46,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 3000000,
+        "crew": 20,
+        "vehAc": 15,
+        "vehHp": 400,
+        "vehDmgThresh": 15,
+        "vehSpeed": 4,
+        "capCargo": 20,
+        "seeAlsoVehicle": [
+          "Space Galleon"
+        ]
+      },
+      "rulesText": "The space galleon is a mainstay among the host of vessels that ply Wildspace and the Astral Sea. Space galleons can easily pass for ordinary seafaring galleons. Because they can land on water and move across it like their namesakes, they can sail into ports on terrestrial worlds without attracting undue attention. Like an ordinary galleon, a space galleon isn't built to land on the ground (its keel would cause it to roll on its side). The ship's standard weaponry includes two forward-mounted ballistae and an aft-mounted mangonel.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Space Galleon",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Space Galleon\nType: Vehicle (Space)\nRarity: none\nValue: 3000000 cp\nCrew: 20\nCargo capacity (tons): 20\nVehicle AC: 15\nVehicle hit points: 400\nVehicle speed (mph): 4\nVehicle damage threshold: 15\n\nThe space galleon is a mainstay among the host of vessels that ply Wildspace and the Astral Sea. Space galleons can easily pass for ordinary seafaring galleons. Because they can land on water and move across it like their namesakes, they can sail into ports on terrestrial worlds without attracting undue attention. Like an ordinary galleon, a space galleon isn't built to land on the ground (its keel would cause it to roll on its side). The ship's standard weaponry includes two forward-mounted ballistae and an aft-mounted mangonel.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_85c65501931dafad4243",
+      "name": "Spelljamming Helm",
+      "source": "AAG",
+      "page": 23,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "rare",
+      "attunement": {
+        "required": true,
+        "optional": false,
+        "requirementText": "by a spellcaster"
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "reqAttuneTags": [
+          {
+            "spellcasting": true
+          }
+        ],
+        "wondrous": true
+      },
+      "rulesText": "The function of this ornate chair is to propel and maneuver a ship on which it has been installed through space and air. It can also propel and maneuver a ship on water or underwater, provided the ship is built for such travel. The ship in question must weigh 1 ton or more.\n\nThe sensation of being attuned to a spelljamming helm is akin to the pins-and-needles effect one experiences after one's arm or leg falls asleep, but not as painful.\n\nWhile attuned to a spelljamming helm and sitting in it, you gain the following abilities for as long as you maintain concentration (as if concentrating on a spell):\n\n- You can use the spelljamming helm to move the ship through space, air, or water up to the ship's speed. If the ship is in space and no other objects weighing 1 ton or more are within 1 mile of it, you can use the spelljamming helm to move the vessel fast enough to travel 100 million miles in 24 hours.\n- You can steer the vessel, albeit in a somewhat clumsy fashion, in much the way that a rudder or oars can be used to maneuver a seafaring ship.\n- At any time, you can see and hear what's happening on and around the vessel as though you were standing in a location of your choice aboard it.\n\nTransfer Attunement\nYou can use an action to touch a willing spellcaster. That creature attunes to the spelljamming helm immediately, and your attunement to it ends.\n\nCost of a Spelljamming Helm\nA spelljamming helm propels and steers a ship much as sails, oars, and rudders work on a seafaring vessel, and a spelljamming helm is easy to create if one has the proper spell. Create spelljamming helm has a material component cost of 5,000 gp, so that's the least one can pay to acquire a spelljamming helm.\n\nWildspace merchants, including dohwars and mercanes (both described in Boo's Astral Menagerie), typically sell a spelljamming helm for substantially more than it cost to make. How much more depends on the market, but 7,500 gp would be a reasonable demand. A desperate buyer in a seller's market might pay 10,000 gp or more.",
+      "fluffText": "",
+      "images": [
+        {
+          "path": "Data/Items/Images/AAG/Spelljamming Helm.webp",
+          "kind": "internal",
+          "width": 942,
+          "height": 1000
+        },
+        {
+          "path": "Data/Items/Images/AAG/Spelljamming Helms.webp",
+          "kind": "internal",
+          "width": 1700,
+          "height": 903,
+          "credit": "Robson Michel",
+          "title": "Three Examples of a Spelljamming Helm"
+        }
+      ],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "book",
+          "name": "Boo's Astral Menagerie",
+          "source": "BAM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "dohwar",
+          "source": "BAM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "creature",
+          "name": "mercane",
+          "source": "BAM",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "spell",
+          "name": "Create spelljamming helm",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        },
+        {
+          "kind": "status",
+          "name": "concentration",
+          "source": "",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Spelljamming Helm\nType: Wondrous Item\nRarity: rare\nRequires attunement by a spellcaster\n\nThe function of this ornate chair is to propel and maneuver a ship on which it has been installed through space and air. It can also propel and maneuver a ship on water or underwater, provided the ship is built for such travel. The ship in question must weigh 1 ton or more.\n\nThe sensation of being attuned to a spelljamming helm is akin to the pins-and-needles effect one experiences after one's arm or leg falls asleep, but not as painful.\n\nWhile attuned to a spelljamming helm and sitting in it, you gain the following abilities for as long as you maintain concentration (as if concentrating on a spell):\n\n- You can use the spelljamming helm to move the ship through space, air, or water up to the ship's speed. If the ship is in space and no other objects weighing 1 ton or more are within 1 mile of it, you can use the spelljamming helm to move the vessel fast enough to travel 100 million miles in 24 hours.\n- You can steer the vessel, albeit in a somewhat clumsy fashion, in much the way that a rudder or oars can be used to maneuver a seafaring ship.\n- At any time, you can see and hear what's happening on and around the vessel as though you were standing in a location of your choice aboard it.\n\nTransfer Attunement\nYou can use an action to touch a willing spellcaster. That creature attunes to the spelljamming helm immediately, and your attunement to it ends.\n\nCost of a Spelljamming Helm\nA spelljamming helm propels and steers a ship much as sails, oars, and rudders work on a seafaring vessel, and a spelljamming helm is easy to create if one has the proper spell. Create spelljamming helm has a material component cost of 5,000 gp, so that's the least one can pay to acquire a spelljamming helm.\n\nWildspace merchants, including dohwars and mercanes (both described in Boo's Astral Menagerie), typically sell a spelljamming helm for substantially more than it cost to make. How much more depends on the market, but 7,500 gp would be a reasonable demand. A desperate buyer in a seller's market might pay 10,000 gp or more.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_5e89b80916d5d3a27640",
+      "name": "Squid Ship",
+      "source": "AAG",
+      "page": 48,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2500000,
+        "crew": 13,
+        "vehAc": 15,
+        "vehHp": 300,
+        "vehDmgThresh": 15,
+        "vehSpeed": 3.5,
+        "capCargo": 20,
+        "seeAlsoVehicle": [
+          "Squid Ship"
+        ]
+      },
+      "rulesText": "Among the oldest types of spelljamming vessels, squid ships are popular with privateers and are often used as patrol ships. Standard weapons on a squid ship include a forward-mounted mangonel, two aft-mounted ballistae, and a reinforced bow for ramming. The tentacles that extend from the bow account for nearly half the ship's keel length.\n\nSquid ships can float and sail on water, and they can land on the ground.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Squid Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Squid Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2500000 cp\nCrew: 13\nCargo capacity (tons): 20\nVehicle AC: 15\nVehicle hit points: 300\nVehicle speed (mph): 3.5\nVehicle damage threshold: 15\n\nAmong the oldest types of spelljamming vessels, squid ships are popular with privateers and are often used as patrol ships. Standard weapons on a squid ship include a forward-mounted mangonel, two aft-mounted ballistae, and a reinforced bow for ramming. The tentacles that extend from the bow account for nearly half the ship's keel length.\n\nSquid ships can float and sail on water, and they can land on the ground.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_73783f268b696362d620",
+      "name": "Star Moth",
+      "source": "AAG",
+      "page": 50,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 4000000,
+        "crew": 13,
+        "vehAc": 13,
+        "vehHp": 400,
+        "vehDmgThresh": 15,
+        "vehSpeed": 5.5,
+        "capCargo": 30,
+        "seeAlsoVehicle": [
+          "Star Moth"
+        ]
+      },
+      "rulesText": "Star moths are ships constructed and flown by astral elves, who don't like it when these ships end up in the hands of others.\n\nA star moth's hull is fashioned from a grown and sculpted organic substance, and its enormous, decorative wings are made of shimmering crystal. The vessel is built for space travel, but its design does enable it to float on water or land safely on the ground. Standard weaponry includes two ballistae nestled in the star moth's eye holes and a mangonel mounted above the bridge.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Star Moth",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Star Moth\nType: Vehicle (Space)\nRarity: none\nValue: 4000000 cp\nCrew: 13\nCargo capacity (tons): 30\nVehicle AC: 13\nVehicle hit points: 400\nVehicle speed (mph): 5.5\nVehicle damage threshold: 15\n\nStar moths are ships constructed and flown by astral elves, who don't like it when these ships end up in the hands of others.\n\nA star moth's hull is fashioned from a grown and sculpted organic substance, and its enormous, decorative wings are made of shimmering crystal. The vessel is built for space travel, but its design does enable it to float on water or land safely on the ground. Standard weaponry includes two ballistae nestled in the star moth's eye holes and a mangonel mounted above the bridge.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_291b7796d1ad2e988245",
+      "name": "Turtle Ship",
+      "source": "AAG",
+      "page": 52,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 4000000,
+        "crew": 16,
+        "vehAc": 19,
+        "vehHp": 300,
+        "vehDmgThresh": 15,
+        "vehSpeed": 3,
+        "capCargo": 30,
+        "seeAlsoVehicle": [
+          "Turtle Ship"
+        ]
+      },
+      "rulesText": "A turtle ship is encased in a protective metal shell, as befits its name, and bristles with weapons. In addition to its roomy quarters, it can carry a decent- sized payload, making it popular among traders and others who need a lot of cargo space. The ship can land on the ground, and it floats on water. Sliding panels can be closed to make the hull airtight, enabling the ship to travel underwater safely, even to great depths. If the ship takes damage while on or under the water, interior hatches can be sealed to prevent the ship from flooding completely.\n\nStandard weaponry on a turtle ship includes three forward-mounted ballistae and a rear-facing mangonel. These weapons can't be used while the ship is underwater.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Turtle Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Turtle Ship\nType: Vehicle (Space)\nRarity: none\nValue: 4000000 cp\nCrew: 16\nCargo capacity (tons): 30\nVehicle AC: 19\nVehicle hit points: 300\nVehicle speed (mph): 3\nVehicle damage threshold: 15\n\nA turtle ship is encased in a protective metal shell, as befits its name, and bristles with weapons. In addition to its roomy quarters, it can carry a decent- sized payload, making it popular among traders and others who need a lot of cargo space. The ship can land on the ground, and it floats on water. Sliding panels can be closed to make the hull airtight, enabling the ship to travel underwater safely, even to great depths. If the ship takes damage while on or under the water, interior hatches can be sealed to prevent the ship from flooding completely.\n\nStandard weaponry on a turtle ship includes three forward-mounted ballistae and a rear-facing mangonel. These weapons can't be used while the ship is underwater.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_8242a1b2de60da4e804c",
+      "name": "Tyrant Ship",
+      "source": "AAG",
+      "page": 54,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "crew": 10,
+        "vehAc": 17,
+        "vehHp": 300,
+        "vehDmgThresh": 20,
+        "vehSpeed": 4.5,
+        "capCargo": 20,
+        "seeAlsoVehicle": [
+          "Tyrant Ship"
+        ]
+      },
+      "rulesText": "Beholders carve tyrant ships out of stone using their disintegration rays and use these ships to wander the Astral Plane, looking for worlds to conquer and rival beholders to destroy. No two tyrant ships look alike, but they all have one or more features reminiscent of their creators, such as a bulbous shape and eyestalks.\n\nA spherical chamber on the ship's command deck functions as a spelljamming helm that only beholders can attune to. Any beholder that occupies this chamber can attune to it. Reducing a tyrant ship to 0 hit points not only destroys it but also destroys the ship's spelljamming helm and eyestalk cannons.\n\nA tyrant ship can't float on water, but it can safely land on the ground.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Tyrant Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Tyrant Ship\nType: Vehicle (Space)\nRarity: none\nCrew: 10\nCargo capacity (tons): 20\nVehicle AC: 17\nVehicle hit points: 300\nVehicle speed (mph): 4.5\nVehicle damage threshold: 20\n\nBeholders carve tyrant ships out of stone using their disintegration rays and use these ships to wander the Astral Plane, looking for worlds to conquer and rival beholders to destroy. No two tyrant ships look alike, but they all have one or more features reminiscent of their creators, such as a bulbous shape and eyestalks.\n\nA spherical chamber on the ship's command deck functions as a spelljamming helm that only beholders can attune to. Any beholder that occupies this chamber can attune to it. Reducing a tyrant ship to 0 hit points not only destroys it but also destroys the ship's spelljamming helm and eyestalk cannons.\n\nA tyrant ship can't float on water, but it can safely land on the ground.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_d9a8472bc0012ba274ef",
+      "name": "Wasp Ship",
+      "source": "AAG",
+      "page": 56,
+      "recordKind": "item",
+      "type": {
+        "name": "Vehicle (Space)",
+        "source": "AAG",
+        "description": "",
+        "code": "SPC"
+      },
+      "rarity": "none",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "value": 2000000,
+        "crew": 5,
+        "vehAc": 15,
+        "vehHp": 250,
+        "vehDmgThresh": 15,
+        "vehSpeed": 5.5,
+        "capCargo": 10,
+        "seeAlsoVehicle": [
+          "Wasp Ship"
+        ]
+      },
+      "rulesText": "Wasp ships are lightweight wooden vessels capable of landing safely on the ground, but not on water. They appeal to adventurers because they're affordable and don't require a large crew. Pirates like them because they're swift. Aristocrats are fond of using them as flying yachts because the ship's cargo hold can be easily converted into posh living quarters.\n\nThe ship's raised back provides high ground for a weapon emplacement, which is typically equipped with a ballista.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [
+        {
+          "kind": "vehicle",
+          "name": "Wasp Ship",
+          "source": "AAG",
+          "status": "name_only",
+          "reason": "full_rules_not_in_the_three_item_files"
+        }
+      ],
+      "missingContent": [],
+      "description": "Wasp Ship\nType: Vehicle (Space)\nRarity: none\nValue: 2000000 cp\nCrew: 5\nCargo capacity (tons): 10\nVehicle AC: 15\nVehicle hit points: 250\nVehicle speed (mph): 5.5\nVehicle damage threshold: 15\n\nWasp ships are lightweight wooden vessels capable of landing safely on the ground, but not on water. They appeal to adventurers because they're affordable and don't require a large crew. Pirates like them because they're swift. Aristocrats are fond of using them as flying yachts because the ship's cargo hold can be easily converted into posh living quarters.\n\nThe ship's raised back provides high ground for a weapon emplacement, which is typically equipped with a ballista.",
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_AAG_da6fc79f7b725532bf3c",
+      "name": "Wildspace Orrery",
+      "source": "AAG",
+      "page": 23,
+      "recordKind": "item",
+      "type": {
+        "name": "Wondrous Item",
+        "description": ""
+      },
+      "rarity": "uncommon",
+      "attunement": {
+        "required": false,
+        "optional": false,
+        "requirementText": ""
+      },
+      "properties": [],
+      "masteries": [],
+      "baseItem": null,
+      "mechanics": {
+        "wondrous": true
+      },
+      "rulesText": "Inside a Wildspace system, this portable arcane device automatically tracks the positions and movements of all suns, planets, moons, and comets within that system, projecting a display of all these bodies in the space above its current location. In that display, a white, pulsating pinprick of light marks the orrery's location.",
+      "fluffText": "",
+      "images": [],
+      "relatedItems": [],
+      "externalReferences": [],
+      "missingContent": [],
+      "description": "Wildspace Orrery\nType: Wondrous Item\nRarity: uncommon\n\nInside a Wildspace system, this portable arcane device automatically tracks the positions and movements of all suns, planets, moons, and comets within that system, projecting a display of all these bodies in the space above its current location. In that display, a white, pulsating pinprick of light marks the orrery's location.",
+      "textFullyResolved": true
+    }
+  ]
+}

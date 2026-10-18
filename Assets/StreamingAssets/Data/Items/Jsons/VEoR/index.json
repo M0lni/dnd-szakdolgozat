@@ -1,0 +1,29 @@
+{
+  "source": "VEoR",
+  "items": [
+    {
+      "id": "item_VEoR_1f39421ccf97d2c15802",
+      "name": "Chime of Exile",
+      "type": "Wondrous Item",
+      "rarity": "very rare",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VEoR_8ba423700271e04f9b44",
+      "name": "Crown of Lies",
+      "type": "Wondrous Item",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    },
+    {
+      "id": "item_VEoR_2fba6531035ef7c14d22",
+      "name": "Rod of Seven Parts",
+      "type": "Rod",
+      "rarity": "artifact",
+      "hasImages": true,
+      "textFullyResolved": true
+    }
+  ]
+}
