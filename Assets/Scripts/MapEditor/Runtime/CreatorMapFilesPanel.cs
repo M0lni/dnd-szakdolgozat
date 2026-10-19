@@ -106,6 +106,7 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
     {if(newButton!=null)newButton.interactable=Ready;if(loadButton!=null)loadButton.interactable=Ready&&names.Count>0;if(saveButton!=null)saveButton.interactable=Ready;if(saveAsButton!=null)saveAsButton.interactable=Ready;}
     private void Update()
     {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
         if(!IsOpen)return;UpdateButtons();bool escape=false;
 #if ENABLE_INPUT_SYSTEM
         escape=Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame;

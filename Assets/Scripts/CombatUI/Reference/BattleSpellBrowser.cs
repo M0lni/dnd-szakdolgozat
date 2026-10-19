@@ -136,6 +136,7 @@ namespace DnD.CombatUI.Reference
         private void Status(string value) { if(statusText!=null){statusText.richText=false;statusText.text=value;} }
         private void Update()
         {
+            if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
             if (!IsOpen) return;
             bool escape=false;
 #if ENABLE_INPUT_SYSTEM

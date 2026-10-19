@@ -11,6 +11,7 @@ public static class BattleInput
 {
     public static bool RightMousePressed()
     {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput) return false;
 #if ENABLE_INPUT_SYSTEM
         return Mouse.current != null && Mouse.current.rightButton.wasPressedThisFrame;
 #elif ENABLE_LEGACY_INPUT_MANAGER
@@ -21,6 +22,7 @@ public static class BattleInput
     }
     public static bool GetKeyDown(KeyCode key)
     {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput) return false;
         GameObject focused = EventSystem.current != null ? EventSystem.current.currentSelectedGameObject : null;
         if (focused != null && (focused.GetComponentInParent<TMP_InputField>() != null ||
             focused.GetComponentInParent<InputField>() != null)) return false;

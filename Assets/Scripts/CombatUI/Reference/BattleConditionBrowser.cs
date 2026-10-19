@@ -103,6 +103,7 @@ namespace DnD.CombatUI.Reference
         private void Status(string message){if(statusText!=null){statusText.richText=false;statusText.text=message;}}
         private void Update()
         {
+            if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
             if(!IsOpen)return;bool escape=false;
 #if ENABLE_INPUT_SYSTEM
             escape=Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame;

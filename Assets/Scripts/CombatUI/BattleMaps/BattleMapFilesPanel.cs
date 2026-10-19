@@ -78,6 +78,7 @@ public sealed class BattleMapFilesPanel : MonoBehaviour
     }
     private void Update()
     {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
         bool allowed = session != null && session.mapManager != null && session.mapManager.CanEditMap;
         if(openButton!=null)openButton.interactable=allowed;
         if(!IsOpen)return;

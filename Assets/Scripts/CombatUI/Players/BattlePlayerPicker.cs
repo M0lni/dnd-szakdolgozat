@@ -53,6 +53,7 @@ public sealed class BattlePlayerPicker : MonoBehaviour
     }
     private void Update()
     {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
 #if ENABLE_INPUT_SYSTEM
         if (IsOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) Hide();
 #endif

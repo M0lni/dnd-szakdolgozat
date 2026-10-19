@@ -110,6 +110,7 @@ public class MonsterBrowser : MonoBehaviour
     private void OnDisable() { if (initialized) Hide(); }
     private void Update()
     {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
         if (!IsOpen) return;
         if (searchPending && Time.unscaledTime >= searchDue) { searchPending = false; RefreshList(); }
         bool escape = false;
