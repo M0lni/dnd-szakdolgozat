@@ -2,6 +2,7 @@ using System;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public sealed class BattlePlayerEditor : MonoBehaviour
@@ -22,7 +23,30 @@ public sealed class BattlePlayerEditor : MonoBehaviour
     private bool previousInteractable;
     private bool wired, returnToDetails, previousMapSuspend, previousShortcutsSuspend;
     public bool IsOpen => editorRoot != null && editorRoot.activeSelf;
+    private void Awake() => PrepareEmbeddedUI();
     private void Start() => Wire();
+    private void PrepareEmbeddedUI()
+    {
+        if (editorRoot == null) return;
+        // The embedded creator shares BattleScene's existing EventSystem and input module.
+        foreach (var events in editorRoot.GetComponentsInChildren<EventSystem>(true))
+        {
+            foreach (var input in events.GetComponents<BaseInputModule>()) input.enabled = false;
+            events.enabled = false;
+        }
+        var characterCanvas = sheet != null ? sheet.GetComponentInParent<Canvas>(true) : null;
+        if (characterCanvas == null) return;
+        foreach (var spells in editorRoot.GetComponentsInChildren<DnD.Spells.CharacterSpellsUI>(true))
+        {
+            if (spells.editorRoot == null) continue;
+            var modalCanvas = spells.editorRoot.GetComponentInParent<Canvas>(true);
+            if (modalCanvas == null || modalCanvas == characterCanvas) continue;
+            // Sibling order alone cannot raise a modal above an overriding sibling canvas.
+            modalCanvas.overrideSorting = true;
+            modalCanvas.sortingLayerID = characterCanvas.sortingLayerID;
+            modalCanvas.sortingOrder = Mathf.Max(modalCanvas.sortingOrder, characterCanvas.sortingOrder + 1);
+        }
+    }
     private void Wire()
     {
         if (wired || sheet == null) return;
@@ -34,6 +58,7 @@ public sealed class BattlePlayerEditor : MonoBehaviour
         Wire();
         if (players == null || !players.IsPlayer(character) || !players.CanEdit(character) || sheet == null || editorRoot == null) return;
         if (IsOpen) return;
+        PrepareEmbeddedUI();
         if (selection != CharacterSelectionManager.Instance)
         {
             if (selection != null) selection.OnSelectionChanged -= Selected;
