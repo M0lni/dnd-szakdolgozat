@@ -43,7 +43,7 @@ namespace DnD.CombatUI.Details
             var rect = Rect(name, parent); var label = rect.gameObject.AddComponent<TextMeshProUGUI>(); label.font = TMP_Settings.defaultFontAsset;
             Layout(rect); // Do not let long text impose a minimum width on the parent panel.
             label.text = value; label.fontSize = size; label.color = Ink; label.richText = false; label.raycastTarget = false;
-            label.enableWordWrapping = true; label.alignment = TextAlignmentOptions.TopLeft; return label;
+            label.textWrappingMode = TextWrappingModes.Normal; label.alignment = TextAlignmentOptions.TopLeft; return label;
         }
         public static void Muted(TextMeshProUGUI text) => text.color = new Color(Ink.r, Ink.g, Ink.b, 0.65f);
         public static TMP_InputField Input(string name, Transform parent, string placeholder, int size)
@@ -53,8 +53,8 @@ namespace DnD.CombatUI.Details
             input.contentType = TMP_InputField.ContentType.IntegerNumber; input.lineType = TMP_InputField.LineType.SingleLine;
             input.customCaretColor = true; input.caretColor = Ink;
             var area = Rect("TextArea", rect); Stretch(area); area.offsetMin = new Vector2(8, 4); area.offsetMax = new Vector2(-8, -4); area.gameObject.AddComponent<RectMask2D>();
-            var text = Label("Text", area, "", size); Stretch((RectTransform)text.transform); text.enableWordWrapping = false; text.alignment = TextAlignmentOptions.Center;
-            var hint = Label("Placeholder", area, placeholder, 20); Stretch((RectTransform)hint.transform); hint.enableWordWrapping = false; hint.alignment = TextAlignmentOptions.Center; Muted(hint);
+            var text = Label("Text", area, "", size); Stretch((RectTransform)text.transform); text.textWrappingMode = TextWrappingModes.NoWrap; text.alignment = TextAlignmentOptions.Center;
+            var hint = Label("Placeholder", area, placeholder, 20); Stretch((RectTransform)hint.transform); hint.textWrappingMode = TextWrappingModes.NoWrap; hint.alignment = TextAlignmentOptions.Center; Muted(hint);
             input.textViewport = area; input.textComponent = text; input.placeholder = hint; return input;
         }
         public static Button Button(string name, Transform parent, string caption, float width, float height)
@@ -63,7 +63,7 @@ namespace DnD.CombatUI.Details
             Layout(rect, width: width, height: height, flexibleWidth: width < 0 ? 1 : 0);
             var button = rect.gameObject.AddComponent<Button>(); button.targetGraphic = image;
             var label = Label("Caption", rect, caption, 21); Stretch((RectTransform)label.transform);
-            label.enableWordWrapping = false; label.overflowMode = TextOverflowModes.Ellipsis; label.alignment = TextAlignmentOptions.Center; return button;
+            label.textWrappingMode = TextWrappingModes.NoWrap; label.overflowMode = TextOverflowModes.Ellipsis; label.alignment = TextAlignmentOptions.Center; return button;
         }
         public static ScrollRect Scroll(Transform parent, out RectTransform content)
         {

@@ -263,7 +263,7 @@ namespace DnD.UI
             code = DetailUI.Label("Value", codeRow, "", 28);
             code.fontStyle = FontStyles.Bold;
             code.alignment = TextAlignmentOptions.Left;
-            code.enableWordWrapping = false;
+            code.textWrappingMode = TextWrappingModes.NoWrap;
             code.enableAutoSizing = true;
             code.fontSizeMin = 16;
             code.fontSizeMax = 28;

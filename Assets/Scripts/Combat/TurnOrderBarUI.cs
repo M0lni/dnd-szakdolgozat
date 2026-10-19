@@ -91,7 +91,7 @@ public class TurnOrderBarUI : MonoBehaviour
             roundText = DetailUI.Label("Value", roundBadge, "", 20);
             var textRect = (RectTransform)roundText.transform; DetailUI.Stretch(textRect);
             textRect.offsetMin = new Vector2(8, 6); textRect.offsetMax = new Vector2(-8, -6);
-            roundText.enableWordWrapping = false; roundText.alignment = TextAlignmentOptions.Center;
+            roundText.textWrappingMode = TextWrappingModes.NoWrap; roundText.alignment = TextAlignmentOptions.Center;
             roundText.fontStyle = FontStyles.Bold; roundText.enableAutoSizing = true;
             roundText.fontSizeMin = 12; roundText.fontSizeMax = 20;
             roundText.overflowMode = TextOverflowModes.Ellipsis;
@@ -201,7 +201,7 @@ public class TurnOrderBarUI : MonoBehaviour
         var title = DetailUI.Label("Label", banner, "CURRENT TURN", 13);
         DetailUI.Stretch((RectTransform)title.transform);
         title.alignment = TextAlignmentOptions.Center; title.fontStyle = FontStyles.Bold;
-        title.enableWordWrapping = false;
+        title.textWrappingMode = TextWrappingModes.NoWrap;
 
         var name = DetailUI.Label("CurrentTurnName", card, characterName, 12);
         var nameRect = (RectTransform)name.transform;
@@ -210,7 +210,7 @@ public class TurnOrderBarUI : MonoBehaviour
         nameRect.pivot = new Vector2(.5f, 0); nameRect.anchoredPosition = new Vector2(0, 2);
         nameRect.sizeDelta = new Vector2(-10, 16);
         name.color = DetailUI.CardColor; name.fontStyle = FontStyles.Bold;
-        name.alignment = TextAlignmentOptions.Center; name.enableWordWrapping = false;
+        name.alignment = TextAlignmentOptions.Center; name.textWrappingMode = TextWrappingModes.NoWrap;
         name.enableAutoSizing = true; name.fontSizeMin = 10; name.fontSizeMax = 12;
         name.overflowMode = TextOverflowModes.Ellipsis;
     }

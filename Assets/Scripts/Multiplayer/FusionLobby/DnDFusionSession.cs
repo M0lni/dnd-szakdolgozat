@@ -23,13 +23,12 @@ namespace DnD.Multiplayer
             public string name;
             public bool host;
             public bool ready;
+            [NonSerialized] public bool awaitingName;
         }
 
-        [Serializable]
         private sealed class Admission
         {
-            public int protocol = 2;
-            public string name;
+            public string name = "Player";
             public string proof;
             public string resumeKey;
         }
@@ -38,6 +37,7 @@ namespace DnD.Multiplayer
         private sealed class LobbyMessage
         {
             public string kind;
+            public string name;
             public bool ready;
             public bool battle;
             public LobbyPlayer[] players;
@@ -169,7 +169,7 @@ namespace DnD.Multiplayer
                  Settings != null && SceneManager.GetActiveScene().path == Settings.battleScenePath && !battle))
             {
                 nextRosterRequest = Time.unscaledTime + 3;
-                SendToHost(new LobbyMessage { kind = "hello" });
+                SendToHost(new LobbyMessage { kind = "hello", name = localName });
             }
         }
 
@@ -278,8 +278,7 @@ namespace DnD.Multiplayer
                     info.AddSceneRef(SceneRef.FromIndex(roomIndex), LoadSceneMode.Single);
                     initialScene = info;
                 }
-                byte[] token = Encoding.UTF8.GetBytes(JsonUtility.ToJson(new Admission
-                    { name = localName, proof = admissionProof, resumeKey = localResume.Secret }));
+                byte[] token = FusionAdmissionToken.Encode(localResume.Secret, admissionProof);
                 var startTask = runner.StartGame(new StartGameArgs
                 {
                     Config = networkConfig,
@@ -315,7 +314,7 @@ namespace DnD.Multiplayer
                     EnsureHostRow();
                     BroadcastRoster();
                 }
-                else SendToHost(new LobbyMessage { kind = "hello" });
+                else SendToHost(new LobbyMessage { kind = "hello", name = localName });
                 SetStatus(battle ? "Connected to the battle. Synchronizing…" : "Connected to the lobby.");
             }
             catch (Exception ex)
@@ -677,6 +676,18 @@ namespace DnD.Multiplayer
                 if (!roster.TryGetValue(player, out var row) || row.host) return;
                 if (message.kind == "hello")
                 {
+                    if (row.awaitingName)
+                    {
+                        string previousName = row.name;
+                        if (!TrySetPlayerName(row, message.name))
+                        {
+                            Debug.LogWarning("[DnD Fusion] Player disconnected: invalid display name.", this);
+                            source.Disconnect(player); return;
+                        }
+                        row.awaitingName = false;
+                        if (!string.Equals(previousName, row.name, StringComparison.Ordinal))
+                        { BroadcastRoster(); return; }
+                    }
                     // This snapshot is also required by clients joining an active battle.
                     SendToPlayer(player, new LobbyMessage { kind = "roster", battle = battle, players = players.ToArray() });
                     return;
@@ -699,13 +710,30 @@ namespace DnD.Multiplayer
 
         public void OnConnectRequest(NetworkRunner source, NetworkRunnerCallbackArgs.ConnectRequest request, byte[] token)
         {
-            if (source != runner || ReturningToMenu || exitState.Requested || token == null || token.Length > 512)
-            { request.Refuse(); return; }
-            var admission = ReadAdmission(token);
-            if (admission == null || !string.Equals(admission.proof ?? "", admissionProof, StringComparison.Ordinal) ||
-                resumeRegistry == null || !resumeRegistry.CanJoin(admission.resumeKey))
-            { request.Refuse(); return; }
+            if (source != runner)
+            { RefuseJoin(request, "inactive runner"); return; }
+            if (ReturningToMenu || exitState.Requested)
+            { RefuseJoin(request, "room is closing"); return; }
+            if (token == null || token.Length > FusionAdmissionToken.MaximumBytes)
+            { RefuseJoin(request, "missing or oversized connection data"); return; }
+            var admission = ReadAdmission(token, out string admissionError);
+            if (admission == null)
+            { RefuseJoin(request, admissionError); return; }
+            if (!string.Equals(admission.proof ?? "", admissionProof, StringComparison.Ordinal))
+            { RefuseJoin(request, "password verification failed (case and spaces are significant)"); return; }
+            if (resumeRegistry == null)
+            { RefuseJoin(request, "host admission state is not ready"); return; }
+            if (!resumeRegistry.CanJoin(admission.resumeKey))
+            { RefuseJoin(request, "reconnect identity is already connected or the participant history limit was reached"); return; }
             request.Accept();
+            Debug.Log("[DnD Fusion] Join request accepted.", this);
+        }
+
+        // Admission reasons stay on the host; passwords, proofs and reconnect keys are never logged.
+        private void RefuseJoin(NetworkRunnerCallbackArgs.ConnectRequest request, string reason)
+        {
+            Debug.LogWarning("[DnD Fusion] Join request refused: " + reason + ".", this);
+            request.Refuse();
         }
 
         public void OnPlayerJoined(NetworkRunner source, PlayerRef player)
@@ -718,7 +746,7 @@ namespace DnD.Multiplayer
                 if (admission == null || !string.Equals(admission.proof ?? "", admissionProof, StringComparison.Ordinal) ||
                     resumeRegistry == null || !resumeRegistry.Connect(admission.resumeKey, player.PlayerId))
                 { source.Disconnect(player); return; }
-                roster[player] = new LobbyPlayer { id = player.PlayerId, name = admission.name };
+                roster[player] = new LobbyPlayer { id = player.PlayerId, name = admission.name, awaitingName = true };
             }
             BroadcastRoster();
         }
@@ -731,17 +759,21 @@ namespace DnD.Multiplayer
         }
 
         private static Admission ReadAdmission(byte[] token)
+        { return ReadAdmission(token, out _); }
+
+        private static Admission ReadAdmission(byte[] token, out string error)
         {
-            if (token == null || token.Length == 0 || token.Length > 512) return null;
-            try
-            {
-                var value = JsonUtility.FromJson<Admission>(Encoding.UTF8.GetString(token));
-                if (value == null || value.protocol != 2 || !FusionReconnectRegistry.ValidSecret(value.resumeKey) || string.IsNullOrWhiteSpace(value.name) ||
-                    value.name.Length > 32 || value.name.Any(char.IsControl)) return null;
-                value.name = value.name.Trim();
-                return value;
-            }
-            catch { return null; }
+            if (!FusionAdmissionToken.TryDecode(token, out string resumeKey, out string proof, out error)) return null;
+            return new Admission { proof = proof, resumeKey = resumeKey };
+        }
+
+        // A reliable lobby message can rename only its authenticated sender's row.
+        private static bool TrySetPlayerName(LobbyPlayer row, string requested)
+        {
+            string name = (requested ?? "").Trim();
+            if (row == null || name.Length == 0 || name.Length > 32 || name.Any(char.IsControl)) return false;
+            row.name = name;
+            return true;
         }
 
         private static bool IsCodeCharacter(char value) => value >= 'A' && value <= 'Z' || value >= '0' && value <= '9';

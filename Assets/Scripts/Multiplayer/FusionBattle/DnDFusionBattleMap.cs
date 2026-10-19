@@ -157,7 +157,7 @@ namespace DnD.Multiplayer
             var background = DetailUI.Background(rect, new Color(.08f, .08f, .08f, .88f)); background.raycastTarget = false;
             transferText = DetailUI.Label("Status", rect, "", 15); transferText.color = Color.white;
             var label = (RectTransform)transferText.transform; DetailUI.Stretch(label); label.offsetMin = new Vector2(8, 2); label.offsetMax = new Vector2(-8, -2);
-            transferText.alignment = TextAlignmentOptions.MidlineLeft; transferText.enableWordWrapping = false; transferText.overflowMode = TextOverflowModes.Ellipsis;
+            transferText.alignment = TextAlignmentOptions.MidlineLeft; transferText.textWrappingMode = TextWrappingModes.NoWrap; transferText.overflowMode = TextOverflowModes.Ellipsis;
             transferBox = rect.gameObject; transferBox.SetActive(false);
         }
         private void UpdateProgress()

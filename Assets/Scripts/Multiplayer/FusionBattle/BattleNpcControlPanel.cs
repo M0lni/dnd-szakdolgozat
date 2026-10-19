@@ -48,7 +48,7 @@ namespace DnD.Multiplayer
             else
             {
                 var label = DetailUI.Label("NpcControl", wrapper, "Control: " + summary, 16);
-                label.enableWordWrapping = false; label.overflowMode = TextOverflowModes.Ellipsis;
+                label.textWrappingMode = TextWrappingModes.NoWrap; label.overflowMode = TextOverflowModes.Ellipsis;
                 DetailUI.Layout((RectTransform)label.transform, height: 26); DetailUI.Muted(label);
             }
             return wrapper.gameObject;
@@ -97,7 +97,7 @@ namespace DnD.Multiplayer
             window.offsetMin = window.offsetMax = Vector2.zero; DetailUI.Background(window, DetailUI.Paper); DetailUI.Border(window); DetailUI.Vertical(window, 12, 18);
             var header = DetailUI.Rect("Header", window); DetailUI.Horizontal(header, 12); DetailUI.Layout(header, height: 46);
             title = DetailUI.Label("Title", header, "NPC CONTROL", 25); title.fontStyle = FontStyles.Bold;
-            title.enableWordWrapping = false; title.overflowMode = TextOverflowModes.Ellipsis; DetailUI.Layout((RectTransform)title.transform, flexibleWidth: 1);
+            title.textWrappingMode = TextWrappingModes.NoWrap; title.overflowMode = TextOverflowModes.Ellipsis; DetailUI.Layout((RectTransform)title.transform, flexibleWidth: 1);
             DetailUI.Button("Close", header, "Close", 110, 44).onClick.AddListener(Close);
             var hint = DetailUI.Label("Hint", window, "Choose who can control this NPC and view its stats. Character editing stays with the DM.", 19);
             DetailUI.Layout((RectTransform)hint.transform, height: 60);
@@ -137,7 +137,7 @@ namespace DnD.Multiplayer
             {
                 var card = DetailUI.Card("PlayerControl", list);
                 var row = DetailUI.Rect("Player", card); DetailUI.Horizontal(row, 12); DetailUI.Layout(row, height: 46);
-                var name = DetailUI.Label("Name", row, player.name, 21); name.enableWordWrapping = false; name.overflowMode = TextOverflowModes.Ellipsis;
+                var name = DetailUI.Label("Name", row, player.name, 21); name.textWrappingMode = TextWrappingModes.NoWrap; name.overflowMode = TextOverflowModes.Ellipsis;
                 DetailUI.Layout((RectTransform)name.transform, flexibleWidth: 1); name.alignment = TextAlignmentOptions.Left;
                 bool allowed = granted.Contains(player.id); int playerId = player.id;
                 var button = DetailUI.Button("ToggleControl", row, allowed ? "Revoke control" : "Grant control", 210, 44);
