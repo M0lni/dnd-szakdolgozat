@@ -75,6 +75,7 @@ public class RightPanelManager : MonoBehaviour
     }
     private void LateUpdate()
     {
+        RefreshRosterPermissions();
         foreach (var row in activeRosterItems)
             if (row != null) ApplyInitiativePermission(row.GetComponentInChildren<RosterItemUI>(true));
         if (!combatRefreshPending || currentView != PanelView.Setup) return;
@@ -374,6 +375,8 @@ void LoadPlayerPortrait(string filePath)
 
     void OnRosterChanged()
     {
+        // Revoked NPC permissions hide rows immediately, even while another input is focused.
+        RefreshRosterPermissions();
         if (SharedSession && RosterInputFocused()) { combatRefreshPending = true; return; }
         if (currentView == PanelView.Setup)
             RefreshSetupView();
@@ -394,7 +397,7 @@ void LoadPlayerPortrait(string filePath)
 
         foreach (var entry in rosterManager.GetRoster())
         {
-            CreateRosterItem(entry);
+            if (rosterManager.CanShowInRoster(entry)) CreateRosterItem(entry);
         }
 
         UpdateStartCombatButton();
@@ -421,7 +424,7 @@ void LoadPlayerPortrait(string filePath)
         string owner = playerUI != null && playerUI.IsNetworkSession && entry.isPlayerCharacter ? playerUI.OwnerName(entry.characterData) : "";
         itemUI.SetCharacterName(entry.characterData.characterName + (string.IsNullOrEmpty(owner) ? "" : " • " + owner));
         itemUI.SetOnMapIndicator(entry.isOnMap);
-        itemUI.SetRemoveButtonVisible(isDM && !entry.isPlayerCharacter);
+        itemUI.SetRemoveButtonVisible(rosterManager.CanRemoveEntry(entry.characterData.id));
 
         if (pendingInitiative.TryGetValue(entry.characterData.id, out int existingValue))
             itemUI.SetInitiativeValue(existingValue.ToString());
@@ -502,13 +505,36 @@ void LoadPlayerPortrait(string filePath)
         }
     }
 
-    void OnRosterItemRemoveClicked(string characterId)
+    private void RefreshRosterPermissions()
     {
-        if (SharedSession && !isDM) return;
-        bool success = rosterManager?.RemoveEntry(characterId) ?? false;
-        if (success)
+        var entries = new Dictionary<string, RosterManager.RosterEntry>();
+        if (rosterManager != null)
+            foreach (var entry in rosterManager.GetRoster())
+                if (entry?.characterData?.id != null) entries[entry.characterData.id] = entry;
+        foreach (var row in activeRosterItems)
         {
+            if (row == null) continue;
+            var item = row.GetComponentInChildren<RosterItemUI>(true);
+            if (item == null) continue;
+            entries.TryGetValue(item.characterId, out var entry);
+            row.SetActive(rosterManager != null && rosterManager.CanShowInRoster(entry));
+            item.SetRemoveButtonVisible(rosterManager?.CanRemoveEntry(item.characterId) == true);
+        }
+    }
+
+    async void OnRosterItemRemoveClicked(string characterId)
+    {
+        if (DnD.UI.ApplicationMenu.BlocksSceneInput || rosterManager == null || !rosterManager.CanRemoveEntry(characterId)) return;
+        try
+        {
+            string message = await rosterManager.RemoveEntryAsync(characterId);
+            if (this == null) return;
             pendingInitiative.Remove(characterId);
+            tokenManager?.mapManager?.ImageFeedback(message, false);
+        }
+        catch (Exception error)
+        {
+            if (this != null) tokenManager?.mapManager?.ImageFeedback("Unable to remove character: " + error.Message, false);
         }
     }
 

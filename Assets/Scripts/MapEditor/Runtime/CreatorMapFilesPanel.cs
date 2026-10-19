@@ -1,8 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using DnD.CombatUI.Details;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
@@ -22,6 +24,13 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
     private CreatorMapStore store;
     private readonly List<string> names=new List<string>();
     private bool wired;
+    private Button deleteButton;
+    private Button cancelDeleteButton;
+    private GameObject deleteConfirmation;
+    private RectTransform deleteWindow;
+    private TMP_Text deleteMessage;
+    private string pendingDeleteName;
+    private bool DeletePending => !string.IsNullOrEmpty(pendingDeleteName);
     private IEnumerable<Button> SaveOpeners=>(openSaveButtons??new Button[0]).Where(b=>b!=null).Distinct();
     private IEnumerable<Button> LoadOpeners=>(openLoadButtons??new Button[0]).Where(b=>b!=null).Except(SaveOpeners).Distinct();
     private void Awake()=>Initialize();
@@ -35,7 +44,73 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
         foreach(var button in LoadOpeners)button.onClick.AddListener(ShowLoad);
         closeButton?.onClick.AddListener(Hide);refreshButton?.onClick.AddListener(Refresh);
         newButton?.onClick.AddListener(NewMap);loadButton?.onClick.AddListener(Load);saveButton?.onClick.AddListener(Save);saveAsButton?.onClick.AddListener(SaveAs);
+        BuildDeleteControls();
         return true;
+    }
+    private void BuildDeleteControls()
+    {
+        if(loadButton==null||loadButton.transform.parent==null)return;
+        var loadRow=loadButton.transform.parent;
+        if(loadRow.parent==null)return;
+        var actions=DetailUI.Rect("DeleteMapActions",loadRow.parent);
+        actions.SetSiblingIndex(loadRow.GetSiblingIndex()+1);
+        DetailUI.Horizontal(actions,10);DetailUI.Layout(actions,height:44);
+        deleteButton=DetailUI.Button("DeleteMap",actions,"Delete selected map",230,44);
+        deleteButton.onClick.AddListener(RequestDelete);
+
+        var overlay=DetailUI.Rect("DeleteMapConfirmation",panelRoot.transform);
+        deleteConfirmation=overlay.gameObject;DetailUI.Stretch(overlay);
+        // The full-screen image catches pointer events outside the confirmation window.
+        var dim=overlay.gameObject.AddComponent<Image>();dim.color=new Color(0,0,0,.65f);
+        deleteWindow=DetailUI.Rect("Window",overlay);
+        deleteWindow.anchorMin=deleteWindow.anchorMax=new Vector2(.5f,.5f);
+        deleteWindow.pivot=new Vector2(.5f,.5f);deleteWindow.sizeDelta=new Vector2(640,350);
+        DetailUI.Background(deleteWindow,DetailUI.Paper);DetailUI.Border(deleteWindow);DetailUI.Vertical(deleteWindow,14,22);
+        var title=DetailUI.Label("Title",deleteWindow,"DELETE SAVED MAP?",26);
+        title.fontStyle=FontStyles.Bold;DetailUI.Layout((RectTransform)title.transform,height:38);
+        deleteMessage=DetailUI.Label("Message",deleteWindow,"",20);
+        DetailUI.Layout((RectTransform)deleteMessage.transform,height:180);
+        var buttons=DetailUI.Rect("Actions",deleteWindow);DetailUI.Horizontal(buttons,14);DetailUI.Layout(buttons,height:46);
+        cancelDeleteButton=DetailUI.Button("Cancel",buttons,"Cancel",150,46);
+        cancelDeleteButton.onClick.AddListener(CancelDelete);
+        DetailUI.Button("ConfirmDelete",buttons,"Delete map",180,46).onClick.AddListener(ConfirmDelete);
+        deleteConfirmation.SetActive(false);
+    }
+    public void RequestDelete()
+    {
+        if(DnD.UI.ApplicationMenu.BlocksSceneInput||!IsOpen||!Ready||DeletePending||mapDropdown.value<0||mapDropdown.value>=names.Count)return;
+        pendingDeleteName=names[mapDropdown.value];
+        if(mapDropdown.IsExpanded)mapDropdown.Hide();
+        deleteMessage.text="Delete the saved map \""+pendingDeleteName+"\"?\nThis cannot be undone. The map currently open in the editor will be kept.";
+        deleteConfirmation.SetActive(true);deleteConfirmation.transform.SetAsLastSibling();
+        ResizeDeleteWindow();UpdateButtons();
+        if(EventSystem.current!=null)EventSystem.current.SetSelectedGameObject(cancelDeleteButton.gameObject);
+    }
+    private void CancelDelete()
+    {
+        bool wasPending=DeletePending;
+        pendingDeleteName=null;
+        if(deleteConfirmation!=null)deleteConfirmation.SetActive(false);
+        if(wired)UpdateButtons();
+        if(wasPending&&IsOpen&&deleteButton!=null&&EventSystem.current!=null&&!DnD.UI.ApplicationMenu.BlocksSceneInput)
+            EventSystem.current.SetSelectedGameObject(deleteButton.gameObject);
+    }
+    private void ResizeDeleteWindow()
+    {
+        if(deleteWindow==null||!(panelRoot.transform is RectTransform area))return;
+        float scale=Mathf.Min(1,Mathf.Min(Mathf.Max(1,area.rect.width-32)/640,Mathf.Max(1,area.rect.height-32)/350));
+        deleteWindow.localScale=new Vector3(scale,scale,1);
+    }
+    private void ConfirmDelete()
+    {
+        if(DnD.UI.ApplicationMenu.BlocksSceneInput||!IsOpen||!Ready||!DeletePending)return;
+        string target=pendingDeleteName;
+        try
+        {
+            Store.Delete(target);CancelDelete();mapManager.RefreshMapList();Refresh();
+            Message("Deleted saved map: "+target+". The current workspace was kept.",false);
+        }
+        catch(Exception error){CancelDelete();Refresh();Message("Unable to delete map: "+error.Message,true);}
     }
     public void ShowSave()=>Show();
     public void ShowLoad()=>Show();
@@ -45,12 +120,13 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
         if(mapManager.battleCopyMode){Message("Use the battle file panel in BattleScene.",true);return;}
         mapManager.EnterSelectMode();panelRoot.SetActive(true);panelRoot.transform.SetAsLastSibling();Refresh();
     }
-    public void Hide(){if(mapDropdown!=null&&mapDropdown.IsExpanded)mapDropdown.Hide();panelRoot?.SetActive(false);}
+    public void Hide(){CancelDelete();if(mapDropdown!=null&&mapDropdown.IsExpanded)mapDropdown.Hide();panelRoot?.SetActive(false);}
     private static void Fill(TMP_Dropdown field,IEnumerable<string> values)
     {field.ClearOptions();field.AddOptions(values.ToList());field.SetValueWithoutNotify(0);field.RefreshShownValue();}
     public void Refresh()
     {
         if(!wired)return;
+        CancelDelete();
         try
         {
             string previous=mapDropdown.value>=0&&mapDropdown.value<names.Count?names[mapDropdown.value]:null;
@@ -66,6 +142,7 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
     }
     public void NewMap()
     {
+        if(DeletePending)return;
         if(!Ready){Message("The creator map is not ready.",true);return;}
         var previous=mapManager.GetMapData();mapManager.NewMap();
         if(ReferenceEquals(previous,mapManager.GetMapData())){Message("Unable to create a new map. Check map size and cell size.",true);return;}
@@ -73,6 +150,7 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
     }
     public void Load()
     {
+        if(DeletePending)return;
         if(!Ready||mapDropdown.value<0||mapDropdown.value>=names.Count)return;
         string name=names[mapDropdown.value];var before=mapManager.GetMapData();
         // Reuse the creator's transactional decode, texture preparation, migration and workspace reset.
@@ -84,6 +162,7 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
     public void SaveAs()=>SaveInternal(true);
     private void SaveInternal(bool forceNew)
     {
+        if(DeletePending)return;
         if(!Ready){Message("The creator map is not ready.",true);return;}
         try
         {
@@ -103,17 +182,28 @@ public sealed class CreatorMapFilesPanel : MonoBehaviour
     private void Message(string text,bool error)
     {if(statusText!=null){statusText.richText=false;statusText.text=text;}if(error)Debug.LogError("[CreatorMapFiles] "+text,this);else Debug.Log("[CreatorMapFiles] "+text,this);}
     private void UpdateButtons()
-    {if(newButton!=null)newButton.interactable=Ready;if(loadButton!=null)loadButton.interactable=Ready&&names.Count>0;if(saveButton!=null)saveButton.interactable=Ready;if(saveAsButton!=null)saveAsButton.interactable=Ready;}
+    {
+        bool available=Ready&&!DeletePending;
+        if(closeButton!=null)closeButton.interactable=!DeletePending;
+        if(refreshButton!=null)refreshButton.interactable=!DeletePending;
+        if(newButton!=null)newButton.interactable=available;
+        if(loadButton!=null)loadButton.interactable=available&&names.Count>0;
+        if(saveButton!=null)saveButton.interactable=available;
+        if(saveAsButton!=null)saveAsButton.interactable=available;
+        if(deleteButton!=null)deleteButton.interactable=available&&names.Count>0;
+        if(mapDropdown!=null)mapDropdown.interactable=available&&names.Count>0;
+        if(nameInput!=null)nameInput.interactable=available;
+    }
     private void Update()
     {
         if (DnD.UI.ApplicationMenu.BlocksSceneInput) return;
-        if(!IsOpen)return;UpdateButtons();bool escape=false;
+        if(!IsOpen)return;UpdateButtons();if(DeletePending)ResizeDeleteWindow();bool escape=false;
 #if ENABLE_INPUT_SYSTEM
         escape=Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame;
 #elif ENABLE_LEGACY_INPUT_MANAGER
         escape=Input.GetKeyDown(KeyCode.Escape);
 #endif
-        if(escape)Hide();
+        if(escape){if(DeletePending)CancelDelete();else Hide();}
     }
     private void OnDisable()=>Hide();
     private void OnDestroy()

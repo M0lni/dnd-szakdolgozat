@@ -41,6 +41,11 @@ public sealed class CreatorMapStore
         var map=MapPersistence.Read(ExistingPath(name),legacyCellSize,out float size,out bool migrated);
         return new CreatorMapSnapshot(map,size,migrated);
     }
+    // Resolve only a validated creator-map filename; battle copies and shared images are separate.
+    public void Delete(string name)
+    {
+        File.Delete(ExistingPath(name));
+    }
     private static CreatorMapSnapshot Decode(MapSaveData snapshot)
     {
         var model=MapPersistence.Decode(snapshot,snapshot==null?64:snapshot.cellBaseSize,out float size,out bool migrated);

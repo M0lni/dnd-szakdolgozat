@@ -225,6 +225,12 @@ namespace DnD.Multiplayer
         }
         private void PublishToken(SharedTokenState token)
         { AcceptToken(token); Broadcast(new Message { kind = "token", token = token }); }
+        public void RemoveRosterToken(string id)
+        {
+            if (!Ready || session == null || !session.Connected || !session.IsHost) return;
+            var removed = authority.ReturnToRoster(id);
+            if (removed != null) PublishToken(removed);
+        }
         private void HandleClient(Message message)
         {
             switch (message.kind)

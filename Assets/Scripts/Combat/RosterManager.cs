@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
 
 /// <summary>
@@ -44,6 +45,18 @@ public class RosterManager : MonoBehaviour
     // Esemény: amikor a lista változik (hozzáadás, törlés, isOnMap változás),
     // a jobb oldali panel UI scriptje feliratkozhat erre és frissíti a megjelenítést.
     public event Action OnRosterChanged;
+    private bool wasSharedSession, sharedHost;
+
+    private DnD.Multiplayer.DnDFusionSession SharedSessionState()
+    {
+        var session = DnD.Multiplayer.DnDFusionSession.Current;
+        if (session != null && session.Connected)
+        {
+            wasSharedSession = true;
+            sharedHost = session.IsHost;
+        }
+        return session;
+    }
 
     // ============================================================
     // UNITY ÉLETCIKLUS
@@ -53,7 +66,7 @@ public class RosterManager : MonoBehaviour
     {
         // Sample entries are initialized only for an offline scene.
         // Online roster state is supplied by the host.
-        if (DnD.Multiplayer.DnDFusionSession.Current != null && DnD.Multiplayer.DnDFusionSession.Current.Connected) return;
+        if (SharedSessionState()?.Connected == true) return;
         CharacterData goblin = new CharacterData();
         goblin.id = "goblin-test-1";
         goblin.characterName = "Test Goblin";
@@ -144,58 +157,85 @@ public class RosterManager : MonoBehaviour
         Debug.Log($"[RosterManager] Szörny hozzáadva: {data.characterName} (ID: {data.id})");
     }
     // ============================================================
-    // ELTÁVOLÍTÁS (DM hívja meg)
+    // ROSTER VISIBILITY AND REMOVAL
     // ============================================================
 
     /// <summary>
-    /// Egy karakter eltávolítása a rosterből.
-    /// JÁTÉKOS KARAKTERT NEM LEHET TÖRÖLNI — csak szörnyeket és NPC-ket.
+    /// Players see all player characters and only NPCs assigned to them.
+    /// The full shared model remains available to map tokens and combat synchronization.
     /// </summary>
-    /// <param name="characterId">A törölni kívánt karakter ID-ja</param>
-    /// <returns>true, ha sikerült törölni; false, ha nem található vagy játékos karakter volt</returns>
+    public bool CanShowInRoster(RosterEntry entry)
+    {
+        if (entry?.characterData == null) return false;
+        var session = SharedSessionState();
+        // A disconnected client must not expose the DM's hidden roster while returning to the menu.
+        if (session == null || !session.Connected) return !wasSharedSession || sharedHost || entry.isPlayerCharacter;
+        return session.IsHost || entry.isPlayerCharacter ||
+            DnD.Multiplayer.BattleTokenAuthority.CanControl(entry, session.LocalPlayerId, false);
+    }
+
+    public bool CanRemoveEntry(string characterId)
+    {
+        var entry = FindEntry(characterId);
+        if (entry?.characterData == null) return false;
+        var session = SharedSessionState();
+        if (session == null || !session.Connected) return !wasSharedSession;
+        if (session.IsHost) return true;
+        return entry.isPlayerCharacter && session.LocalPlayerId >= 0 &&
+            DnD.Multiplayer.BattleTokenAuthority.CanControl(entry, session.LocalPlayerId, false);
+    }
+
+    public async Task<string> RemoveEntryAsync(string characterId)
+    {
+        if (!CanRemoveEntry(characterId))
+            throw new InvalidOperationException("You do not have permission to remove this roster entry.");
+        var session = DnD.Multiplayer.DnDFusionSession.Current;
+        if (session != null && session.Connected && FindEntry(characterId)?.isPlayerCharacter == true)
+        {
+            var network = FindFirstObjectByType<DnD.Multiplayer.DnDFusionBattleCharacters>();
+            if (network == null) throw new InvalidOperationException("Waiting for shared character controls.");
+            return await network.RemoveAsync(characterId);
+        }
+        if (!RemoveEntry(characterId)) throw new InvalidOperationException("The roster entry could not be removed.");
+        return "Character removed from the roster. Saved character files were kept.";
+    }
+
+    /// <summary>Removes offline entries or host-owned NPCs. Online player removal uses the character authority.</summary>
     public bool RemoveEntry(string characterId)
     {
+        if (!CanRemoveEntry(characterId)) return false;
+        var entry = FindEntry(characterId);
         var session = DnD.Multiplayer.DnDFusionSession.Current;
-        if (session != null && session.Connected && !session.IsHost) return false;
-        RosterEntry entry = FindEntry(characterId);
-
-        if (entry == null)
+        if (session != null && session.Connected)
         {
-            Debug.LogWarning($"[RosterManager] Nem található a rosterben: {characterId}");
-            return false;
+            if (!session.IsHost || entry.isPlayerCharacter) return false;
+            FindFirstObjectByType<DnD.Multiplayer.DnDFusionBattleTokens>()?.RemoveRosterToken(characterId);
         }
-
-        // VÉDELEM: Játékos karaktert soha nem törölhetünk
-        if (entry.isPlayerCharacter)
-        {
-            Debug.LogWarning($"[RosterManager] Játékos karaktert nem lehet törölni: {entry.characterData.characterName}");
-            return false;
-        }
-
-        // A kihelyezett token eltávolítása a rosterbejegyzéssel együtt.
-        if (entry.isOnMap)
-        {
-            TokenManager tokenManager = FindObjectOfType<TokenManager>();
-            if (tokenManager != null)
-            {
-                tokenManager.RemoveTokenFromMap(characterId);
-            }
-        }
-        InitiativeManager initiativeManager = FindObjectOfType<InitiativeManager>();
-        if (initiativeManager != null)
-        {
-            initiativeManager.RemoveEntry(characterId);
-        }
-
-        roster.Remove(entry);
-
-        // Újraszámoljuk a számozást
-        RenumberMonsters();
-
-        NotifyChange();
-
-        Debug.Log($"[RosterManager] Eltávolítva: {entry.characterData.characterName}");
+        RemoveLocalEntry(entry);
         return true;
+    }
+
+    // Called only after the shared character adapter accepts a revisioned removal.
+    public void ApplySharedPlayerRemoval(string characterId)
+    {
+        var entry = FindEntry(characterId);
+        if (entry == null || !entry.isPlayerCharacter) return;
+        RemoveLocalEntry(entry);
+        FindFirstObjectByType<RightPanelManager>()?.RefreshCharacterViews();
+        FindFirstObjectByType<QuickInfoPanel>()?.ForceRefresh();
+    }
+
+    private void RemoveLocalEntry(RosterEntry entry)
+    {
+        string characterId = entry.characterData.id;
+        FindFirstObjectByType<TokenManager>()?.ApplySharedRemoval(characterId);
+        FindFirstObjectByType<InitiativeManager>()?.RemoveEntry(characterId);
+        if (CharacterSelectionManager.Instance?.SelectedCharacterId == characterId)
+            CharacterSelectionManager.Instance.Deselect();
+        roster.Remove(entry);
+        if (!entry.isPlayerCharacter) RenumberMonsters();
+        NotifyChange();
+        Debug.Log($"[RosterManager] Removed from the roster: {entry.characterData.characterName}");
     }
 
     // ============================================================

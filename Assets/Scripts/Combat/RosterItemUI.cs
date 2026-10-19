@@ -10,7 +10,7 @@ using TMPro;
 /// A sor felületi elemei:
 /// - TextMeshProUGUI név megjelenítéshez
 /// - TMP_InputField initiative értékhez
-/// - Button törlés gombhoz (szörnyeknél)
+/// - Button for removing an entry when the local player has permission
 /// - Image (vagy GameObject Image komponenssel) "a térképen van" jelzőhöz
 /// 
 /// A szöveges elemek TextMeshPro-komponensek.
@@ -27,7 +27,7 @@ public class RosterItemUI : MonoBehaviour
     [Header("UI elements")]
     public TextMeshProUGUI nameText;        // Karakter neve
     public TMP_InputField initiativeInput;  // Initiative érték beviteli mező
-    public Button removeButton;             // Törlés gomb (csak szörnyeknél látható)
+    public Button removeButton;             // Visibility follows owner/DM removal permissions.
 
     [Header("Map placement indicator")]
     [Tooltip("White indicates an unplaced character; green indicates a character on the map.")]
@@ -199,7 +199,7 @@ public class RosterItemUI : MonoBehaviour
 
     /// <summary>
     /// Törlés gomb láthatóságának beállítása.
-    /// Játékos karaktereknél rejtve, szörnyeknél látható.
+    /// Permission checks are supplied by the roster manager.
     /// </summary>
     public void SetRemoveButtonVisible(bool visible)
     {

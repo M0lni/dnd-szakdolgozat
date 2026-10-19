@@ -18,7 +18,7 @@ namespace DnD.Multiplayer
         [Serializable]
         private sealed class Message
         {
-            public int protocol = 2;
+            public int protocol = 3;
             public string kind, requestId, id, text;
             public int revision, value, expectedValue, sequence;
             public string field;
@@ -91,18 +91,18 @@ namespace DnD.Multiplayer
         public bool TryGetOwner(string id, out int owner)
         {
             owner = -1;
-            if (!Ready || !known.TryGetValue(id ?? "", out var record)) return false;
+            if (!Ready || !known.TryGetValue(id ?? "", out var record) || record.removed) return false;
             owner = record.ownerPlayerId; return true;
         }
         public bool Owns(string id) => session != null && session.Connected && session.LocalPlayerId >= 0 &&
-            known.TryGetValue(id ?? "", out var r) && r.ownerPlayerId == session.LocalPlayerId && importedHere.Contains(id);
+            known.TryGetValue(id ?? "", out var r) && !r.removed && r.ownerPlayerId == session.LocalPlayerId && importedHere.Contains(id);
         public bool CanEdit(string id) => Ready && session != null && session.Connected &&
             known.TryGetValue(id ?? "", out var r) && BattleCharacterAuthority.CanEdit(r, session.LocalPlayerId, session.IsHost);
         public int Revision(string id) => known.TryGetValue(id ?? "", out var r) ? r.revision : 0;
         public bool IsBusy(string id) => busy.Contains(id ?? "");
         public string OwnerName(string id)
         {
-            if (!known.TryGetValue(id ?? "", out var r)) return "";
+            if (!known.TryGetValue(id ?? "", out var r) || r.removed) return "";
             if (r.ownerPlayerId == session.LocalPlayerId) return "You";
             var player = session.Players.FirstOrDefault(p => p.id == r.ownerPlayerId);
             return player == null ? "Disconnected player" : player.name;
@@ -127,6 +127,14 @@ namespace DnD.Multiplayer
                 if (newBinding && !Owns(id)) importedHere.Remove(id);
                 throw;
             }
+        }
+
+        public async Task<string> RemoveAsync(string id)
+        {
+            RequireReady();
+            if (!CanEdit(id)) throw new InvalidOperationException("Only the owner and DM can remove this player character from the roster.");
+            var result = await Request(new Message { kind = "remove", id = id, revision = Revision(id) });
+            return result.text;
         }
 
         public async Task<string> SaveAsync(CharacterData character, int expectedRevision, string portrait = null, string icon = null)
@@ -226,7 +234,7 @@ namespace DnD.Multiplayer
             try
             {
                 var message = JsonUtility.FromJson<Message>(Encoding.UTF8.GetString(data));
-                if (message == null || message.protocol != 2) return;
+                if (message == null || message.protocol != 3) return;
                 if (session.IsHost) HandleHost(sender, message);
                 else
                 {
@@ -258,7 +266,7 @@ namespace DnD.Multiplayer
                 return;
             }
             if (message.kind == "persisted") { CompleteSave(sender, message); return; }
-            if (message.kind != "import" && message.kind != "save" && message.kind != "combatValue" && message.kind != "damage") return;
+            if (message.kind != "import" && message.kind != "save" && message.kind != "remove" && message.kind != "combatValue" && message.kind != "damage") return;
             if (!Guid.TryParseExact(message.requestId, "N", out _)) return;
             string replyKey = ReplyKey(sender, message.requestId);
             if (replies.TryGetValue(replyKey, out var previous)) { SendPlayer(sender, previous); return; }
@@ -266,6 +274,16 @@ namespace DnD.Multiplayer
             try
             {
                 BattleCharacterAuthority.ValidateId(message.id);
+                if (message.kind == "remove")
+                {
+                    if (jobs.Values.Any(j => j.characterId == message.id))
+                        throw new InvalidOperationException("Wait for this character's original-file save to finish before removing it.");
+                    var removed = authority.Remove(sender.PlayerId, sender == session.Runner.LocalPlayer, message.id, message.revision);
+                    Players.tokenManager?.Network?.RemoveRosterToken(message.id);
+                    Broadcast(removed);
+                    Reply(sender, message.requestId, true, "Player character removed from the roster. The original saved character was kept.", removed);
+                    return;
+                }
                 if (message.kind == "combatValue" || message.kind == "damage")
                 {
                     if (jobs.Values.Any(j => j.characterId == message.id))
@@ -359,9 +377,16 @@ namespace DnD.Multiplayer
             var clean = BattleCharacterAuthority.ValidateAndCopy(incoming.character);
             if (known.TryGetValue(clean.id, out var previous) &&
                 (previous.revision > incoming.revision || (previous.revision == incoming.revision &&
-                 (previous.ownerPlayerId != incoming.ownerPlayerId || !force)))) return;
-            var record = new SharedCharacterRecord { ownerPlayerId = incoming.ownerPlayerId, revision = incoming.revision, character = clean };
+                 (previous.ownerPlayerId != incoming.ownerPlayerId || previous.removed != incoming.removed || !force)))) return;
+            var record = new SharedCharacterRecord { ownerPlayerId = incoming.ownerPlayerId, revision = incoming.revision,
+                removed = incoming.removed, character = clean };
             known[clean.id] = record;
+            if (record.removed)
+            {
+                Players.roster.ApplySharedPlayerRemoval(clean.id);
+                if (Players.picker != null && Players.picker.IsOpen) Players.picker.Refresh();
+                return;
+            }
             var display = BattleCharacterAuthority.Clone(clean);
             if (BattleCharacterAuthority.CanWriteOriginal(record, session.LocalPlayerId, importedHere))
             {
@@ -389,6 +414,9 @@ namespace DnD.Multiplayer
             {
                 if (request.record?.character == null || request.id != request.record.character.id)
                     throw new InvalidOperationException("The character ID does not match the save request.");
+                if (known.TryGetValue(request.id, out var latest) &&
+                    (latest.removed || latest.revision > request.record.revision))
+                    throw new InvalidOperationException("This save request was superseded by a newer session change.");
                 pending.TryGetValue(request.requestId, out var localRequest);
                 var edited = saved = BattleCharacterPersistence.SaveOwned(request.record, session.LocalPlayerId, importedHere,
                     Players.Store, localRequest?.portrait, localRequest?.icon);

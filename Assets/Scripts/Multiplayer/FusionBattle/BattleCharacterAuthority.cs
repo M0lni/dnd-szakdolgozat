@@ -11,6 +11,7 @@ namespace DnD.Multiplayer
     {
         public int ownerPlayerId;
         public int revision;
+        public bool removed;
         public CharacterData character;
     }
 
@@ -20,6 +21,7 @@ namespace DnD.Multiplayer
     {
         public const int MaximumCharacterBytes = 512 * 1024;
         public const int MaximumCharacters = 64;
+        public const int MaximumCharacterRecords = 256;
         private readonly Dictionary<string, SharedCharacterRecord> records = new Dictionary<string, SharedCharacterRecord>(StringComparer.Ordinal);
         private readonly Dictionary<string, string> stableOwners = new Dictionary<string, string>(StringComparer.Ordinal);
         public IEnumerable<SharedCharacterRecord> Records => records.Values;
@@ -28,14 +30,37 @@ namespace DnD.Multiplayer
         public SharedCharacterRecord Import(int authenticatedPlayer, CharacterData character, string ownerIdentity = null)
         {
             var copy = ValidateAndCopy(character);
-            if (Find(copy.id) != null)
+            var previous = Find(copy.id);
+            if (previous != null && !previous.removed)
                 throw new InvalidOperationException("This saved character is already in the session. Choose a different character.");
-            if (records.Count >= MaximumCharacters)
+            if (records.Values.Count(r => !r.removed) >= MaximumCharacters)
                 throw new InvalidOperationException("The session already contains the maximum number of player characters.");
-            var record = new SharedCharacterRecord { ownerPlayerId = authenticatedPlayer, revision = 1, character = copy };
-            records.Add(copy.id, record);
-            if (!string.IsNullOrEmpty(ownerIdentity)) stableOwners.Add(copy.id, ownerIdentity);
+            if (previous == null && records.Count >= MaximumCharacterRecords)
+                throw new InvalidOperationException("The session has reached its player character history limit. Reuse a previously removed character or create a new room.");
+            var record = new SharedCharacterRecord { ownerPlayerId = authenticatedPlayer,
+                revision = checked((previous?.revision ?? 0) + 1), character = copy };
+            records[copy.id] = record;
+            stableOwners.Remove(copy.id);
+            if (!string.IsNullOrEmpty(ownerIdentity)) stableOwners[copy.id] = ownerIdentity;
             return Copy(record);
+        }
+
+        // Keep a revisioned tombstone so delayed snapshots cannot restore a removed entry.
+        // Removing a session entry does not write or delete the owner's saved character.
+        public SharedCharacterRecord Remove(int authenticatedPlayer, bool isDM, string id, int expectedRevision)
+        {
+            ValidateId(id);
+            var previous = Find(id) ?? throw new InvalidOperationException("The character is not part of this session.");
+            if (!CanEdit(previous, authenticatedPlayer, isDM))
+                throw new InvalidOperationException("Only the owner and DM can remove this player character from the roster.");
+            if (previous.revision != expectedRevision)
+                throw new InvalidOperationException("This character changed before removal. Check the roster and try again.");
+            var removed = Copy(previous);
+            removed.removed = true;
+            removed.revision = checked(previous.revision + 1);
+            records[id] = removed;
+            stableOwners.Remove(id);
+            return Copy(removed);
         }
 
         public IReadOnlyList<SharedCharacterRecord> ReconcileOwners(Func<string, int> activePlayerForIdentity)
@@ -85,14 +110,14 @@ namespace DnD.Multiplayer
         }
 
         public static bool CanEdit(SharedCharacterRecord record, int player, bool isDM) =>
-            record != null && (isDM || player >= 0 && record.ownerPlayerId == player);
+            record != null && !record.removed && (isDM || player >= 0 && record.ownerPlayerId == player);
 
         public static bool CanWriteOriginal(SharedCharacterRecord record, int localPlayer, ISet<string> locallyImportedIds) =>
-            record?.character != null && localPlayer >= 0 && record.ownerPlayerId == localPlayer && locallyImportedIds.Contains(record.character.id);
+            record?.character != null && !record.removed && localPlayer >= 0 && record.ownerPlayerId == localPlayer && locallyImportedIds.Contains(record.character.id);
 
         public static CharacterData Clone(CharacterData value) => value == null ? null : JsonUtility.FromJson<CharacterData>(JsonUtility.ToJson(value));
         public static SharedCharacterRecord Copy(SharedCharacterRecord value) => new SharedCharacterRecord
-            { ownerPlayerId = value.ownerPlayerId, revision = value.revision, character = Clone(value.character) };
+            { ownerPlayerId = value.ownerPlayerId, revision = value.revision, removed = value.removed, character = Clone(value.character) };
 
         public static void ValidateId(string id)
         {

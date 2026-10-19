@@ -3360,7 +3360,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ab7b8db1479d144e9a3283e8a17a7e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CreateNewCharacterButton
-  characterSheetSceneName: CharacterSheet
+  characterSheetSceneName: CharacterCreator
 --- !u!1 &1362705168
 GameObject:
   m_ObjectHideFlags: 0
