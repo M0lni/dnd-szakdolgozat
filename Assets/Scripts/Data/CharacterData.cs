@@ -23,6 +23,9 @@ public class CharacterData
     public int speed = 30;
     public int proficiencyBonus = 2;
 
+    // Version of the installed catalogue reference migration.
+    public int catalogueSchemaVersion = 0;
+
     // Bestiary / szörny-specifikus
     public string bestiaryId = "";
     public bool isMonster = false;

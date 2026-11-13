@@ -1,0 +1,88 @@
+THIRD-PARTY CONTENT NOTICES
+
+System Reference Document 5.1 (2014 rules)
+
+This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+Changes: English SRD material has been transcribed, reformatted and adapted to the application's JSON schemas. Item variants and shapechanger forms are represented as separate records. Descriptive text, classifications and numeric representations may be normalized. No artwork from D&D source books is included. Category artwork is licensed separately below. These changes are not endorsed by the original authors.
+
+The CC BY 4.0 licence applies to the SRD-derived rules content. It does not apply automatically to the application's independent code, user-created notes, imported pictures or unrelated assets. A copy is included at Licenses/CC-BY-4.0.txt.
+
+5e-bits / 5e-database
+
+Structured transcription source: https://github.com/5e-bits/5e-database
+Pinned revision: a6212beb4b278917c2cff41c2b04c4ef4f3e0d6f
+Only the English src/2014/en data is used. No 2024 dataset or upstream image assets are included.
+The project's MIT copyright and permission notice is reproduced in Licenses/5e-bits-MIT.txt. The underlying SRD content is used under Wizards' direct CC BY 4.0 grant for SRD 5.1; the upstream README's OGL attribution is not treated as an MIT grant over the underlying rules.
+
+CATEGORY TOKENS AND PORTRAITS
+
+Icons made by Lorc, Delapouite, Skoll and Caro Asercion. Available on https://game-icons.net
+Licensed under Creative Commons Attribution 3.0 Unported (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/
+A copy of the licence is included at Licenses/CC-BY-3.0.txt. The original source notice is retained at Licenses/Game-icons-source-notice.txt.
+
+Changes: original SVG icons were recoloured, framed and converted into PNG tokens and portrait cards. The frames and category labels are adaptations for this application. The artists do not endorse the application.
+
+Original repository: https://github.com/game-icons/icons
+Pinned revision: 82d948812bfe3f269ef8f731dcdb07b08160edc4
+Individual icon sources, authors, file hashes and adaptations are listed in Documentation/Category_Art_Provenance.json in the installation package.
+
+lorc/alien-stare.svg | Lorc | https://game-icons.net/1x1/lorc/alien-stare.html | CC BY 3.0
+lorc/paw-print.svg | Lorc | https://game-icons.net/1x1/lorc/paw-print.html | CC BY 3.0
+lorc/angel-wings.svg | Lorc | https://game-icons.net/1x1/lorc/angel-wings.html | CC BY 3.0
+delapouite/golem-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/golem-head.html | CC BY 3.0
+delapouite/spiked-dragon-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/spiked-dragon-head.html | CC BY 3.0
+lorc/fire-silhouette.svg | Lorc | https://game-icons.net/1x1/lorc/fire-silhouette.html | CC BY 3.0
+lorc/fairy.svg | Lorc | https://game-icons.net/1x1/lorc/fairy.html | CC BY 3.0
+lorc/daemon-skull.svg | Lorc | https://game-icons.net/1x1/lorc/daemon-skull.html | CC BY 3.0
+delapouite/giant.svg | Delapouite | https://game-icons.net/1x1/delapouite/giant.html | CC BY 3.0
+lorc/hood.svg | Lorc | https://game-icons.net/1x1/lorc/hood.html | CC BY 3.0
+lorc/hydra.svg | Lorc | https://game-icons.net/1x1/lorc/hydra.html | CC BY 3.0
+delapouite/slime.svg | Delapouite | https://game-icons.net/1x1/delapouite/slime.html | CC BY 3.0
+lorc/vine-flower.svg | Lorc | https://game-icons.net/1x1/lorc/vine-flower.html | CC BY 3.0
+lorc/dread-skull.svg | Lorc | https://game-icons.net/1x1/lorc/dread-skull.html | CC BY 3.0
+delapouite/bear-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/bear-head.html | CC BY 3.0
+lorc/wolf-head.svg | Lorc | https://game-icons.net/1x1/lorc/wolf-head.html | CC BY 3.0
+lorc/lion.svg | Lorc | https://game-icons.net/1x1/lorc/lion.html | CC BY 3.0
+delapouite/rat.svg | Delapouite | https://game-icons.net/1x1/delapouite/rat.html | CC BY 3.0
+lorc/snake.svg | Lorc | https://game-icons.net/1x1/lorc/snake.html | CC BY 3.0
+lorc/croc-jaws.svg | Lorc | https://game-icons.net/1x1/lorc/croc-jaws.html | CC BY 3.0
+lorc/frog.svg | Lorc | https://game-icons.net/1x1/lorc/frog.html | CC BY 3.0
+delapouite/eagle-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/eagle-head.html | CC BY 3.0
+delapouite/fish-monster.svg | Delapouite | https://game-icons.net/1x1/delapouite/fish-monster.html | CC BY 3.0
+lorc/shark-jaws.svg | Lorc | https://game-icons.net/1x1/lorc/shark-jaws.html | CC BY 3.0
+lorc/angular-spider.svg | Lorc | https://game-icons.net/1x1/lorc/angular-spider.html | CC BY 3.0
+delapouite/bat.svg | Delapouite | https://game-icons.net/1x1/delapouite/bat.html | CC BY 3.0
+caro-asercion/boar.svg | Caro Asercion | https://game-icons.net/1x1/caro-asercion/boar.html | CC BY 3.0
+lorc/horse-head.svg | Lorc | https://game-icons.net/1x1/lorc/horse-head.html | CC BY 3.0
+delapouite/gorilla.svg | Delapouite | https://game-icons.net/1x1/delapouite/gorilla.html | CC BY 3.0
+lorc/crab.svg | Lorc | https://game-icons.net/1x1/lorc/crab.html | CC BY 3.0
+lorc/octopus.svg | Lorc | https://game-icons.net/1x1/lorc/octopus.html | CC BY 3.0
+delapouite/elephant-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/elephant-head.html | CC BY 3.0
+lorc/ram.svg | Lorc | https://game-icons.net/1x1/lorc/ram.html | CC BY 3.0
+delapouite/buffalo-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/buffalo-head.html | CC BY 3.0
+lorc/scorpion.svg | Lorc | https://game-icons.net/1x1/lorc/scorpion.html | CC BY 3.0
+lorc/scarab-beetle.svg | Lorc | https://game-icons.net/1x1/lorc/scarab-beetle.html | CC BY 3.0
+lorc/evil-tree.svg | Lorc | https://game-icons.net/1x1/lorc/evil-tree.html | CC BY 3.0
+lorc/mushroom.svg | Lorc | https://game-icons.net/1x1/lorc/mushroom.html | CC BY 3.0
+skoll/skeleton.svg | Skoll | https://game-icons.net/1x1/skoll/skeleton.html | CC BY 3.0
+delapouite/shambling-zombie.svg | Delapouite | https://game-icons.net/1x1/delapouite/shambling-zombie.html | CC BY 3.0
+delapouite/vampire-dracula.svg | Delapouite | https://game-icons.net/1x1/delapouite/vampire-dracula.html | CC BY 3.0
+lorc/ghost.svg | Lorc | https://game-icons.net/1x1/lorc/ghost.html | CC BY 3.0
+lorc/whirlwind.svg | Lorc | https://game-icons.net/1x1/lorc/whirlwind.html | CC BY 3.0
+delapouite/rock-golem.svg | Delapouite | https://game-icons.net/1x1/delapouite/rock-golem.html | CC BY 3.0
+lorc/water-splash.svg | Lorc | https://game-icons.net/1x1/lorc/water-splash.html | CC BY 3.0
+delapouite/wizard-face.svg | Delapouite | https://game-icons.net/1x1/delapouite/wizard-face.html | CC BY 3.0
+delapouite/sun-priest.svg | Delapouite | https://game-icons.net/1x1/delapouite/sun-priest.html | CC BY 3.0
+delapouite/black-knight-helm.svg | Delapouite | https://game-icons.net/1x1/delapouite/black-knight-helm.html | CC BY 3.0
+lorc/bowman.svg | Lorc | https://game-icons.net/1x1/lorc/bowman.html | CC BY 3.0
+lorc/rogue.svg | Lorc | https://game-icons.net/1x1/lorc/rogue.html | CC BY 3.0
+delapouite/goblin-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/goblin-head.html | CC BY 3.0
+delapouite/orc-head.svg | Delapouite | https://game-icons.net/1x1/delapouite/orc-head.html | CC BY 3.0
+lorc/lizardman.svg | Lorc | https://game-icons.net/1x1/lorc/lizardman.html | CC BY 3.0
+lorc/minotaur.svg | Lorc | https://game-icons.net/1x1/lorc/minotaur.html | CC BY 3.0
+delapouite/centaur.svg | Delapouite | https://game-icons.net/1x1/delapouite/centaur.html | CC BY 3.0
+delapouite/griffin-symbol.svg | Delapouite | https://game-icons.net/1x1/delapouite/griffin-symbol.html | CC BY 3.0
+delapouite/greek-sphinx.svg | Delapouite | https://game-icons.net/1x1/delapouite/greek-sphinx.html | CC BY 3.0
+lorc/harpy.svg | Lorc | https://game-icons.net/1x1/lorc/harpy.html | CC BY 3.0
+delapouite/unicorn.svg | Delapouite | https://game-icons.net/1x1/delapouite/unicorn.html | CC BY 3.0

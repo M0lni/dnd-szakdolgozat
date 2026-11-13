@@ -24,7 +24,7 @@ namespace DnD.CombatUI.Reference
     public static class BattleConditionData
     {
         public const string RelativePath="Data/Conditions/conditionsdiseases.json";
-        private static readonly HashSet<string> Sources=new HashSet<string>(new[]{"PHB","DMG","IDRotF","ToA","GoS","EGW","OoW","OotA","CM","WDMM","TftYP","VRGR"},StringComparer.Ordinal);
+        private static readonly HashSet<string> Sources=new HashSet<string>(new[]{"SRD51"},StringComparer.Ordinal);
         public static string CategoryLabel(string key)=>key=="condition"?"Condition":key=="disease"?"Disease":key=="status"?"Other status":"";
         private static string Text(JToken value)=>value?.Type==JTokenType.String?(string)value:"";
         private static string Required(JObject item,string key)

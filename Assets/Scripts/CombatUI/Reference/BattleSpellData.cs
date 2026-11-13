@@ -18,9 +18,9 @@ namespace DnD.CombatUI.Reference
     }
     public static class BattleSpellData
     {
-        // Sources in the user's agreed, 525-spell 2014 catalogue. Shared character data is untouched.
+        // Battle references use the same installed SRD source as the creator.
         private static readonly HashSet<string> AllowedSources = new HashSet<string>(StringComparer.Ordinal)
-        { "AAG", "AI", "AitFR-AVT", "BMT", "EGW", "FTD", "GGR", "IDRotF", "LLK", "PHB", "SCC", "SatO", "TCE", "XGE" };
+        { "SRD51" };
         public static bool Supports(SpellIndexEntry entry) => entry != null && AllowedSources.Contains(entry.Source ?? "");
         public static List<SpellReferenceItem> Rows(IReadOnlyList<SpellIndexEntry> entries, SpellReferenceGrouping grouping, ISet<string> collapsed)
         {

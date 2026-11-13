@@ -17,9 +17,9 @@ namespace DnD.CombatUI.Reference
     }
     public static class BattleItemData
     {
-        // Source identifiers from the 2014 catalogue; revised sources are excluded.
+        // Battle references use the same installed SRD source as the creator.
         private static readonly HashSet<string> AllowedSources = new HashSet<string>(StringComparer.Ordinal)
-        { "AAG", "AI", "AZfyT", "AitFR-AVT", "AitFR-THP", "BAM", "BGDIA", "BGG", "BMT", "CM", "CRCotN", "CoA", "CoS", "DC", "DMG", "DSotDQ", "DitLCoT", "EET", "EGW", "ERLW", "FTD", "GGR", "GoS", "HAT-LMI", "HftT", "HotDQ", "IDRotF", "IMR", "JttRC", "KftGV", "LFL", "LLK", "LMoP", "LoX", "MCV2DC", "MM", "MOT", "MTF", "NRH-AT", "NRH-TLT", "OGA", "OotA", "PHB", "PSX", "PaBTSO", "PotA", "QftIS", "RMBRE", "RoT", "RoTOS", "SCAG", "SCC", "SDW", "SKT", "SatO", "TCE", "TTP", "TftYP", "ToA", "VEoR", "VGM", "VRGR", "WBtW", "WDH", "WDMM", "XGE" };
+        { "SRD51" };
         public static bool Supports(ItemIndexEntry entry) => entry != null && AllowedSources.Contains(entry.Source ?? "");
         public static bool Matches(ItemIndexEntry entry, ItemRecord record) => entry != null && record != null && entry.Id == record.Id && entry.Name == record.Name && entry.Source == record.Source && entry.Rarity == record.Rarity;
         public static string Metadata(ItemIndexEntry entry) => entry.Source + "  |  " + ItemCatalogData.RarityLabel(entry.Rarity) + "  |  " + entry.Type;
@@ -86,6 +86,13 @@ namespace DnD.CombatUI.Reference
                 int newline = paragraph.IndexOf('\n');
                 if (newline > 0 && headings.Contains(paragraph.Substring(0, newline))) rules.Add(paragraph.Substring(0, newline), paragraph.Substring(newline + 1));
                 else rules.Add("", paragraph);
+            }
+            // SRD equipment stores property definitions separately from its own rules text.
+            if (Extra(record, "properties") is JArray properties)
+            {
+                var propertyRules = doc.Section("Equipment properties");
+                foreach (var property in properties.OfType<JObject>())
+                    propertyRules.Add(property["name"]?.Value<string>() ?? "", property["description"]?.Value<string>());
             }
             doc.Section("Background").Add("", record.FluffText);
             if (Extra(record, "relatedItems") is JArray related)

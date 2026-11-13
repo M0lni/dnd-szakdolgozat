@@ -48,6 +48,7 @@ public sealed class BattlePlayerStore
         var record = Read(id);
         var result = JsonUtility.FromJson<CharacterData>(record.ToString());
         if (result == null || string.IsNullOrWhiteSpace(result.characterName)) throw new FormatException("The saved character has no name.");
+        SrdCatalogCompatibility.Apply(result);
         // No creator migrations or class rules run here. In particular retain currentHP,
         // manually entered stats, spell choices, item quantities and portrait filenames.
         return result;
@@ -58,6 +59,7 @@ public sealed class BattlePlayerStore
     {
         if (character == null) throw new ArgumentNullException(nameof(character));
         var original = Read(character.id);
+        SrdCatalogCompatibility.Apply(character);
         var serialized = JObject.Parse(JsonUtility.ToJson(character));
         var createdImages = new List<string>();
         var target = FilePath(character.id);
@@ -70,6 +72,7 @@ public sealed class BattlePlayerStore
             byte[] bytes = new UTF8Encoding(false).GetBytes(record.ToString(Newtonsoft.Json.Formatting.Indented));
             using (var stream = new FileStream(temporary, FileMode.CreateNew, FileAccess.Write, FileShare.None))
             { stream.Write(bytes, 0, bytes.Length); stream.Flush(true); }
+            SrdCatalogCompatibility.BackupBeforeSave(target);
             File.Replace(temporary, target, null);
             createdImages.Clear(); // New images become authoritative only with the committed JSON.
             character.portraitFileName = (string)record["portraitFileName"];

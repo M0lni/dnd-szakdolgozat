@@ -40,6 +40,8 @@ public class CharacterManager : MonoBehaviour
 
         string folderPath = GetCharacterFolderPath(data.id);
         string filePath = Path.Combine(folderPath, "data.json");
+        SrdCatalogCompatibility.BackupBeforeSave(filePath);
+        SrdCatalogCompatibility.Apply(data);
         string json = JsonUtility.ToJson(data, true);
         File.WriteAllText(filePath, json);
 
@@ -53,7 +55,9 @@ public class CharacterManager : MonoBehaviour
             return null;
 
         string json = File.ReadAllText(filePath);
-        return JsonUtility.FromJson<CharacterData>(json);
+        var result = JsonUtility.FromJson<CharacterData>(json);
+        SrdCatalogCompatibility.Apply(result);
+        return result;
     }
 
     public List<CharacterData> GetAllCharacters()
@@ -69,7 +73,10 @@ public class CharacterManager : MonoBehaviour
                 string json = File.ReadAllText(dataPath);
                 CharacterData character = JsonUtility.FromJson<CharacterData>(json);
                 if (character != null)
+                {
+                    SrdCatalogCompatibility.Apply(character);
                     list.Add(character);
+                }
             }
         }
         return list;

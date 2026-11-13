@@ -21,7 +21,7 @@ namespace DnD.CombatUI.Reference
     public static class BattleActionData
     {
         public const string RelativePath = "Data/Actions/actions.json";
-        private static readonly HashSet<string> Sources = new HashSet<string>(new[]{"PHB","DMG","XGE"},StringComparer.Ordinal);
+        private static readonly HashSet<string> Sources = new HashSet<string>(new[]{"SRD51"},StringComparer.Ordinal);
         private static readonly HashSet<string> Times = new HashSet<string>(new[]{"action","bonus","reaction","free","varies","description"},StringComparer.Ordinal);
         private static string Text(JToken value) => value?.Type == JTokenType.String ? (string)value : "";
         private static string Required(JObject item,string key)
